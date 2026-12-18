@@ -1,0 +1,6 @@
+.lock
+*.tmp
+*.part
+__pycache__/
+.pytest_cache/
+channels/*/videos/*/video.mp4
