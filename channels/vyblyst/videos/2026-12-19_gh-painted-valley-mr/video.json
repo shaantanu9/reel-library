@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-gh-painted-valley-mr",
+  "channel": "vyblyst",
+  "title": "कोडमध्ये बनवलेली रंगवलेली फिल्म-दरी",
+  "language": "mr",
+  "created": "2026-12-19T01:01:30+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-painted-valley",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8829623384858f242699759a2ddb7d36356fb253535552de3f462e97e5bafb07",
+    "bytes": 47167895,
+    "duration_s": 54.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "चित्रात चालायचंय? Comment kara VALLEY.\nकोडमध्ये बनवलेली रंगीत दरी, three.js madhe.\nPainted valley: dhag, kuran ani ladhai sagla code madhun.\nhttps://github.com/studyzy/painted-valley\nMore: vyblyst.com\n\n#threejs #javascript #webgl #gamedev #creativecoding #indiedev #github #marathi"
+    },
+    "youtube": {
+      "title": "कोडमध्ये बनवलेली रंगवलेली फिल्म-दरी",
+      "description": "चित्रात चालायचंय? Comment kara VALLEY.\nकोडमध्ये बनवलेली रंगीत दरी, three.js madhe.\nPainted valley: dhag, kuran ani ladhai sagla code madhun.\nhttps://github.com/studyzy/painted-valley\nMore: vyblyst.com\n\nSource: https://github.com/studyzy/painted-valley\nSetup steps + AI prompt: https://vyblyst.com/saas/painted-valley\n\n#threejs #javascript #webgl #gamedev #creativecoding #indiedev #github #marathi"
+    }
+  },
+  "hashtags": [
+    "#threejs",
+    "#javascript",
+    "#webgl",
+    "#gamedev",
+    "#creativecoding",
+    "#indiedev",
+    "#github",
+    "#marathi"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/studyzy/painted-valley",
+    "listing": "https://vyblyst.com/saas/painted-valley"
+  },
+  "engagement": {
+    "keyword": "PAINTEDVALLE",
+    "pinned_comment": "Comment PAINTEDVALLE for the link. Would you walk in this valley? YES or NO?",
+    "dm_reply": "Comment kelya baddal thanks! Repo ithe aahe: https://github.com/studyzy/painted-valley. three.js madhe banvleli rangvleli dari, matar bandookichi ladhai pan aahe. More: vyblyst.com. Alternatives pahaa: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

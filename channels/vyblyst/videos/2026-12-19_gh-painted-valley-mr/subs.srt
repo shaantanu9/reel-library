@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:05,475
+Hataane rangvlelya film sarkhya daritun chala. Sagla code madhe banvlela.
+
+2
+00:00:05,700 --> 00:00:11,275
+Rangvlele film background tumhala avadtat, ani tyat chalavasa vatata.
+
+3
+00:00:11,410 --> 00:00:17,435
+Bheta Painted valley la: chalta yenari unhali dari, three.js madhe.
+
+4
+00:00:18,480 --> 00:00:24,255
+JavaScript ani three.js madhe banvlela. Ajun thodyanach mahit aahe.
+
+5
+00:00:24,910 --> 00:00:30,535
+Aadhi: dhag mhanje golanche dheeg, ekdach rangvlele.
+
+6
+00:00:30,940 --> 00:00:35,290
+Mag: kuranatle brush che thase paayakhali golach rahtat.
+
+7
+00:00:35,450 --> 00:00:40,925
+Ani tyat ladhta yeta: melele yetat, tumchyakade matar bandook aste.
+
+8
+00:00:41,160 --> 00:00:42,470
+He asa distay.
+
+9
+00:00:42,520 --> 00:00:48,670
+Setup steps ani AI prompt vyblyst.com var free aahet.
+
+10
+00:00:49,620 --> 00:00:54,045
+Comment kara PAINTEDVALLE, mi tumhala page DM karto.
+
