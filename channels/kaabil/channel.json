@@ -1,0 +1,11 @@
+{
+  "id": "kaabil",
+  "name": "Kaabil.ai",
+  "language": "en",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": ["#kaabil", "#kaabilai"],
+  "platforms": {
+    "instagram": {"handle": null, "daily_cap": 2, "times": ["10:00", "19:00"], "caption_max": 2200},
+    "youtube": {"handle": null, "daily_cap": 1, "times": ["18:00"], "caption_max": 5000, "title_max": 100}
+  }
+}

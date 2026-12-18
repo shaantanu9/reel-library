@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "channel.json",
+  "type": "object",
+  "required": ["id", "name", "language", "timezone", "platforms"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string"},
+    "language": {"type": "string"},
+    "timezone": {"type": "string"},
+    "default_hashtags": {"type": "array", "items": {"type": "string", "pattern": "^#"}},
+    "platforms": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["daily_cap", "times"],
+        "properties": {
+          "handle": {"type": ["string", "null"]},
+          "daily_cap": {"type": "integer", "minimum": 0},
+          "times": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[0-2][0-9]:[0-5][0-9]$"}},
+          "caption_max": {"type": "integer", "minimum": 1},
+          "title_max": {"type": "integer", "minimum": 1}
+        }
+      }
+    }
+  }
+}

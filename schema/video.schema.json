@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video.json",
+  "type": "object",
+  "required": ["schema", "id", "channel", "title", "created", "media", "captions", "platforms"],
+  "properties": {
+    "schema": {"const": 1},
+    "id": {"type": "string"},
+    "channel": {"type": "string"},
+    "title": {"type": "string", "minLength": 1},
+    "created": {"type": "string"},
+    "source": {"type": "object"},
+    "media": {
+      "type": "object",
+      "required": ["sha256", "bytes"],
+      "properties": {
+        "file": {"type": ["string", "null"]},
+        "url": {"type": ["string", "null"]},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "duration_s": {"type": "number"},
+        "width": {"type": ["integer", "null"]},
+        "height": {"type": ["integer", "null"]}
+      },
+      "anyOf": [{"properties": {"file": {"type": "string"}}, "required": ["file"]},
+                {"properties": {"url": {"type": "string"}}, "required": ["url"]}]
+    },
+    "subtitles": {"type": ["string", "null"]},
+    "captions": {"type": "object"},
+    "hashtags": {"type": "array", "items": {"type": "string"}},
+    "alt_text": {"type": "string"},
+    "platforms": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status"],
+        "properties": {
+          "status": {"enum": ["ready", "scheduled", "posted", "failed"]},
+          "post_url": {"type": ["string", "null"]},
+          "claimed_by": {"type": ["string", "null"]},
+          "error": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}
