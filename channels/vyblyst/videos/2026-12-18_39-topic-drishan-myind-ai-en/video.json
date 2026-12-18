@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-18-39-topic-drishan-myind-ai-en",
+  "channel": "vyblyst",
+  "title": "The app that reads comics aloud",
+  "language": "en",
+  "created": "2026-12-18T14:39:09+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "39-topic-drishan-myind-ai",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3dec32841fb5ee52559f5898e9c6e1b555f5bb38ec159a67e7355b0847262c49",
+    "bytes": 23283751,
+    "duration_s": 50.92,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Imagine your comic reading itself to you, with a different voice for every character.\nDrishan AI does that, and can translate as it reads.\nComment MORE, save and share this with a comic fan.\n\n#comics #manga #manhwa #appexplainer #ai #reading #webtoon #iphone"
+    },
+    "youtube": {
+      "title": "The app that reads comics aloud",
+      "description": "Imagine your comic reading itself to you, with a different voice for every character.\nDrishan AI does that, and can translate as it reads.\nComment MORE, save and share this with a comic fan.\n\n#comics #manga #manhwa #appexplainer #ai #reading #webtoon #iphone"
+    }
+  },
+  "hashtags": [
+    "#comics",
+    "#manga",
+    "#manhwa",
+    "#appexplainer",
+    "#ai",
+    "#reading",
+    "#webtoon",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
