@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-18-gh-caramel-2-mr",
+  "channel": "vyblyst",
+  "title": "Caramel-2: MacBook var challnara voice model",
+  "language": "mr",
+  "created": "2026-12-18T23:25:29+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-caramel-2",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5ed47a4f3da1ef78adb1511e0883f431366b9e359407c0c62b85fbf0e4658479",
+    "bytes": 44545797,
+    "duration_s": 48.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Link pahije? Comment kara CARAMEL2\nमॅकबुकवर चालणारं ओपन सोर्स व्हॉइस मॉडेल.\nTe manasasarkha hasta, adkhalta ani purna offline challa.\nDon English awaaz, saha tones, Apache 2.0 licence.\nhttps://github.com/naklecha/caramel-2\nMore: vyblyst.com\n\n#opensource #github #texttospeech #python #macbook #marathi #ai #devtools"
+    },
+    "youtube": {
+      "title": "Caramel-2: MacBook var challnara voice model",
+      "description": "Link pahije? Comment kara CARAMEL2\nमॅकबुकवर चालणारं ओपन सोर्स व्हॉइस मॉडेल.\nTe manasasarkha hasta, adkhalta ani purna offline challa.\nDon English awaaz, saha tones, Apache 2.0 licence.\nhttps://github.com/naklecha/caramel-2\nMore: vyblyst.com\n\nSource: https://github.com/naklecha/caramel-2\nSetup steps + AI prompt: https://vyblyst.com/saas/caramel-2\n\n#opensource #github #texttospeech #python #macbook #marathi #ai #devtools"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#texttospeech",
+    "#python",
+    "#macbook",
+    "#marathi",
+    "#ai",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/naklecha/caramel-2",
+    "listing": "https://vyblyst.com/saas/caramel-2"
+  },
+  "engagement": {
+    "keyword": "CARAMEL2",
+    "pinned_comment": "Comment CARAMEL2 for the link. Would you try it on your Mac: YES or NO?",
+    "dm_reply": "Comment kelya baddal thanks! Ha Caramel-2: https://github.com/naklecha/caramel-2. Free, open-source voice model, Mac var offline challa. More: vyblyst.com. Alternatives shi compare karaychay? https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
