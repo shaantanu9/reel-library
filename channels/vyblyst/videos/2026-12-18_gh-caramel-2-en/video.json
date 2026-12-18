@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-18-gh-caramel-2-en",
+  "channel": "vyblyst",
+  "title": "Caramel-2: a voice model that runs on your MacBook",
+  "language": "en",
+  "created": "2026-12-18T23:14:15+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-caramel-2",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "42bd146c82441567c5c89008065d90881b6c250480bb7f6aa08cf899c786d2d9",
+    "bytes": 38335284,
+    "duration_s": 40.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Want the link? Comment CARAMEL2\nA 1.1B text-to-speech model that laughs, hesitates and stutters like a person.\nTwo English voices, six tones, fully offline on Apple Silicon.\nFree under Apache 2.0.\nhttps://github.com/naklecha/caramel-2\nMore: vyblyst.com\n\n#opensource #github #texttospeech #python #macbook #applesilicon #ai #devtools"
+    },
+    "youtube": {
+      "title": "Caramel-2: a voice model that runs on your MacBook",
+      "description": "Want the link? Comment CARAMEL2\nA 1.1B text-to-speech model that laughs, hesitates and stutters like a person.\nTwo English voices, six tones, fully offline on Apple Silicon.\nFree under Apache 2.0.\nhttps://github.com/naklecha/caramel-2\nMore: vyblyst.com\n\nSource: https://github.com/naklecha/caramel-2\nSetup steps + AI prompt: https://vyblyst.com/saas/caramel-2\n\n#opensource #github #texttospeech #python #macbook #applesilicon #ai #devtools"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#texttospeech",
+    "#python",
+    "#macbook",
+    "#applesilicon",
+    "#ai",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/naklecha/caramel-2",
+    "listing": "https://vyblyst.com/saas/caramel-2"
+  },
+  "engagement": {
+    "keyword": "CARAMEL2",
+    "pinned_comment": "Comment CARAMEL2 for the link. Would you try it on your Mac: YES or NO?",
+    "dm_reply": "Thanks for commenting! Here's Caramel-2: https://github.com/naklecha/caramel-2. It's a free, open-source voice model that runs offline on a Mac. More: vyblyst.com. Want to compare it with alternatives? https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
