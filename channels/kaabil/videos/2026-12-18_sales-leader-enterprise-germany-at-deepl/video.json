@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-18-sales-leader-enterprise-germany-at-deepl",
+  "channel": "kaabil",
+  "title": "Sales Leader (Enterprise) | Germany at Deepl",
+  "created": "2026-12-18T13:56:09+05:30",
+  "source": {
+    "tool": "render-bot",
+    "run": "sales-leader-enterprise-germany-at-deepl",
+    "template": "job-post"
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-sales-leader-enterprise-germany-at-deepl.mp4",
+    "sha256": "c319fbeed2ea9f36e8f0b0cd1e14028ff5f146d81c9564d0ea19999024af345b",
+    "bytes": 9594554,
+    "duration_s": 55.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Sales Leader (Enterprise) at DeepL – remote work available\n\nOwn the enterprise sales pipeline, build C‑level relationships, close multi‑million‑euro deals, shape GTM for Germany’s biggest accounts, mentor junior reps, report to senior leadership.\n\n5+ years selling complex software to enterprises, proven €200k+ deals, fluent German & English, deep AI‑driven solutions knowledge, travel across Europe.\n\nComment JOB for the link – Kaabil.ai tailors your resume for this role.\n\n#salesleader #enterprise #deepl #remotejobs #hiring #jobsearch #kaabil #resume #atsresume #kaabilai"
+    },
+    "youtube": {
+      "title": "Sales Leader (Enterprise) at DeepL – Remote Opportunity",
+      "description": "Sales Leader (Enterprise) at DeepL – remote work available\n\nOwn the enterprise sales pipeline, build C‑level relationships, close multi‑million‑euro deals, shape GTM for Germany’s biggest accounts, mentor junior reps, report to senior leadership.\n\n5+ years selling complex software to enterprises, proven €200k+ deals, fluent German & English, deep AI‑driven solutions knowledge, travel across Europe.\n\nComment JOB for the link – Kaabil.ai tailors your resume for this role.\n\n#salesleader #enterprise #deepl #remotejobs #hiring #jobsearch #kaabil #resume #atsresume #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#salesleader",
+    "#enterprise",
+    "#deepl",
+    "#remotejobs",
+    "#hiring",
+    "#jobsearch",
+    "#kaabil",
+    "#resume",
+    "#atsresume",
+    "#kaabilai"
+  ],
+  "alt_text": "Video shows a job card for Sales Leader (Enterprise) at DeepL, a checklist of requirements, a tech stack placeholder, and a closing card with a call to comment 'JOB'.",
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

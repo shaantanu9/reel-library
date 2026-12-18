@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr",
+  "channel": "kaabil",
+  "title": "Energy Nerd / Developer - Freiburg im Breisgau at greenventory GmbH",
+  "created": "2026-12-18T13:56:06+05:30",
+  "source": {
+    "tool": "render-bot",
+    "run": "energy-nerd-developer-freiburg-im-breisgau-at-gr",
+    "template": "job-post"
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-energy-nerd-developer-freiburg-im-breisgau-at-gr.mp4",
+    "sha256": "91c58275499691428e989e45bccf40fbf33b95994b4bca7759264d22834632a9",
+    "bytes": 7967447,
+    "duration_s": 54.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Project Engineer at greenventory GmbH – hiring now! 🚀\nDesign scalable Python algorithms for city‑wide heating networks.\nBuild modular simulation models and automate analyses.\n3+ years Python, energy system modelling, German or English fluency required.\nComment JOB to get the link – Kaabil.ai will tailor your ATS‑ready resume.\n\n#ProjectEngineer #greenventory #PythonJobs #Hiring #Jobs #RemoteJobs #Resume #ATSResume #JobSearch #EngineeringJobs #EnergyModelling #Kaabil #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Project Engineer at greenventory GmbH – Apply Now",
+      "description": "Project Engineer at greenventory GmbH – hiring now! 🚀\nDesign scalable Python algorithms for city‑wide heating networks.\nBuild modular simulation models and automate analyses.\n3+ years Python, energy system modelling, German or English fluency required.\nComment JOB to get the link – Kaabil.ai will tailor your ATS‑ready resume.\n\n#ProjectEngineer #greenventory #PythonJobs #Hiring #Jobs #RemoteJobs #Resume #ATSResume #JobSearch #EngineeringJobs #EnergyModelling #Kaabil #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#ProjectEngineer",
+    "#greenventory",
+    "#PythonJobs",
+    "#Hiring",
+    "#Jobs",
+    "#RemoteJobs",
+    "#Resume",
+    "#ATSResume",
+    "#JobSearch",
+    "#EngineeringJobs",
+    "#EnergyModelling",
+    "#Kaabil",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "On screen: role card for Project Engineer at greenventory GmbH, checklist of requirements, Python and energy modelling icons, and closing card prompting to comment JOB.",
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

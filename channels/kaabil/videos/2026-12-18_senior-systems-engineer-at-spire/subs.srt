@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:09,024
+Hey job seeker! Kaabil.ai brings you a new job opportunity. It's a new role and the position is Senior Systems Engineer at Spire.
+
+2
+00:00:09,374 --> 00:00:20,558
+In this role you’ll define system requirements, control technical budgets, and coordinate subsystem interfaces to ensure we build the right thing and build it right successfully.
+
+3
+00:00:20,908 --> 00:00:34,252
+We’re looking for at least five years of systems engineering experience, proven spacecraft subsystem knowledge, strong budget oversight, and a track record of working with sales engineering to validate mission scope.
+
+4
+00:00:34,602 --> 00:00:40,986
+Comment JOB for the link

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:10,248
+Hey job seeker! Kaabil.ai brings you a new job opportunity. It's a new role and the position is Project Engineer at greenventory GmbH.
+
+2
+00:00:10,598 --> 00:00:24,302
+You’ll design scalable algorithms in Python, build modular simulation models, and automate analyses that optimize city‑wide heating networks for efficiency and carbon reduction across dozens of districts.
+
+3
+00:00:24,652 --> 00:00:36,628
+We require at least three years of Python experience, proven ability to write reusable code, familiarity with energy system modelling, and fluency in German or English daily.
+
+4
+00:00:36,978 --> 00:00:43,362
+Comment JOB for the link

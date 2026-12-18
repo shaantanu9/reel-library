@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-18-founding-product-engineer-at-clera",
+  "channel": "kaabil",
+  "title": "Founding Product Engineer at Clera",
+  "created": "2026-12-18T13:56:07+05:30",
+  "source": {
+    "tool": "render-bot",
+    "run": "founding-product-engineer-at-clera",
+    "template": "job-post"
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-founding-product-engineer-at-clera.mp4",
+    "sha256": "d490706538f93e068f46cbe95b399f3a55ced049b80c28a6113265965511348b",
+    "bytes": 11226127,
+    "duration_s": 53.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Founding Product Engineer at Clera – Munich, remote‑friendly role. Build end‑to‑end features that ingest live market data, forecast demand, and optimise procurement pipelines. 5+ years with TypeScript, Kubernetes, streaming data, and AI‑driven products. Comment JOB for the link.\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume #kaabilai"
+    },
+    "youtube": {
+      "title": "Founding Product Engineer at Clera – Munich",
+      "description": "Founding Product Engineer at Clera – Munich, remote‑friendly role. Build end‑to‑end features that ingest live market data, forecast demand, and optimise procurement pipelines. 5+ years with TypeScript, Kubernetes, streaming data, and AI‑driven products. Comment JOB for the link.\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume\n\n#hiring #remotejobs #jobsearch #reactjobs #typescript #kubernetes #clera #kaabil #resume #atsresume #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#hiring",
+    "#remotejobs",
+    "#jobsearch",
+    "#reactjobs",
+    "#typescript",
+    "#kubernetes",
+    "#clera",
+    "#kaabil",
+    "#resume",
+    "#atsresume",
+    "#kaabilai"
+  ],
+  "alt_text": "Video shows a job card for Founding Product Engineer at Clera, a checklist of requirements, a tech stack list, and a closing card with a call to comment 'JOB'.",
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

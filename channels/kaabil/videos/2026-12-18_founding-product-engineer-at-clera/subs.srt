@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:09,096
+Hey job seeker! Kaabil.ai brings you a new job opportunity. It's a new role and the position is Founding Product Engineer at Clera.
+
+2
+00:00:09,446 --> 00:00:23,102
+You will design, build, and ship end‑to‑end features that ingest live market data, forecast demand, and optimise enterprise procurement pipelines while ensuring reliability, scalability, and low latency.
+
+3
+00:00:23,452 --> 00:00:34,852
+We need 5+ years of production experience with TypeScript and Kubernetes, deep knowledge of streaming data architectures, and a track record of shipping AI‑driven products daily.
+
+4
+00:00:35,202 --> 00:00:41,586
+Comment JOB for the link

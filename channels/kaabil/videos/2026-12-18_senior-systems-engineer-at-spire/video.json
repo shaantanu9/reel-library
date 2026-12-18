@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-18-senior-systems-engineer-at-spire",
+  "channel": "kaabil",
+  "title": "Senior Systems Engineer at spire",
+  "created": "2026-12-18T13:56:10+05:30",
+  "source": {
+    "tool": "render-bot",
+    "run": "senior-systems-engineer-at-spire",
+    "template": "job-post"
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/kaabil/kaabil-2026-12-18-senior-systems-engineer-at-spire.mp4",
+    "sha256": "a691a8645fe1d83a1a3ef9e421b3f91096a1a333a43bf1d76ffe65bcc54ede95",
+    "bytes": 8787821,
+    "duration_s": 52.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Senior Systems Engineer at Spire – remote tech lead role. Lead hardware & software for space missions, own system requirements, manage budgets, coordinate interfaces. Comment JOB for the link and let Kaabil.ai tailor your resume.\n\n#SeniorSystemsEngineer #Spire #remotejobs #hiring #jobsearch #ATS #kaabil #resume #reactjobs #kaabilai"
+    },
+    "youtube": {
+      "title": "Senior Systems Engineer at Spire – Remote Tech Lead",
+      "description": "Senior Systems Engineer at Spire – remote tech lead role. Lead hardware & software for space missions, own system requirements, manage budgets, coordinate interfaces. Comment JOB for the link and let Kaabil.ai tailor your resume.\n\n#SeniorSystemsEngineer #Spire #remotejobs #hiring #jobsearch #ATS #kaabil #resume #reactjobs #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#SeniorSystemsEngineer",
+    "#Spire",
+    "#remotejobs",
+    "#hiring",
+    "#jobsearch",
+    "#ATS",
+    "#kaabil",
+    "#resume",
+    "#reactjobs",
+    "#kaabilai"
+  ],
+  "alt_text": "Video shows a job card for Senior Systems Engineer at Spire, a checklist of responsibilities, and a call to comment 'JOB' for the link.",
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
