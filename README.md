@@ -43,6 +43,7 @@ python3 lib/reel_lib.py claim|posted|fail|retry <video_id> <platform> ...
 python3 lib/reel_lib.py fetch <video_id>
 ```
 
+`add --link source=… --link listing=… --keyword … --pinned … --dm …` records the links and the comment-keyword flow.
 `add` reads the render folder's `post.json` (caption, hashtags, alt_text, shorts_title) and `captions.srt`.
 Uploading needs the GitHub CLI (`gh`) signed in with write access to the video repo; reading needs nothing.
 

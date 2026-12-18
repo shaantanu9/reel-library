@@ -34,6 +34,9 @@ git push
 - `claim` before posting. `claim` refuses a video that is not `ready`, so two agents never post the same one.
 - Never post a video already `posted` on that platform. `posted` refuses a second time.
 - Use the caption **exactly** as given; it was written from the video itself.
+- Links (`links`: `source` = the GitHub repo or product, `homepage`, `listing` = its VybLyst page) are already in the
+  YouTube description. Instagram captions cannot link: if `engagement.keyword` is set, pin `engagement.pinned_comment`
+  and send `engagement.dm_reply` to people who comment the keyword.
 - `fetch` refuses a file whose sha256 does not match; then do not post, run `fail` with the reason.
 - Platform logins and tokens live in your own `.env`, never in this repo.
 - `python3 lib/reel_lib.py status` shows counts; `python3 lib/reel_lib.py check` must pass before you push.
