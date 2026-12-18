@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-18-web-rooveai-com-en",
+  "channel": "vyblyst",
+  "title": "AI agents for real estate that work on your systems",
+  "language": "en",
+  "created": "2026-12-18T14:25:39+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "web-rooveai-com",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "57efdc2eec0b69a953a05834fcca1b425875cf56a60ff306996ffd987906e397",
+    "bytes": 25860747,
+    "duration_s": 37.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which job eats your week? Comment ROOVE for the link.\nRoove answers, follows up and reports.\nIt works on top of the systems you already use.\nhttps://rooveai.com/\nMore: vyblyst.com\n\n#realestate #proptech #propertymanagement #aiagents #leasing #buildtorent #studenthousing #automation"
+    },
+    "youtube": {
+      "title": "AI agents for real estate that work on your systems",
+      "description": "Which job eats your week? Comment ROOVE for the link.\nRoove answers, follows up and reports.\nIt works on top of the systems you already use.\nhttps://rooveai.com/\nMore: vyblyst.com\n\nSource: https://rooveai.com/\nSetup steps + AI prompt: https://vyblyst.com/saas/roove\n\n#realestate #proptech #propertymanagement #aiagents #leasing #buildtorent #studenthousing #automation"
+    }
+  },
+  "hashtags": [
+    "#realestate",
+    "#proptech",
+    "#propertymanagement",
+    "#aiagents",
+    "#leasing",
+    "#buildtorent",
+    "#studenthousing",
+    "#automation"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://rooveai.com/",
+    "listing": "https://vyblyst.com/saas/roove"
+  },
+  "engagement": {
+    "keyword": "ROOVE",
+    "pinned_comment": "Comment ROOVE for the link. Which job eats your week?",
+    "dm_reply": "Thanks for commenting! Here's Roove: https://rooveai.com/ It answers, follows up and reports on top of the systems you already use. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
