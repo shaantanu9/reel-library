@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,017
+Walk through a hand-painted film valley. Made in code.
+
+2
+00:00:03,570 --> 00:00:06,983
+You love painted film backgrounds. Ever wished to walk into one?
+
+3
+00:00:07,990 --> 00:00:12,148
+Meet Painted valley: a walkable summer valley in three.js
+
+4
+00:00:12,740 --> 00:00:16,698
+Built in JavaScript on three.js. Few people know it yet.
+
+5
+00:00:16,830 --> 00:00:21,208
+First: clouds are heaps of spheres, painted once
+
+6
+00:00:22,250 --> 00:00:24,722
+Then: brush marks that stay round under your feet
+
+7
+00:00:26,000 --> 00:00:29,150
+And: fight the dead with a pea shooter
+
+8
+00:00:31,760 --> 00:00:32,909
+Here's what it looks like.
+
+9
+00:00:33,840 --> 00:00:38,768
+Setup steps + AI prompt free on vyblyst.com
+
+10
+00:00:39,600 --> 00:00:42,199
+Comment PAINTEDVALLE and I'll DM you the page
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-gh-painted-valley-en",
+  "channel": "vyblyst",
+  "title": "Walk through a painted film valley, made in code",
+  "language": "en",
+  "created": "2026-12-19T00:56:02+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-painted-valley",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ea4a7ca38972f4de44a78abd42057aa5082518f411521722429703d63d50d79d",
+    "bytes": 40238838,
+    "duration_s": 42.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Want to walk into a painted film? Comment VALLEY below.\nA summer valley drawn like animated film backgrounds.\nClouds, meadow and fight all made in three.js.\nhttps://github.com/studyzy/painted-valley\nMore: vyblyst.com\n\n#threejs #javascript #webgl #gamedev #creativecoding #indiedev #github #generativeart"
+    },
+    "youtube": {
+      "title": "Walk through a painted film valley, made in code",
+      "description": "Want to walk into a painted film? Comment VALLEY below.\nA summer valley drawn like animated film backgrounds.\nClouds, meadow and fight all made in three.js.\nhttps://github.com/studyzy/painted-valley\nMore: vyblyst.com\n\nSource: https://github.com/studyzy/painted-valley\nSetup steps + AI prompt: https://vyblyst.com/saas/painted-valley\n\n#threejs #javascript #webgl #gamedev #creativecoding #indiedev #github #generativeart"
+    }
+  },
+  "hashtags": [
+    "#threejs",
+    "#javascript",
+    "#webgl",
+    "#gamedev",
+    "#creativecoding",
+    "#indiedev",
+    "#github",
+    "#generativeart"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/studyzy/painted-valley",
+    "listing": "https://vyblyst.com/saas/painted-valley"
+  },
+  "engagement": {
+    "keyword": "PAINTEDVALLE",
+    "pinned_comment": "Comment PAINTEDVALLE for the link. Would you walk in this valley? YES or NO?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/studyzy/painted-valley. A painted summer valley in three.js, with a pea shooter fight in it. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
