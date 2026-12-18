@@ -16,7 +16,9 @@ Commands (all print JSON or plain lines; exit 1 on a refusal):
   posted   scheduled -> posted, with the post URL
   fail     scheduled -> failed, with the reason
   retry    failed -> ready
+  channel  create a channel, or update its name/handles (keeps caps and times)
   store    upload videos to the public video repo (GitHub release per channel), set media.url
+  reindex  rebuild the video repo's index.json (channels, accounts, every video's details)
   fetch    path of the video file on this machine (downloads + checks sha if remote)
 
 Standard library only; jsonschema is used by `check` when installed.
@@ -105,6 +107,16 @@ def locked():
             fcntl.flock(fh, fcntl.LOCK_UN)
 
 
+def git_push() -> str | None:
+    """Publish commits so agents elsewhere see them. -> None, or why it failed
+    (never fatal: the commit is safe locally and the next push carries it)."""
+    for cmd in (["pull", "--rebase", "-q"], ["push", "-q"]):
+        p = subprocess.run(["git", "-C", str(ROOT), *cmd], capture_output=True, text=True, timeout=600)
+        if p.returncode:
+            return f"git {cmd[0]}: {(p.stderr or p.stdout).strip()[:200]}"
+    return None
+
+
 def git_commit(paths: list[Path], message: str) -> None:
     rel = [str(p.relative_to(ROOT)) for p in paths]
     subprocess.run(["git", "-C", str(ROOT), "add", "--", *rel], check=True)
@@ -152,17 +164,23 @@ def probe(path: Path) -> dict:
 
 # ------------------------------------------------------------------ captions
 
-def build_captions(channel: dict, post: dict, title: str) -> dict:
+LINK_NAMES = {"source": "Source", "homepage": "Website", "listing": "Setup steps + AI prompt"}
+
+
+def build_captions(channel: dict, post: dict, title: str, links: dict | None = None) -> dict:
     """Per-platform copy from the renderer's post.json (caption, hashtags,
-    alt_text, shorts_title). Channel default hashtags are added when missing."""
+    alt_text, shorts_title). Channel default hashtags are added when missing.
+    Links go in the YouTube description, where they are clickable; Instagram
+    captions do not link, so there the keyword + DM reply carries them."""
     tags = list(dict.fromkeys(list(post.get("hashtags") or []) + channel.get("default_hashtags", [])))
     body = (post.get("caption") or title).strip()
     tag_line = " ".join(tags)
     caps: dict = {}
     for name, p in channel["platforms"].items():
         if name == "youtube":
+            link_lines = "\n".join(f"{LINK_NAMES.get(k, k.capitalize())}: {u}" for k, u in (links or {}).items())
             caps[name] = {"title": (post.get("shorts_title") or title)[: p.get("title_max", 100)],
-                          "description": f"{body}\n\n{tag_line}".strip()}
+                          "description": "\n\n".join(x for x in (body, link_lines, tag_line) if x).strip()}
         else:
             caps[name] = {"text": f"{body}\n\n{tag_line}".strip()}
     return {"captions": caps, "hashtags": tags, "alt_text": post.get("alt_text", "")}
@@ -177,6 +195,14 @@ def caption_md(v: dict) -> str:
             lines += ["Description:", "", "```", c["description"], "```", ""]
         else:
             lines += ["```", c["text"], "```", ""]
+    if v.get("links"):
+        lines += ["## Links", ""] + [f"- {LINK_NAMES.get(k, k)}: <{u}>" for k, u in v["links"].items()] + [""]
+    eng = v.get("engagement") or {}
+    if eng.get("keyword"):
+        lines += [f"Comment keyword: **{eng['keyword']}**", ""]
+    for k, head in (("pinned_comment", "Pinned comment"), ("dm_reply", "DM reply (send to people who comment the keyword)")):
+        if eng.get(k):
+            lines += [f"## {head}", "", "```", eng[k], "```", ""]
     if v.get("alt_text"):
         lines += ["## Alt text", "", "```", v["alt_text"], "```", ""]
     return "\n".join(lines)
@@ -195,7 +221,8 @@ def cmd_add(a) -> None:
     digest = sha256(src)
     for d, v in videos():
         if v["media"]["sha256"] == digest:
-            print(json.dumps({"id": v["id"], "dir": str(d), "existing": True}))
+            print(json.dumps({"id": v["id"], "dir": str(d), "existing": True,
+                              "url": v["media"].get("url"), "store_error": None, "push_error": None}))
             return
 
     run_dir = Path(a.run_dir).resolve() if a.run_dir else src.parent
@@ -203,6 +230,21 @@ def cmd_add(a) -> None:
     pj = Path(a.post_json) if a.post_json else run_dir / "post.json"
     if pj.is_file():
         post = read_json(pj)
+    # Explicit values beat post.json (renderers write it in different shapes).
+    if a.caption is not None:
+        post["caption"] = a.caption
+    if a.hashtags is not None:
+        post["hashtags"] = [t if t.startswith("#") else f"#{t}" for t in a.hashtags.split()]
+    if a.title:
+        post.setdefault("shorts_title", a.title)
+    links = {}
+    for item in a.link or []:
+        k, _, u = item.partition("=")
+        if not u.startswith(("https://", "http://")):
+            die(f"--link {item!r}: use name=https://...")
+        links[k.strip().lower()] = u.strip()
+    engagement = {k: v for k, v in (("keyword", a.keyword), ("pinned_comment", a.pinned),
+                                     ("dm_reply", a.dm)) if v}
     title = a.title
     if not title and (run_dir / "01_script.json").is_file():
         title = read_json(run_dir / "01_script.json").get("title")
@@ -218,7 +260,7 @@ def cmd_add(a) -> None:
     with locked():
         folder.mkdir(parents=True)
         shutil.copy2(src, folder / "video.mp4")
-        srt = run_dir / "captions.srt"
+        srt = Path(a.subs) if a.subs else run_dir / "captions.srt"
         if srt.is_file():
             shutil.copy2(srt, folder / "subs.srt")
         size = src.stat().st_size
@@ -227,6 +269,7 @@ def cmd_add(a) -> None:
             "id": f"{a.channel}-{folder.name.replace('_', '-')}",
             "channel": a.channel,
             "title": title,
+            "language": a.lang or ch.get("language"),
             "created": now_iso(),
             # The run's folder NAME only: an absolute path names the machine and
             # its user, and video.json is read by agents elsewhere.
@@ -235,7 +278,9 @@ def cmd_add(a) -> None:
             "media": {"file": "video.mp4", "url": None, "sha256": digest,
                       "bytes": size, **probe(src)},
             "subtitles": "subs.srt" if (folder / "subs.srt").exists() else None,
-            **build_captions(ch, post, title),
+            **build_captions(ch, post, title, links),
+            "links": links,
+            "engagement": engagement,
             "platforms": {p: {"status": "ready", "planned_for": None, "claimed_by": None,
                               "claimed_at": None, "post_url": None, "posted_at": None,
                               "error": None}
@@ -253,8 +298,9 @@ def cmd_add(a) -> None:
             # Filed but not yet public: `store` retries it; never lose the add.
             store_err = str(exc)
     warn = not store_repo() and size / 1_000_000 > GIT_FILE_WARN_MB
+    push_err = git_push() if a.push else None
     print(json.dumps({"id": v["id"], "dir": str(folder), "existing": False,
-                      "url": v["media"].get("url"), "store_error": store_err,
+                      "url": v["media"].get("url"), "store_error": store_err, "push_error": push_err,
                       "warning": f"{size/1e6:.0f}MB is near GitHub's 100MB file limit" if warn else None}))
 
 
@@ -272,7 +318,8 @@ def set_state(a, frm: tuple[str, ...], to: str, **fields) -> None:
         write_json(d / "video.json", v)
         if a.commit:
             git_commit([d / "video.json"], f"{to}: {a.id} on {a.platform}")
-    print(json.dumps({"id": a.id, "platform": a.platform, "status": to}))
+    push_err = git_push() if getattr(a, "push", False) else None
+    print(json.dumps({"id": a.id, "platform": a.platform, "status": to, "push_error": push_err}))
 
 
 def cmd_claim(a) -> None:
@@ -317,6 +364,8 @@ def cmd_queue(a) -> None:
                     "slot": f"{day}T{times[(used + i) % len(times)]}",
                     "timezone": ch.get("timezone"),
                     "caption": v["captions"].get(pname),
+                    "links": v.get("links") or {},
+                    "engagement": v.get("engagement") or {},
                     "media": {"file": v["media"]["file"], "url": v["media"]["url"],
                               "sha256": v["media"]["sha256"]},
                 })
@@ -405,26 +454,120 @@ def verify_url(url: str, digest: str) -> None:
         raise StoreError(f"uploaded, but {url} serves different bytes")
 
 
-def update_index(repo: str, v: dict) -> None:
-    """index.json in the video repo: id -> url, sha256, bytes, title. Public."""
+def library_repo() -> str | None:
+    return config().get("library_repo")
+
+
+def index_channel(c: dict) -> dict:
+    return {"name": c["name"], "language": c.get("language"), "timezone": c.get("timezone"),
+            "post_to": {p: {"handle": x.get("handle"), "daily_cap": x.get("daily_cap"), "times": x.get("times")}
+                        for p, x in c["platforms"].items()}}
+
+
+def index_video(d: Path, v: dict) -> dict:
+    """Everything an agent needs to post one video, in one place. The live
+    posting state is in the library record (record_url); this is a snapshot."""
+    m, lr = v["media"], library_repo()
+    rel = d.relative_to(ROOT).as_posix()
+    return {
+        "channel": v["channel"], "title": v["title"], "language": v.get("language"),
+        "created": v["created"], "url": m["url"], "sha256": m["sha256"], "bytes": m["bytes"],
+        "duration_s": m.get("duration_s"), "width": m.get("width"), "height": m.get("height"),
+        "captions": v.get("captions"), "hashtags": v.get("hashtags"), "alt_text": v.get("alt_text"),
+        "links": v.get("links") or {}, "engagement": v.get("engagement") or {},
+        "post_to": {p: (channels().get(v["channel"], {}).get("platforms", {}).get(p) or {}).get("handle")
+                    for p in v["platforms"]},
+        "status": {p: st["status"] for p, st in v["platforms"].items()},
+        "record_url": f"https://github.com/{lr}/blob/main/{rel}/video.json" if lr else None,
+    }
+
+
+def update_index(repo: str, v: dict | None = None) -> None:
+    """index.json in the video repo: every channel (accounts, caps, times) and
+    every stored video (url, sha256, captions, links, where to post). Public.
+    v=None rebuilds it from the whole library."""
     import base64
     p = gh("api", f"repos/{repo}/contents/index.json", check=False)
-    index, sha = {"videos": {}}, None
+    index, sha = {}, None
     if p.returncode == 0:
         j = json.loads(p.stdout)
         sha = j["sha"]
         index = json.loads(base64.b64decode(j["content"]))
-    m = v["media"]
-    index.setdefault("videos", {})[v["id"]] = {
-        "channel": v["channel"], "title": v["title"], "url": m["url"],
-        "sha256": m["sha256"], "bytes": m["bytes"], "duration_s": m.get("duration_s"),
-        "created": v["created"]}
+    vids = index.get("videos") or {}
+    for d, rec in videos():
+        if rec["media"].get("url") and (v is None or rec["id"] == v["id"]):
+            vids[rec["id"]] = index_video(d, rec)
+    index = {"updated": now_iso(), "library": f"https://github.com/{library_repo()}" if library_repo() else None,
+             "channels": {cid: index_channel(c) for cid, c in channels().items()},
+             "videos": dict(sorted(vids.items()))}
+    v = v or {"id": "all"}
     body = base64.b64encode((json.dumps(index, indent=2, ensure_ascii=False) + "\n").encode()).decode()
     args = ["api", "-X", "PUT", f"repos/{repo}/contents/index.json",
             "-f", f"message=index: {v['id']}", "-f", f"content={body}"]
     if sha:
         args += ["-f", f"sha={sha}"]
     gh(*args)
+
+
+DEFAULT_PLATFORMS = {
+    "instagram": {"handle": None, "daily_cap": 2, "times": ["10:00", "19:00"], "caption_max": 2200},
+    "youtube": {"handle": None, "daily_cap": 1, "times": ["18:00"], "caption_max": 5000, "title_max": 100},
+}
+
+
+def cmd_channel(a) -> None:
+    """Create or update a channel from a renderer's account list. Handles and
+    names follow the renderer; caps and times stay as the owner set them."""
+    if not re.match(r"^[a-z0-9][a-z0-9_-]*$", a.id):
+        die(f"channel id {a.id!r}: use a-z, 0-9, - and _")
+    f = ROOT / "channels" / a.id / "channel.json"
+    with locked():
+        c = read_json(f) if f.is_file() else {
+            "id": a.id, "name": a.name or a.id, "language": a.language or "en",
+            "timezone": a.timezone or "Asia/Kolkata", "default_hashtags": [],
+            "platforms": json.loads(json.dumps(DEFAULT_PLATFORMS))}
+        before = json.dumps(c, sort_keys=True)
+        if a.name:
+            c["name"] = a.name
+        if a.language:
+            c["language"] = a.language
+        for plat, handle in (("instagram", a.instagram), ("youtube", a.youtube)):
+            if handle is None:
+                continue
+            # A template's placeholder is not an account: keep it null so agents skip it.
+            h = handle.strip() or None
+            if h and re.search(r"your[_ ]?(instagram|youtube|marathi)|^@?yourname$", h, re.I):
+                h = None
+            c["platforms"].setdefault(plat, json.loads(json.dumps(DEFAULT_PLATFORMS[plat])))["handle"] = h
+        changed = json.dumps(c, sort_keys=True) != before or not f.is_file()
+        if changed:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            (f.parent / "videos").mkdir(exist_ok=True)
+            (f.parent / "videos" / ".gitkeep").touch()
+            write_json(f, c)
+            if a.commit:
+                git_commit([f, f.parent / "videos" / ".gitkeep"], f"channel: {a.id}")
+    push_err = git_push() if a.push and changed else None
+    index_err = None
+    if changed and a.reindex and store_repo():
+        try:
+            update_index(store_repo())
+        except StoreError as exc:
+            index_err = str(exc)
+    print(json.dumps({"id": a.id, "changed": changed, "push_error": push_err, "index_error": index_err,
+                      "handles": {k: v.get("handle") for k, v in c["platforms"].items()}}))
+
+
+def cmd_reindex(a) -> None:
+    repo = store_repo()
+    if not repo:
+        die("no video_store in library.json")
+    try:
+        update_index(repo)
+    except StoreError as exc:
+        die(str(exc))
+    print(json.dumps({"index": f"https://github.com/{repo}/blob/main/index.json",
+                      "videos": sum(1 for _, v in videos() if v["media"].get("url"))}))
 
 
 def cmd_store(a) -> None:
@@ -550,7 +693,28 @@ def main(argv: list[str] | None = None) -> None:
     s.add_argument("--commit", action="store_true")
     s.add_argument("--store", action="store_true",
                    help="also upload to the video store (library.json)")
+    s.add_argument("--push", action="store_true", help="pull --rebase and push after committing")
+    s.add_argument("--caption")
+    s.add_argument("--hashtags", help="space-separated")
+    s.add_argument("--lang")
+    s.add_argument("--subs", help="subtitle file (.srt)")
+    s.add_argument("--link", action="append", help="name=url, e.g. source=https://github.com/o/r; repeatable")
+    s.add_argument("--keyword", help="the word viewers comment to get the link")
+    s.add_argument("--pinned", help="comment to pin")
+    s.add_argument("--dm", help="reply to send people who comment the keyword")
     s.set_defaults(fn=cmd_add)
+
+    s = sub.add_parser("channel")
+    s.add_argument("id")
+    s.add_argument("--name")
+    s.add_argument("--instagram")
+    s.add_argument("--youtube")
+    s.add_argument("--language")
+    s.add_argument("--timezone")
+    s.add_argument("--reindex", action="store_true", help="refresh the video repo's index.json when it changed")
+    s.add_argument("--commit", action="store_true")
+    s.add_argument("--push", action="store_true")
+    s.set_defaults(fn=cmd_channel)
 
     s = sub.add_parser("store")
     s.add_argument("id", nargs="?")
@@ -570,6 +734,7 @@ def main(argv: list[str] | None = None) -> None:
         if name == "fail":
             s.add_argument("--reason", required=True)
         s.add_argument("--commit", action="store_true")
+        s.add_argument("--push", action="store_true")
         s.set_defaults(fn=fn)
 
     s = sub.add_parser("queue")
@@ -587,6 +752,7 @@ def main(argv: list[str] | None = None) -> None:
     s.set_defaults(fn=cmd_fetch)
 
     sub.add_parser("check").set_defaults(fn=cmd_check)
+    sub.add_parser("reindex", help="rebuild the video repo's index.json from the library").set_defaults(fn=cmd_reindex)
 
     a = ap.parse_args(argv)
     a.fn(a)

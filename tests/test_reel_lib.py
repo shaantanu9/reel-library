@@ -196,3 +196,108 @@ def test_an_agent_without_the_local_file_fetches_the_public_copy(lib, store, tmp
     (Path(out["dir"]) / "video.mp4").unlink()                     # another machine: no cache
     path = Path(run(lib, "fetch", out["id"], "--dest", str(tmp_path / "c")).stdout.strip())
     assert path.read_bytes() == b"video-bytes"
+
+
+# ------------------------------------------------- other renderers, publishing
+
+def test_channel_is_created_from_a_renderers_account_and_placeholders_stay_null(lib):
+    out = json.loads(run(lib, "channel", "vyblyst", "--name", "VybLyst", "--instagram", "@vyblyst",
+                         "--youtube", "@YourYouTubeHandle", "--commit").stdout)
+    assert out["changed"] and out["handles"] == {"instagram": "@vyblyst", "youtube": None}
+    c = json.loads((lib / "channels" / "vyblyst" / "channel.json").read_text())
+    c["platforms"]["instagram"]["daily_cap"] = 5                       # the owner's own setting
+    (lib / "channels" / "vyblyst" / "channel.json").write_text(json.dumps(c))
+    again = json.loads(run(lib, "channel", "vyblyst", "--instagram", "@vyblyst.app").stdout)
+    c = json.loads((lib / "channels" / "vyblyst" / "channel.json").read_text())
+    assert again["changed"] and c["platforms"]["instagram"] == {**c["platforms"]["instagram"],
+                                                                "handle": "@vyblyst.app", "daily_cap": 5}
+    assert not json.loads(run(lib, "channel", "vyblyst", "--instagram", "@vyblyst.app").stdout)["changed"]
+    run(lib, "check")
+
+
+def test_explicit_captions_language_and_subtitles(lib, tmp_path):
+    run(lib, "channel", "marathi", "--name", "Marathi", "--language", "mr")
+    d = tmp_path / "out"
+    d.mkdir()
+    (d / "mr.mp4").write_bytes(b"mr video")
+    (d / "mr.srt").write_text("1\n00:00:00,000 --> 00:00:01,000\nनमस्कार\n")
+    out = json.loads(run(lib, "add", "--channel", "marathi", "--video", str(d / "mr.mp4"),
+                         "--title", "झोप", "--caption", "झोप का महत्त्वाची?", "--hashtags", "#मराठी sleep",
+                         "--lang", "mr", "--subs", str(d / "mr.srt"), "--slug", "sleep-mr").stdout)
+    v = json.loads((Path(out["dir"]) / "video.json").read_text())
+    assert v["language"] == "mr" and v["subtitles"] == "subs.srt" and v["hashtags"][:2] == ["#मराठी", "#sleep"]
+    assert v["captions"]["instagram"]["text"].startswith("झोप का") and out["id"].endswith("sleep-mr")
+    run(lib, "check")
+
+
+def test_push_publishes_to_the_remote(lib, tmp_path):
+    remote = tmp_path / "remote.git"
+    subprocess.run(["git", "clone", "-q", "--bare", str(lib), str(remote)], check=True)
+    subprocess.run(["git", "-C", str(lib), "remote", "add", "origin", str(remote)], check=True)
+    subprocess.run(["git", "-C", str(lib), "branch", "-q", "-u", "origin/main"], check=False)
+    subprocess.run(["git", "-C", str(lib), "fetch", "-q", "origin"], check=True)
+    subprocess.run(["git", "-C", str(lib), "branch", "-q", "--set-upstream-to=origin/main"], check=True)
+    out = add(lib, render(tmp_path, "pushed"), "--push")
+    assert out["push_error"] is None
+    log = subprocess.run(["git", "-C", str(remote), "log", "--oneline"], capture_output=True, text=True).stdout
+    assert f"add: {out['id']}" in log
+
+
+def test_links_and_engagement_reach_the_record_youtube_and_the_queue(lib, tmp_path):
+    run(lib, "channel", "vyblyst", "--name", "VybLyst", "--instagram", "@vyblyst")
+    d = tmp_path / "f"
+    d.mkdir()
+    (d / "en.mp4").write_bytes(b"repo reel")
+    out = json.loads(run(lib, "add", "--channel", "vyblyst", "--video", str(d / "en.mp4"), "--title", "LocalSend",
+                         "--caption", "Send files without the cloud.", "--hashtags", "#opensource",
+                         "--link", "source=https://github.com/localsend/localsend",
+                         "--link", "listing=https://vyblyst.com/saas/localsend",
+                         "--keyword", "LINK", "--pinned", "Comment LINK for the setup steps",
+                         "--dm", "Here are the steps: https://vyblyst.com/saas/localsend").stdout)
+    v = json.loads((Path(out["dir"]) / "video.json").read_text())
+    assert v["links"]["source"].endswith("/localsend/localsend")
+    assert v["engagement"]["keyword"] == "LINK"
+    yt = v["captions"]["youtube"]["description"]
+    assert "Source: https://github.com/localsend/localsend" in yt and "Setup steps + AI prompt: https://vyblyst.com" in yt
+    assert "vyblyst.com" not in v["captions"]["instagram"]["text"]          # not clickable there: DM carries it
+    md = (Path(out["dir"]) / "caption.md").read_text()
+    assert "Comment keyword: **LINK**" in md and "DM reply" in md
+    run(lib, "queue")
+    item = [i for i in json.loads((lib / "queue.json").read_text())["items"] if i["channel"] == "vyblyst"][0]
+    assert item["handle"] == "@vyblyst" and item["links"]["listing"] and item["engagement"]["dm_reply"]
+    run(lib, "check")
+
+
+def test_a_link_must_be_a_url(lib, tmp_path):
+    d = tmp_path / "g"
+    d.mkdir()
+    (d / "x.mp4").write_bytes(b"other")
+    p = run(lib, "add", "--channel", "kaabil", "--video", str(d / "x.mp4"), "--link", "source=github.com/x", ok=False)
+    assert "name=https://" in p.stderr
+
+
+def test_index_lists_channels_accounts_and_every_detail(lib, store, tmp_path):
+    cfg = json.loads((lib / "library.json").read_text())
+    (lib / "library.json").write_text(json.dumps({**cfg, "library_repo": "me/reel-library"}))
+    run(lib, "channel", "vyblyst", "--name", "VybLyst", "--instagram", "@vyblyst")
+    d = tmp_path / "h"
+    d.mkdir()
+    (d / "en.mp4").write_bytes(b"indexed reel")
+    out = json.loads(run(lib, "add", "--channel", "vyblyst", "--video", str(d / "en.mp4"), "--title", "LocalSend",
+                         "--caption", "No cloud.", "--lang", "en", "--store",
+                         "--link", "source=https://github.com/localsend/localsend",
+                         "--keyword", "LINK", "--dm", "steps").stdout)
+    index = json.loads((store / "api" / "repos_me_reel-videos_contents_index.json").read_text())
+    assert index["channels"]["vyblyst"]["post_to"]["instagram"]["handle"] == "@vyblyst"
+    assert index["channels"]["kaabil"]["post_to"]["youtube"]["daily_cap"] == 1
+    e = index["videos"][out["id"]]
+    assert e["post_to"] == {"instagram": "@vyblyst", "youtube": None}
+    assert e["links"]["source"].endswith("localsend") and e["engagement"]["keyword"] == "LINK"
+    assert e["captions"]["instagram"]["text"].startswith("No cloud.") and e["language"] == "en"
+    assert e["status"] == {"instagram": "ready", "youtube": "ready"}
+    assert e["record_url"].startswith("https://github.com/me/reel-library/blob/main/channels/vyblyst/videos/")
+    # a handle change refreshes the index
+    run(lib, "channel", "vyblyst", "--youtube", "@VybLystYT", "--reindex")
+    index = json.loads((store / "api" / "repos_me_reel-videos_contents_index.json").read_text())
+    assert index["videos"][out["id"]]["post_to"]["youtube"] == "@VybLystYT"
+    assert json.loads(run(lib, "reindex").stdout)["videos"] == 1

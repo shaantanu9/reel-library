@@ -1,3 +1,4 @@
 {
-  "video_store": {"type": "github-release", "repo": "shaantanu9/reel-videos"}
+  "video_store": {"type": "github-release", "repo": "shaantanu9/reel-videos"},
+  "library_repo": "shaantanu9/reel-library"
 }

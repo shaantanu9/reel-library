@@ -8,6 +8,7 @@
     "id": {"type": "string"},
     "channel": {"type": "string"},
     "title": {"type": "string", "minLength": 1},
+    "language": {"type": ["string", "null"]},
     "created": {"type": "string"},
     "source": {"type": "object"},
     "media": {
@@ -29,6 +30,8 @@
     "captions": {"type": "object"},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "alt_text": {"type": "string"},
+    "links": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^https?://"}},
+    "engagement": {"type": "object", "properties": {"keyword": {"type": "string"}, "pinned_comment": {"type": "string"}, "dm_reply": {"type": "string"}}},
     "platforms": {
       "type": "object",
       "additionalProperties": {
