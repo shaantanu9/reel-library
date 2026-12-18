@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-18-39-topic-drishan-myind-ai-mr",
+  "channel": "vyblyst",
+  "title": "The app that reads comics aloud",
+  "language": "mr",
+  "created": "2026-12-18T14:39:58+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "39-topic-drishan-myind-ai",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5ba0b53cd5910ffca9320a7558eb68dcdf7e7e28bee375f15079d2bb64761cbb",
+    "bytes": 26186271,
+    "duration_s": 61.25,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "तुमचं कॉमिक आता स्वतःच वाचतं! 📖🔊\nद्रिशान एआय स्क्रोल करताना स्पीच बबल्स वाचतं.\nकमेंटमध्ये MORE लिहा, सेव्ह करा आणि शेअर करा.\n\n#मराठी #कॉमिक्स #द्रिशानएआय #ॲप #आयफोन #तंत्रज्ञान #VybLyst"
+    },
+    "youtube": {
+      "title": "The app that reads comics aloud",
+      "description": "तुमचं कॉमिक आता स्वतःच वाचतं! 📖🔊\nद्रिशान एआय स्क्रोल करताना स्पीच बबल्स वाचतं.\nकमेंटमध्ये MORE लिहा, सेव्ह करा आणि शेअर करा.\n\n#मराठी #कॉमिक्स #द्रिशानएआय #ॲप #आयफोन #तंत्रज्ञान #VybLyst"
+    }
+  },
+  "hashtags": [
+    "#मराठी",
+    "#कॉमिक्स",
+    "#द्रिशानएआय",
+    "#ॲप",
+    "#आयफोन",
+    "#तंत्रज्ञान",
+    "#VybLyst"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
