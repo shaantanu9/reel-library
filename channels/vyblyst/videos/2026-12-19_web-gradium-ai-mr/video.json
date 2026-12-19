@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-web-gradium-ai-mr",
+  "channel": "vyblyst",
+  "title": "11.5 MB मध्ये Text to speech, server नको",
+  "language": "mr",
+  "created": "2026-12-19T09:49:13+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "web-gradium-ai",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a3cd10de90da6dcec21935f1a996ec6cf185f6d81d65abd6f1bd9208b23fdf42",
+    "bytes": 16818860,
+    "duration_s": 53.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "तुमच्या ॲपमध्ये offline voice हवा? GRADIUM comment करा, मी page DM करतो.\nतीन Phonon TTS models, फक्त 11.5 MB पासून.\nServer नको, network नको, तुमचा स्वतःचा आवाज.\nमराठी: ग्रॅडियम, तुमच्या ॲपला आवाज द्या.\nhttps://gradium.ai/blog/phonon-gets-smaller-dec-2026\nMore: vyblyst.com\n\n#texttospeech #voiceai #tts #devtools #ai #marathi #makers #indiehackers"
+    },
+    "youtube": {
+      "title": "11.5 MB मध्ये Text to speech, server नको",
+      "description": "तुमच्या ॲपमध्ये offline voice हवा? GRADIUM comment करा, मी page DM करतो.\nतीन Phonon TTS models, फक्त 11.5 MB पासून.\nServer नको, network नको, तुमचा स्वतःचा आवाज.\nमराठी: ग्रॅडियम, तुमच्या ॲपला आवाज द्या.\nhttps://gradium.ai/blog/phonon-gets-smaller-dec-2026\nMore: vyblyst.com\n\nSource: https://gradium.ai/blog/phonon-gets-smaller-dec-2026\nSetup steps + AI prompt: https://vyblyst.com/saas/gradium\n\n#texttospeech #voiceai #tts #devtools #ai #marathi #makers #indiehackers"
+    }
+  },
+  "hashtags": [
+    "#texttospeech",
+    "#voiceai",
+    "#tts",
+    "#devtools",
+    "#ai",
+    "#marathi",
+    "#makers",
+    "#indiehackers"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+    "listing": "https://vyblyst.com/saas/gradium"
+  },
+  "engagement": {
+    "keyword": "GRADIUM",
+    "pinned_comment": "Comment GRADIUM for the link. Would you ship offline voice: YES or NO?",
+    "dm_reply": "Comment kelyabaddal thanks! Page ithe aahe: https://gradium.ai/blog/phonon-gets-smaller-dec-2026 Tyat 11.5 MB pasun suru honare teen Phonon TTS models aahet, server nahi, network nahi. More: vyblyst.com. Alternatives pahaa: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
