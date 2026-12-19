@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-web-huggingface-co-en",
+  "channel": "vyblyst",
+  "title": "A 39 MB text-to-speech model for 11 Indian languages",
+  "language": "en",
+  "created": "2026-12-19T10:01:39+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "web-huggingface-co",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f6cfe59611a9dfdf0acd8b6a2b8f3f632ad8418999ca7e9883c3a9491a9483a5",
+    "bytes": 31812743,
+    "duration_s": 43.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which language would you try first?\nMithi v1 Edge is a small text-to-speech model with 10 voices.\nIt runs on laptops, phones and small devices, and it's Apache-2.0.\nComment OOMNIMITHIV1 and I'll DM you the page.\nhttps://huggingface.co/Oomni/mithi-v1-edge/\nMore: vyblyst.com\n\n#texttospeech #tts #indiclanguages #huggingface #edgeai #voiceai #hindi #devtools #aitools"
+    },
+    "youtube": {
+      "title": "A 39 MB text-to-speech model for 11 Indian languages",
+      "description": "Which language would you try first?\nMithi v1 Edge is a small text-to-speech model with 10 voices.\nIt runs on laptops, phones and small devices, and it's Apache-2.0.\nComment OOMNIMITHIV1 and I'll DM you the page.\nhttps://huggingface.co/Oomni/mithi-v1-edge/\nMore: vyblyst.com\n\nSource: https://huggingface.co/Oomni/mithi-v1-edge/\nSetup steps + AI prompt: https://vyblyst.com/saas/oomni-mithi-v1-edge\n\n#texttospeech #tts #indiclanguages #huggingface #edgeai #voiceai #hindi #devtools #aitools"
+    }
+  },
+  "hashtags": [
+    "#texttospeech",
+    "#tts",
+    "#indiclanguages",
+    "#huggingface",
+    "#edgeai",
+    "#voiceai",
+    "#hindi",
+    "#devtools",
+    "#aitools"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://huggingface.co/Oomni/mithi-v1-edge/",
+    "listing": "https://vyblyst.com/saas/oomni-mithi-v1-edge"
+  },
+  "engagement": {
+    "keyword": "OOMNIMITHIV1",
+    "pinned_comment": "Comment OOMNIMITHIV1 and I'll DM you the page. Which language first?",
+    "dm_reply": "Thanks for commenting! Here's the page: https://huggingface.co/Oomni/mithi-v1-edge/ It's a small text-to-speech model with 10 voices for 11 Indian languages. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

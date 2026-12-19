@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,770
+A 39 MB model speaks 11 Indian languages
+
+2
+00:00:03,240 --> 00:00:06,514
+Your app should speak Tamil or Hindi. No cloud server.
+
+3
+00:00:07,990 --> 00:00:12,522
+Meet Mithi v1 Edge: 11 Indian languages, runs on phones
+
+4
+00:00:12,740 --> 00:00:16,672
+Apache-2.0: free to use, even commercially
+
+5
+00:00:16,830 --> 00:00:21,058
+Runs on plain CPU: laptops, Raspberry Pi, phones
+
+6
+00:00:22,250 --> 00:00:27,148
+10 voices, and each one speaks all 11 languages
+
+7
+00:00:27,340 --> 00:00:28,846
+Few people know about this yet
+
+8
+00:00:29,760 --> 00:00:33,426
+Try it at huggingface.co
+
+9
+00:00:34,840 --> 00:00:39,618
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:40,260 --> 00:00:43,156
+Comment OOMNIMITHIV1 and I'll DM you the page
+
