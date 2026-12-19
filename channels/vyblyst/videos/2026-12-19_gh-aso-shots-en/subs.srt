@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,568
+Still designing App Store screenshots by hand?
+
+2
+00:00:02,900 --> 00:00:05,934
+You built the app, but your screenshots are just raw screens
+
+3
+00:00:06,990 --> 00:00:12,000
+ASO Shots: a Claude Code plugin that builds your store screenshot set
+
+4
+00:00:12,410 --> 00:00:15,753
+Open source, MIT licensed. Few people know it yet.
+
+5
+00:00:16,160 --> 00:00:20,716
+It writes one headline per screenshot. You approve the words first.
+
+6
+00:00:21,250 --> 00:00:23,516
+Then you get three design directions and pick one
+
+7
+00:00:24,670 --> 00:00:28,773
+Exports PNGs at exact App Store and Google Play sizes
+
+8
+00:00:29,090 --> 00:00:33,681
+Install with one command in Claude Code. Save this for later.
+
+9
+00:00:34,840 --> 00:00:39,768
+Setup steps + ready-to-paste AI prompt, free on vyblyst.com
+
+10
+00:00:40,600 --> 00:00:43,094
+Comment ASOSHOTS and I'll DM you the page. vyblyst.com
+

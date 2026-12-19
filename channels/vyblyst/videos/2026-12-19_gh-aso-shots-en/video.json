@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-gh-aso-shots-en",
+  "channel": "vyblyst",
+  "title": "Claude Code plugin for App Store screenshots",
+  "language": "en",
+  "created": "2026-12-19T09:17:30+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-aso-shots",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a91c8c94bfe48159cc1702033112c785fd2bdd72f778d9598ecad046ea0366f2",
+    "bytes": 33156804,
+    "duration_s": 43.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Want the link? Comment ASOSHOTS\nASO Shots turns raw app screenshots into a store-ready set.\nIt writes the headlines first, offers three directions, then exports at store sizes.\nhttps://github.com/ceorkm/aso-shots\nMore: vyblyst.com\n\n#ClaudeCode #AppStore #ASO #OpenSource #IndieDev #GitHub #AppDesign #BuildInPublic"
+    },
+    "youtube": {
+      "title": "Claude Code plugin for App Store screenshots",
+      "description": "Want the link? Comment ASOSHOTS\nASO Shots turns raw app screenshots into a store-ready set.\nIt writes the headlines first, offers three directions, then exports at store sizes.\nhttps://github.com/ceorkm/aso-shots\nMore: vyblyst.com\n\nSource: https://github.com/ceorkm/aso-shots\nSetup steps + AI prompt: https://vyblyst.com/saas/aso-shots\n\n#ClaudeCode #AppStore #ASO #OpenSource #IndieDev #GitHub #AppDesign #BuildInPublic"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AppStore",
+    "#ASO",
+    "#OpenSource",
+    "#IndieDev",
+    "#GitHub",
+    "#AppDesign",
+    "#BuildInPublic"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/ceorkm/aso-shots",
+    "listing": "https://vyblyst.com/saas/aso-shots"
+  },
+  "engagement": {
+    "keyword": "ASOSHOTS",
+    "pinned_comment": "Comment ASOSHOTS and I'll DM you the link. Do you ship apps? Yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/ceorkm/aso-shots. It turns your raw app screenshots into a store-ready set inside Claude Code. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
