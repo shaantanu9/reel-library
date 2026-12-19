@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-web-huggingface-co-mr",
+  "channel": "vyblyst",
+  "title": "11 bhartiya bhashansathi 39 MB cha text-to-speech model",
+  "language": "mr",
+  "created": "2026-12-19T10:03:53+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "web-huggingface-co",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b775dc6998e75581dc32e98491f03e8d5a2b3c5e3ecbf6f2708fa82fc5ac352b",
+    "bytes": 37645947,
+    "duration_s": 52.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Pahilya konti bhasha try karnar?\nमिथी व्ही वन एज: 10 awaaz, 11 Indian bhasha.\nLaptop, phone ani lahan devices war chalta, Apache-2.0 license.\nComment kara OOMNIMITHIV1, mi page DM karto.\nhttps://huggingface.co/Oomni/mithi-v1-edge/\nMore: vyblyst.com\n\n#texttospeech #tts #marathi #indiclanguages #huggingface #edgeai #voiceai #devtools #aitools"
+    },
+    "youtube": {
+      "title": "11 bhartiya bhashansathi 39 MB cha text-to-speech model",
+      "description": "Pahilya konti bhasha try karnar?\nमिथी व्ही वन एज: 10 awaaz, 11 Indian bhasha.\nLaptop, phone ani lahan devices war chalta, Apache-2.0 license.\nComment kara OOMNIMITHIV1, mi page DM karto.\nhttps://huggingface.co/Oomni/mithi-v1-edge/\nMore: vyblyst.com\n\nSource: https://huggingface.co/Oomni/mithi-v1-edge/\nSetup steps + AI prompt: https://vyblyst.com/saas/oomni-mithi-v1-edge\n\n#texttospeech #tts #marathi #indiclanguages #huggingface #edgeai #voiceai #devtools #aitools"
+    }
+  },
+  "hashtags": [
+    "#texttospeech",
+    "#tts",
+    "#marathi",
+    "#indiclanguages",
+    "#huggingface",
+    "#edgeai",
+    "#voiceai",
+    "#devtools",
+    "#aitools"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://huggingface.co/Oomni/mithi-v1-edge/",
+    "listing": "https://vyblyst.com/saas/oomni-mithi-v1-edge"
+  },
+  "engagement": {
+    "keyword": "OOMNIMITHIV1",
+    "pinned_comment": "Comment OOMNIMITHIV1 and I'll DM you the page. Which language first?",
+    "dm_reply": "Comment kelyabaddal thanks! Page ithe aahe: https://huggingface.co/Oomni/mithi-v1-edge/ Ha lahan text-to-speech model aahe, 11 Indian bhashansathi 10 awaaz. More: vyblyst.com. Alternatives compare kara: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

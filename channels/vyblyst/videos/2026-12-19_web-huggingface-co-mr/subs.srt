@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:04,175
+39 MB cha model 11 Indian bhasha bolta
+
+2
+00:00:04,420 --> 00:00:09,645
+Tumchya app ne Tamil kinva Hindi bolavi, pan cloud server shivay
+
+3
+00:00:10,370 --> 00:00:15,595
+Bheta Mithi v1 Edge: 11 Indian bhasha, phone war chalta
+
+4
+00:00:15,760 --> 00:00:20,935
+Apache-2.0: mofat vapra, commercial madhyehi
+
+5
+00:00:21,310 --> 00:00:26,535
+Mag, sadya CPU war chalta: laptop ani Raspberry Pi war pan
+
+6
+00:00:26,860 --> 00:00:32,835
+Ani 10 awaaz, pratyek awaaz sagalya 11 bhasha bolto
+
+7
+00:00:33,290 --> 00:00:36,115
+Ajun far kami lokana he mahit aahe
+
+8
+00:00:36,280 --> 00:00:41,580
+huggingface.co war bagha. He save kara
+
+9
+00:00:41,910 --> 00:00:47,585
+Setup steps + AI prompt, vyblyst.com war mofat
+
+10
+00:00:48,100 --> 00:00:52,125
+Comment kara OOMNIMITHIV1, mi tumhala page DM karto
+
