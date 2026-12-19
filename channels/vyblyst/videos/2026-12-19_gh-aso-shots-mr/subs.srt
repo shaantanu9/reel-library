@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:04,125
+Ajun pan App Store screenshots hataane banavtay ka?
+
+2
+00:00:04,260 --> 00:00:08,935
+Tumhi app banavla, pan tumche screenshots fakt kacche screens aahet
+
+3
+00:00:09,570 --> 00:00:15,495
+Mhanunach ASO Shots: ek Claude Code plugin je tumcha store screenshot set banavta
+
+4
+00:00:16,480 --> 00:00:21,530
+Open source, MIT license, ani ajun far kami lokanna mahit aahe
+
+5
+00:00:21,710 --> 00:00:27,835
+Aadhi, te pratyek screenshot sathi ek headline lihit. Design chya aadhi tumhi shabd manjur karta
+
+6
+00:00:29,100 --> 00:00:34,275
+Mag tumhala 3 design directions miltat, ani tumhi ek nivadta
+
+7
+00:00:34,410 --> 00:00:39,610
+Ani te achuk App Store ani Google Play sizes madhe PNG export karta
+
+8
+00:00:40,120 --> 00:00:46,370
+Claude Code madhe eka commandne install kara. Ha video save kara, mhanje command nantar milel
+
+9
+00:00:47,350 --> 00:00:53,450
+Purn setup steps ani ready AI prompt vyblyst.com var free aahet
+
+10
+00:00:55,220 --> 00:00:59,345
+Comment kara ASOSHOTS, mi tumhala page DM karto. vyblyst.com
+

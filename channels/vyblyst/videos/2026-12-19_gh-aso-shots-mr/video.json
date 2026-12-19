@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-gh-aso-shots-mr",
+  "channel": "vyblyst",
+  "title": "App Store screenshots sathi Claude Code plugin",
+  "language": "mr",
+  "created": "2026-12-19T09:21:18+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "gh-aso-shots",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "af61f97518e086aaf99e7953ebc18f823aa274d6d65d8cef80413b4ac81c58f6",
+    "bytes": 44740516,
+    "duration_s": 59.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Link pahije? Comment kara ASOSHOTS\nASO Shots tumche raw app screenshots store-ready set madhe badalto.\nआधी हेडलाईन, मग डिझाईन, मग एक्सपोर्ट.\nPratham headlines, mag three directions, mag store sizes madhe export.\nhttps://github.com/ceorkm/aso-shots\nMore: vyblyst.com\n\n#ClaudeCode #AppStore #ASO #OpenSource #IndieDev #GitHub #AppDesign #Marathi"
+    },
+    "youtube": {
+      "title": "App Store screenshots sathi Claude Code plugin",
+      "description": "Link pahije? Comment kara ASOSHOTS\nASO Shots tumche raw app screenshots store-ready set madhe badalto.\nआधी हेडलाईन, मग डिझाईन, मग एक्सपोर्ट.\nPratham headlines, mag three directions, mag store sizes madhe export.\nhttps://github.com/ceorkm/aso-shots\nMore: vyblyst.com\n\nSource: https://github.com/ceorkm/aso-shots\nSetup steps + AI prompt: https://vyblyst.com/saas/aso-shots\n\n#ClaudeCode #AppStore #ASO #OpenSource #IndieDev #GitHub #AppDesign #Marathi"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AppStore",
+    "#ASO",
+    "#OpenSource",
+    "#IndieDev",
+    "#GitHub",
+    "#AppDesign",
+    "#Marathi"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/ceorkm/aso-shots",
+    "listing": "https://vyblyst.com/saas/aso-shots"
+  },
+  "engagement": {
+    "keyword": "ASOSHOTS",
+    "pinned_comment": "Comment ASOSHOTS and I'll DM you the link. Do you ship apps? Yes or no?",
+    "dm_reply": "Comment kelyabaddal thanks! Hi repo: https://github.com/ceorkm/aso-shots. Ha tumche raw app screenshots Claude Code madhech store-ready set banavto. More: vyblyst.com. Alternatives shi compare kara: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
