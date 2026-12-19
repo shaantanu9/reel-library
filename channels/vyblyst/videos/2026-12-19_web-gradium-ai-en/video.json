@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-19-web-gradium-ai-en",
+  "channel": "vyblyst",
+  "title": "Text to speech in 11.5 MB, no server",
+  "language": "en",
+  "created": "2026-12-19T09:46:20+05:30",
+  "source": {
+    "tool": "repo-reel-bot",
+    "run": "web-gradium-ai",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "cf53f4425148516354a3d14225dc81aa6acdd9c02bf47401e823b9bb4cfe2e99",
+    "bytes": 13223098,
+    "duration_s": 41.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Need offline voice in your app? Comment GRADIUM and I'll DM you the page.\nThree Phonon TTS models from 11.5 MB.\nNo server, no network, your own cloned or designed voice.\nhttps://gradium.ai/blog/phonon-gets-smaller-dec-2026\nMore: vyblyst.com\n\n#texttospeech #voiceai #tts #devtools #ai #makers #indiehackers #buildinpublic"
+    },
+    "youtube": {
+      "title": "Text to speech in 11.5 MB, no server",
+      "description": "Need offline voice in your app? Comment GRADIUM and I'll DM you the page.\nThree Phonon TTS models from 11.5 MB.\nNo server, no network, your own cloned or designed voice.\nhttps://gradium.ai/blog/phonon-gets-smaller-dec-2026\nMore: vyblyst.com\n\nSource: https://gradium.ai/blog/phonon-gets-smaller-dec-2026\nSetup steps + AI prompt: https://vyblyst.com/saas/gradium\n\n#texttospeech #voiceai #tts #devtools #ai #makers #indiehackers #buildinpublic"
+    }
+  },
+  "hashtags": [
+    "#texttospeech",
+    "#voiceai",
+    "#tts",
+    "#devtools",
+    "#ai",
+    "#makers",
+    "#indiehackers",
+    "#buildinpublic"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+    "listing": "https://vyblyst.com/saas/gradium"
+  },
+  "engagement": {
+    "keyword": "GRADIUM",
+    "pinned_comment": "Comment GRADIUM for the link. Would you ship offline voice: YES or NO?",
+    "dm_reply": "Thanks for commenting! Here's the page: https://gradium.ai/blog/phonon-gets-smaller-dec-2026 It covers three Phonon TTS models from 11.5 MB, with no server and no network. More: vyblyst.com. Compare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,786
+Text to speech in 11.5 MB
+
+2
+00:00:03,240 --> 00:00:06,074
+Your app speaks, no server, no network
+
+3
+00:00:07,660 --> 00:00:11,270
+Meet Gradium: three Phonon voice models
+
+4
+00:00:11,740 --> 00:00:14,018
+Phonon just got 5x smaller
+
+5
+00:00:14,500 --> 00:00:17,320
+No server, no network needed
+
+6
+00:00:18,580 --> 00:00:21,581
+Use your own cloned or designed voice
+
+7
+00:00:22,670 --> 00:00:25,044
+The post covers all three new models
+
+8
+00:00:25,760 --> 00:00:29,608
+Try it at gradium.ai
+
+9
+00:00:30,510 --> 00:00:35,438
+Setup steps + AI prompt free on vyblyst.com
+
+10
+00:00:36,260 --> 00:00:40,471
+Comment GRADIUM for the page. vyblyst.com
+
