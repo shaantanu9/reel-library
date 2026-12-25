@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-10-free-to-hear",
+  "channel": "drishan",
+  "title": "What's free in Drishan? (honest answer)",
+  "language": "en",
+  "created": "2026-12-25T17:44:20+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "10-free-to-hear",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "df2ab7b945cea94cf34f9b5bbe1d9077011f3c4b6ee4bd14a5b815d723d50fb9",
+    "bytes": 495560,
+    "duration_s": 14.35,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What's free in Drishan? (honest answer)",
+      "description": "The sample scene is free, and a free account reads one chapter a day. You only need your email, no card.\n\nDrishan: https://drishan.myind.ai/pricing\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#free #manhwa #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#free",
+    "#manhwa",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

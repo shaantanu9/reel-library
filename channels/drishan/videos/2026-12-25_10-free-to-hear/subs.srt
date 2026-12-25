@@ -1,0 +1,20 @@
+1
+00:00:00,200 --> 00:00:02,283
+What's free in Drishan?
+
+2
+00:00:02,833 --> 00:00:05,017
+The sample scene is free.
+
+3
+00:00:05,567 --> 00:00:08,427
+And a free account reads one chapter
+
+4
+00:00:08,427 --> 00:00:11,287
+every day. You only need your email.
+
+5
+00:00:11,837 --> 00:00:13,920
+No card needed.
+
