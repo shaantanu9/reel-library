@@ -1,0 +1,48 @@
+1
+00:00:00,200 --> 00:00:02,588
+It's two a.m. Chapter two hundred and
+
+2
+00:00:02,588 --> 00:00:04,783
+twelve, and your eyes are burning.
+
+3
+00:00:05,333 --> 00:00:10,383
+Meet Drishan, a Chrome extension that reads comics out loud.
+
+4
+00:00:10,933 --> 00:00:14,753
+Open a chapter, and press, Read this page.
+
+5
+00:00:15,303 --> 00:00:21,903
+[Drishan reads the page out loud]
+
+6
+00:00:22,303 --> 00:00:24,387
+Pick the voice you like.
+
+7
+00:00:24,937 --> 00:00:29,697
+Can't read the language? Drishan changes the lettering, and speaks it.
+
+8
+00:00:30,247 --> 00:00:34,263
+Press Cinematic, and it moves from panel to panel.
+
+9
+00:00:34,813 --> 00:00:39,463
+On a video with subtitles, it speaks the subtitles out loud.
+
+10
+00:00:40,013 --> 00:00:44,873
+A free account reads one chapter every day, with no card.
+
+11
+00:00:45,423 --> 00:00:48,453
+Rest your eyes, and keep the story.
+
+12
+00:00:49,003 --> 00:00:51,953
+Find Drishan on the Chrome Web Store.
+
