@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-ad-christmas",
+  "channel": "drishan",
+  "title": "Christmas break + 300 unread manhwa chapters? Just listen 🎄",
+  "language": "en",
+  "created": "2026-12-25T17:38:06+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "ad-christmas",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "93655de3445d116dd52e5a1c2492e37c5cc978e8d11f1b02b2f9867165973d71",
+    "bytes": 3689301,
+    "duration_s": 26.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Christmas break + 300 unread manhwa chapters? Just listen 🎄",
+      "description": "Unread manhwa chapters piling up for the holidays? Let Chrome read them aloud to you. Drishan speaks the words in the bubbles and lights each one up on the page.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #christmas #webtoon"
+    }
+  },
+  "hashtags": [
+    "#manhwa",
+    "#christmas",
+    "#webtoon"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
