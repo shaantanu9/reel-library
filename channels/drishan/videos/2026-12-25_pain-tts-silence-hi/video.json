@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-pain-tts-silence-hi",
+  "channel": "drishan",
+  "title": "Manhwa पढ़ो नहीं, सुनो! Text to speech जो तस्वीर पढ़ता है",
+  "language": "hi",
+  "created": "2026-12-25T17:39:46+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "pain-tts-silence-hi",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2e6ce9e0b108c8ee829c565bc1644a2c9054f80d1145774846895b8770c2891e",
+    "bytes": 9266821,
+    "duration_s": 27.32,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Manhwa पढ़ो नहीं, सुनो! Text to speech जो तस्वीर पढ़ता है",
+      "description": "कॉमिक पर normal text to speech कुछ नहीं बोलता, क्योंकि शब्द तस्वीर के अंदर होते हैं। Drishan तस्वीर के शब्द पढ़कर सुनाता है, और हर शब्द पेज पर चमकता है। इस वीडियो में कॉमिक इंग्लिश में है।\n\nDrishan (Chrome): https://drishan.myind.ai/hi/\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwahindi #manhwa #hindi"
+    }
+  },
+  "hashtags": [
+    "#manhwahindi",
+    "#manhwa",
+    "#hindi"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
