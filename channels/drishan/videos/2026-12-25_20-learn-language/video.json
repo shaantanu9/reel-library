@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-20-learn-language",
+  "channel": "drishan",
+  "title": "Learn a language with manga: see the word, hear the word",
+  "language": "en",
+  "created": "2026-12-25T17:40:14+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "20-learn-language",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2fa6bbcfd6bf7a3beeacd0d3f50aeb441542a18bcfddbab3744f18458a3d8479",
+    "bytes": 2090058,
+    "duration_s": 16.62,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Learn a language with manga: see the word, hear the word",
+      "description": "You know the word, but can you say it? Hear a comic in the language you are learning, with every word lit up as it is spoken.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#languagelearning #manga #webtoon"
+    }
+  },
+  "hashtags": [
+    "#languagelearning",
+    "#manga",
+    "#webtoon"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
