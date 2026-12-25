@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-17-sign-in",
+  "channel": "drishan",
+  "title": "No password, no card: sign in with an email code",
+  "language": "en",
+  "created": "2026-12-25T17:45:03+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "17-sign-in",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "56ae3c561b64c2466efed5129817300c1993fb10b7167b1d58b67f846d970ac2",
+    "bytes": 574520,
+    "duration_s": 14.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "No password, no card: sign in with an email code",
+      "description": "Type your email, type the code we send you, and start reading. If the email is not there in a minute, look in spam.\n\nDrishan: https://drishan.myind.ai/pricing\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#howto #manhwa #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#howto",
+    "#manhwa",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

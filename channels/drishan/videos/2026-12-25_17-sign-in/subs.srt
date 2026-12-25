@@ -1,0 +1,20 @@
+1
+00:00:00,200 --> 00:00:02,817
+No password, and no card.
+
+2
+00:00:03,367 --> 00:00:05,450
+Type your email.
+
+3
+00:00:06,000 --> 00:00:08,250
+Type the code we send you.
+
+4
+00:00:08,800 --> 00:00:10,883
+And you're in.
+
+5
+00:00:11,433 --> 00:00:13,950
+One free chapter, every day.
+
