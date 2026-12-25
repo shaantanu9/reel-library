@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-02-cant-read-language",
+  "channel": "drishan",
+  "title": "POV: the page is in a language you can't read",
+  "language": "en",
+  "created": "2026-12-25T17:41:57+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "02-cant-read-language",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ae0b74bcc34f610fb61c568ad3bd0f2ee636c1ee78207232b15489a8c913c9c0",
+    "bytes": 501646,
+    "duration_s": 11.52,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "POV: the page is in a language you can't read",
+      "description": "Drishan turns the lettering in the bubbles into your language, and reads it out loud.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #translation #pov"
+    }
+  },
+  "hashtags": [
+    "#manhwa",
+    "#translation",
+    "#pov"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

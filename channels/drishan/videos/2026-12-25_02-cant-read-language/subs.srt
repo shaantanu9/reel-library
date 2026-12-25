@@ -1,0 +1,12 @@
+1
+00:00:00,200 --> 00:00:02,630
+You can't read a word of this page.
+
+2
+00:00:03,180 --> 00:00:07,770
+Drishan turns the lettering into your language, and reads it out loud.
+
+3
+00:00:08,320 --> 00:00:11,070
+Choose your language, and press read.
+
