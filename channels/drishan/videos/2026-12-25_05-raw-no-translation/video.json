@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-05-raw-no-translation",
+  "channel": "drishan",
+  "title": "How to read raw manga in English (or your language)",
+  "language": "en",
+  "created": "2026-12-25T17:39:31+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "05-raw-no-translation",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce840a7eed1408ea4a2ac7a47b0290f8831533ae90de4d1f06bfa39d0f4ee343",
+    "bytes": 831487,
+    "duration_s": 19.14,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How to read raw manga in English (or your language)",
+      "description": "Found a raw page with no English version? Pick your language in Drishan, press Read this page, and the lettering in the bubbles changes as it is read out.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#rawmanga #manga #manhwa"
+    }
+  },
+  "hashtags": [
+    "#rawmanga",
+    "#manga",
+    "#manhwa"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
