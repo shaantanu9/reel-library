@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-21-rest-eyes",
+  "channel": "drishan",
+  "title": "Looked at a screen all day? Lean back for this chapter",
+  "language": "en",
+  "created": "2026-12-25T17:44:27+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "21-rest-eyes",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6cdb73caf23e46217a8929d5daa3d90d90014c1447fbbca4ebf2ca8f19975e70",
+    "bytes": 1411429,
+    "duration_s": 9.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Looked at a screen all day? Lean back for this chapter",
+      "description": "Put the page in cinematic view, lean back, and listen to the story.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#relax #webtoon #manhwa"
+    }
+  },
+  "hashtags": [
+    "#relax",
+    "#webtoon",
+    "#manhwa"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
