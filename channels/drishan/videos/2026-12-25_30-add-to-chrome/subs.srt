@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:03,917
+Open the Chrome Web Store, and search for Drishan.
+
+2
+00:00:04,467 --> 00:00:07,527
+Open a comic, and click the icon.
+
+3
+00:00:08,077 --> 00:00:10,427
+Press, Read this page.
+
+4
+00:00:10,977 --> 00:00:13,167
+Add Drishan to Chrome.
+
