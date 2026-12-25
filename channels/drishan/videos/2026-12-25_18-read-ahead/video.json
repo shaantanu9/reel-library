@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-18-read-ahead",
+  "channel": "drishan",
+  "title": "Why this comic reader keeps going while you scroll",
+  "language": "en",
+  "created": "2026-12-25T17:44:56+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "18-read-ahead",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "147ee2b5096bd709a5bca1c0f3425d6de6f7b33cd1f1c28ef6ea27ac7a37d325",
+    "bytes": 1187262,
+    "duration_s": 11.92,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Why this comic reader keeps going while you scroll",
+      "description": "While one part of the page is read, Drishan is already preparing the next one.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#tech #chromeextension #comics"
+    }
+  },
+  "hashtags": [
+    "#tech",
+    "#chromeextension",
+    "#comics"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:02,660
+Why does it keep going when you scroll?
+
+2
+00:00:03,210 --> 00:00:05,993
+While one part is being read, Drishan
+
+3
+00:00:05,993 --> 00:00:08,550
+is already preparing the next one.
+
+4
+00:00:09,100 --> 00:00:11,517
+Less waiting, more story.
+
