@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:03,703
+No mock-up. This is a real screen recording
+
+2
+00:00:03,703 --> 00:00:06,717
+of Drishan. Watch the words light up.
+
+3
+00:00:07,267 --> 00:00:12,867
+[Drishan reads the page out loud]
+
+4
+00:00:13,267 --> 00:00:15,350
+Try it on your own page.
+
