@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-08-words-light",
+  "channel": "drishan",
+  "title": "Every word lights up as this webtoon is read aloud",
+  "language": "en",
+  "created": "2026-12-25T17:39:56+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "08-words-light",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0dd41507e3b53224cc247842d15b064ab0457692044113b6ae59ac4236ea89a3",
+    "bytes": 2617412,
+    "duration_s": 14.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Every word lights up as this webtoon is read aloud",
+      "description": "Watch the bubbles: each word lights up on the art at the moment it is spoken, so you never lose your place.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#webtoon #readalong #manhwa"
+    }
+  },
+  "hashtags": [
+    "#webtoon",
+    "#readalong",
+    "#manhwa"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,12 @@
+1
+00:00:00,200 --> 00:00:05,800
+[Drishan reads the page out loud]
+
+2
+00:00:06,200 --> 00:00:10,383
+Each word lights up on the picture, at the moment it is spoken.
+
+3
+00:00:10,933 --> 00:00:13,723
+Read along, or just listen.
+
