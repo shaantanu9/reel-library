@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-14-cinematic",
+  "channel": "drishan",
+  "title": "Webtoon turned into a motion manga, in one click",
+  "language": "en",
+  "created": "2026-12-25T17:41:05+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "14-cinematic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "142225b5190936df27fce2cbc0a6ca97a2074dcd5654a45ddffcfc88e6047c8e",
+    "bytes": 1761497,
+    "duration_s": 14.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Webtoon turned into a motion manga, in one click",
+      "description": "Press Cinematic and the page fills the screen, moving from panel to panel while it is read. The Calm style is free; Action, Romance and Horror come with Plus.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#motionmanga #webtoon #manga"
+    }
+  },
+  "hashtags": [
+    "#motionmanga",
+    "#webtoon",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

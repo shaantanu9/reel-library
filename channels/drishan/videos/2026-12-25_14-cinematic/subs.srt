@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:03,583
+This is a webtoon page, played like a film.
+
+2
+00:00:04,133 --> 00:00:06,563
+Just press, Cinematic.
+
+3
+00:00:07,113 --> 00:00:11,297
+The camera moves from panel to panel while the page is read.
+
+4
+00:00:11,847 --> 00:00:14,097
+The calm style is free.
+
