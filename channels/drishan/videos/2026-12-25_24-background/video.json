@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-24-background",
+  "channel": "drishan",
+  "title": "Second monitor idea: a webtoon that plays itself",
+  "language": "en",
+  "created": "2026-12-25T17:43:44+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "24-background",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3a7c5097ead469c2f642007f4bda0d72fd6e56a1aaddde572bcdcac5b3abe79b",
+    "bytes": 933406,
+    "duration_s": 11.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Second monitor idea: a webtoon that plays itself",
+      "description": "Put a chapter in cinematic view and let it play on your second screen while you do something else.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#secondmonitor #webtoon #setup"
+    }
+  },
+  "hashtags": [
+    "#secondmonitor",
+    "#webtoon",
+    "#setup"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
