@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:03,220
+Drishan is a Chrome extension that reads
+
+2
+00:00:03,220 --> 00:00:05,560
+the words in a comic, out loud.
+
+3
+00:00:06,110 --> 00:00:12,710
+[Drishan reads the page out loud]
+
+4
+00:00:13,110 --> 00:00:15,827
+That's it. That's Drishan.
+

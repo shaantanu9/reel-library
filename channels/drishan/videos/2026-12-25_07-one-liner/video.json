@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-07-one-liner",
+  "channel": "drishan",
+  "title": "Your comic can talk now",
+  "language": "en",
+  "created": "2026-12-25T17:43:55+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "07-one-liner",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8a57cb960666ca4681a3a622f1611766e838ce6d12091d9c4a250cc6cbd476bb",
+    "bytes": 1750262,
+    "duration_s": 16.22,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Your comic can talk now",
+      "description": "Drishan is a Chrome extension that reads the words in a comic out loud, right on the page.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#comics #manga #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#comics",
+    "#manga",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
