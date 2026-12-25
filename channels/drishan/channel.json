@@ -1,0 +1,10 @@
+{
+  "id": "drishan",
+  "name": "Drishan Ai",
+  "language": "en",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {"handle": "@drishanai", "daily_cap": 10, "times": ["19:00"], "caption_max": 5000, "title_max": 100}
+  }
+}
