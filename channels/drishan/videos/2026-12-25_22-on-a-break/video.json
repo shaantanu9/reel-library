@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-22-on-a-break",
+  "channel": "drishan",
+  "title": "A 10-minute break, one manhwa scene",
+  "language": "en",
+  "created": "2026-12-25T17:44:34+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "22-on-a-break",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8fe7d706e35b8cafba10439667e12abe91b18cca7a16d6df351b7669e2a4d568",
+    "bytes": 2018164,
+    "duration_s": 15.25,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "A 10-minute break, one manhwa scene",
+      "description": "Ten minutes until the next call. One click, one scene, back to work.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#worklife #manhwa #break"
+    }
+  },
+  "hashtags": [
+    "#worklife",
+    "#manhwa",
+    "#break"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
