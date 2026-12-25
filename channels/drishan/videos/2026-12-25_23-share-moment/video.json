@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-23-share-moment",
+  "channel": "drishan",
+  "title": "That one manga scene, out loud",
+  "language": "en",
+  "created": "2026-12-25T17:44:42+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "23-share-moment",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce871b6e3742725bcf7f7a7a1833d5eea1588c48fcec15de14eda7974017e67b",
+    "bytes": 2110064,
+    "duration_s": 13.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "That one manga scene, out loud",
+      "description": "You know the scene you keep going back to? Hear it, then send this to the friend who gets it.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manga #scene #webtoon"
+    }
+  },
+  "hashtags": [
+    "#manga",
+    "#scene",
+    "#webtoon"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
