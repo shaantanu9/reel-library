@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:02,460
+Tired of reading subtitles?
+
+2
+00:00:03,010 --> 00:00:05,470
+Press, Dub this video.
+
+3
+00:00:06,020 --> 00:00:10,503
+Drishan speaks the subtitles out loud, in time with the video.
+
+4
+00:00:11,053 --> 00:00:14,070
+It works on videos that have subtitles.
+

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-15-dub-a-video",
+  "channel": "drishan",
+  "title": "Tired of reading subtitles? This Chrome extension speaks them",
+  "language": "en",
+  "created": "2026-12-25T17:41:15+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "15-dub-a-video",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b4f9c42fe1be0df55447b964c724e5fd2c0d0730d77a108195b38a9ec84caf69",
+    "bytes": 1024460,
+    "duration_s": 14.44,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Tired of reading subtitles? This Chrome extension speaks them",
+      "description": "Open a video with subtitles and press Dub this video. Drishan speaks the subtitles out loud, in time with the video.\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#subtitles #dubbing #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#subtitles",
+    "#dubbing",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
