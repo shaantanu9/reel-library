@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-06-hands-busy",
+  "channel": "drishan",
+  "title": "Hands full? Listen to your webtoon instead",
+  "language": "en",
+  "created": "2026-12-25T17:42:57+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "06-hands-busy",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5aa5bb28bb46ed68cc09d47137a016dcdc359c39babc04f5c356dbe1fac2ed3d",
+    "bytes": 2482842,
+    "duration_s": 15.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Hands full? Listen to your webtoon instead",
+      "description": "Making tea, folding clothes, eating noodles: press read once and keep listening.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#webtoon #multitasking #manhwa"
+    }
+  },
+  "hashtags": [
+    "#webtoon",
+    "#multitasking",
+    "#manhwa"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
