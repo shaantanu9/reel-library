@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-25-robot-vs-human",
+  "channel": "drishan",
+  "title": "My Mac's voice vs an AI voice reader: same comic line",
+  "language": "en",
+  "created": "2026-12-25T17:41:24+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "25-robot-vs-human",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "840295379d6dc746207b7818c6ca7e3947d678265361b56b948afb54075f0a12",
+    "bytes": 625570,
+    "duration_s": 12.72,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "My Mac's voice vs an AI voice reader: same comic line",
+      "description": "The same comic line twice: first my Mac's built-in voice, then Drishan. Which one would you pick?\n\nDrishan: https://drishan.myind.ai/how-it-works\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#aivoice #texttospeech #manga"
+    }
+  },
+  "hashtags": [
+    "#aivoice",
+    "#texttospeech",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
