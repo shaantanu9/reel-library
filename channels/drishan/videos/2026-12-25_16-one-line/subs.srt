@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:03,180
+Want to hear just one line? Hold Option,
+
+2
+00:00:03,180 --> 00:00:06,160
+or Alt on Windows, and click the bubble.
+
+3
+00:00:06,710 --> 00:00:07,910
+[Drishan reads the page out loud]
+
+4
+00:00:08,310 --> 00:00:10,393
+One bubble at a time.
+
