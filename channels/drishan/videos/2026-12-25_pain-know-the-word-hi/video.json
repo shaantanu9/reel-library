@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-pain-know-the-word-hi",
+  "channel": "drishan",
+  "title": "शब्द पता है, उच्चारण नहीं? Comic से English सीखो",
+  "language": "hi",
+  "created": "2026-12-25T17:41:30+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "pain-know-the-word-hi",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "26f83b6690b87c89fa36ac33bb9eb59063dd8e3e934f0e3f597dd0a0a16bb764",
+    "bytes": 8998538,
+    "duration_s": 28.52,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "शब्द पता है, उच्चारण नहीं? Comic से English सीखो",
+      "description": "शब्द पढ़ना आता है पर बोलना नहीं? Drishan हर शब्द बोलता है और उसी समय उसे तस्वीर पर चमकाता है। सुनो भी, देखो भी।\n\nDrishan (Chrome): https://drishan.myind.ai/hi/\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#learnenglish #hindi #comics"
+    }
+  },
+  "hashtags": [
+    "#learnenglish",
+    "#hindi",
+    "#comics"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
