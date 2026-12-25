@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-04-miles-behind",
+  "channel": "drishan",
+  "title": "200 chapters behind on your manhwa?",
+  "language": "en",
+  "created": "2026-12-25T17:43:27+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "04-miles-behind",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "96a2a8100eaf94b0d3ce48cdf5994b9673d20e8365b1c0a440d2fff2fbdcec19",
+    "bytes": 2534841,
+    "duration_s": 16.74,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "200 chapters behind on your manhwa?",
+      "description": "Catch up by listening while you scroll. A free account reads one chapter a day; Plus reads more.\n\nDrishan: https://drishan.myind.ai/pricing\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#manhwa #manhwareader #relatable"
+    }
+  },
+  "hashtags": [
+    "#manhwa",
+    "#manhwareader",
+    "#relatable"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
