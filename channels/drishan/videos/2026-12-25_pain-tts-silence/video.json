@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-pain-tts-silence",
+  "channel": "drishan",
+  "title": "Manga text to speech that actually reads the picture",
+  "language": "en",
+  "created": "2026-12-25T17:39:38+05:30",
+  "source": {
+    "tool": "drishan-launch",
+    "run": "pain-tts-silence",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "71cf794bc1f37538c8081902d00e7354511472a7066080b51ffe133cccf09374",
+    "bytes": 9212033,
+    "duration_s": 24.02,
+    "width": 1080,
+    "height": 1920
+  },
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Manga text to speech that actually reads the picture",
+      "description": "Normal text to speech says nothing on a comic, because the words are part of the picture. Drishan reads the words in the picture and speaks them.\n\nDrishan: https://drishan.myind.ai/chrome\nFree account: 1 chapter a day, no card. Sign in with your email.\n\nRecorded in Chrome on a Mac. The comic was drawn with AI for this video, and the voices are synthetic. Use Drishan on pages you are allowed to read.\n\n#texttospeech #manga #webtoon"
+    }
+  },
+  "hashtags": [
+    "#texttospeech",
+    "#manga",
+    "#webtoon"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
