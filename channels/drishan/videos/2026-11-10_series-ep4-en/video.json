@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-10-series-ep4-en",
+  "channel": "drishan",
+  "title": "Pinch. Scroll. Lost the panel. Drishan, episode 4: Cinematic",
+  "language": "en",
+  "created": "2026-12-26T23:26:42+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "series",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "df6b78a0084dc4ee1dc582f739a5d18500420677bb63611a3a97a2251a7c71ba",
+    "bytes": 8426029,
+    "duration_s": 34.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Pinch. Scroll. Lost the panel. Drishan, episode 4: Cinematic",
+      "description": "Pinch. Scroll. Lost the panel. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

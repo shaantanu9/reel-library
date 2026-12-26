@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-10-series-ep3-en",
+  "channel": "drishan",
+  "title": "Hero and villain. Same voice. Drishan, episode 3: Cast",
+  "language": "en",
+  "created": "2026-12-26T23:26:41+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "series",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e7208f58462644462c04448b7024ea76da0241b9f7af68ff42bd8337ca653d03",
+    "bytes": 7127639,
+    "duration_s": 34.22,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Hero and villain. Same voice. Drishan, episode 3: Cast",
+      "description": "Hero and villain. Same voice. See how it works, step by step.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

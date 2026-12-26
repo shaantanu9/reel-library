@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-10-reel01-en",
+  "channel": "drishan",
+  "title": "Your own pages, read out loud: photos, PDF or CBZ | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:26:37+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "drishan",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "aec077018e8e40f1a833dfbc589071cf2ad19d167b329c831e83845a4675b261",
+    "bytes": 7803977,
+    "duration_s": 33.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Your own pages, read out loud: photos, PDF or CBZ | Drishan",
+      "description": "Your own pages, read out loud: photos, PDF or CBZ\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The voice says 'coming soon to iPhone'. The app is out, so re-record that line first."
+    }
+  }
+}

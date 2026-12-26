@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-17-drishan-read-it-aloud-promo-9x16-2",
+  "channel": "drishan",
+  "title": "Read It Aloud: the Drishan song (second mix)",
+  "language": "en",
+  "created": "2026-12-26T23:25:29+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "Downloads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "99352202ae82155c809f9b9146fde13be025fef5bee447a7f83226da97d86c64",
+    "bytes": 206442704,
+    "duration_s": 232.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Read It Aloud: the Drishan song (second mix)",
+      "description": "A song about manga that reads itself to you.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Another cut of the same song video. Post only one of them."
+    }
+  }
+}

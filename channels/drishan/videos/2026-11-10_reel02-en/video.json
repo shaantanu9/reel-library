@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-10-reel02-en",
+  "channel": "drishan",
+  "title": "From a photo of a page to a voice | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:26:38+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "drishan",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "79f15fb011c909f8eea02b8b568ffb78fa587ab7e59fe79fc3c421f0a289cf41",
+    "bytes": 10461838,
+    "duration_s": 55.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "From a photo of a page to a voice | Drishan",
+      "description": "From a photo of a page to a voice\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The voice says 'coming soon to iPhone'. The app is out, so re-record that line first."
+    }
+  }
+}
