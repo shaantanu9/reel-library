@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v07-join-invite-hi",
+  "channel": "shodkk",
+  "title": "न्योता आया? दो मिनट में जुड़ें | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:51+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c573210ae9095f87519750d7eae9194b7fbfb7e95d32c566c803920bdfe6bfd4",
+    "bytes": 1882706,
+    "duration_s": 25.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "न्योता आया? दो मिनट में जुड़ें | Shodkk",
+      "description": "WhatsApp पर न्योता आया?\nदो मिनट. आपका समाज.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v03-donor-trust-mr-alice",
+  "channel": "shodkk",
+  "title": "तुमची मदत, थेट योग्य हातात मधे कोणीच नाही | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:43+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "db55a3f886914e93e17947fe1aa36db30ce4e3e912bbc4604bdfe8aae8fccd63",
+    "bytes": 1958105,
+    "duration_s": 25.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "तुमची मदत, थेट योग्य हातात मधे कोणीच नाही | Shodkk",
+      "description": "मदत करायचीय… पण पैसे पोहोचतील?\nतुमची मदत, थेट हातात.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

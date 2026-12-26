@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp10-baba-name-mr",
+  "channel": "shodkk",
+  "title": "बाबांची आठवण, फक्त फोटोत? त्यांना शिक्षणाची ओढ होती | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:55+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b301a8ad246fc023caf631fcae2a3ed383cee31c852cd8b8eb64aacd72fa3f92",
+    "bytes": 13104051,
+    "duration_s": 38.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "बाबांची आठवण, फक्त फोटोत? त्यांना शिक्षणाची ओढ होती | Shodkk",
+      "description": "बाबांची आठवण, फक्त फोटोत?\nत्यांना शिक्षणाची ओढ होती\nबाबांचं नाव, कुणाचं तरी शिक्षण.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp07-who-is-uncle-mr",
+  "channel": "shodkk",
+  "title": "हे काका नक्की कोण? आजोबांनाच सगळं माहीत होतं | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:36+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7e2fa61767edb1e0cbd57151ed60d60f651c8a74b8b5dd0ae1f97b39606f03d7",
+    "bytes": 10714040,
+    "duration_s": 37.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "हे काका नक्की कोण? आजोबांनाच सगळं माहीत होतं | Shodkk",
+      "description": "हे काका नक्की कोण?\nआजोबांनाच सगळं माहीत होतं\nआजोबांची आठवण, पुढच्या पिढीसाठी.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

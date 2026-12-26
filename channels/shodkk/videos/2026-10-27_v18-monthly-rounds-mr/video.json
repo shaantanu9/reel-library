@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v18-monthly-rounds-mr",
+  "channel": "shodkk",
+  "title": "दर महिन्याला, नवा विद्यार्थी फी दर महिन्याला लागते | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:59+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "83981a8a47e6b93fa692e940d03d5e377cb57686741bde2e1a077d2f9c878f99",
+    "bytes": 1954819,
+    "duration_s": 50.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दर महिन्याला, नवा विद्यार्थी फी दर महिन्याला लागते | Shodkk",
+      "description": "एकदा शिष्यवृत्ती दिली… पुढे काय?\nदर महिन्याला, नवा विद्यार्थी.\nआमंत्रण मागा · shodkk.org\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

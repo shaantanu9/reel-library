@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp10-baba-name-hi",
+  "channel": "shodkk",
+  "title": "पिताजी की याद, बस तस्वीर में? उन्हें पढ़ाई से लगाव था | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:51+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0090a50675f512672ca2d241b4f52e5a2f9dd547ec51906a2ccf1347bdc5bcfd",
+    "bytes": 13109781,
+    "duration_s": 38.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पिताजी की याद, बस तस्वीर में? उन्हें पढ़ाई से लगाव था | Shodkk",
+      "description": "पिताजी की याद, बस तस्वीर में?\nउन्हें पढ़ाई से लगाव था\nपिताजी का नाम, किसी की पढ़ाई.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp03-next-month-mr",
+  "channel": "shodkk",
+  "title": "अर्ज केला. नाव नाही आलं. पुन्हा अर्ज? पुन्हा वाट? | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:17+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6c5854d4460f3d5e15d30345550779cc32ee11bbe9558fd89b82465bb8e33fcb",
+    "bytes": 10540152,
+    "duration_s": 33.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "अर्ज केला. नाव नाही आलं. पुन्हा अर्ज? पुन्हा वाट? | Shodkk",
+      "description": "अर्ज केला. नाव नाही आलं.\nपुन्हा अर्ज? पुन्हा वाट?\nया महिन्यात नाही, तर पुढच्या.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

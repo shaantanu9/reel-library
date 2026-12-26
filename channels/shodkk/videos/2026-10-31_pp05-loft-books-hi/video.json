@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp05-loft-books-hi",
+  "channel": "shodkk",
+  "title": "मचान पर पिछले साल की किताबें? कोई वही नई ख़रीद रहा है | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:20+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fb9264a0b1b61b5e53739bae379cbe3fd5499f3a64243d7788b78e0eb6eac15a",
+    "bytes": 10663526,
+    "duration_s": 36.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "मचान पर पिछले साल की किताबें? कोई वही नई ख़रीद रहा है | Shodkk",
+      "description": "मचान पर पिछले साल की किताबें?\nकोई वही नई ख़रीद रहा है\nएक साल की किताबें, किसी और का साल.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

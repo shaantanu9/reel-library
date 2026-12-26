@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v08-trust-privacy-hi",
+  "channel": "shodkk",
+  "title": "आप तय करते हैं, किसे क्या दिखे | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:53+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6d5045fb9825cec069f923b2517eae1603ba4f4d9da5251141fa6d002c930066",
+    "bytes": 1948018,
+    "duration_s": 25.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आप तय करते हैं, किसे क्या दिखे | Shodkk",
+      "description": "मेरा नंबर सबको दिखेगा?\nभरोसे पर बना.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

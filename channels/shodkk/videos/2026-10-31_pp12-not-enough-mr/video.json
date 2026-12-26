@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp12-not-enough-mr",
+  "channel": "shodkk",
+  "title": "₹200 पुरणार नाहीत खरं सांगायचं तर | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:28:00+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "360b6d8760c58bef585ee200dd63d95c5c9ef476adf9a83339c400ce5c6c15ba",
+    "bytes": 8235511,
+    "duration_s": 39.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "₹200 पुरणार नाहीत खरं सांगायचं तर | Shodkk",
+      "description": "₹200 पुरणार नाहीत\nखरं सांगायचं तर\nफक्त पैसे नाही, आपली माणसं.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

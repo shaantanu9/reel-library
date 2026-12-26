@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp03-next-month-hi",
+  "channel": "shodkk",
+  "title": "आवेदन किया. नाम नहीं आया. फिर आवेदन? फिर इंतज़ार? | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:15+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5386c8dc110f8587837ad4538b5643f7b26612faa0852cb4954a6250f1ceb55b",
+    "bytes": 10391095,
+    "duration_s": 33.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आवेदन किया. नाम नहीं आया. फिर आवेदन? फिर इंतज़ार? | Shodkk",
+      "description": "आवेदन किया. नाम नहीं आया.\nफिर आवेदन? फिर इंतज़ार?\nइस महीने नहीं, तो अगले.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v05-help-sos-en",
+  "channel": "shodkk",
+  "title": "Your people, one tap away Ask your Samaj for help | Shodkk",
+  "language": "en",
+  "created": "2026-12-26T23:19:46+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bc55a9b273d6db7b9c78e01678a4c8d9f4466a082659b57bffef0b294b1c9a96",
+    "bytes": 1672133,
+    "duration_s": 24.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Your people, one tap away Ask your Samaj for help | Shodkk",
+      "description": "New city. Nobody you know.\nYour people, one tap away.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

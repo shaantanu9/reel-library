@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp08-that-uncle-hi",
+  "channel": "shodkk",
+  "title": "ऐसे एक चाचा होते ही हैं. सबका नंबर, सबकी ख़बर | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:38+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "dd2fdb24a33ac58fc554eb52bd8b834b8febaced89c7f188aa0bc4c3b5bdbe78",
+    "bytes": 10800706,
+    "duration_s": 36.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ऐसे एक चाचा होते ही हैं. सबका नंबर, सबकी ख़बर | Shodkk",
+      "description": "ऐसे एक चाचा होते ही हैं.\nसबका नंबर, सबकी ख़बर\nअपने चाचा को टैग कीजिए.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

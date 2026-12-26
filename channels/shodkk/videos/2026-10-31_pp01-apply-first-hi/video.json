@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp01-apply-first-hi",
+  "channel": "shodkk",
+  "title": "इनवाइट नहीं? आवेदन रुक गया? तारीख तो नहीं रुकती | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:07+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d5fbb48ab2e90ed17b4de132e87297166d85bee0ecabc3fb3600deb8cb29bd9b",
+    "bytes": 10280986,
+    "duration_s": 37.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "इनवाइट नहीं? आवेदन रुक गया? तारीख तो नहीं रुकती | Shodkk",
+      "description": "इनवाइट नहीं? आवेदन रुक गया?\nतारीख तो नहीं रुकती\nबेटे 50 · बेटियाँ 50 · हर एक को ₹200\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp09-meeting-qr-hi",
+  "channel": "shodkk",
+  "title": "हॉल में बीस लोग. सूची कहाँ? काग़ज़ घर पर. नंबर गुम | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:46+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce83aa794c664875e2259469d3db0071ba843076b02657e7eeafe97a000365e1",
+    "bytes": 10428238,
+    "duration_s": 37.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "हॉल में बीस लोग. सूची कहाँ? काग़ज़ घर पर. नंबर गुम | Shodkk",
+      "description": "हॉल में बीस लोग. सूची कहाँ?\nकाग़ज़ घर पर. नंबर गुम\nआपका मंडल, एक QR पर.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

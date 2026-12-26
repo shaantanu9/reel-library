@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp13-new-city-mr",
+  "channel": "shodkk",
+  "title": "नवं शहर. कोणी नाही. विचारू कुणाला? | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:28:03+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d18cb661de84fbc50b837a9e960caa3ea4c683c0c3c4ef20ebb519a70b3c6ed5",
+    "bytes": 8038719,
+    "duration_s": 38.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "नवं शहर. कोणी नाही. विचारू कुणाला? | Shodkk",
+      "description": "नवं शहर. कोणी नाही.\nविचारू कुणाला?\nशहराशहरात एकत्र वाढूया.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

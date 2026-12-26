@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v05-help-sos-mr-prajakta",
+  "channel": "shodkk",
+  "title": "आपली माणसं, एका टॅपवर समाजाकडे मदत मागा | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:47+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1b79c43dc6bb4267fe69fa7347494368919d30c4fa22459bcac75a99dcfa2672",
+    "bytes": 1667226,
+    "duration_s": 24.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आपली माणसं, एका टॅपवर समाजाकडे मदत मागा | Shodkk",
+      "description": "नव्या शहरात, कोणी ओळखीचं नाही\nआपली माणसं, एका टॅपवर.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

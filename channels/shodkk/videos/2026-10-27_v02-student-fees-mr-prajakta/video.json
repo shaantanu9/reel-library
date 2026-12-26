@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v02-student-fees-mr-prajakta",
+  "channel": "shodkk",
+  "title": "फीची चिंता? समाज सोबत आहे आपल्या समाजाची शिष्यवृत्ती | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:41+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bb5270c9f13bc06c72c2b855f60d7753d4bac3ad7673da65934c22d3c149c5f6",
+    "bytes": 1821685,
+    "duration_s": 25.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "फीची चिंता? समाज सोबत आहे आपल्या समाजाची शिष्यवृत्ती | Shodkk",
+      "description": "बारावी झाली… पण फी कुठून?\nतुमचं स्वप्न. समाजाची साथ.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

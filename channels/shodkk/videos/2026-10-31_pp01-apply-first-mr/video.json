@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp01-apply-first-mr",
+  "channel": "shodkk",
+  "title": "आमंत्रण नाही? अर्ज थांबला? तारीख थांबत नाही | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:09+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8f16c07f64753bd428d53d4438bc09f151dcf8c8bdaed561b20c7fcb12459aa6",
+    "bytes": 10374160,
+    "duration_s": 37.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आमंत्रण नाही? अर्ज थांबला? तारीख थांबत नाही | Shodkk",
+      "description": "आमंत्रण नाही? अर्ज थांबला?\nतारीख थांबत नाही\nमुलं 50 · मुली 50 · प्रत्येकी ₹200\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp17-new-city-clear-mr",
+  "channel": "shodkk",
+  "title": "नवं शहर. ओळखीचं कोणीच नाही. अडचण आली तर विचारू कुणाला? | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:28:07+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "68badd1bcfeb075b31fe3dc52bd185fc16d6019d0bc89db0660c951f5dae8b2a",
+    "bytes": 9189986,
+    "duration_s": 43.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "नवं शहर. ओळखीचं कोणीच नाही. अडचण आली तर विचारू कुणाला? | Shodkk",
+      "description": "नवं शहर. ओळखीचं कोणीच नाही.\nअडचण आली तर विचारू कुणाला?\nअडचण सांगून येत नाही. ओळख आधीच करा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

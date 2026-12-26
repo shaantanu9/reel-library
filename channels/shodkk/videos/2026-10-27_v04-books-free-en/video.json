@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v04-books-free-en",
+  "channel": "shodkk",
+  "title": "School books, free Last year's books, free | Shodkk",
+  "language": "en",
+  "created": "2026-12-26T23:19:44+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e8627cd55cb81dcb0f16b89351a6d0e2ff3404da8337f3a96aa88bcf1f5f1a16",
+    "bytes": 1558845,
+    "duration_s": 24.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "School books, free Last year's books, free | Shodkk",
+      "description": "New books every year… the cost!\nBooks move on. Learning moves on.\nOpen shodkk.org\n\nScreens show sample data.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v03-donor-trust-hi-alice",
+  "channel": "shodkk",
+  "title": "आपकी मदद, सीधे सही हाथों में बीच में कोई नहीं | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:42+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d0b3b17b24e42bb5a0074bc1461fbc5fea4694cfc57c56a9418ccb02b8491f8f",
+    "bytes": 1958744,
+    "duration_s": 25.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आपकी मदद, सीधे सही हाथों में बीच में कोई नहीं | Shodkk",
+      "description": "मदद करनी है… पर पैसे पहुँचेंगे?\nआपकी मदद, सीधे हाथों में.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

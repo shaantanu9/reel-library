@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp11-only-200-mr",
+  "channel": "shodkk",
+  "title": "फक्त ₹200? एवढेच? खरं आहे. कमीच आहेत | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:56+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "590df840a882fb5bee21e918a2d33b41c7014dec807b6cea24bf70e0e15f0bc8",
+    "bytes": 8132499,
+    "duration_s": 41.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "फक्त ₹200? एवढेच? खरं आहे. कमीच आहेत | Shodkk",
+      "description": "फक्त ₹200? एवढेच?\nखरं आहे. कमीच आहेत\nसमाजात सगळं आहे. फक्त ओळख नाही.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

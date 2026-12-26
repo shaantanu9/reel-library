@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp07-who-is-uncle-hi",
+  "channel": "shodkk",
+  "title": "ये चाचा आख़िर कौन हैं? दादाजी को ही सब पता था | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:27:30+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d5bdf29f31b32cd0c2de6f39901bbbf56bc6a0f11b3934eeeff0fe2ed99ea0cf",
+    "bytes": 10834293,
+    "duration_s": 37.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ये चाचा आख़िर कौन हैं? दादाजी को ही सब पता था | Shodkk",
+      "description": "ये चाचा आख़िर कौन हैं?\nदादाजी को ही सब पता था\nदादाजी की याद, अगली पीढ़ी के लिए.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-31-pp09-meeting-qr-mr",
+  "channel": "shodkk",
+  "title": "हॉलमध्ये वीस जण. यादी कुठे? कागद घरी. नंबर हरवले | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:27:49+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1cc50b9a54b76b120f62f0401eede8695ce3858cc852c5f0b29e0262b490a1a3",
+    "bytes": 10449773,
+    "duration_s": 37.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "हॉलमध्ये वीस जण. यादी कुठे? कागद घरी. नंबर हरवले | Shodkk",
+      "description": "हॉलमध्ये वीस जण. यादी कुठे?\nकागद घरी. नंबर हरवले\nतुमचं मंडळ, एका QR वर.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

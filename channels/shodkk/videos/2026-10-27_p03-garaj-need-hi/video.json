@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p03-garaj-need-hi",
+  "channel": "shodkk",
+  "title": "ज़रूरत पड़ी? समाज को एक बार बताइए | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:32+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f2770325f4f39db93867ac76b9e51f0a6e794f87dfb8ba6333aae487d768ca30",
+    "bytes": 1663984,
+    "duration_s": 50.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ज़रूरत पड़ी? समाज को एक बार बताइए | Shodkk",
+      "description": "रात दो बजे खून चाहिए… फ़ोन किसे?\nज़रूरत आपकी, साथ समाज का.\nन्योता माँगें · shodkk.org\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

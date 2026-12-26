@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v01-samaj-tour-mr-alice",
+  "channel": "shodkk",
+  "title": "समाजाची मदत, एका आमंत्रणावर विद्यार्थ्यांसाठी शिष्यवृत्ती | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:38+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6032225516302922a402f409d2f7913b149d10c6b5979980e13eaa8c291e28c9",
+    "bytes": 2053717,
+    "duration_s": 26.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "समाजाची मदत, एका आमंत्रणावर विद्यार्थ्यांसाठी शिष्यवृत्ती | Shodkk",
+      "description": "समाजाची मदत, एका आमंत्रणावर\nतुमचा समाज इथे आहे.\nshodkk.org उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

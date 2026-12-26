@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p02-donor-trust-hi",
+  "channel": "shodkk",
+  "title": "मदद सीधे छात्र के हाथ में बीच में कोई खा गया तो? | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:31+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3cc503695def61f66bc005157bf37fd61b56222b9f8aee25b18a25e504ab87d8",
+    "bytes": 2210420,
+    "duration_s": 50.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "मदद सीधे छात्र के हाथ में बीच में कोई खा गया तो? | Shodkk",
+      "description": "मदद करनी है… पर पैसा पहुँचेगा?\nआपकी मदद, सीधे हाथ में.\n₹200 का वादा करें · shodkk.org\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

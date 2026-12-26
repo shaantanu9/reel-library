@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p01-student-fees-hi",
+  "channel": "shodkk",
+  "title": "फ़ीस नहीं? समाज की छात्रवृत्ति | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:31+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f94c20a7946fff58a914fb9e11b881ac8ad8014a8149352c829d0cee881cd839",
+    "bytes": 2779353,
+    "duration_s": 50.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "फ़ीस नहीं? समाज की छात्रवृत्ति | Shodkk",
+      "description": "बारहवीं पास… पर फ़ीस कहाँ से?\nआपकी पढ़ाई, अपने समाज का साथ.\n7 नवंबर से पहले आवेदन करें · shodkk.org\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v06-family-vansha-hi",
+  "channel": "shodkk",
+  "title": "अपना परिवार, अपना वंश आपका परिवार वृक्ष, एक साथ | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:48+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "56750181bfdbf4300aff09abc0fba9d879aceeb1ed0c03ca69ba451a0fa18d6c",
+    "bytes": 1468348,
+    "duration_s": 25.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "अपना परिवार, अपना वंश आपका परिवार वृक्ष, एक साथ | Shodkk",
+      "description": "दादाजी की कहानियाँ खो न जाएँ\nअपना परिवार. अपना वंश.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

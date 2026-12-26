@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-v02-student-fees-hi-alice",
+  "channel": "shodkk",
+  "title": "फ़ीस की चिंता? समाज साथ है अपने समाज की छात्रवृत्ति | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:40+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f02017346858fc07c53260e631495235b8f25c222f33c41f3ea7862d84beb003",
+    "bytes": 1946528,
+    "duration_s": 25.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "फ़ीस की चिंता? समाज साथ है अपने समाज की छात्रवृत्ति | Shodkk",
+      "description": "बारहवीं हो गई… पर फ़ीस कहाँ से?\nआपका सपना. समाज का साथ.\nshodkk.org खोलें\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same video with another voice. Post only one of them."
+    }
+  }
+}

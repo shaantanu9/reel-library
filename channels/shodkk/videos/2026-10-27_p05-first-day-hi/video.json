@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p05-first-day-hi",
+  "channel": "shodkk",
+  "title": "एक न्योते पर, पूरा समाज पढ़ाई, नौकरी, मुश्किल… पूछें किससे? | Shodkk",
+  "language": "hi",
+  "created": "2026-12-26T23:19:35+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "138bd4970f2b18f5516df0257c4f4b889baccfb58327dff3333c8f2df1231502",
+    "bytes": 2878508,
+    "duration_s": 58.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "एक न्योते पर, पूरा समाज पढ़ाई, नौकरी, मुश्किल… पूछें किससे? | Shodkk",
+      "description": "नया शहर. कोई जान-पहचान नहीं.\nएक न्योते पर, पूरा समाज.\nलिंक भेजने वाले से पूछें · shodkk.org\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

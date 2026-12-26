@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p05-first-day-mr",
+  "channel": "shodkk",
+  "title": "एका आमंत्रणावर, पूर्ण समाज शिक्षण, नोकरी, अडचण… विचारायचं कोणाला? | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:36+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "75eb371a919f201ea99892018b678c1774eb3adc4b0922b1d315b69aa2780691",
+    "bytes": 2911424,
+    "duration_s": 58.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "एका आमंत्रणावर, पूर्ण समाज शिक्षण, नोकरी, अडचण… विचारायचं कोणाला? | Shodkk",
+      "description": "नवीन शहर. कोणी ओळखीचं नाही.\nएका आमंत्रणावर, पूर्ण समाज.\nलिंक पाठवणाऱ्याला विचारा · shodkk.org\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

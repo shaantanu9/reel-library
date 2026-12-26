@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-10-27-p01-student-fees-mr",
+  "channel": "shodkk",
+  "title": "फी नाही? समाजाची शिष्यवृत्ती घरी सांगायची लाज, मागायचं कोणाकडे? | Shodkk",
+  "language": "mr",
+  "created": "2026-12-26T23:19:31+05:30",
+  "source": {
+    "tool": "boiler_plate_updater",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ad0b6edd4e2b0c7811e829611f4e10b32fb1e9d85f3602146edaf6a0603f961c",
+    "bytes": 2720370,
+    "duration_s": 50.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "फी नाही? समाजाची शिष्यवृत्ती घरी सांगायची लाज, मागायचं कोणाकडे? | Shodkk",
+      "description": "बारावी पास… पण फी कुठून?\nतुमचं शिक्षण, आपल्या समाजाची साथ.\n७ नोव्हेंबरपूर्वी अर्ज करा · shodkk.org\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
