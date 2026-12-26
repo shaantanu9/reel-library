@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:05,220
+To sign in, open Account in the Drishan settings, and type your email.
+
+2
+00:00:05,770 --> 00:00:11,187
+Press, Send code. If the email is not there in a minute, look in spam.
+
+3
+00:00:11,737 --> 00:00:14,197
+Type the code from the email here.
+
+4
+00:00:14,747 --> 00:00:20,367
+Then press, Sign in and start free. You need no password, and no card.
+

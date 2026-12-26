@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-learn-plans",
+  "channel": "drishan",
+  "title": "Drishan free vs Plus: manhwa reader plans explained",
+  "language": "en",
+  "created": "2026-12-26T23:22:23+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "75dad1334f20e810b7ad3d267051e1a0b4b0bd32150087cae1443d888ea3e1b1",
+    "bytes": 1153884,
+    "duration_s": 34.42,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Drishan free vs Plus: manhwa reader plans explained",
+      "description": "Drishan free vs Plus: manhwa reader plans explained\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/3nnkMNwNdyg",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

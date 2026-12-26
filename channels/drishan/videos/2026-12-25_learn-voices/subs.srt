@@ -1,0 +1,24 @@
+1
+00:00:00,200 --> 00:00:03,550
+Open Drishan, and pick the main voice here.
+
+2
+00:00:04,100 --> 00:00:06,717
+Press play to hear it before you choose.
+
+3
+00:00:07,267 --> 00:00:11,525
+For a different voice for every character, use the natural
+
+4
+00:00:11,525 --> 00:00:15,417
+voice. It downloads once, then runs on your computer.
+
+5
+00:00:15,967 --> 00:00:20,950
+Until it is ready, Momo, the built in voice, reads for you.
+
+6
+00:00:21,500 --> 00:00:30,100
+[Drishan reads the page out loud]
+

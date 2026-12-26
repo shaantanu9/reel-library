@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-18-drishan-twinkle-words-in-red-9x16",
+  "channel": "drishan",
+  "title": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody",
+  "language": "en",
+  "created": "2026-12-26T23:21:15+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-twinkle-video",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f9b84c1f9522e31d08884499a668eb35bd5018ad89d4a7e731f86f6b1e1fe64f",
+    "bytes": 32417818,
+    "duration_s": 43.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody",
+      "description": "Twinkle Twinkle, Words in Red ✨ manga read aloud parody\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/EC7K6svS7YE",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

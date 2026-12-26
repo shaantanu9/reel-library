@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:05,460
+To watch a chapter like a film, open Drishan and press Cinematic.
+
+2
+00:00:06,010 --> 00:00:11,093
+The page fills the screen, and moves from panel to panel as it reads.
+
+3
+00:00:11,643 --> 00:00:17,060
+Calm is free. Action, Romance and Horror come with a Plus plan.
+
+4
+00:00:17,610 --> 00:00:20,910
+Press Exit cinematic to go back to the page.
+

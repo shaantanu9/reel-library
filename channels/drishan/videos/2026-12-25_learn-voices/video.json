@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-learn-voices",
+  "channel": "drishan",
+  "title": "AI voices for manga: a different voice per character | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:22:26+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "dda9c96dd6e46850e8b44f9673063bc220cec7df5d87911782adb28b3f047305",
+    "bytes": 3102599,
+    "duration_s": 32.86,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "AI voices for manga: a different voice per character | Drishan",
+      "description": "AI voices for manga: a different voice per character\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/yPTjfKxAXFA",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

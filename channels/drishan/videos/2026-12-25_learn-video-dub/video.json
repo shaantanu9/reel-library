@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-learn-video-dub",
+  "channel": "drishan",
+  "title": "YouTube dubbing Chrome extension: hear the subtitles spoken | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:22:25+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "878c097693e56302eeaf16fc80b7dc32e0ea2e2dacf96db1f3c420f1bfc1fb5a",
+    "bytes": 1315070,
+    "duration_s": 21.06,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "YouTube dubbing Chrome extension: hear the subtitles spoken | Drishan",
+      "description": "YouTube dubbing Chrome extension: hear the subtitles spoken\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/1gBJ5C463iw",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-08-09-kaabil-ad-story-arc-ig",
+  "channel": "kaabil",
+  "title": "Paste the link. Get ready for the job | Kaabil",
+  "language": "en",
+  "created": "2026-12-26T23:20:11+05:30",
+  "source": {
+    "tool": "resume_ai_learn",
+    "run": "2026-08",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5e95e98d5beae8ecd0cd53822aa11c858be049214cba6eff53e4d1f98bcb1361",
+    "bytes": 5142370,
+    "duration_s": 23.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "Paste the link. Get ready for the job\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Paste the link. Get ready for the job | Kaabil",
+      "description": "Paste the link. Get ready for the job\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

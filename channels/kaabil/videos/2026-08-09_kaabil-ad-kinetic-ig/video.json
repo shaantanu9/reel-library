@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-08-09-kaabil-ad-kinetic-ig",
+  "channel": "kaabil",
+  "title": "See your resume score before you apply | Kaabil",
+  "language": "en",
+  "created": "2026-12-26T23:20:03+05:30",
+  "source": {
+    "tool": "resume_ai_learn",
+    "run": "2026-08",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3a7952462e0a04e78d6420bf7947424e5ae2d0aa381334b2102e0acc1625155b",
+    "bytes": 2419318,
+    "duration_s": 17.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "See your resume score before you apply\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "See your resume score before you apply | Kaabil",
+      "description": "See your resume score before you apply\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

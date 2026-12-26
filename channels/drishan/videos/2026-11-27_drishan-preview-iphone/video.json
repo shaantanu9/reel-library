@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-27-drishan-preview-iphone",
+  "channel": "drishan",
+  "title": "Drishan for iPhone: App Store preview",
+  "language": "en",
+  "created": "2026-12-26T23:20:00+05:30",
+  "source": {
+    "tool": "mahwa_reader_app",
+    "run": "preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c75b25e843e63d55d1ec6ea35ab7f0f156ffc747b25a92d0e07685b86d9ce166",
+    "bytes": 21664500,
+    "duration_s": 15.6,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Drishan for iPhone: App Store preview",
+      "description": "Read, hear and translate comics on your iPhone.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

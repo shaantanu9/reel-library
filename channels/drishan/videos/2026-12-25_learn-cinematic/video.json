@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-learn-cinematic",
+  "channel": "drishan",
+  "title": "Watch a webtoon like a motion manga: cinematic view | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:22:21+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8d24649f65818bd36ff0c6073bfb551d3af90df546cc1a9fed46b7c80d04423a",
+    "bytes": 2628603,
+    "duration_s": 23.84,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Watch a webtoon like a motion manga: cinematic view | Drishan",
+      "description": "Watch a webtoon like a motion manga: cinematic view\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/B7QiuByF0Qo",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

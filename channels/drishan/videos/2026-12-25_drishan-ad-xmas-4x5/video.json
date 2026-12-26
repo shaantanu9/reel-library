@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-drishan-ad-xmas-4x5",
+  "channel": "drishan",
+  "title": "Christmas break and 300 unread chapters? Just listen | Drishan",
+  "language": "en",
+  "created": "2026-12-26T23:20:01+05:30",
+  "source": {
+    "tool": "manhwa-voice-reader",
+    "run": "ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3d58fe10a84c7ec522ebe03788cadc6eec1b0852369cd5557ea9c708a84c79e0",
+    "bytes": 4072195,
+    "duration_s": 34.73,
+    "width": 1080,
+    "height": 1350
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Christmas break and 300 unread chapters? Just listen | Drishan",
+      "description": "Christmas break and 300 unread chapters? Just listen\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "4:5 size of the Christmas ad that is already public."
+    }
+  }
+}

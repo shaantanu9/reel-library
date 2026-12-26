@@ -1,0 +1,28 @@
+1
+00:00:00,200 --> 00:00:03,793
+To read a comic in your language, open Drishan
+
+2
+00:00:03,793 --> 00:00:06,917
+and choose it here. This one is Spanish.
+
+3
+00:00:07,467 --> 00:00:09,927
+Then press, Read this page.
+
+4
+00:00:10,477 --> 00:00:12,942
+The words in the bubbles change to your
+
+5
+00:00:12,942 --> 00:00:15,597
+language, and light up as they are spoken.
+
+6
+00:00:16,147 --> 00:00:19,741
+Drishan tells you which voice will speak it. For some
+
+7
+00:00:19,741 --> 00:00:22,997
+languages, that is a voice on your own computer.
+

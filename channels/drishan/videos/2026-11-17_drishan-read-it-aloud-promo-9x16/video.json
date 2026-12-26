@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-17-drishan-read-it-aloud-promo-9x16",
+  "channel": "drishan",
+  "title": "Read It Aloud: the Drishan song",
+  "language": "en",
+  "created": "2026-12-26T23:21:13+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-promo-video",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7aa67be9a5a19e906baf92c63045ceffe6b6f87c5abda7d172623a9284ed53e5",
+    "bytes": 197459444,
+    "duration_s": 232.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Read It Aloud: the Drishan song",
+      "description": "A song about manga that reads itself to you.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-learn-account",
+  "channel": "drishan",
+  "title": "How to sign in to Drishan with an email code (no password, no card)",
+  "language": "en",
+  "created": "2026-12-26T23:22:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "drishan-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8b217516c651d4f1df89c7ba59b8663ec03fa0dc6b0d601e674f6a9f6468c2c3",
+    "bytes": 815783,
+    "duration_s": 23.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How to sign in to Drishan with an email code (no password, no card)",
+      "description": "How to sign in to Drishan with an email code (no password, no card)\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/SObnJY9TWPM",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

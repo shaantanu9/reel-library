@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-05-08-kaabil-3d-story-reel",
+  "channel": "kaabil",
+  "title": "Beat the bots with an ATS-ready resume | Kaabil",
+  "language": "en",
+  "created": "2026-12-26T23:20:02+05:30",
+  "source": {
+    "tool": "resume_ai_learn",
+    "run": "kaabil_screenshot",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "60d53092d45764cf81486229e224d30f37e3709006b65c911e53d473c0f005f1",
+    "bytes": 6208929,
+    "duration_s": 30.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "Beat the bots with an ATS-ready resume\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Beat the bots with an ATS-ready resume | Kaabil",
+      "description": "Beat the bots with an ATS-ready resume\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

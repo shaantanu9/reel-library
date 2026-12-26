@@ -1,0 +1,24 @@
+1
+00:00:00,200 --> 00:00:03,850
+Here is how to hear your first comic chapter with Drishan.
+
+2
+00:00:04,400 --> 00:00:09,317
+Open a chapter in Chrome, then click the Drishan icon in the toolbar.
+
+3
+00:00:09,867 --> 00:00:12,217
+Press, Read this page.
+
+4
+00:00:12,767 --> 00:00:21,367
+[Drishan reads the page out loud]
+
+5
+00:00:21,767 --> 00:00:26,417
+Scroll, and it follows you. Click a line to read from there.
+
+6
+00:00:26,967 --> 00:00:31,883
+No comic open? Press, Try the sample. It is free.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:04,383
+Open a video that has subtitles, and start playing it.
+
+2
+00:00:04,933 --> 00:00:08,593
+Open Drishan, and press, Dub this video.
+
+3
+00:00:09,143 --> 00:00:13,627
+Drishan speaks the subtitles out loud, in time with the video.
+
+4
+00:00:14,177 --> 00:00:18,160
+Want it in another language? Choose one here first.
+
