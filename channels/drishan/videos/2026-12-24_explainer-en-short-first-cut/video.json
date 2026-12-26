@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-24-explainer-en-short-first-cut",
+  "channel": "drishan",
+  "title": "Drishan: read manga and manhwa aloud in Chrome",
+  "language": "en",
+  "created": "2026-12-27T00:31:11+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "videos",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c128e98a45c2c390ff0062bf43df27b1addd1b2b288ed1a8125a86b57d83ed4d",
+    "bytes": 4820079,
+    "duration_s": 52.61,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Drishan: read manga and manhwa aloud in Chrome",
+      "description": "Drishan: read manga and manhwa aloud in Chrome\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Longer first cut of the explainer that is already stored. Post only one of them."
+    }
+  }
+}

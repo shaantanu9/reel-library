@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-drishan-ad-9x16",
+  "channel": "drishan",
+  "title": "Now your eyes are on fire. Meet Drishan.",
+  "language": "en",
+  "created": "2026-12-27T00:31:09+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "405876bd27a5d75691e4e2d23bd2c4eb3a84975daf8cee6baf786591a1ca7d7d",
+    "bytes": 3122364,
+    "duration_s": 32.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Now your eyes are on fire. Meet Drishan.",
+      "description": "Now your eyes are on fire. Meet Drishan.\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Vertical cut of drishan-ad-4x5. Post only one of them."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-25-drishan-ad-xmas-9x16",
+  "channel": "drishan",
+  "title": "A Christmas gift for a manhwa reader | Drishan",
+  "language": "en",
+  "created": "2026-12-27T00:31:10+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "aa42758f88052461324992bde57ceee7159b70253dfdafbaa77c0afe07a13aca",
+    "bytes": 5091650,
+    "duration_s": 34.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "A Christmas gift for a manhwa reader | Drishan",
+      "description": "A Christmas gift for a manhwa reader | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Vertical cut of drishan-ad-xmas-4x5. Post only one of them."
+    }
+  }
+}

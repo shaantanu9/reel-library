@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-10-31-pp07-know-the-word-hi",
+  "channel": "drishan",
+  "title": "Know the word without leaving the page | Drishan",
+  "language": "hi",
+  "created": "2026-12-27T00:31:16+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "78e6e278a9fbd7834e87487578c1d95f3c6f0130a7f837d8012f260c296fc83a",
+    "bytes": 10890555,
+    "duration_s": 28.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Know the word without leaving the page | Drishan",
+      "description": "Know the word without leaving the page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "First cut of a video that is already stored. Post only one of them."
+    }
+  }
+}

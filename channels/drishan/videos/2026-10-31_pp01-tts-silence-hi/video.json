@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-10-31-pp01-tts-silence-hi",
+  "channel": "drishan",
+  "title": "Text to speech stays silent on a comic page | Drishan",
+  "language": "hi",
+  "created": "2026-12-27T00:31:14+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a5599065f5753349c38afbff8596d40ead66886266b1942c33f7873189eba21e",
+    "bytes": 11308107,
+    "duration_s": 28.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Text to speech stays silent on a comic page | Drishan",
+      "description": "Text to speech stays silent on a comic page | Drishan\n\nWebsite: https://drishan.myind.ai\n\n#drishan #manhwa #manga"
+    }
+  },
+  "hashtags": [
+    "#drishan",
+    "#manhwa",
+    "#manga"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "First cut of a video that is already stored. Post only one of them."
+    }
+  }
+}
