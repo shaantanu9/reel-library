@@ -8,6 +8,9 @@
     "name": {"type": "string"},
     "language": {"type": "string"},
     "timezone": {"type": "string"},
+    "about": {"type": "string"},
+    "website": {"type": "string", "pattern": "^https://"},
+    "collaborators": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
     "default_hashtags": {"type": "array", "items": {"type": "string", "pattern": "^#"}},
     "platforms": {
       "type": "object",

@@ -16,6 +16,7 @@ Commands (all print JSON or plain lines; exit 1 on a refusal):
   posted   scheduled -> posted, with the post URL
   fail     scheduled -> failed, with the reason
   retry    failed -> ready
+  hold     ready -> hold, with the reason (never queued); release: hold -> ready
   channel  create a channel, or update its name/handles (keeps caps and times)
   store    upload videos to the public video repo (GitHub release per channel), set media.url
   reindex  rebuild the video repo's index.json (channels, accounts, every video's details)
@@ -39,14 +40,17 @@ import subprocess
 import sys
 import tempfile
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(os.environ.get("REEL_LIBRARY_DIR") or Path(__file__).resolve().parent.parent)
-STATES = ("ready", "scheduled", "posted", "failed")
+STATES = ("ready", "scheduled", "posted", "failed", "hold")
 # GitHub refuses a pushed file above 100MB; warn before that, not after a push.
 GIT_FILE_WARN_MB = 95
 # A release asset may be up to 2GiB.
 RELEASE_MAX_BYTES = 2 * 1024**3
+# YouTube: 10 per video (support.google.com/youtube/answer/16554898). Instagram: kept to 3.
+COLLAB_MAX = {"youtube": 10, "instagram": 3}
 GH = os.environ.get("REEL_LIB_GH", "gh")   # tests point this at a stand-in
 ASSET_BASE = os.environ.get("REEL_LIB_ASSET_BASE", "https://github.com").rstrip("/")
 
@@ -143,6 +147,27 @@ def find(video_id: str) -> tuple[Path, dict]:
             return d, v
     die(f"no video with id {video_id}")
     raise AssertionError
+
+
+def clone(src: Path, dst: Path) -> None:
+    """Copy without using disk where the file system can (APFS); else a normal copy."""
+    if sys.platform == "darwin" and subprocess.run(["cp", "-c", str(src), str(dst)], capture_output=True).returncode == 0:
+        return
+    shutil.copy2(src, dst)
+
+
+def collaborators(channel_id: str, platform: str) -> list[dict]:
+    """The other channels to invite on this channel's posts: only ones that have
+    an account on the platform, at most the platform's limit."""
+    chs = channels()
+    me = chs.get(channel_id, {})
+    limit = COLLAB_MAX.get(platform, 0)
+    out = []
+    for cid in me.get("collaborators") or []:
+        handle = (chs.get(cid, {}).get("platforms", {}).get(platform) or {}).get("handle")
+        if cid != channel_id and handle:
+            out.append({"channel": cid, "handle": handle})
+    return out[:limit]
 
 
 def probe(path: Path) -> dict:
@@ -259,7 +284,7 @@ def cmd_add(a) -> None:
         n += 1
     with locked():
         folder.mkdir(parents=True)
-        shutil.copy2(src, folder / "video.mp4")
+        clone(src, folder / "video.mp4")
         srt = Path(a.subs) if a.subs else run_dir / "captions.srt"
         if srt.is_file():
             shutil.copy2(srt, folder / "subs.srt")
@@ -338,6 +363,14 @@ def cmd_retry(a) -> None:
     set_state(a, ("failed",), "ready", claimed_by=None, claimed_at=None)
 
 
+def cmd_hold(a) -> None:
+    set_state(a, ("ready", "failed"), "hold", error=a.reason)
+
+
+def cmd_release(a) -> None:
+    set_state(a, ("hold",), "ready", error=None)
+
+
 def cmd_queue(a) -> None:
     """Per channel and platform: how many to post on the date (daily_cap minus
     what is already posted or scheduled that day), oldest ready videos first,
@@ -364,6 +397,7 @@ def cmd_queue(a) -> None:
                     "slot": f"{day}T{times[(used + i) % len(times)]}",
                     "timezone": ch.get("timezone"),
                     "caption": v["captions"].get(pname),
+                    "collaborators": collaborators(cid, pname),
                     "links": v.get("links") or {},
                     "engagement": v.get("engagement") or {},
                     "media": {"file": v["media"]["file"], "url": v["media"]["url"],
@@ -405,7 +439,7 @@ def asset_url(repo: str, channel: str, video_id: str) -> str:
     return f"{ASSET_BASE}/{repo}/releases/download/{channel}/{video_id}.mp4"
 
 
-def store_one(d: Path, v: dict, commit: bool = False) -> str:
+def store_one(d: Path, v: dict, commit: bool = False, index: bool = True, stored: dict | None = None) -> str:
     """Upload one video as a release asset of the video repo (one release per
     channel, tag = channel id), check the public copy, then record media.url.
     The local file stays as a cache and is not committed."""
@@ -424,20 +458,36 @@ def store_one(d: Path, v: dict, commit: bool = False) -> str:
     if gh("release", "view", ch, "--repo", repo, check=False).returncode:
         gh("release", "create", ch, "--repo", repo, "--title", f"{ch} videos",
            "--notes", f"Videos for channel {ch}. index.json lists each with its sha256.")
-    with tempfile.TemporaryDirectory() as tmp:
-        named = Path(tmp) / f"{v['id']}.mp4"   # the asset takes the file's name
-        os.link(src, named) if src.stat().st_dev == Path(tmp).stat().st_dev else shutil.copy2(src, named)
-        gh("release", "upload", ch, str(named), "--repo", repo, "--clobber")
+    name = f"{v['id']}.mp4"
+    if (stored or {}).get(name) != m["sha256"]:   # a batch that stopped half-way continues here
+        with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+            named = Path(tmp) / name   # the asset takes the file's name; a hard link uses no disk
+            os.link(src, named)
+            gh("release", "upload", ch, str(named), "--repo", repo, "--clobber")
+        if index:
+            verify_url(asset_url(repo, ch, v["id"]), m["sha256"])
     url = asset_url(repo, ch, v["id"])
-    verify_url(url, m["sha256"])
     with locked():
         cur = read_json(d / "video.json")
         cur["media"]["url"] = url
         write_json(d / "video.json", cur)
         if commit:
             git_commit([d / "video.json"], f"store: {v['id']}")
-    update_index(repo, cur)
+    if index:
+        update_index(repo, cur)
     return url
+
+
+def asset_digests(repo: str, channel: str) -> dict[str, str]:
+    """name -> sha256 as GitHub computed it for the stored bytes."""
+    p = gh("release", "view", channel, "--repo", repo, "--json", "assets", check=False)
+    if p.returncode:
+        return {}
+    try:
+        assets = json.loads(p.stdout).get("assets") or []
+    except ValueError:
+        return {}
+    return {x["name"]: (x.get("digest") or "").removeprefix("sha256:") for x in assets}
 
 
 def verify_url(url: str, digest: str) -> None:
@@ -460,6 +510,7 @@ def library_repo() -> str | None:
 
 def index_channel(c: dict) -> dict:
     return {"name": c["name"], "language": c.get("language"), "timezone": c.get("timezone"),
+            "collaborators": c.get("collaborators") or [],
             "post_to": {p: {"handle": x.get("handle"), "daily_cap": x.get("daily_cap"), "times": x.get("times")}
                         for p, x in c["platforms"].items()}}
 
@@ -477,6 +528,7 @@ def index_video(d: Path, v: dict) -> dict:
         "links": v.get("links") or {}, "engagement": v.get("engagement") or {},
         "post_to": {p: (channels().get(v["channel"], {}).get("platforms", {}).get(p) or {}).get("handle")
                     for p in v["platforms"]},
+        "collaborators": {p: collaborators(v["channel"], p) for p in v["platforms"]},
         "status": {p: st["status"] for p, st in v["platforms"].items()},
         "record_url": f"https://github.com/{lr}/blob/main/{rel}/video.json" if lr else None,
     }
@@ -492,8 +544,14 @@ def update_index(repo: str, v: dict | None = None) -> None:
     if p.returncode == 0:
         j = json.loads(p.stdout)
         sha = j["sha"]
-        index = json.loads(base64.b64decode(j["content"]))
+        # GitHub leaves `content` empty above 1MB: then rebuild it all from the library.
+        if j.get("content"):
+            index = json.loads(base64.b64decode(j["content"]))
+        else:
+            v = None
     vids = index.get("videos") or {}
+    if v is None:
+        vids = {}
     for d, rec in videos():
         if rec["media"].get("url") and (v is None or rec["id"] == v["id"]):
             vids[rec["id"]] = index_video(d, rec)
@@ -502,11 +560,11 @@ def update_index(repo: str, v: dict | None = None) -> None:
              "videos": dict(sorted(vids.items()))}
     v = v or {"id": "all"}
     body = base64.b64encode((json.dumps(index, indent=2, ensure_ascii=False) + "\n").encode()).decode()
-    args = ["api", "-X", "PUT", f"repos/{repo}/contents/index.json",
-            "-f", f"message=index: {v['id']}", "-f", f"content={body}"]
-    if sha:
-        args += ["-f", f"sha={sha}"]
-    gh(*args)
+    payload = {"message": f"index: {v['id']}", "content": body, **({"sha": sha} if sha else {})}
+    with tempfile.NamedTemporaryFile("w", suffix=".json") as fh:   # too long for a command line
+        json.dump(payload, fh)
+        fh.flush()
+        gh("api", "-X", "PUT", f"repos/{repo}/contents/index.json", "--input", fh.name)
 
 
 DEFAULT_PLATFORMS = {
@@ -570,19 +628,55 @@ def cmd_reindex(a) -> None:
                       "videos": sum(1 for _, v in videos() if v["media"].get("url"))}))
 
 
+def confirm_batch(ids: set[str]) -> list[str]:
+    """Compare every uploaded file with GitHub's own sha256; a wrong or missing
+    one loses its url again, so the next `store` sends it once more."""
+    errs, digests = [], {}
+    for d, v in videos():
+        if v["id"] not in ids:
+            continue
+        ch = v["channel"]
+        digests.setdefault(ch, asset_digests(store_repo(), ch))
+        if digests[ch].get(f"{v['id']}.mp4") != v["media"]["sha256"]:
+            v["media"]["url"] = None
+            write_json(d / "video.json", v)
+            errs.append(f"{v['id']}: GitHub's checksum does not match")
+    return errs
+
+
 def cmd_store(a) -> None:
     if not store_repo():
         die("no video_store in library.json")
+    todo = [(d, v) for d, v in videos(a.channel)
+            if (not a.id or v["id"] == a.id) and (a.force or not v["media"].get("url"))]
     done, errs = [], []
-    for d, v in videos():
-        if a.id and v["id"] != a.id:
-            continue
-        if v["media"].get("url") and not a.force:
-            continue
+    batch = len(todo) > 1
+    stored = {c: asset_digests(store_repo(), c) for c in {v["channel"] for _, v in todo}} if batch and not a.force else {}
+    if batch:   # make each release once, before the parallel uploads
+        for c in {v["channel"] for _, v in todo}:
+            if gh("release", "view", c, "--repo", store_repo(), check=False).returncode:
+                gh("release", "create", c, "--repo", store_repo(), "--title", f"{c} videos",
+                   "--notes", f"Videos for channel {c}. index.json lists each with its sha256.")
+
+    def one(dv):
+        d, v = dv
         try:
-            done.append({"id": v["id"], "url": store_one(d, v, commit=a.commit)})
-        except StoreError as exc:
-            errs.append(str(exc))
+            return {"id": v["id"], "url": store_one(d, v, commit=a.commit and not batch, index=not batch,
+                                                    stored=stored.get(v["channel"]))}, None
+        except (StoreError, OSError, subprocess.SubprocessError) as exc:
+            return None, f"{v['id']}: {exc}"
+
+    with ThreadPoolExecutor(max(1, a.jobs if batch else 1)) as ex:
+        for n, (ok, err) in enumerate(ex.map(one, todo), 1):
+            done += [ok] if ok else []
+            errs += [err] if err else []
+            if batch:
+                print(f"{n}/{len(todo)} {ok['id'] if ok else 'FAILED ' + err}", file=sys.stderr, flush=True)
+    if batch and done:
+        errs += confirm_batch({r["id"] for r in done})
+        update_index(store_repo())
+        if a.commit:
+            git_commit([d / "video.json" for d, _ in todo], f"store: {len(done)} videos")
     print(json.dumps({"stored": done, "errors": errs}, indent=2))
     sys.exit(1 if errs else 0)
 
@@ -623,6 +717,8 @@ def check_all() -> list[str]:
         for cid, c in chs.items():
             for e in jsonschema.Draft202012Validator(cs).iter_errors(c):
                 errs.append(f"channel {cid}: {e.message}")
+    for cid, c in chs.items():
+        errs += [f"channel {cid}: collaborator {x} is not a channel" for x in c.get("collaborators") or [] if x not in chs or x == cid]
     seen: dict[str, str] = {}
     for d, v in videos():
         rel = d.relative_to(ROOT)
@@ -664,6 +760,8 @@ def check_all() -> list[str]:
             if "title" in c and len(c["title"]) > conf.get("title_max", 10**9):
                 errs.append(f"{rel}: {p} title is {len(c['title'])} chars, max {conf['title_max']}")
         for p, st in v["platforms"].items():
+            if st["status"] == "hold" and not st.get("error"):
+                errs.append(f"{rel}: {p} is on hold without a reason")
             if st["status"] == "posted" and not st.get("post_url"):
                 errs.append(f"{rel}: {p} is posted but has no post_url")
     return errs
@@ -718,12 +816,15 @@ def main(argv: list[str] | None = None) -> None:
 
     s = sub.add_parser("store")
     s.add_argument("id", nargs="?")
+    s.add_argument("--channel")
+    s.add_argument("--jobs", type=int, default=3, help="uploads at the same time (batches)")
     s.add_argument("--force", action="store_true", help="upload again even with a url")
     s.add_argument("--commit", action="store_true")
     s.set_defaults(fn=cmd_store)
 
     for name, fn in (("claim", cmd_claim), ("posted", cmd_posted),
-                     ("fail", cmd_fail), ("retry", cmd_retry)):
+                     ("fail", cmd_fail), ("retry", cmd_retry),
+                     ("hold", cmd_hold), ("release", cmd_release)):
         s = sub.add_parser(name)
         s.add_argument("id")
         s.add_argument("platform")
@@ -731,7 +832,7 @@ def main(argv: list[str] | None = None) -> None:
             s.add_argument("--agent", required=True)
         if name == "posted":
             s.add_argument("--url", required=True)
-        if name == "fail":
+        if name in ("fail", "hold"):
             s.add_argument("--reason", required=True)
         s.add_argument("--commit", action="store_true")
         s.add_argument("--push", action="store_true")

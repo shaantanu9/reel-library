@@ -8,6 +8,13 @@ root = Path(os.environ["FAKE_GH_DIR"])
 a = sys.argv[1:]
 repo = a[a.index("--repo") + 1] if "--repo" in a else None
 
+if a[:2] == ["release", "view"] and "--json" in a:
+    d = root / repo / "releases" / "download" / a[2]
+    if not d.is_dir():
+        sys.exit(1)
+    print(json.dumps({"assets": [{"name": f.name, "digest": "sha256:" + hashlib.sha256(f.read_bytes()).hexdigest()}
+                                 for f in sorted(d.iterdir())]}))
+    sys.exit(0)
 if a[:2] == ["release", "view"]:
     sys.exit(0 if (root / repo / "releases" / "download" / a[2]).is_dir() else 1)
 if a[:2] == ["release", "create"]:
@@ -30,6 +37,8 @@ if a[0] == "api":
                           "content": base64.b64encode(raw).decode()}))
         sys.exit(0)
     fields = dict(a[i + 1].split("=", 1) for i, x in enumerate(a) if x == "-f")
+    if "--input" in a:
+        fields = json.loads(Path(a[a.index("--input") + 1]).read_text())
     if f.exists() and fields.get("sha") != hashlib.sha1(f.read_bytes()).hexdigest():
         print("409 sha mismatch", file=sys.stderr); sys.exit(1)
     f.parent.mkdir(parents=True, exist_ok=True)

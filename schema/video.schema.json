@@ -26,6 +26,8 @@
       "anyOf": [{"properties": {"file": {"type": "string"}}, "required": ["file"]},
                 {"properties": {"url": {"type": "string"}}, "required": ["url"]}]
     },
+    "script": {"type": ["string", "null"]},
+    "poster": {"type": ["string", "null"]},
     "subtitles": {"type": ["string", "null"]},
     "captions": {"type": "object"},
     "hashtags": {"type": "array", "items": {"type": "string"}},
@@ -38,7 +40,7 @@
         "type": "object",
         "required": ["status"],
         "properties": {
-          "status": {"enum": ["ready", "scheduled", "posted", "failed"]},
+          "status": {"enum": ["ready", "scheduled", "posted", "failed", "hold"]},
           "post_url": {"type": ["string", "null"]},
           "claimed_by": {"type": ["string", "null"]},
           "error": {"type": ["string", "null"]}
