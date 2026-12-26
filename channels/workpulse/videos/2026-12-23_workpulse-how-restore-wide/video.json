@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-restore-wide",
+  "channel": "workpulse",
+  "title": "New laptop? Restore WorkPulse from your own GitHub",
+  "language": "en",
+  "created": "2026-12-26T23:22:16+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "56ba0e47a4bd7b0c8c5997f055ca6ce5e87d7e01564dcc1fe2a08841f263f9dc",
+    "bytes": 5725780,
+    "duration_s": 31.23,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "New laptop? Restore WorkPulse from your own GitHub",
+      "description": "New laptop. It smells amazing. It knows nothing. And your year of notes lives on the old one.\n\nWorkPulse brings it back, from your own GitHub.\n1. In settings, backup: say you already have one. Paste a token.\n2. It finds your backup. Press restore it here.\n3. Your notes are back. Even the mistakes.\n\nWorks when backup was on before you changed computers. Restore first, then press Back up now.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=restore\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

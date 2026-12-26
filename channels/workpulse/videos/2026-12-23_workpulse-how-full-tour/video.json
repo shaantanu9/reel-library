@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-full-tour",
+  "channel": "workpulse",
+  "title": "WorkPulse: every how-to in one film",
+  "language": "en",
+  "created": "2026-12-26T23:22:01+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c4f45c01dade0e7a004d72607362986c085815acd0cd62f33630e4f97a1a0510",
+    "bytes": 47581643,
+    "duration_s": 501.23,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "WorkPulse: every how-to in one film",
+      "description": "Free on the Chrome Web Store. Independent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

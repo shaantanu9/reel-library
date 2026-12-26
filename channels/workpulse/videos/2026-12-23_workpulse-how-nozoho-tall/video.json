@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-nozoho-tall",
+  "channel": "workpulse",
+  "title": "Track your work day without Zoho: WorkPulse setup",
+  "language": "en",
+  "created": "2026-12-26T23:22:12+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ebce3b5ced70dae1b6f8a5daa382e98bc2c0dc13a6106a468e2d78854fa1af18",
+    "bytes": 3350856,
+    "duration_s": 28.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Track your work day without Zoho: WorkPulse setup",
+      "description": "Your office does not use Zoho. So every work tool looks at you and says: not you.\n\nWorkPulse works without Zoho too.\n1. Press: I don't use Zoho People.\n2. Confirm your shift. There is nothing to connect.\n3. Press start my day. It shows when you can leave.\n\nWithout Zoho, you start and end the day in WorkPulse and copy or export the timesheet for the tool you use.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=nozoho\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

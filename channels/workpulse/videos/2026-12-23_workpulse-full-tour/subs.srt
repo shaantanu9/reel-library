@@ -1,0 +1,515 @@
+1
+00:00:00,350 --> 00:00:01,447
+It's Friday evening.
+
+2
+00:00:01,447 --> 00:00:02,879
+What did you do on Tuesday?
+
+3
+00:00:03,298 --> 00:00:04,424
+If you can't remember,
+
+4
+00:00:04,424 --> 00:00:05,820
+your timesheet can't either.
+
+5
+00:00:06,240 --> 00:00:08,060
+WorkPulse asks before you forget.
+
+6
+00:00:08,778 --> 00:00:09,829
+Forgot to check in?
+
+7
+00:00:09,829 --> 00:00:10,974
+The reminder comes to
+
+8
+00:00:10,974 --> 00:00:12,025
+the page you're on,
+
+9
+00:00:12,025 --> 00:00:13,599
+and stays until you answer it.
+
+10
+00:00:14,019 --> 00:00:15,913
+Then, once an hour, one question.
+
+11
+00:00:15,913 --> 00:00:17,175
+What did you work on?
+
+12
+00:00:17,175 --> 00:00:18,859
+One line, pick the job, save.
+
+13
+00:00:19,280 --> 00:00:20,460
+That's the whole habit.
+
+14
+00:00:20,879 --> 00:00:22,172
+Working with Claude Code?
+
+15
+00:00:22,172 --> 00:00:23,419
+Those hours come in too,
+
+16
+00:00:23,419 --> 00:00:24,618
+so you don't type them.
+
+17
+00:00:25,039 --> 00:00:26,777
+It also tells you how much of the
+
+18
+00:00:26,777 --> 00:00:28,660
+day is left, and when you can leave.
+
+19
+00:00:29,079 --> 00:00:30,585
+Missed a check-out last week?
+
+20
+00:00:30,585 --> 00:00:32,042
+It names the day, and writes
+
+21
+00:00:32,042 --> 00:00:33,689
+the reason from what you logged.
+
+22
+00:00:34,109 --> 00:00:35,618
+At the end of the day, your
+
+23
+00:00:35,618 --> 00:00:37,429
+hours are already grouped by job.
+
+24
+00:00:37,429 --> 00:00:38,939
+Check them, and press once.
+
+25
+00:00:39,359 --> 00:00:41,058
+Tuesday is in Zoho People.
+
+26
+00:00:41,058 --> 00:00:41,880
+On Tuesday.
+
+27
+00:00:42,600 --> 00:00:43,944
+No WorkPulse account.
+
+28
+00:00:43,944 --> 00:00:44,671
+No server.
+
+29
+00:00:44,671 --> 00:00:46,576
+Your log stays in your browser,
+
+30
+00:00:46,576 --> 00:00:47,920
+and the code is open.
+
+31
+00:00:48,340 --> 00:00:50,018
+Not on Zoho? Use it alone,
+
+32
+00:00:50,018 --> 00:00:51,549
+and export the timesheet.
+
+33
+00:00:51,849 --> 00:00:53,489
+So. What did you do yesterday?
+
+34
+00:00:53,988 --> 00:00:56,138
+And suddenly, you have never had a job.
+
+35
+00:00:56,638 --> 00:00:59,439
+WorkPulse writes your standup, from the day you had.
+
+36
+00:01:00,366 --> 00:01:02,849
+Yesterday, ticket by ticket, with the time.
+
+37
+00:01:04,262 --> 00:01:05,918
+Today, from your open tasks.
+
+38
+00:01:08,280 --> 00:01:10,459
+Press copy, paste it, look organised.
+
+39
+00:01:11,689 --> 00:01:13,739
+Stand up. We wrote it sitting down.
+
+40
+00:01:14,739 --> 00:01:15,862
+Forty-seven tabs.
+
+41
+00:01:15,862 --> 00:01:17,659
+One of them is playing music.
+
+42
+00:01:18,159 --> 00:01:19,225
+You can't close them.
+
+43
+00:01:19,225 --> 00:01:20,560
+You have feelings for them.
+
+44
+00:01:21,060 --> 00:01:23,138
+WorkPulse keeps your tabs, by ticket.
+
+45
+00:01:24,045 --> 00:01:25,926
+The duplicates are already ticked.
+
+46
+00:01:25,926 --> 00:01:26,689
+Say goodbye.
+
+47
+00:01:27,929 --> 00:01:30,560
+Name the rest after the ticket, and close them all.
+
+48
+00:01:31,966 --> 00:01:33,506
+Next week, open the group.
+
+49
+00:01:33,506 --> 00:01:34,778
+Every tab comes back.
+
+50
+00:01:35,829 --> 00:01:37,838
+If you love your tabs, let them go.
+
+51
+00:01:38,839 --> 00:01:40,649
+Claude Code worked for two hours.
+
+52
+00:01:40,649 --> 00:01:42,208
+Your timesheet says nothing.
+
+53
+00:01:42,708 --> 00:01:45,043
+And tomorrow, it won't remember you either.
+
+54
+00:01:45,043 --> 00:01:45,449
+Ouch.
+
+55
+00:01:45,949 --> 00:01:46,865
+So link them.
+
+56
+00:01:46,865 --> 00:01:49,728
+One Brain, shared by WorkPulse and Claude Code.
+
+57
+00:01:50,634 --> 00:01:52,109
+Its hours arrive as a row.
+
+58
+00:01:52,109 --> 00:01:53,888
+You check it before you send it.
+
+59
+00:01:54,787 --> 00:01:56,578
+What it learned shows up on the ticket.
+
+60
+00:01:58,804 --> 00:02:00,468
+Ask it something from the ticket.
+
+61
+00:02:00,468 --> 00:02:02,039
+It sees your note next session.
+
+62
+00:02:03,089 --> 00:02:05,528
+Two brains. Only one needs coffee.
+
+63
+00:02:06,529 --> 00:02:08,019
+Your laptop dies tonight.
+
+64
+00:02:08,519 --> 00:02:10,243
+And a year of notes goes with it.
+
+65
+00:02:10,243 --> 00:02:11,729
+You never even said goodbye.
+
+66
+00:02:12,229 --> 00:02:14,959
+WorkPulse can back itself up, to your own GitHub.
+
+67
+00:02:15,893 --> 00:02:17,479
+Make a private repository.
+
+68
+00:02:17,479 --> 00:02:19,449
+The form opens already filled in.
+
+69
+00:02:20,495 --> 00:02:23,929
+Paste one token, made for that one repository only.
+
+70
+00:02:25,012 --> 00:02:26,137
+Press back up now.
+
+71
+00:02:26,137 --> 00:02:28,548
+After that, it runs by itself, once a day.
+
+72
+00:02:29,599 --> 00:02:32,139
+Laptops break up with you. Backups don't.
+
+73
+00:02:33,139 --> 00:02:34,669
+You have fixed this bug before.
+
+74
+00:02:35,169 --> 00:02:36,684
+Past you knew the answer.
+
+75
+00:02:36,684 --> 00:02:38,308
+Past you told nobody. Rude.
+
+76
+00:02:38,808 --> 00:02:41,639
+WorkPulse draws everything you learned as one graph.
+
+77
+00:02:42,596 --> 00:02:46,268
+Every lesson is a dot, tied to its ticket, project and tags.
+
+78
+00:02:47,209 --> 00:02:48,473
+Red rings are mistakes.
+
+79
+00:02:48,473 --> 00:02:49,689
+See where they gather.
+
+80
+00:02:51,245 --> 00:02:54,318
+Click a tag, press Focus, and see only what touches it.
+
+81
+00:02:55,369 --> 00:02:57,678
+It's not stalking, if it's your own brain.
+
+82
+00:02:58,679 --> 00:02:59,838
+You had a great idea.
+
+83
+00:02:59,838 --> 00:03:01,239
+Then you opened a new tab.
+
+84
+00:03:01,738 --> 00:03:03,728
+Gone. It had its whole life ahead of it.
+
+85
+00:03:04,228 --> 00:03:07,144
+WorkPulse opens one box, right on your page.
+
+86
+00:03:07,144 --> 00:03:08,199
+Alt, Shift, K.
+
+87
+00:03:09,058 --> 00:03:10,959
+Log your work, without leaving the page.
+
+88
+00:03:12,970 --> 00:03:14,349
+Save what you just learned.
+
+89
+00:03:16,975 --> 00:03:18,729
+Find anything you ever wrote down.
+
+90
+00:03:20,449 --> 00:03:22,098
+Think it. Box it. Keep it.
+
+91
+00:03:23,099 --> 00:03:24,661
+You sat down for deep work.
+
+92
+00:03:24,661 --> 00:03:26,589
+Now you know a lot about penguins.
+
+93
+00:03:27,089 --> 00:03:28,595
+The ticket is untouched.
+
+94
+00:03:28,595 --> 00:03:29,879
+The penguins say hi.
+
+95
+00:03:30,379 --> 00:03:32,440
+Start a focus block in WorkPulse.
+
+96
+00:03:32,440 --> 00:03:34,788
+Twenty-five, fifty, or ninety minutes.
+
+97
+00:03:35,646 --> 00:03:36,918
+Say what the block is for.
+
+98
+00:03:39,620 --> 00:03:40,929
+WorkPulse goes quiet.
+
+99
+00:03:40,929 --> 00:03:42,728
+Only your meetings still ring.
+
+100
+00:03:43,775 --> 00:03:45,263
+When it ends, one question.
+
+101
+00:03:45,263 --> 00:03:46,998
+The answer is already filled in.
+
+102
+00:03:48,049 --> 00:03:51,189
+Do not disturb. Genius at work. Probably.
+
+103
+00:03:52,189 --> 00:03:53,929
+Same mistake. New ticket.
+
+104
+00:03:54,429 --> 00:03:56,016
+At this point it's not a bug.
+
+105
+00:03:56,016 --> 00:03:57,009
+It's a tradition.
+
+106
+00:03:57,509 --> 00:03:59,438
+WorkPulse keeps what today taught you.
+
+107
+00:04:00,310 --> 00:04:02,148
+Write one line, while it still hurts.
+
+108
+00:04:04,247 --> 00:04:06,449
+Mark it as a mistake, and give it a tag.
+
+109
+00:04:08,242 --> 00:04:10,209
+Do it again, and it goes to the top.
+
+110
+00:04:10,209 --> 00:04:11,268
+Keeps coming back.
+
+111
+00:04:12,318 --> 00:04:14,838
+Make new mistakes. You deserve better ones.
+
+112
+00:04:15,839 --> 00:04:17,110
+You found a bug at four.
+
+113
+00:04:17,110 --> 00:04:18,759
+You posted it in the group chat.
+
+114
+00:04:19,259 --> 00:04:21,558
+By five, it was under forty good mornings.
+
+115
+00:04:22,058 --> 00:04:24,828
+With WorkPulse, leave the note on the page itself.
+
+116
+00:04:25,735 --> 00:04:28,488
+Open the box, pick This page, and say what's wrong.
+
+117
+00:04:29,620 --> 00:04:32,159
+Come back to that page, and your note is waiting.
+
+118
+00:04:33,616 --> 00:04:35,659
+It even kept a picture of what you saw.
+
+119
+00:04:37,078 --> 00:04:39,229
+Don't tell the chat. Tell the page.
+
+120
+00:04:40,229 --> 00:04:41,439
+When did you last blink?
+
+121
+00:04:41,938 --> 00:04:43,438
+You just did. You're welcome.
+
+122
+00:04:43,938 --> 00:04:46,409
+WorkPulse can remind you that you have a body.
+
+123
+00:04:47,295 --> 00:04:48,831
+Look away for twenty seconds.
+
+124
+00:04:48,831 --> 00:04:49,839
+It counts for you.
+
+125
+00:04:51,224 --> 00:04:53,679
+Stand up. Drink water. Drop those shoulders.
+
+126
+00:04:55,197 --> 00:04:57,679
+Each of these stays off, until you switch it on.
+
+127
+00:04:58,729 --> 00:05:00,698
+Your back called. It wants you back.
+
+128
+00:05:01,648 --> 00:05:03,713
+Look away. Then get it. WorkPulse.
+
+129
+00:05:03,713 --> 00:05:05,499
+Free on the Chrome Web Store.

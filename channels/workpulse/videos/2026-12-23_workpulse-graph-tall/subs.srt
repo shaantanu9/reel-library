@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,830
+You have fixed this bug before.
+
+2
+00:00:02,330 --> 00:00:03,845
+Past you knew the answer.
+
+3
+00:00:03,845 --> 00:00:05,469
+Past you told nobody. Rude.
+
+4
+00:00:05,969 --> 00:00:08,800
+WorkPulse draws everything you learned as one graph.
+
+5
+00:00:09,757 --> 00:00:13,429
+Every lesson is a dot, tied to its ticket, project and tags.
+
+6
+00:00:14,370 --> 00:00:15,634
+Red rings are mistakes.
+
+7
+00:00:15,634 --> 00:00:16,850
+See where they gather.
+
+8
+00:00:18,406 --> 00:00:21,479
+Click a tag, press Focus, and see only what touches it.
+
+9
+00:00:22,530 --> 00:00:24,839
+It's not stalking, if it's your own brain.
+
+10
+00:00:25,789 --> 00:00:27,780
+Go and meet past you. WorkPulse.
+
+11
+00:00:27,780 --> 00:00:29,600
+Free on the Chrome Web Store.

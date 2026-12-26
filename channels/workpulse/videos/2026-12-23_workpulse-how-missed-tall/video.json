@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-missed-tall",
+  "channel": "workpulse",
+  "title": "Forgot to check out? Get the regularisation reason written",
+  "language": "en",
+  "created": "2026-12-26T23:22:11+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a06896567d9d4fd31c7bb3e7c31302fe969d3935bf2fabf456385ec237207c79",
+    "bytes": 4291313,
+    "duration_s": 30.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Forgot to check out? Get the regularisation reason written",
+      "description": "Last Friday, you forgot to check out. Now HR wants a reason. You can't even remember Friday.\n\nWorkPulse remembers Friday for you.\n1. The day shows up on Today, with the hours at stake.\n2. Press how to fix, and copy the reason. It's from your own log.\n3. File it in Zoho. Then press fixed, and it's off your list.\n\nWorkPulse writes the reason from the hours you logged. You file it in Zoho yourself, and can edit it first.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=missed\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

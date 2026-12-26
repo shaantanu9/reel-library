@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,632
+It's five. Can you leave?
+
+2
+00:00:01,632 --> 00:00:02,870
+You do the maths again.
+
+3
+00:00:03,370 --> 00:00:05,620
+Then you stay till seven. Just in case.
+
+4
+00:00:06,120 --> 00:00:08,070
+WorkPulse knows when your day is full.
+
+5
+00:00:08,971 --> 00:00:09,874
+Today shows it.
+
+6
+00:00:09,874 --> 00:00:11,730
+Leave at twelve minutes past five.
+
+7
+00:00:12,888 --> 00:00:15,309
+At the end, one card shows what you logged.
+
+8
+00:00:16,941 --> 00:00:18,043
+Press check out.
+
+9
+00:00:18,043 --> 00:00:20,710
+Your HR page opens, you press it there. Go.
+
+10
+00:00:21,760 --> 00:00:23,550
+Go home. Your dinner misses you.
+
+11
+00:00:24,500 --> 00:00:26,123
+Leave on time. WorkPulse.
+
+12
+00:00:26,123 --> 00:00:27,980
+Free on the Chrome Web Store.

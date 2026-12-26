@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:03,086
+Timesheet day. Every row, typed by hand.
+
+2
+00:00:03,086 --> 00:00:03,669
+Again.
+
+3
+00:00:04,169 --> 00:00:06,669
+Copy. Paste. Question your life choices.
+
+4
+00:00:07,169 --> 00:00:09,580
+WorkPulse sends the whole day, from one button.
+
+5
+00:00:10,441 --> 00:00:12,489
+Look at the rows. They are already written.
+
+6
+00:00:14,419 --> 00:00:15,197
+Press push.
+
+7
+00:00:15,197 --> 00:00:17,420
+It counts them into Zoho, one by one.
+
+8
+00:00:18,547 --> 00:00:20,656
+If Zoho refuses one, it says why.
+
+9
+00:00:20,656 --> 00:00:22,589
+Next push sends only the rest.
+
+10
+00:00:23,640 --> 00:00:26,089
+Life is short. Timesheets are longer.
+
+11
+00:00:27,039 --> 00:00:28,924
+Send it in one go. WorkPulse.
+
+12
+00:00:28,924 --> 00:00:30,809
+Free on the Chrome Web Store.

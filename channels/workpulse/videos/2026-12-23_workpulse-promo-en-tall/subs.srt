@@ -1,0 +1,135 @@
+1
+00:00:00,350 --> 00:00:01,447
+It's Friday evening.
+
+2
+00:00:01,447 --> 00:00:02,879
+What did you do on Tuesday?
+
+3
+00:00:03,299 --> 00:00:04,424
+If you can't remember,
+
+4
+00:00:04,424 --> 00:00:05,820
+your timesheet can't either.
+
+5
+00:00:06,240 --> 00:00:08,060
+WorkPulse asks before you forget.
+
+6
+00:00:08,779 --> 00:00:09,829
+Forgot to check in?
+
+7
+00:00:09,829 --> 00:00:10,975
+The reminder comes to
+
+8
+00:00:10,975 --> 00:00:12,025
+the page you're on,
+
+9
+00:00:12,025 --> 00:00:13,600
+and stays until you answer it.
+
+10
+00:00:14,019 --> 00:00:15,913
+Then, once an hour, one question.
+
+11
+00:00:15,913 --> 00:00:17,176
+What did you work on?
+
+12
+00:00:17,176 --> 00:00:18,859
+One line, pick the job, save.
+
+13
+00:00:19,280 --> 00:00:20,460
+That's the whole habit.
+
+14
+00:00:20,879 --> 00:00:22,172
+Working with Claude Code?
+
+15
+00:00:22,172 --> 00:00:23,419
+Those hours come in too,
+
+16
+00:00:23,419 --> 00:00:24,619
+so you don't type them.
+
+17
+00:00:25,039 --> 00:00:26,777
+It also tells you how much of the
+
+18
+00:00:26,777 --> 00:00:28,660
+day is left, and when you can leave.
+
+19
+00:00:29,079 --> 00:00:30,585
+Missed a check-out last week?
+
+20
+00:00:30,585 --> 00:00:32,043
+It names the day, and writes
+
+21
+00:00:32,043 --> 00:00:33,689
+the reason from what you logged.
+
+22
+00:00:34,109 --> 00:00:35,619
+At the end of the day, your
+
+23
+00:00:35,619 --> 00:00:37,430
+hours are already grouped by job.
+
+24
+00:00:37,430 --> 00:00:38,939
+Check them, and press once.
+
+25
+00:00:39,359 --> 00:00:41,059
+Tuesday is in Zoho People.
+
+26
+00:00:41,059 --> 00:00:41,880
+On Tuesday.
+
+27
+00:00:42,600 --> 00:00:43,944
+No WorkPulse account.
+
+28
+00:00:43,944 --> 00:00:44,672
+No server.
+
+29
+00:00:44,672 --> 00:00:46,576
+Your log stays in your browser,
+
+30
+00:00:46,576 --> 00:00:47,920
+and the code is open.
+
+31
+00:00:48,340 --> 00:00:50,018
+Not on Zoho? Use it alone,
+
+32
+00:00:50,018 --> 00:00:51,640
+and export the timesheet.
+
+33
+00:00:52,060 --> 00:00:52,721
+WorkPulse.
+
+34
+00:00:52,721 --> 00:00:54,350
+Free on the Chrome Web Store.

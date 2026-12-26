@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-claude-tall",
+  "channel": "workpulse",
+  "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+  "language": "en",
+  "created": "2026-12-26T23:21:19+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f937ab16c09097575914960fcec76f311c00ba9f32061ff934658f8c96317a76",
+    "bytes": 4349897,
+    "duration_s": 33.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Claude Code worked 2 hours. Your timesheet says nothing.",
+      "description": "Claude Code worked for two hours. Your timesheet says nothing. And tomorrow, it won't remember you either. Ouch.\n\nSo link them. One Brain, shared by WorkPulse and Claude Code.\n1. Its hours arrive as a row. You check it before you send it.\n2. What it learned shows up on the ticket.\n3. Ask it something from the ticket. It sees your note next session.\n\nNeeds the free wp-brain plugin and a private GitHub repository of your own. Claude Code hours arrive as rows you check first; its lessons show on the ticket; a note you leave is read at its next session.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=claude\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

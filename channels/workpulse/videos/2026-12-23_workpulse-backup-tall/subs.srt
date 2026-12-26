@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,790
+Your laptop dies tonight.
+
+2
+00:00:02,290 --> 00:00:04,014
+And a year of notes goes with it.
+
+3
+00:00:04,014 --> 00:00:05,500
+You never even said goodbye.
+
+4
+00:00:06,000 --> 00:00:08,730
+WorkPulse can back itself up, to your own GitHub.
+
+5
+00:00:09,663 --> 00:00:11,250
+Make a private repository.
+
+6
+00:00:11,250 --> 00:00:13,220
+The form opens already filled in.
+
+7
+00:00:14,265 --> 00:00:17,699
+Paste one token, made for that one repository only.
+
+8
+00:00:18,782 --> 00:00:19,907
+Press back up now.
+
+9
+00:00:19,907 --> 00:00:22,319
+After that, it runs by itself, once a day.
+
+10
+00:00:23,370 --> 00:00:25,910
+Laptops break up with you. Backups don't.
+
+11
+00:00:26,859 --> 00:00:28,505
+Back up tonight. WorkPulse.
+
+12
+00:00:28,505 --> 00:00:30,260
+Free on the Chrome Web Store.

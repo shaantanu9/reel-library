@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,391
+Six in the evening.
+
+2
+00:00:01,391 --> 00:00:02,830
+What did you do at eleven?
+
+3
+00:00:03,330 --> 00:00:05,169
+You remember lunch. Only lunch.
+
+4
+00:00:05,669 --> 00:00:08,330
+WorkPulse asks once an hour, while you still know.
+
+5
+00:00:09,265 --> 00:00:10,257
+An hour passes.
+
+6
+00:00:10,257 --> 00:00:12,129
+A card asks what you worked on.
+
+7
+00:00:13,153 --> 00:00:15,019
+Type one line, and pick the job.
+
+8
+00:00:17,132 --> 00:00:17,837
+Press save.
+
+9
+00:00:17,837 --> 00:00:19,699
+That hour is now on your timeline.
+
+10
+00:00:20,750 --> 00:00:22,530
+Write it down before it ghosts you.
+
+11
+00:00:23,480 --> 00:00:25,110
+Remember today. WorkPulse.
+
+12
+00:00:25,110 --> 00:00:26,910
+Free on the Chrome Web Store.

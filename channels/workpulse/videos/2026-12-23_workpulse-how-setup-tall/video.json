@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-setup-tall",
+  "channel": "workpulse",
+  "title": "Set up WorkPulse with Zoho People in three steps",
+  "language": "en",
+  "created": "2026-12-26T23:22:17+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9d13118210698c69aab79fc0a990dbbefae916a57521f32fab5b738bf29f597f",
+    "bytes": 4532232,
+    "duration_s": 30.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Set up WorkPulse with Zoho People in three steps",
+      "description": "New tool. You already fear the settings page. Forty options. And one of them breaks everything.\n\nWorkPulse asks three things. Once.\n1. Type your Zoho email, and press save.\n2. Press open Zoho and check. It reads the page you are signed into.\n3. If the shift is right, say so. You are set.\n\nAdd WorkPulse to Chrome and pin it first. It asks for your email, never your Zoho password. It starts in Reminder mode, which only reads.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=setup\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-standup-tall",
+  "channel": "workpulse",
+  "title": "What did you do yesterday? Your standup, already written",
+  "language": "en",
+  "created": "2026-12-26T23:21:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3665066025a671b808ab697cf2abd2f96dead4450393e575f526fc696290a2af",
+    "bytes": 3574441,
+    "duration_s": 28.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What did you do yesterday? Your standup, already written",
+      "description": "So. What did you do yesterday? And suddenly, you have never had a job.\n\nWorkPulse writes your standup, from the day you had.\n1. Yesterday, ticket by ticket, with the time.\n2. Today, from your open tasks.\n3. Press copy, paste it, look organised.\n\nIt writes yesterday by ticket with the time, and today from your open tasks. Copy it for Slack, as Markdown or as plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=standup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

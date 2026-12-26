@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:01,959
+It keeps asking you to check in.
+
+2
+00:00:01,959 --> 00:00:02,860
+You already did.
+
+3
+00:00:03,359 --> 00:00:05,799
+Now you are arguing with a browser extension.
+
+4
+00:00:06,299 --> 00:00:08,179
+So ask WorkPulse what it can't see.
+
+5
+00:00:09,143 --> 00:00:11,977
+On Today, find the box: is WorkPulse working?
+
+6
+00:00:11,977 --> 00:00:13,100
+Orange means no.
+
+7
+00:00:14,075 --> 00:00:15,093
+Press check now.
+
+8
+00:00:15,093 --> 00:00:17,289
+It opens your Zoho page, and reads it.
+
+9
+00:00:18,306 --> 00:00:19,787
+Green. It sees your check-in.
+
+10
+00:00:19,787 --> 00:00:20,620
+You were right.
+
+11
+00:00:21,789 --> 00:00:23,739
+Trust issues? Press check now.
+
+12
+00:00:24,690 --> 00:00:26,277
+Be right again. WorkPulse.
+
+13
+00:00:26,277 --> 00:00:28,030
+Free on the Chrome Web Store.

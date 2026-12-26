@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-breaks-tall",
+  "channel": "workpulse",
+  "title": "When did you last blink? Break reminders that start switched off",
+  "language": "en",
+  "created": "2026-12-26T23:21:18+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b063bfcd9cedcf8c3a156e3c066be425b209f0cf4ba547acf8c4bfa979a9da42",
+    "bytes": 3530168,
+    "duration_s": 27.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "When did you last blink? Break reminders that start switched off",
+      "description": "When did you last blink? You just did. You're welcome.\n\nWorkPulse can remind you that you have a body.\n1. Look away for twenty seconds. It counts for you.\n2. Stand up. Drink water. Drop those shoulders.\n3. Each of these stays off, until you switch it on.\n\n20 seconds away from the screen, stand up, water and posture. Each of these is off until you turn it on. One longer-break suggestion after 3 hours is on, and can be switched off. A nudge, not medical advice.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=breaks\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

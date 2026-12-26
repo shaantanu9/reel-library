@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-leave-tall",
+  "channel": "workpulse",
+  "title": "Can I leave yet? See your exact leaving time",
+  "language": "en",
+  "created": "2026-12-26T23:22:08+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "84fdd3c5108e58aa5439b27ca929f525b643c66c6e7bcbba5da3750bd45da021",
+    "bytes": 3582735,
+    "duration_s": 30.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Can I leave yet? See your exact leaving time",
+      "description": "It's five. Can you leave? You do the maths again. Then you stay till seven. Just in case.\n\nWorkPulse knows when your day is full.\n1. Today shows it. Leave at twelve minutes past five.\n2. At the end, one card shows what you logged.\n3. Press check out. Your HR page opens, you press it there. Go.\n\nThe leaving time is your check-in plus the hours you set. The film uses 09:12 and 8 hours.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=leave\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

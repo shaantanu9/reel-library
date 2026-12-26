@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-export-wide",
+  "channel": "workpulse",
+  "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+  "language": "en",
+  "created": "2026-12-26T23:21:58+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "693dfe032442356d1eedbaf9458fe538e11d3672b525bb227209e7cec907b48d",
+    "bytes": 4761864,
+    "duration_s": 30.03,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "One work log, any timesheet: CSV, Clockify, Harvest, Jira",
+      "description": "Your client wants the same hours. In their own tool. So you type it all twice. Once with feeling.\n\nWorkPulse hands over your day, ready to use.\n1. Open the day. Pick a format, and the file downloads.\n2. Or copy every row, and paste it where you like.\n3. Press mark as done. That day is off your mind.\n\nFormats: Clockify, Harvest and Jira/Tempo CSV, plain CSV, a Markdown table and plain text.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=export\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

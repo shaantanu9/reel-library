@@ -1,0 +1,35 @@
+1
+00:00:00,300 --> 00:00:01,940
+So. What did you do yesterday?
+
+2
+00:00:02,439 --> 00:00:04,589
+And suddenly, you have never had a job.
+
+3
+00:00:05,089 --> 00:00:07,889
+WorkPulse writes your standup, from the day you had.
+
+4
+00:00:08,817 --> 00:00:11,300
+Yesterday, ticket by ticket, with the time.
+
+5
+00:00:12,713 --> 00:00:14,369
+Today, from your open tasks.
+
+6
+00:00:16,730 --> 00:00:18,910
+Press copy, paste it, look organised.
+
+7
+00:00:20,140 --> 00:00:22,190
+Stand up. We wrote it sitting down.
+
+8
+00:00:23,140 --> 00:00:24,935
+Be ready tomorrow. WorkPulse.
+
+9
+00:00:24,935 --> 00:00:26,730
+Free on the Chrome Web Store.

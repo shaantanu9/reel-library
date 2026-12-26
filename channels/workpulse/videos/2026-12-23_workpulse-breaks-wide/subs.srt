@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,510
+When did you last blink?
+
+2
+00:00:02,009 --> 00:00:03,509
+You just did. You're welcome.
+
+3
+00:00:04,009 --> 00:00:06,480
+WorkPulse can remind you that you have a body.
+
+4
+00:00:07,366 --> 00:00:08,902
+Look away for twenty seconds.
+
+5
+00:00:08,902 --> 00:00:09,910
+It counts for you.
+
+6
+00:00:11,295 --> 00:00:13,750
+Stand up. Drink water. Drop those shoulders.
+
+7
+00:00:15,268 --> 00:00:17,750
+Each of these stays off, until you switch it on.
+
+8
+00:00:18,800 --> 00:00:20,769
+Your back called. It wants you back.
+
+9
+00:00:21,719 --> 00:00:23,784
+Look away. Then get it. WorkPulse.
+
+10
+00:00:23,784 --> 00:00:25,570
+Free on the Chrome Web Store.

@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:01,509
+You sat down at nine.
+
+2
+00:00:01,509 --> 00:00:02,919
+You checked in at eleven.
+
+3
+00:00:03,419 --> 00:00:04,745
+On paper, you slept in.
+
+4
+00:00:04,745 --> 00:00:06,019
+And you were so early.
+
+5
+00:00:06,519 --> 00:00:08,380
+WorkPulse asks before you forget.
+
+6
+00:00:09,289 --> 00:00:11,243
+Your shift starts with no check-in.
+
+7
+00:00:11,243 --> 00:00:12,219
+A card comes up.
+
+8
+00:00:13,205 --> 00:00:14,279
+Press the button.
+
+9
+00:00:14,279 --> 00:00:16,750
+Your HR page opens, and you check in there.
+
+10
+00:00:17,827 --> 00:00:21,170
+WorkPulse notices, the card goes, and you see when to leave.
+
+11
+00:00:22,219 --> 00:00:23,980
+Showing up counts. Prove it.
+
+12
+00:00:24,929 --> 00:00:26,662
+Check in on time. WorkPulse.
+
+13
+00:00:26,662 --> 00:00:28,449
+Free on the Chrome Web Store.

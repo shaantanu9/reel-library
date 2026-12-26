@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,311
+New laptop. It smells amazing.
+
+2
+00:00:02,311 --> 00:00:03,529
+It knows nothing.
+
+3
+00:00:04,030 --> 00:00:06,410
+And your year of notes lives on the old one.
+
+4
+00:00:06,910 --> 00:00:09,449
+WorkPulse brings it back, from your own GitHub.
+
+5
+00:00:10,371 --> 00:00:12,968
+In settings, backup: say you already have one.
+
+6
+00:00:12,968 --> 00:00:13,869
+Paste a token.
+
+7
+00:00:14,817 --> 00:00:17,149
+It finds your backup. Press restore it here.
+
+8
+00:00:18,809 --> 00:00:20,859
+Your notes are back. Even the mistakes.
+
+9
+00:00:22,269 --> 00:00:24,769
+New laptop. Same emotional baggage.
+
+10
+00:00:25,719 --> 00:00:27,429
+Bring it all back. WorkPulse.
+
+11
+00:00:27,429 --> 00:00:29,140
+Free on the Chrome Web Store.

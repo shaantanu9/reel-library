@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-backup-tall",
+  "channel": "workpulse",
+  "title": "Your laptop dies tonight. Do your work notes survive?",
+  "language": "en",
+  "created": "2026-12-26T23:21:16+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "291271164f75c5bed5e23c10ef0c9cbfff273aed3ca4ac00a43030287c3d1a71",
+    "bytes": 5713432,
+    "duration_s": 32.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Your laptop dies tonight. Do your work notes survive?",
+      "description": "Your laptop dies tonight. And a year of notes goes with it. You never even said goodbye.\n\nWorkPulse can back itself up, to your own GitHub.\n1. Make a private repository. The form opens already filled in.\n2. Paste one token, made for that one repository only.\n3. Press back up now. After that, it runs by itself, once a day.\n\nBacks up to a private GitHub repository you own, with a token limited to that one repository. Once a day after the first one.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=backup\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

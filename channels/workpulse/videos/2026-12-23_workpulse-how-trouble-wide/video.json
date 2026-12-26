@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-trouble-wide",
+  "channel": "workpulse",
+  "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+  "language": "en",
+  "created": "2026-12-26T23:22:19+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bd731427871cb95c3068d184de81374862b9093bd86c3ae207b159a99553c917",
+    "bytes": 4148207,
+    "duration_s": 30.13,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "WorkPulse keeps asking you to check in? Fix it in one click",
+      "description": "It keeps asking you to check in. You already did. Now you are arguing with a browser extension.\n\nSo ask WorkPulse what it can't see.\n1. On Today, find the box: is WorkPulse working? Orange means no.\n2. Press check now. It opens your Zoho page, and reads it.\n3. Green. It sees your check-in. You were right.\n\nStay signed in to Zoho People in a tab. If the page opens signed out, sign in and press Check now again.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=trouble\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

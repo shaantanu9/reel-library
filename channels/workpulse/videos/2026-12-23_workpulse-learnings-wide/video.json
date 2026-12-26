@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-learnings-wide",
+  "channel": "workpulse",
+  "title": "Same mistake, new ticket? Write it down once",
+  "language": "en",
+  "created": "2026-12-26T23:21:24+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "644543885cebf4c93a1ed0eb4bb185bfd20489129c900f311e4bf34071602f5b",
+    "bytes": 4277308,
+    "duration_s": 29.7,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Same mistake, new ticket? Write it down once",
+      "description": "Same mistake. New ticket. At this point it's not a bug. It's a tradition.\n\nWorkPulse keeps what today taught you.\n1. Write one line, while it still hurts.\n2. Mark it as a mistake, and give it a tag.\n3. Do it again, and it goes to the top. Keeps coming back.\n\nOne line and a tag. When the same tag keeps turning up, it is shown at the top. Kept in your browser unless you turn on backup.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=learnings\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-promo-mr-tall",
+  "channel": "workpulse",
+  "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+  "language": "mr",
+  "created": "2026-12-26T23:21:42+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8d9c86d7099877c1e3b657d143985a4beffd22cf23af9d96910bfe1d5dfad5fc",
+    "bytes": 9374661,
+    "duration_s": 88.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "मंगळवारी तुम्ही काय काम केलं? WorkPulse for Zoho People",
+      "description": "WorkPulse हे मोफत Chrome एक्स्टेन्शन आहे. आठवत असतं तेव्हाच ते विचारतं: आत्ता काय काम केलं?\n\n• तुम्ही ज्या पेजवर आहात तिथेच चेक इनची आठवण\n• तासाला एकच प्रश्न: एक ओळ, जॉब निवडा, सेव्ह करा\n• Claude Code चे तास आपोआप (मोफत wp-brain plugin सोबत)\n• पूर्ण दिवसासाठी किती वाजता निघता येईल\n• राहिलेलं चेक आउट, आणि त्याचं कारण तुमच्या नोंदींवरून\n• दिवस तपासा, आणि एका बटणाने Zoho People मध्ये पाठवा\n\nWorkPulse चं वेगळं खातं नाही, सर्व्हर नाही. तुमची नोंद तुमच्या ब्राउझरमध्येच राहते.\n\nस्वतंत्र ओपन सोर्स प्रोजेक्ट. Zoho ने बनवलेला किंवा मान्यता दिलेला नाही. स्क्रीनवर नमुना माहिती आहे.\nआवाज: संगणकाने तयार केलेला. bol-tts-marathi (Apache-2.0), voice mf_asha, based on AI4Bharat Rasa (CC BY 4.0).\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

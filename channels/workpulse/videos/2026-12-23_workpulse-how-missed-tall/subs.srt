@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,439
+Last Friday, you forgot to check out.
+
+2
+00:00:02,940 --> 00:00:04,393
+Now HR wants a reason.
+
+3
+00:00:04,393 --> 00:00:06,370
+You can't even remember Friday.
+
+4
+00:00:06,870 --> 00:00:08,849
+WorkPulse remembers Friday for you.
+
+5
+00:00:09,779 --> 00:00:12,710
+The day shows up on Today, with the hours at stake.
+
+6
+00:00:13,646 --> 00:00:15,619
+Press how to fix, and copy the reason.
+
+7
+00:00:15,619 --> 00:00:16,870
+It's from your own log.
+
+8
+00:00:17,919 --> 00:00:18,869
+File it in Zoho.
+
+9
+00:00:18,869 --> 00:00:21,070
+Then press fixed, and it's off your list.
+
+10
+00:00:22,120 --> 00:00:24,379
+Everybody forgets. You have receipts.
+
+11
+00:00:25,329 --> 00:00:27,023
+Fix your Friday. WorkPulse.
+
+12
+00:00:27,023 --> 00:00:28,829
+Free on the Chrome Web Store.

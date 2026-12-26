@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-checkin-wide",
+  "channel": "workpulse",
+  "title": "Forgot to check in again? Get asked in time",
+  "language": "en",
+  "created": "2026-12-26T23:21:50+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "176bd310a9cd4984df2fb92faf8a6f79ece06223593f8046f3bb8b8bbdec2c5f",
+    "bytes": 3773377,
+    "duration_s": 30.53,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Forgot to check in again? Get asked in time",
+      "description": "You sat down at nine. You checked in at eleven. On paper, you slept in. And you were so early.\n\nWorkPulse asks before you forget.\n1. Your shift starts with no check-in. A card comes up.\n2. Press the button. Your HR page opens, and you check in there.\n3. WorkPulse notices, the card goes, and you see when to leave.\n\nIn Reminder mode WorkPulse opens your Zoho page and you press Check in yourself. It never checks in on its own.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=checkin\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-push-wide",
+  "channel": "workpulse",
+  "title": "Fill your Zoho timesheet with one button",
+  "language": "en",
+  "created": "2026-12-26T23:22:15+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "db60ed2866374ce7a258a241ab6799b0eb5ff385169810e79b6de953d50997ea",
+    "bytes": 3901385,
+    "duration_s": 32.9,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Fill your Zoho timesheet with one button",
+      "description": "Timesheet day. Every row, typed by hand. Again. Copy. Paste. Question your life choices.\n\nWorkPulse sends the whole day, from one button.\n1. Look at the rows. They are already written.\n2. Press push. It counts them into Zoho, one by one.\n3. If Zoho refuses one, it says why. Next push sends only the rest.\n\nNeeds Time logs mode, and a one-time setup where WorkPulse watches you save one time log in Zoho. It sends only when you press Push.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=push\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

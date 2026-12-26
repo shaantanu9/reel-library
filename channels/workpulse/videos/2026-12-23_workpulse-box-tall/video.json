@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-box-tall",
+  "channel": "workpulse",
+  "title": "One shortcut to log work, save a lesson and find anything",
+  "language": "en",
+  "created": "2026-12-26T23:21:17+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ba42df9316e7dacb0f0ea8e4e4e39e98630c9827abbed7ae5231f36a0ca22141",
+    "bytes": 3271090,
+    "duration_s": 30.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "One shortcut to log work, save a lesson and find anything",
+      "description": "You had a great idea. Then you opened a new tab. Gone. It had its whole life ahead of it.\n\nWorkPulse opens one box, right on your page. Alt, Shift, K.\n1. Log your work, without leaving the page.\n2. Save what you just learned.\n3. Find anything you ever wrote down.\n\nAlt+Shift+K (Option+Shift+K on a Mac) opens one box on the page you are on.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=box\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

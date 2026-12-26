@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-graph-wide",
+  "channel": "workpulse",
+  "title": "You already fixed this bug. See everything you learned as a graph",
+  "language": "en",
+  "created": "2026-12-26T23:21:23+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d4a75d80fbcddd093369370ed361fe15d7c007c7420c33344132687433c51b8a",
+    "bytes": 3808808,
+    "duration_s": 31.7,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "You already fixed this bug. See everything you learned as a graph",
+      "description": "You have fixed this bug before. Past you knew the answer. Past you told nobody. Rude.\n\nWorkPulse draws everything you learned as one graph.\n1. Every lesson is a dot, tied to its ticket, project and tags.\n2. Red rings are mistakes. See where they gather.\n3. Click a tag, press Focus, and see only what touches it.\n\nLessons, tickets, projects and tags as one graph. Mistakes have a red ring. Uses the Brain, which lives in your own private GitHub repository.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=graph\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

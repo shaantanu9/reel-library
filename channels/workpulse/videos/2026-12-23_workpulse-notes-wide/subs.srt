@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,571
+You found a bug at four.
+
+2
+00:00:01,571 --> 00:00:03,220
+You posted it in the group chat.
+
+3
+00:00:03,720 --> 00:00:06,019
+By five, it was under forty good mornings.
+
+4
+00:00:06,519 --> 00:00:09,289
+With WorkPulse, leave the note on the page itself.
+
+5
+00:00:10,196 --> 00:00:12,949
+Open the box, pick This page, and say what's wrong.
+
+6
+00:00:14,081 --> 00:00:16,620
+Come back to that page, and your note is waiting.
+
+7
+00:00:18,077 --> 00:00:20,120
+It even kept a picture of what you saw.
+
+8
+00:00:21,539 --> 00:00:23,690
+Don't tell the chat. Tell the page.
+
+9
+00:00:24,640 --> 00:00:26,457
+Pin your first one. WorkPulse.
+
+10
+00:00:26,457 --> 00:00:28,219
+Free on the Chrome Web Store.

@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:00,904
+New tool.
+
+2
+00:00:00,904 --> 00:00:02,820
+You already fear the settings page.
+
+3
+00:00:03,319 --> 00:00:04,147
+Forty options.
+
+4
+00:00:04,147 --> 00:00:05,950
+And one of them breaks everything.
+
+5
+00:00:06,450 --> 00:00:08,730
+WorkPulse asks three things. Once.
+
+6
+00:00:09,652 --> 00:00:11,779
+Type your Zoho email, and press save.
+
+7
+00:00:13,559 --> 00:00:15,129
+Press open Zoho and check.
+
+8
+00:00:15,129 --> 00:00:17,350
+It reads the page you are signed into.
+
+9
+00:00:18,388 --> 00:00:20,629
+If the shift is right, say so. You are set.
+
+10
+00:00:21,850 --> 00:00:23,640
+The shortest commitment of your year.
+
+11
+00:00:24,589 --> 00:00:26,158
+Set it up now. WorkPulse.
+
+12
+00:00:26,158 --> 00:00:27,949
+Free on the Chrome Web Store.

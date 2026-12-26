@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-promo-en-tall",
+  "channel": "workpulse",
+  "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+  "language": "en",
+  "created": "2026-12-26T23:21:39+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "21f5f44087d55d629222d695b77df6c8652f7b7de09c57592e65fc1e4f1a4501",
+    "bytes": 8224410,
+    "duration_s": 56.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What did you do on Tuesday? WorkPulse for Zoho People",
+      "description": "WorkPulse is a free Chrome extension that asks what you worked on while you still remember.\n\n• A check-in reminder on the page you're on\n• One question an hour: one line, pick the job, save\n• Claude Code hours come in too (with the free wp-brain plugin)\n• When you can leave for a full day\n• Missed punches named, with the reason written from your log\n• Review your day, then send it to Zoho People with one press\n\nNo WorkPulse account and no server. Your log stays in your browser, and the code is open source.\nNot on Zoho? Use it alone and export the timesheet.\n\nIndependent open-source project. Not made or endorsed by Zoho. The screens show sample data.\nVoice: Kokoro (af_heart), generated on a computer.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

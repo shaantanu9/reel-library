@@ -1,0 +1,55 @@
+1
+00:00:00,300 --> 00:00:02,110
+Claude Code worked for two hours.
+
+2
+00:00:02,110 --> 00:00:03,669
+Your timesheet says nothing.
+
+3
+00:00:04,169 --> 00:00:06,504
+And tomorrow, it won't remember you either.
+
+4
+00:00:06,504 --> 00:00:06,910
+Ouch.
+
+5
+00:00:07,410 --> 00:00:08,326
+So link them.
+
+6
+00:00:08,326 --> 00:00:11,189
+One Brain, shared by WorkPulse and Claude Code.
+
+7
+00:00:12,095 --> 00:00:13,570
+Its hours arrive as a row.
+
+8
+00:00:13,570 --> 00:00:15,349
+You check it before you send it.
+
+9
+00:00:16,248 --> 00:00:18,039
+What it learned shows up on the ticket.
+
+10
+00:00:20,265 --> 00:00:21,929
+Ask it something from the ticket.
+
+11
+00:00:21,929 --> 00:00:23,500
+It sees your note next session.
+
+12
+00:00:24,550 --> 00:00:26,989
+Two brains. Only one needs coffee.
+
+13
+00:00:27,940 --> 00:00:29,935
+Introduce them today. WorkPulse.
+
+14
+00:00:29,935 --> 00:00:31,760
+Free on the Chrome Web Store.

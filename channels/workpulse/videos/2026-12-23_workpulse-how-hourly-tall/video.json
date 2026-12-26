@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-how-hourly-tall",
+  "channel": "workpulse",
+  "title": "What did you do at 11 am? One line an hour fixes it",
+  "language": "en",
+  "created": "2026-12-26T23:22:05+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b4094812a13157ccb7bd249f7db91234631a22728ecf7d5699c1d93504536204",
+    "bytes": 3838413,
+    "duration_s": 29.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What did you do at 11 am? One line an hour fixes it",
+      "description": "Six in the evening. What did you do at eleven? You remember lunch. Only lunch.\n\nWorkPulse asks once an hour, while you still know.\n1. An hour passes. A card asks what you worked on.\n2. Type one line, and pick the job.\n3. Press save. That hour is now on your timeline.\n\nThe card can be snoozed, or paused for the day. Entries are saved on your computer.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=walkthroughs&utm_content=hourly\n\nIndependent open-source project. Not made or endorsed by Zoho or GitHub. Sample data; the HR page is a stand-in.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-23-workpulse-focus-tall",
+  "channel": "workpulse",
+  "title": "A focus timer that keeps quiet and remembers what you did",
+  "language": "en",
+  "created": "2026-12-26T23:21:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2bf7f12be817dc3caadb640acef17427570a930ec5fd7bdb1a361de1716dc93d",
+    "bytes": 3308677,
+    "duration_s": 35.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "A focus timer that keeps quiet and remembers what you did",
+      "description": "You sat down for deep work. Now you know a lot about penguins. The ticket is untouched. The penguins say hi.\n\nStart a focus block in WorkPulse. Twenty-five, fifty, or ninety minutes.\n1. Say what the block is for.\n2. WorkPulse goes quiet. Only your meetings still ring.\n3. When it ends, one question. The answer is already filled in.\n\n25, 50 or 90 minutes. WorkPulse's own reminders stay quiet; only meetings ring. It cannot silence other apps.\n\nFree on the Chrome Web Store: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg?utm_source=youtube&utm_medium=video&utm_campaign=launch-1-7-1&utm_content=focus\n\nIndependent open-source project. Not made or endorsed by Zoho, GitHub or Anthropic. Sample data shown.\nVoice: Kokoro, generated on a computer. Music and sounds made in code for this film.\n\n#workpulse #productivity"
+    }
+  },
+  "hashtags": [
+    "#workpulse",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
