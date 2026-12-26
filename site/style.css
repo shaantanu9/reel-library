@@ -1,0 +1,62 @@
+:root{color-scheme:light dark;--bg:#fff;--ink:#1b1d21;--soft:#5b616b;--line:#dcdfe4;--fill:#f3f4f6;--accent:#b93c0a;--ready:#1d6b3a;--hold:#8a5200;--posted:#2350a8;--failed:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--ink:#eceef1;--soft:#a5abb5;--line:#343840;--fill:#22252a;--accent:#ff9a66;--ready:#7fd79b;--hold:#f0b95c;--posted:#94b8ff;--failed:#ff9d94}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1440px;padding:24px clamp(16px,3vw,40px) 48px;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari",sans-serif}
+h1{font-size:28px;line-height:1.2;margin:0}
+h2{font-size:21px;line-height:1.35;margin:16px 0 8px;overflow-wrap:anywhere}
+h3{font-size:16px;margin:24px 0 8px}
+p{margin:0}
+a{color:var(--accent)}
+header p{color:var(--soft);margin-top:4px}
+button,select,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 14px}
+button{cursor:pointer}
+button:hover{background:var(--fill)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav span{opacity:.75;font-variant-numeric:tabular-nums;margin-left:4px}
+#about{margin-top:16px;color:var(--soft)}
+#about p+p{margin-top:4px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:20px 0 24px}
+label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+label input,label select{font-size:16px;color:var(--ink)}
+.search{flex:1 1 240px}
+#grid{list-style:none;margin:0;padding:0;display:grid;gap:28px 16px;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+#grid button{display:block;width:100%;padding:0;border:0;background:none;text-align:left;border-radius:10px}
+#grid button:hover .t{text-decoration:underline}
+.p{display:grid;place-items:center;aspect-ratio:3/4;background:#17191d;border-radius:10px;overflow:hidden}
+.p img{width:100%;height:100%;object-fit:contain;display:block}
+.p span{color:#c9cdd4;font-size:14px}
+.t{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:8px;font-size:15px;line-height:1.4}
+.m{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+.ready{color:var(--ready)}.hold{color:var(--hold)}.posted{color:var(--posted)}.failed{color:var(--failed)}
+main>p,main>button{display:block;margin:32px auto 0}
+[hidden]{display:none!important}
+footer{margin-top:48px;color:var(--soft);font-size:14px}
+dialog{width:min(1120px,calc(100vw - 32px));max-width:none;height:min(860px,calc(100dvh - 32px));max-height:none;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.6)}
+.view{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);height:100%}
+.view.wide{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.player{position:relative;background:#000;display:grid;place-items:center;min-height:0;overflow:hidden;color:#e6e8ec}
+.player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.player p{padding:24px;text-align:center}
+.info{overflow:auto;padding:16px 24px 32px}
+.top{display:flex;gap:8px}
+#close{margin-left:auto}
+#v-meta{color:var(--soft)}
+#v-status{margin-top:4px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 inherit;font-family:inherit;margin:0;padding:12px 14px;background:var(--fill);border-radius:8px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 8px}
+.head h3{margin:0}
+.head button{min-height:36px;padding:4px 12px;font-size:14px}
+.links{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px}
+.links a{display:inline-block;padding:4px 0}
+@media (max-width:760px){
+ dialog{width:100vw;height:100dvh;max-height:none;border:0;border-radius:0;margin:0}
+ .view,.view.wide{display:block;overflow:auto}
+ .player{height:52dvh}.view.wide .player{height:auto;aspect-ratio:16/9}
+ .info{overflow:visible;padding:16px}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ form label:not(.search){flex:1 1 40%}
+}

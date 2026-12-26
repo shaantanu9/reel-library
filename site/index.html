@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel library</title>
+<meta name="description" content="Every app video in one place: watch it, read its script, copy its caption, see where it is posted.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c2410c'/><path d='M12 9l11 7-11 7z' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Reel library</h1>
+  <p id="sum" role="status">Loading the videos…</p>
+</header>
+<nav id="channels" aria-label="Channels"></nav>
+<section id="about" hidden></section>
+<form id="filters" role="search">
+  <label class="search">Search <input id="q" type="search" placeholder="Title or name" autocomplete="off"></label>
+  <label>Status <select id="status"><option value="">Any</option><option value="ready">Ready to post</option><option value="hold">On hold</option><option value="scheduled">Being posted</option><option value="posted">Posted</option><option value="failed">Failed</option></select></label>
+  <label>Language <select id="lang"><option value="">Any</option></select></label>
+  <label>Shape <select id="shape"><option value="">Any</option><option value="tall">Vertical</option><option value="wide">Wide</option></select></label>
+  <button type="reset">Clear</button>
+</form>
+<main>
+  <ul id="grid"></ul>
+  <p id="empty" hidden>No video matches. Clear the filters to see them all.</p>
+  <button id="more" hidden>Show more</button>
+</main>
+<footer id="foot"></footer>
+<dialog id="view" aria-labelledby="v-title">
+  <div class="view">
+    <div class="player"></div>
+    <div class="info">
+      <div class="top"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><button id="close" type="button">Close</button></div>
+      <h2 id="v-title"></h2>
+      <p id="v-meta"></p>
+      <p id="v-status"></p>
+      <div id="v-body"></div>
+    </div>
+  </div>
+</dialog>
+<noscript>This page needs JavaScript to list the videos.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

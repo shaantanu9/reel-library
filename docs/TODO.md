@@ -14,6 +14,7 @@ What it is for: every owner request and everything planned but not built. Proble
 |---|---|---|---|
 | 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | 🔧 | worktree `video-hub` |
 | 2026-12-26 | "create a channel for each: vyblyst, remyind, unmute, droppe; have an API for all this to work and make it all run" | 🔧 | worktree `video-hub` |
+| 2026-12-26 | "once all videos are uploaded, find where they are and the scripts and all that was used for making them, and make a separate repo for each, so we save all that is needed to make similar videos later" | 🔧 | one private `<app>-video-kit` repo per app |
 | 2026-12-26 | "a proper html page to see all the videos live; make a UI there to know" | 🔧 | worktree `video-hub` |
 | 2026-12-26 | "each should act as a collaborator in the other videos" | 🔧 | worktree `video-hub` |
 | 2026-12-25 | add the 38 Drishan Shorts | ✅ stored and claimed by `drishan-daily-job`, which posts them to @drishanai and marks each one posted | `channels/drishan/` |
