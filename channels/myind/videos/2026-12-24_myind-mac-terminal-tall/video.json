@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-terminal-tall",
+  "channel": "myind",
+  "title": "Ask your files a question from the Terminal",
+  "language": "en",
+  "created": "2026-12-27T00:30:57+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fad46553d1db848ddd56e524642055c0fd77fb8fcff14b88b6c4aadcb76e999e",
+    "bytes": 2987130,
+    "duration_s": 32.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Ask your files a question from the Terminal",
+      "description": "You are in the Terminal. The answer is in a file.\nHands on the keys. Answers on the screen.\nThe myind command comes with Myind for Mac from the website, not the App Store one.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

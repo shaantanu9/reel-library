@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-space-learn",
+  "channel": "myind",
+  "title": "Disk almost full. Full of what?",
+  "language": "en",
+  "created": "2026-12-27T00:31:05+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b6ef55d70c2b7beda1ddc05bfa126495ab635586da6416949990c035f3dde422",
+    "bytes": 3595571,
+    "duration_s": 30.23,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Disk almost full. Full of what?",
+      "description": "Your Mac says the disk is almost full. Full of what? You own forty photos and a recipe for soup.\n\nMyind shows what takes the space, and what is safe to free.\n1. Open What to free. The safe things come first.\n2. Some of it comes back by itself, if it's ever needed.\n3. Your own files are listed apart. You check those first.\n\nShows what can be freed, sorted by how safe it is.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

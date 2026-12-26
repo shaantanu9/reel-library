@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-tabs-tall",
+  "channel": "myind",
+  "title": "Nine folder windows? Use tabs instead",
+  "language": "en",
+  "created": "2026-12-27T00:30:53+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1c6ab586551e4dc25ba2378c8420ebfa832bd2bca0afa47b01a47b705fcc7085",
+    "bytes": 5778305,
+    "duration_s": 34.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Nine folder windows? Use tabs instead",
+      "description": "You open one folder. Then another. Now you have nine windows.\nOne window. Many folders.\nClosed tabs can be brought back while Myind is open.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

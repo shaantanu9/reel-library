@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,458
+Eleven thousand files.
+
+2
+00:00:01,458 --> 00:00:03,080
+You know where four of them are.
+
+3
+00:00:03,580 --> 00:00:05,459
+And one of those is the wrong version.
+
+4
+00:00:05,960 --> 00:00:08,859
+Myind is a file manager that has read your files.
+
+5
+00:00:09,757 --> 00:00:10,801
+Ask it a question.
+
+6
+00:00:10,801 --> 00:00:12,789
+The answer comes from your own files.
+
+7
+00:00:13,757 --> 00:00:15,175
+It sorts the loose ones.
+
+8
+00:00:15,175 --> 00:00:16,960
+Nothing moves until you say so.
+
+9
+00:00:18,024 --> 00:00:20,190
+Changed your mind? Undo puts them back.
+
+10
+00:00:21,460 --> 00:00:22,940
+You don't need a better memory.
+
+11
+00:00:23,890 --> 00:00:25,638
+Meet your files again. Myind.
+
+12
+00:00:25,638 --> 00:00:26,949
+On the Mac App Store.

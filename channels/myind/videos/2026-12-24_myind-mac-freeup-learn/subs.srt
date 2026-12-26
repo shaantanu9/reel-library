@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,322
+Your disk is full.
+
+2
+00:00:01,322 --> 00:00:03,270
+In the middle of something important.
+
+3
+00:00:03,770 --> 00:00:06,150
+So you delete one photo. That should do it.
+
+4
+00:00:06,650 --> 00:00:09,710
+Myind finds what can go, and keeps one of each copy.
+
+5
+00:00:10,606 --> 00:00:11,448
+Open Clean up.
+
+6
+00:00:11,448 --> 00:00:13,380
+It has already sorted what it found.
+
+7
+00:00:14,511 --> 00:00:16,670
+Look at the copies. One of each is kept.
+
+8
+00:00:18,520 --> 00:00:19,545
+Or go one by one.
+
+9
+00:00:19,545 --> 00:00:21,439
+Left for the Trash, right to keep.
+
+10
+00:00:22,489 --> 00:00:24,839
+Keep the memories. Not both copies.
+
+11
+00:00:25,789 --> 00:00:28,440
+Make some room. Myind. On the Mac App Store.

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-memories-tall",
+  "channel": "myind",
+  "title": "What did you photograph on this day last year?",
+  "language": "en",
+  "created": "2026-12-27T00:30:31+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7f9697ed47cee3739d20fc4ebee5066d755094e17bdffa0ecdc8446f10be31bc",
+    "bytes": 4250923,
+    "duration_s": 31.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What did you photograph on this day last year?",
+      "description": "You took twelve photos of that sunset.\nYou took them to look at them.\nMade from the photos and videos on your Mac. Nothing leaves it.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

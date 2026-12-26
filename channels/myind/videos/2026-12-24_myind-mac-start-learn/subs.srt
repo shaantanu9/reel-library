@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,549
+You search for the warranty. No results.
+
+2
+00:00:03,049 --> 00:00:03,834
+Of course.
+
+3
+00:00:03,834 --> 00:00:06,669
+Past you called it scan, zero zero four two.
+
+4
+00:00:07,169 --> 00:00:09,240
+Myind finds files by what they say.
+
+5
+00:00:10,141 --> 00:00:11,846
+Choose the folders it may read.
+
+6
+00:00:11,846 --> 00:00:13,000
+It reads only those.
+
+7
+00:00:14,029 --> 00:00:16,160
+Ask for what you need, in your own words.
+
+8
+00:00:18,009 --> 00:00:18,707
+There it is.
+
+9
+00:00:18,707 --> 00:00:20,570
+And the file stays where you left it.
+
+10
+00:00:21,620 --> 00:00:23,820
+Name your files badly. We all do.
+
+11
+00:00:24,769 --> 00:00:26,608
+Find one lost file. Myind.
+
+12
+00:00:26,608 --> 00:00:28,129
+On the Mac App Store.

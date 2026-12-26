@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-freeup-learn",
+  "channel": "myind",
+  "title": "Disk full? Find the copies and keep one of each",
+  "language": "en",
+  "created": "2026-12-27T00:31:02+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a57e919d27546f7656cb4a844ea735844d859e8554ce0fc19f91f25f1d5c34ab",
+    "bytes": 3913718,
+    "duration_s": 30.53,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Disk full? Find the copies and keep one of each",
+      "description": "Your disk is full. In the middle of something important. So you delete one photo. That should do it.\n\nMyind finds what can go, and keeps one of each copy.\n1. Open Clean up. It has already sorted what it found.\n2. Look at the copies. One of each is kept.\n3. Or go one by one. Left for the Trash, right to keep.\n\nWhat you delete goes to the Trash first.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

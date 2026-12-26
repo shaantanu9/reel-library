@@ -1,0 +1,35 @@
+1
+00:00:00,300 --> 00:00:01,738
+Clean up your files, they said.
+
+2
+00:00:01,738 --> 00:00:02,879
+All of them, they meant.
+
+3
+00:00:03,379 --> 00:00:04,690
+So you made tea instead.
+
+4
+00:00:05,190 --> 00:00:07,019
+Myind shows you one file at a time.
+
+5
+00:00:07,982 --> 00:00:10,220
+One file fills the page. Yes or no?
+
+6
+00:00:13,334 --> 00:00:15,570
+Left for the Trash. Right to keep. Next.
+
+7
+00:00:18,836 --> 00:00:21,429
+Nothing moves until the end, and it asks first.
+
+8
+00:00:23,769 --> 00:00:25,589
+One file. One decision.
+
+9
+00:00:26,539 --> 00:00:29,359
+Do ten files. Myind. On the Mac App Store.

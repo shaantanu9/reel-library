@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-library-tall",
+  "channel": "myind",
+  "title": "Forty saved links? Keep what they said instead",
+  "language": "en",
+  "created": "2026-12-27T00:30:28+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4a03cde0f5f601a1de70eaa1631340eb64a4c218d5630b7e62a4aeab8f57a9a7",
+    "bytes": 5380092,
+    "duration_s": 32.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Forty saved links? Keep what they said instead",
+      "description": "You saved forty articles to read later.\nSaved is not the same as learned.\nReading a page for its points uses the AI you set up. The points stay on your Mac.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

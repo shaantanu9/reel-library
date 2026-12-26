@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,609
+An app wants to read your files. All of them.
+
+2
+00:00:03,109 --> 00:00:05,820
+Even that folder. The one called do not open.
+
+3
+00:00:06,320 --> 00:00:08,550
+Myind reads only the folders you choose.
+
+4
+00:00:09,448 --> 00:00:10,644
+They are listed here.
+
+5
+00:00:10,644 --> 00:00:12,089
+Add one, or take one away.
+
+6
+00:00:13,385 --> 00:00:15,095
+Your Mac writes the answers.
+
+7
+00:00:15,095 --> 00:00:17,190
+An AI company needs your key first.
+
+8
+00:00:18,261 --> 00:00:20,829
+One page shows what Myind keeps, and how much.
+
+9
+00:00:21,879 --> 00:00:24,019
+Some folders are nobody's business.
+
+10
+00:00:24,969 --> 00:00:26,570
+Choose your folders. Myind.
+
+11
+00:00:26,570 --> 00:00:27,850
+On the Mac App Store.

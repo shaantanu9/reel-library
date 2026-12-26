@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,141
+You unzip a file to look inside.
+
+2
+00:00:02,141 --> 00:00:03,930
+Now you have two of everything.
+
+3
+00:00:04,429 --> 00:00:05,839
+And you wanted one page.
+
+4
+00:00:06,339 --> 00:00:08,699
+Myind opens a zip like any other folder.
+
+5
+00:00:09,617 --> 00:00:10,876
+Double-click the zip.
+
+6
+00:00:10,876 --> 00:00:12,240
+It opens like a folder.
+
+7
+00:00:15,024 --> 00:00:15,826
+Look around.
+
+8
+00:00:15,826 --> 00:00:18,019
+Your Downloads folder stays as it was.
+
+9
+00:00:20,469 --> 00:00:21,122
+Making one?
+
+10
+00:00:21,122 --> 00:00:22,800
+Right-click, and choose compress.
+
+11
+00:00:25,449 --> 00:00:27,469
+Look inside. Leave it packed.
+
+12
+00:00:28,420 --> 00:00:31,280
+Open one zip. Myind. On the Mac App Store.

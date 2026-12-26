@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-tour-learn",
+  "channel": "myind",
+  "title": "Myind for Mac, the full tour: ask, clean up, sort, undo",
+  "language": "en",
+  "created": "2026-12-27T00:31:07+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4750b26535932c973e9e3ef0a753cedcac7c634de70332d58ead64a7d642dad6",
+    "bytes": 17301239,
+    "duration_s": 202.62,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Myind for Mac, the full tour: ask, clean up, sort, undo",
+      "description": "Eight small problems with files, and what Myind does about each.\n\n0:00 What Myind does\n0:23 Find a file by what it says\n0:48 Ask your files a question\n1:13 Free up space\n1:39 Sort a messy folder\n2:03 Undo a tidy-up\n2:27 See what fills your Mac\n2:52 Who reads your files\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

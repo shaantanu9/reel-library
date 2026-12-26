@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,411
+Which photo is it?
+
+2
+00:00:01,411 --> 00:00:03,370
+They are all called IMG something.
+
+3
+00:00:03,870 --> 00:00:07,349
+You open them one by one, like tiny disappointing presents.
+
+4
+00:00:07,849 --> 00:00:10,609
+Myind shows the same folder in more than one way.
+
+5
+00:00:11,505 --> 00:00:13,380
+A list, for when you know the name.
+
+6
+00:00:16,891 --> 00:00:19,539
+Pictures, for when you only know what it looked like.
+
+7
+00:00:22,386 --> 00:00:24,280
+Or columns, so you see where you are.
+
+8
+00:00:27,359 --> 00:00:29,149
+Same folder. Better look.
+
+9
+00:00:30,100 --> 00:00:31,757
+Look at one folder. Myind.
+
+10
+00:00:31,757 --> 00:00:33,130
+On the Mac App Store.

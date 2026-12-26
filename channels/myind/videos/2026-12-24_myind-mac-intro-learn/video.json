@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-intro-learn",
+  "channel": "myind",
+  "title": "A file manager that has read your files",
+  "language": "en",
+  "created": "2026-12-27T00:31:03+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "062d7dc13f19e7e37dcb4f12f84fb695a5bf551dd47636378870e5a167541cde",
+    "bytes": 3789849,
+    "duration_s": 29.07,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "A file manager that has read your files",
+      "description": "Eleven thousand files. You know where four of them are. And one of those is the wrong version.\n\nMyind is a file manager that has read your files.\n1. Ask it a question. The answer comes from your own files.\n2. It sorts the loose ones. Nothing moves until you say so.\n3. Changed your mind? Undo puts them back.\n\nReads the folders you choose, on this Mac. Sorting and undo cover the changes Myind makes.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

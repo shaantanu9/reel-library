@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:02,284
+You open one folder. Then another.
+
+2
+00:00:02,284 --> 00:00:03,839
+Now you have nine windows.
+
+3
+00:00:04,339 --> 00:00:06,799
+The one you need is behind the one you closed.
+
+4
+00:00:07,299 --> 00:00:10,169
+Myind keeps your folders in tabs, in one window.
+
+5
+00:00:11,096 --> 00:00:12,980
+Open each folder in its own tab.
+
+6
+00:00:16,487 --> 00:00:18,480
+Closed one too soon? Bring it back.
+
+7
+00:00:21,983 --> 00:00:24,350
+Forgot which one? Search your tabs by name.
+
+8
+00:00:26,920 --> 00:00:28,760
+One window. Many folders.
+
+9
+00:00:29,710 --> 00:00:31,348
+Close eight windows. Myind.
+
+10
+00:00:31,348 --> 00:00:32,659
+On the Mac App Store.

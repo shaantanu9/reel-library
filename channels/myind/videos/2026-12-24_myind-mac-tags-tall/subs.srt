@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:03,180
+You told yourself you would remember which bill is paid.
+
+2
+00:00:03,680 --> 00:00:05,599
+You remembered that you told yourself.
+
+3
+00:00:06,099 --> 00:00:08,830
+Myind marks files with the same colours as Finder.
+
+4
+00:00:09,712 --> 00:00:11,660
+Right-click the file, and choose Tags.
+
+5
+00:00:15,134 --> 00:00:17,109
+Pick a colour. This bill gets green.
+
+6
+00:00:20,593 --> 00:00:22,750
+Switch on the Tags column, and see them all.
+
+7
+00:00:25,579 --> 00:00:26,989
+Let the file remember it.
+
+8
+00:00:27,940 --> 00:00:30,809
+Tag one file. Myind. On the Mac App Store.

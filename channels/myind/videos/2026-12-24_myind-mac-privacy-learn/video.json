@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-privacy-learn",
+  "channel": "myind",
+  "title": "Who else reads your files?",
+  "language": "en",
+  "created": "2026-12-27T00:31:04+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9d5764872966f55159ce9cd940dfe922415b8f9d766aa6ba778562265191c3a3",
+    "bytes": 3864884,
+    "duration_s": 29.93,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Who else reads your files?",
+      "description": "An app wants to read your files. All of them. Even that folder. The one called do not open.\n\nMyind reads only the folders you choose.\n1. They are listed here. Add one, or take one away.\n2. Your Mac writes the answers. An AI company needs your key first.\n3. One page shows what Myind keeps, and how much.\n\nOn a Mac with Apple Intelligence, answers are written on it. Files are read on this Mac. Questions go to an AI company only with your own key, after you allow it.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

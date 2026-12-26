@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,698
+Did you commit that change?
+
+2
+00:00:01,698 --> 00:00:02,770
+You are fairly sure.
+
+3
+00:00:03,270 --> 00:00:05,549
+Fairly sure is how the last one went missing.
+
+4
+00:00:06,049 --> 00:00:07,910
+Myind shows Git right in the folder.
+
+5
+00:00:08,768 --> 00:00:10,750
+Your branch is right there, at the bottom.
+
+6
+00:00:14,233 --> 00:00:15,728
+Switch on the Git column.
+
+7
+00:00:15,728 --> 00:00:17,010
+Changed files say so.
+
+8
+00:00:19,679 --> 00:00:22,149
+Right-click for the Terminal, your editor, or Git.
+
+9
+00:00:24,660 --> 00:00:26,109
+See it before you forget it.
+
+10
+00:00:27,059 --> 00:00:29,440
+Open one project. Myind for Mac.

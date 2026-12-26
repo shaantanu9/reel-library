@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,412
+Two files. Same name. Same size.
+
+2
+00:00:02,412 --> 00:00:03,680
+Are they the same?
+
+3
+00:00:04,179 --> 00:00:06,370
+You open both and squint. Science.
+
+4
+00:00:06,870 --> 00:00:08,800
+Myind can take a file's fingerprint.
+
+5
+00:00:09,684 --> 00:00:11,119
+Open the file's properties.
+
+6
+00:00:11,119 --> 00:00:12,650
+Everything about it is there.
+
+7
+00:00:15,103 --> 00:00:16,974
+Go to hashes, and press calculate.
+
+8
+00:00:16,974 --> 00:00:18,339
+That is its fingerprint.
+
+9
+00:00:20,592 --> 00:00:22,706
+Same letters, same file. One letter off?
+
+10
+00:00:22,706 --> 00:00:23,690
+A different file.
+
+11
+00:00:25,550 --> 00:00:27,280
+Do not squint. Compare.
+
+12
+00:00:28,230 --> 00:00:31,100
+Check one file. Myind. On the Mac App Store.

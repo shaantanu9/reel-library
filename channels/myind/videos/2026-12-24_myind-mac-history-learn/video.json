@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-history-learn",
+  "channel": "myind",
+  "title": "You tidied up. Now you can't find anything",
+  "language": "en",
+  "created": "2026-12-27T00:31:03+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0dc90f778a026c526be91149153d707d703683ec0fbd35175f7c569aece1fd4e",
+    "bytes": 3001014,
+    "duration_s": 29.4,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "You tidied up. Now you can't find anything",
+      "description": "You tidied up on Sunday. It felt amazing. It's Monday. You can't find a single thing.\n\nMyind writes down what it moves, and can undo it.\n1. Open History. Everything Myind moved is listed there.\n2. Press undo. It asks once more.\n3. The files are back where they were.\n\nUndo covers the changes Myind made.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

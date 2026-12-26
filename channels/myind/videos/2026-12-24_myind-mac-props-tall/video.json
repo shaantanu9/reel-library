@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-props-tall",
+  "channel": "myind",
+  "title": "Are two files really the same? Check the fingerprint",
+  "language": "en",
+  "created": "2026-12-27T00:30:44+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bc10f7f77c4f447aa8ec179e99e5d71848b44ee52241ccb7fd56a166a9daad6e",
+    "bytes": 5535127,
+    "duration_s": 33.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Are two files really the same? Check the fingerprint",
+      "description": "Two files. Same name. Same size. Are they the same?\nDo not squint. Compare.\nProperties, Hashes: MD5, SHA-1, SHA-256, SHA-384, SHA-512 and CRC32. Paste a hash to compare.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

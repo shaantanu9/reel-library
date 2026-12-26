@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,725
+You know the button exists.
+
+2
+00:00:01,725 --> 00:00:02,960
+You used it last month.
+
+3
+00:00:03,459 --> 00:00:06,019
+It was in a menu, in a menu, behind a menu.
+
+4
+00:00:06,519 --> 00:00:09,390
+In Myind, press Command K and say what you want.
+
+5
+00:00:10,313 --> 00:00:12,289
+Press Command K, wherever you are.
+
+6
+00:00:15,671 --> 00:00:17,519
+Type a few letters of what you want.
+
+7
+00:00:21,153 --> 00:00:22,760
+Press Return, and you are there.
+
+8
+00:00:26,140 --> 00:00:27,629
+Stop looking for the button.
+
+9
+00:00:28,579 --> 00:00:30,124
+Press Command K. Myind.
+
+10
+00:00:30,124 --> 00:00:31,549
+On the Mac App Store.

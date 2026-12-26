@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:02,810
+You tidied up on Sunday. It felt amazing.
+
+2
+00:00:03,310 --> 00:00:05,480
+It's Monday. You can't find a single thing.
+
+3
+00:00:05,980 --> 00:00:08,609
+Myind writes down what it moves, and can undo it.
+
+4
+00:00:09,533 --> 00:00:10,387
+Open History.
+
+5
+00:00:10,387 --> 00:00:12,629
+Everything Myind moved is listed there.
+
+6
+00:00:13,648 --> 00:00:15,619
+Press undo. It asks once more.
+
+7
+00:00:17,516 --> 00:00:19,149
+The files are back where they were.
+
+8
+00:00:21,030 --> 00:00:23,129
+Regret nothing. Undo everything.
+
+9
+00:00:24,079 --> 00:00:25,878
+Tidy up without fear. Myind.
+
+10
+00:00:25,878 --> 00:00:27,269
+On the Mac App Store.

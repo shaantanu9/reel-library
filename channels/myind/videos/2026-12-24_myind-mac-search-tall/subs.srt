@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:01,436
+It is in Downloads.
+
+2
+00:00:01,436 --> 00:00:03,400
+That narrows it down to everything.
+
+3
+00:00:03,899 --> 00:00:05,455
+You scroll. You scroll back.
+
+4
+00:00:05,455 --> 00:00:06,809
+It was there both times.
+
+5
+00:00:07,309 --> 00:00:09,500
+Myind finds it while you type its name.
+
+6
+00:00:10,387 --> 00:00:12,169
+Open the folder, and start typing.
+
+7
+00:00:15,777 --> 00:00:17,460
+The list shrinks to what matches.
+
+8
+00:00:21,273 --> 00:00:22,589
+Pick it. That is the one.
+
+9
+00:00:26,250 --> 00:00:28,140
+Type less. Find it anyway.
+
+10
+00:00:29,089 --> 00:00:32,100
+Find one file. Myind. On the Mac App Store.

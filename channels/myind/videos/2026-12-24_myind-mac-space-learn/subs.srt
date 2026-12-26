@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,393
+Your Mac says the disk is almost full.
+
+2
+00:00:02,393 --> 00:00:03,209
+Full of what?
+
+3
+00:00:03,710 --> 00:00:06,379
+You own forty photos and a recipe for soup.
+
+4
+00:00:06,879 --> 00:00:09,990
+Myind shows what takes the space, and what is safe to free.
+
+5
+00:00:10,924 --> 00:00:13,619
+Open What to free. The safe things come first.
+
+6
+00:00:14,783 --> 00:00:17,530
+Some of it comes back by itself, if it's ever needed.
+
+7
+00:00:18,783 --> 00:00:20,508
+Your own files are listed apart.
+
+8
+00:00:20,508 --> 00:00:21,739
+You check those first.
+
+9
+00:00:22,789 --> 00:00:24,039
+It was never the soup.
+
+10
+00:00:24,989 --> 00:00:26,759
+See what fills yours. Myind.
+
+11
+00:00:26,759 --> 00:00:28,129
+On the Mac App Store.

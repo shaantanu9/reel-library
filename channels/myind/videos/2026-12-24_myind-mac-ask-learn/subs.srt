@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:02,561
+How much was the deposit? It's in a file.
+
+2
+00:00:02,561 --> 00:00:03,230
+Somewhere.
+
+3
+00:00:03,730 --> 00:00:05,414
+You have opened nine of them.
+
+4
+00:00:05,414 --> 00:00:06,730
+One was a soup recipe.
+
+5
+00:00:07,230 --> 00:00:09,689
+Myind reads your files, so you can just ask.
+
+6
+00:00:10,560 --> 00:00:12,300
+Ask the way you would ask a friend.
+
+7
+00:00:14,449 --> 00:00:16,789
+The answer comes from your own file, and names it.
+
+8
+00:00:18,481 --> 00:00:19,562
+Ask the next thing.
+
+9
+00:00:19,562 --> 00:00:21,329
+The flight leaves at seven forty.
+
+10
+00:00:22,379 --> 00:00:23,714
+You bring the question.
+
+11
+00:00:23,714 --> 00:00:25,100
+The file has the answer.
+
+12
+00:00:26,050 --> 00:00:28,920
+Ask your files. Myind. On the Mac App Store.

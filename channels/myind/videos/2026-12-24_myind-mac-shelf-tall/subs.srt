@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:03,520
+One file here, one there, and both belong somewhere else.
+
+2
+00:00:04,019 --> 00:00:07,000
+You carry them one by one, like shopping without a bag.
+
+3
+00:00:07,500 --> 00:00:08,597
+Myind has a shelf.
+
+4
+00:00:08,597 --> 00:00:10,740
+Put files on it while you walk around.
+
+5
+00:00:11,635 --> 00:00:12,970
+Put a file on the shelf.
+
+6
+00:00:17,017 --> 00:00:19,170
+Go to another folder, and add the next one.
+
+7
+00:00:22,549 --> 00:00:24,899
+Open the right folder, and press Copy here.
+
+8
+00:00:27,489 --> 00:00:29,420
+Collect first. Drop once.
+
+9
+00:00:30,370 --> 00:00:32,452
+Put one file on the shelf. Myind.
+
+10
+00:00:32,452 --> 00:00:33,840
+On the Mac App Store.

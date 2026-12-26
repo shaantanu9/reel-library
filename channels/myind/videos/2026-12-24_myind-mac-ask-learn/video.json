@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-ask-learn",
+  "channel": "myind",
+  "title": "Ask your files a question, and get the answer",
+  "language": "en",
+  "created": "2026-12-27T00:31:01+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c9e3f072b34dd394a3352d0aa5ed2d61e4820d668db859c423602046cde85ebe",
+    "bytes": 3392055,
+    "duration_s": 31.03,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Ask your files a question, and get the answer",
+      "description": "How much was the deposit? It's in a file. Somewhere. You have opened nine of them. One was a soup recipe.\n\nMyind reads your files, so you can just ask.\n1. Ask the way you would ask a friend.\n2. The answer comes from your own file, and names it.\n3. Ask the next thing. The flight leaves at seven forty.\n\nWorks on this Mac without an AI key.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

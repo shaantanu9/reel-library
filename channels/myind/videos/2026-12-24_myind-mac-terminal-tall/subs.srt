@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:01,620
+You are in the Terminal.
+
+2
+00:00:01,620 --> 00:00:02,940
+The answer is in a file.
+
+3
+00:00:03,439 --> 00:00:05,660
+So you touch the mouse. Everyone saw.
+
+4
+00:00:06,160 --> 00:00:08,009
+Myind also works in the Terminal.
+
+5
+00:00:08,917 --> 00:00:10,498
+Type myind find, and a word.
+
+6
+00:00:10,498 --> 00:00:11,570
+There is the file.
+
+7
+00:00:14,326 --> 00:00:15,581
+Or ask it a question.
+
+8
+00:00:15,581 --> 00:00:17,359
+It answers, and names the file.
+
+9
+00:00:19,812 --> 00:00:21,673
+Myind clean lists the spare files.
+
+10
+00:00:21,673 --> 00:00:22,879
+You say when they go.
+
+11
+00:00:24,760 --> 00:00:27,399
+Hands on the keys. Answers on the screen.
+
+12
+00:00:28,350 --> 00:00:30,160
+Type myind. Myind for Mac.

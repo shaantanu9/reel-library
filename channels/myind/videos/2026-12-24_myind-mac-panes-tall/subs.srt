@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:02,181
+You drag a file across the screen.
+
+2
+00:00:02,181 --> 00:00:03,250
+Your finger slips.
+
+3
+00:00:03,750 --> 00:00:06,330
+It landed in a folder. Nobody knows which.
+
+4
+00:00:06,830 --> 00:00:08,990
+Myind shows two folders side by side.
+
+5
+00:00:09,909 --> 00:00:12,439
+Open a second folder right next to the first.
+
+6
+00:00:15,264 --> 00:00:15,958
+Pick a file.
+
+7
+00:00:15,958 --> 00:00:17,579
+You still see where it is going.
+
+8
+00:00:20,832 --> 00:00:22,910
+Move it across. Now it is in Trips.
+
+9
+00:00:25,739 --> 00:00:27,780
+From here to there, and you see both.
+
+10
+00:00:28,730 --> 00:00:31,559
+Move one file. Myind. On the Mac App Store.

@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,842
+Your Mac makes a new sound.
+
+2
+00:00:01,842 --> 00:00:03,180
+It is not a good sound.
+
+3
+00:00:03,680 --> 00:00:05,660
+And your backup is from two summers ago.
+
+4
+00:00:06,160 --> 00:00:09,199
+Myind copies your folders to your own private GitHub.
+
+5
+00:00:10,086 --> 00:00:11,094
+Pick your folders.
+
+6
+00:00:11,094 --> 00:00:12,919
+They go to your own private GitHub.
+
+7
+00:00:15,497 --> 00:00:17,829
+See what is there already, folder by folder.
+
+8
+00:00:20,965 --> 00:00:23,320
+Switch on every day, and stop thinking about it.
+
+9
+00:00:25,949 --> 00:00:27,530
+The best time was yesterday.
+
+10
+00:00:28,480 --> 00:00:30,165
+Back up one folder. Myind.
+
+11
+00:00:30,165 --> 00:00:31,559
+On the Mac App Store.

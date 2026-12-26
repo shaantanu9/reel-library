@@ -1,0 +1,319 @@
+1
+00:00:00,300 --> 00:00:01,457
+Eleven thousand files.
+
+2
+00:00:01,457 --> 00:00:03,080
+You know where four of them are.
+
+3
+00:00:03,580 --> 00:00:05,458
+And one of those is the wrong version.
+
+4
+00:00:05,960 --> 00:00:08,859
+Myind is a file manager that has read your files.
+
+5
+00:00:09,756 --> 00:00:10,801
+Ask it a question.
+
+6
+00:00:10,801 --> 00:00:12,788
+The answer comes from your own files.
+
+7
+00:00:13,756 --> 00:00:15,175
+It sorts the loose ones.
+
+8
+00:00:15,175 --> 00:00:16,960
+Nothing moves until you say so.
+
+9
+00:00:18,024 --> 00:00:20,190
+Changed your mind? Undo puts them back.
+
+10
+00:00:21,460 --> 00:00:22,940
+You don't need a better memory.
+
+11
+00:00:23,940 --> 00:00:26,189
+You search for the warranty. No results.
+
+12
+00:00:26,689 --> 00:00:27,474
+Of course.
+
+13
+00:00:27,474 --> 00:00:30,309
+Past you called it scan, zero zero four two.
+
+14
+00:00:30,809 --> 00:00:32,880
+Myind finds files by what they say.
+
+15
+00:00:33,780 --> 00:00:35,486
+Choose the folders it may read.
+
+16
+00:00:35,486 --> 00:00:36,640
+It reads only those.
+
+17
+00:00:37,668 --> 00:00:39,799
+Ask for what you need, in your own words.
+
+18
+00:00:41,649 --> 00:00:42,347
+There it is.
+
+19
+00:00:42,347 --> 00:00:44,210
+And the file stays where you left it.
+
+20
+00:00:45,260 --> 00:00:47,460
+Name your files badly. We all do.
+
+21
+00:00:48,459 --> 00:00:50,720
+How much was the deposit? It's in a file.
+
+22
+00:00:50,720 --> 00:00:51,389
+Somewhere.
+
+23
+00:00:51,889 --> 00:00:53,573
+You have opened nine of them.
+
+24
+00:00:53,573 --> 00:00:54,890
+One was a soup recipe.
+
+25
+00:00:55,390 --> 00:00:57,848
+Myind reads your files, so you can just ask.
+
+26
+00:00:58,719 --> 00:01:00,459
+Ask the way you would ask a friend.
+
+27
+00:01:02,608 --> 00:01:04,948
+The answer comes from your own file, and names it.
+
+28
+00:01:06,640 --> 00:01:07,721
+Ask the next thing.
+
+29
+00:01:07,721 --> 00:01:09,489
+The flight leaves at seven forty.
+
+30
+00:01:10,539 --> 00:01:11,873
+You bring the question.
+
+31
+00:01:11,873 --> 00:01:13,259
+The file has the answer.
+
+32
+00:01:14,259 --> 00:01:15,281
+Your disk is full.
+
+33
+00:01:15,281 --> 00:01:17,229
+In the middle of something important.
+
+34
+00:01:17,729 --> 00:01:20,109
+So you delete one photo. That should do it.
+
+35
+00:01:20,609 --> 00:01:23,669
+Myind finds what can go, and keeps one of each copy.
+
+36
+00:01:24,565 --> 00:01:25,407
+Open Clean up.
+
+37
+00:01:25,407 --> 00:01:27,339
+It has already sorted what it found.
+
+38
+00:01:28,470 --> 00:01:30,629
+Look at the copies. One of each is kept.
+
+39
+00:01:32,479 --> 00:01:33,504
+Or go one by one.
+
+40
+00:01:33,504 --> 00:01:35,399
+Left for the Trash, right to keep.
+
+41
+00:01:36,448 --> 00:01:38,798
+Keep the memories. Not both copies.
+
+42
+00:01:39,799 --> 00:01:42,278
+You share your screen. And you open Downloads.
+
+43
+00:01:42,778 --> 00:01:45,006
+Invoice. Invoice, copy. Installer.
+
+44
+00:01:45,006 --> 00:01:46,150
+Everyone saw it.
+
+45
+00:01:46,650 --> 00:01:49,069
+Myind suggests a folder for each loose file.
+
+46
+00:01:49,968 --> 00:01:51,213
+Pick the messy folder.
+
+47
+00:01:51,213 --> 00:01:52,659
+The suggestions are ready.
+
+48
+00:01:53,861 --> 00:01:55,426
+See where each file would go.
+
+49
+00:01:55,426 --> 00:01:56,649
+Nothing has moved yet.
+
+50
+00:01:57,859 --> 00:01:58,591
+Press apply.
+
+51
+00:01:58,591 --> 00:02:00,448
+Everything you ticked has a folder.
+
+52
+00:02:01,500 --> 00:02:03,280
+Act like it always looked this way.
+
+53
+00:02:04,280 --> 00:02:06,790
+You tidied up on Sunday. It felt amazing.
+
+54
+00:02:07,290 --> 00:02:09,460
+It's Monday. You can't find a single thing.
+
+55
+00:02:09,960 --> 00:02:12,588
+Myind writes down what it moves, and can undo it.
+
+56
+00:02:13,513 --> 00:02:14,367
+Open History.
+
+57
+00:02:14,367 --> 00:02:16,609
+Everything Myind moved is listed there.
+
+58
+00:02:17,628 --> 00:02:19,598
+Press undo. It asks once more.
+
+59
+00:02:21,496 --> 00:02:23,129
+The files are back where they were.
+
+60
+00:02:25,009 --> 00:02:27,109
+Regret nothing. Undo everything.
+
+61
+00:02:28,110 --> 00:02:30,203
+Your Mac says the disk is almost full.
+
+62
+00:02:30,203 --> 00:02:31,019
+Full of what?
+
+63
+00:02:31,520 --> 00:02:34,188
+You own forty photos and a recipe for soup.
+
+64
+00:02:34,688 --> 00:02:37,800
+Myind shows what takes the space, and what is safe to free.
+
+65
+00:02:38,734 --> 00:02:41,429
+Open What to free. The safe things come first.
+
+66
+00:02:42,592 --> 00:02:45,340
+Some of it comes back by itself, if it's ever needed.
+
+67
+00:02:46,593 --> 00:02:48,318
+Your own files are listed apart.
+
+68
+00:02:48,318 --> 00:02:49,549
+You check those first.
+
+69
+00:02:50,598 --> 00:02:51,848
+It was never the soup.
+
+70
+00:02:52,850 --> 00:02:55,159
+An app wants to read your files. All of them.
+
+71
+00:02:55,659 --> 00:02:58,370
+Even that folder. The one called do not open.
+
+72
+00:02:58,870 --> 00:03:01,100
+Myind reads only the folders you choose.
+
+73
+00:03:01,998 --> 00:03:03,194
+They are listed here.
+
+74
+00:03:03,194 --> 00:03:04,639
+Add one, or take one away.
+
+75
+00:03:05,935 --> 00:03:07,645
+Your Mac writes the answers.
+
+76
+00:03:07,645 --> 00:03:09,740
+An AI company needs your key first.
+
+77
+00:03:10,811 --> 00:03:13,379
+One page shows what Myind keeps, and how much.
+
+78
+00:03:14,429 --> 00:03:16,569
+Some folders are nobody's business.
+
+79
+00:03:17,519 --> 00:03:19,120
+Choose your folders. Myind.
+
+80
+00:03:19,120 --> 00:03:20,400
+On the Mac App Store.

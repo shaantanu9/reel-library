@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:02,427
+Open the file. Wrong one. Close it.
+
+2
+00:00:02,427 --> 00:00:03,379
+Open the next.
+
+3
+00:00:03,879 --> 00:00:06,480
+Your Dock is bouncing. Your patience is not.
+
+4
+00:00:06,980 --> 00:00:08,980
+Myind shows the file next to the list.
+
+5
+00:00:09,898 --> 00:00:12,269
+Pick a photo. It shows up beside the list.
+
+6
+00:00:15,314 --> 00:00:17,294
+Pick the next one. Nothing opens.
+
+7
+00:00:17,294 --> 00:00:18,339
+Nothing bounces.
+
+8
+00:00:20,756 --> 00:00:22,649
+Its size and its dates are there too.
+
+9
+00:00:25,730 --> 00:00:27,859
+Look first. Open later, or never.
+
+10
+00:00:28,809 --> 00:00:30,377
+Look at one file. Myind.
+
+11
+00:00:30,377 --> 00:00:31,769
+On the Mac App Store.

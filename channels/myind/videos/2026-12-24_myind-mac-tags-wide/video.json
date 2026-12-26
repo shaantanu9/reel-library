@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-tags-wide",
+  "channel": "myind",
+  "title": "Which bill is paid? Give it a colour",
+  "language": "en",
+  "created": "2026-12-27T00:30:56+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "558f6d59511c4eb93e21c4f4f93103f350ef13eeb49a16e75058015de52cfc79",
+    "bytes": 5305909,
+    "duration_s": 32.9,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Which bill is paid? Give it a colour",
+      "description": "You told yourself you would remember which bill is paid.\nLet the file remember it.\nThese are macOS tags, the ones Finder shows. The Tags column is one of the columns you can switch on.\n\nSample files shown. Needs macOS 26 or later.\nThe voice is made on a computer (Kokoro).\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

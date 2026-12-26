@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-24-myind-mac-start-learn",
+  "channel": "myind",
+  "title": "The file is called scan_0042. Find it anyway",
+  "language": "en",
+  "created": "2026-12-27T00:31:06+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "mac-learn",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "feaf0a287c54cf23b78fceb80929f920baab736ad8ae308eab1262ff1b9dd27b",
+    "bytes": 3329363,
+    "duration_s": 30.23,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "The file is called scan_0042. Find it anyway",
+      "description": "You search for the warranty. No results. Of course. Past you called it scan_0042.\n\nMyind finds files by what they say.\n1. Choose the folders it may read. It reads only those.\n2. Ask for what you need, in your own words.\n3. There it is. And the file stays where you left it.\n\nReads the text in your documents, in the folders you choose. The first reading takes a while.\n\nShown with made-up files. Needs macOS 26 or later.\nMyind for Mac: https://apps.apple.com/app/id6829611989\nHelp: https://www.myind.ai/app-support\n\nThe voice is made on a computer (Kokoro). Music and sounds are made in code for this film.\n\nWebsite: https://apps.apple.com/app/id6829611989\n\n#myind #mac"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#mac"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://apps.apple.com/app/id6829611989"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

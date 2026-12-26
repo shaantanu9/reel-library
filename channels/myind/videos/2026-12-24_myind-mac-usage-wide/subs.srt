@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:01,392
+Your Mac is full.
+
+2
+00:00:01,392 --> 00:00:03,250
+You deleted two photos to help.
+
+3
+00:00:03,750 --> 00:00:05,269
+That gave you room for one of them.
+
+4
+00:00:05,769 --> 00:00:07,469
+Myind draws where the space went.
+
+5
+00:00:08,384 --> 00:00:09,371
+Open Disk usage.
+
+6
+00:00:09,371 --> 00:00:11,660
+The bigger the square, the more it takes.
+
+7
+00:00:13,813 --> 00:00:16,289
+Open a folder. The largest file is first.
+
+8
+00:00:19,295 --> 00:00:21,780
+One old copy of a film. There is your space.
+
+9
+00:00:24,219 --> 00:00:25,469
+Look for the big square.
+
+10
+00:00:26,420 --> 00:00:28,077
+Look at one folder. Myind.
+
+11
+00:00:28,077 --> 00:00:29,449
+On the Mac App Store.
