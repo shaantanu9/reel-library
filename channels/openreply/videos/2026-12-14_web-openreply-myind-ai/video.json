@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "openreply-2026-12-14-web-openreply-myind-ai",
+  "channel": "openreply",
+  "title": "Replies in your brand's voice, risky drafts flagged | OpenReply",
+  "language": "en",
+  "created": "2026-12-26T23:22:34+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b7f43b170732f12b83894d975fdf89e61a0c4e4a108c61baa5c8ccf9be5c2474",
+    "bytes": 21041655,
+    "duration_s": 40.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Replies in your brand's voice, risky drafts flagged | OpenReply",
+      "description": "Replies in your brand's voice, risky drafts flagged\n\n#opensource"
+    }
+  },
+  "hashtags": [
+    "#opensource"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

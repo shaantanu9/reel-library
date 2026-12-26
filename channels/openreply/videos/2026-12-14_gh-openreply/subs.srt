@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,036
+Stop hunting for posts to reply to.
+
+2
+00:00:02,900 --> 00:00:06,985
+Your customers are talking on Reddit, Hacker News and X. Missing it?
+
+3
+00:00:08,320 --> 00:00:12,654
+Meet OpenReply: finds conversations worth joining, drafts on-brand replies.
+
+4
+00:00:13,080 --> 00:00:16,531
+Free beta for Apple Silicon Macs. v0.1.23, July 2026.
+
+5
+00:00:17,160 --> 00:00:21,503
+First: searches 20+ sources and ranks posts worth replying to.
+
+6
+00:00:21,920 --> 00:00:26,095
+Then: AI agents draft replies and posts in your brand voice.
+
+7
+00:00:26,340 --> 00:00:30,509
+And: 120 MCP tools work inside Claude Code or Cursor.
+
+8
+00:00:31,090 --> 00:00:33,268
+Download it from the GitHub releases page.
+
+9
+00:00:33,840 --> 00:00:37,705
+Marketing your own product? Try it. More picks: vyblyst.com
+

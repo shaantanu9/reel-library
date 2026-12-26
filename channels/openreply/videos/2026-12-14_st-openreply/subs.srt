@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,036
+Stop hunting for posts to reply to.
+
+2
+00:00:02,900 --> 00:00:07,145
+You scroll Reddit and Hacker News for hours, hunting for people.
+
+3
+00:00:08,320 --> 00:00:13,280
+Meet OpenReply: finds conversations and drafts replies in your brand voice.
+
+4
+00:00:13,410 --> 00:00:16,604
+Free beta for Apple Silicon Macs. No sign-up.
+
+5
+00:00:17,500 --> 00:00:21,493
+First: searches 20+ sources and ranks what's worth replying to.
+
+6
+00:00:21,920 --> 00:00:26,584
+Then: your AI agents draft replies and posts. Your key or Ollama.
+
+7
+00:00:27,000 --> 00:00:31,164
+And: run it all from Claude Code or Cursor via MCP.
+
+8
+00:00:31,760 --> 00:00:33,938
+Download it from GitHub Releases.
+
+9
+00:00:34,510 --> 00:00:37,987
+Marketing your own product? Try it. More: vyblyst.com
+
