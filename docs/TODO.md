@@ -1,9 +1,12 @@
 # TODO
 
-Updated: 2026-12-25
+Updated: 2026-12-26
 What it is for: every owner request and everything planned but not built. Problems: [ISSUES.md](ISSUES.md).
 
 ## Decisions needed from the owner
+
+- Make the YouTube channels for vyblyst, unmute, droppe and remyind, and sign in once for each: [steps](youtube-channels.md).
+- 77 of the 660 new videos have no saved script, only a caption. Say if they should be transcribed.
 
 - `vyblyst` (13 videos) and `kaabil` (4): the owner will make a dedicated YouTube channel (decided 2026-12-25). Nothing
   is posted until its handle is in `channel.json` and it is signed in on the posting machine. Instagram handles too.

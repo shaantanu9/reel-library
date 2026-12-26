@@ -1,0 +1,37 @@
+# YouTube channels: what is connected and how to add one
+
+Updated: 2026-12-26
+What it is for: the owner's steps for a new channel, and which channels can post through the API today.
+Related: [README](../README.md) · [AGENTS](../AGENTS.md)
+
+| channel | YouTube | can post |
+|---|---|---|
+| myind | @myindai | yes |
+| drishan | @drishanai | yes, its daily job does |
+| shodkk | @shodkkorg | yes |
+| vyblyst, unmute, droppe | not made yet | after the steps below |
+| remyind | not made yet | no finished video yet |
+
+## Add a channel (owner, about 5 minutes each)
+
+One Google account can hold all of them.
+
+1. Open https://www.youtube.com/channel_switcher and press **Create a channel**. Give the app's name and pick a handle.
+2. Open https://www.youtube.com/verify with that channel selected and confirm the phone number. Custom thumbnails need it.
+3. Connect it. A browser opens; choose the new channel, then allow.
+
+```sh
+~/.local/share/yt-upload/venv/bin/python ~/.claude/skills/youtube-upload-api/upload.py auth --channel droppe
+```
+
+4. Save its handle in this library.
+
+```sh
+python3 lib/reel_lib.py channel droppe --youtube @thehandle --commit --push
+```
+
+## Limits
+
+- The API allows 100 uploads a day for all channels together. YouTube also has its own limit per channel, about 10 a day on a new one.
+- Every channel here starts at 2 a day. Many similar videos at once can count as spam.
+- Collaborators are invited by hand: Studio, the video, Details, Show more, Collaboration. Each invited channel must accept.
