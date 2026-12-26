@@ -8,13 +8,6 @@ root = Path(os.environ["FAKE_GH_DIR"])
 a = sys.argv[1:]
 repo = a[a.index("--repo") + 1] if "--repo" in a else None
 
-if a[:2] == ["release", "view"] and "--json" in a:
-    d = root / repo / "releases" / "download" / a[2]
-    if not d.is_dir():
-        sys.exit(1)
-    print(json.dumps({"assets": [{"name": f.name, "digest": "sha256:" + hashlib.sha256(f.read_bytes()).hexdigest()}
-                                 for f in sorted(d.iterdir())]}))
-    sys.exit(0)
 if a[:2] == ["release", "view"]:
     sys.exit(0 if (root / repo / "releases" / "download" / a[2]).is_dir() else 1)
 if a[:2] == ["release", "create"]:
@@ -28,6 +21,13 @@ if a[:2] == ["release", "upload"]:
     sys.exit(0)
 if a[0] == "api":
     path = [x for x in a[1:] if x.startswith("repos/")][0]
+    if "/releases/tags/" in path:
+        d = root / path[len("repos/"):].replace("/releases/tags/", "/releases/download/")
+        if not d.is_dir():
+            print("gh: Not Found (HTTP 404)", file=sys.stderr); sys.exit(1)
+        print(json.dumps({"assets": [{"name": f.name, "digest": "sha256:" + hashlib.sha256(f.read_bytes()).hexdigest()}
+                                     for f in sorted(d.iterdir())]}))
+        sys.exit(0)
     f = root / "api" / path.replace("/", "_")
     if "-X" not in a:
         if not f.exists():

@@ -5,6 +5,7 @@ What it is for: every problem, its cause, its fix and how far it is proven. To-d
 
 | status | issue | cause | solution | proof |
 |---|---|---|---|---|
+| ✅ | A batch upload landed, but every link was dropped again | `gh release view` 2.58 returns no checksum, so nothing matched. The stand-in in the tests did return one | Checksums come from the REST API; the stand-in now does the same | `chat-organiser` compared with GitHub's own list |
 | ❌ | One finished video cannot be read: `shodkk-explainer-mr-16x9.mp4` | The render is broken | Render it again; the tall cut is in the library | ffprobe refuses the file |
 | ✅ | On a phone the player covered the buttons under it | The video kept its own height inside the player box | The video is pinned to the box | Browser test at 390 px, light and dark |
 | ✅ | Tests failed once channels named collaborators | The test library copies one real channel | The copy has no collaborators | 24 tests pass |

@@ -39,6 +39,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -429,7 +430,11 @@ class StoreError(Exception):
 
 
 def gh(*args: str, check: bool = True) -> subprocess.CompletedProcess:
-    p = subprocess.run([GH, *args], capture_output=True, text=True, timeout=1800)
+    for wait in (2, 8, 0):   # gh now and then loses its sign-in for a moment while uploads run side by side
+        p = subprocess.run([GH, *args], capture_output=True, text=True, timeout=1800)
+        if not (wait and p.returncode and "401" in p.stderr + p.stdout):
+            break
+        time.sleep(wait)
     if check and p.returncode:
         raise StoreError(f"gh {' '.join(args[:3])}: {(p.stderr or p.stdout).strip()[:300]}")
     return p
@@ -480,13 +485,13 @@ def store_one(d: Path, v: dict, commit: bool = False, index: bool = True, stored
 
 def asset_digests(repo: str, channel: str) -> dict[str, str]:
     """name -> sha256 as GitHub computed it for the stored bytes."""
-    p = gh("release", "view", channel, "--repo", repo, "--json", "assets", check=False)
+    # the REST API, not `gh release view`: older gh versions leave the digest out there
+    p = gh("api", f"repos/{repo}/releases/tags/{channel}", check=False)
     if p.returncode:
-        return {}
-    try:
-        assets = json.loads(p.stdout).get("assets") or []
-    except ValueError:
-        return {}
+        if "404" in p.stderr + p.stdout:
+            return {}
+        raise StoreError(f"could not read the checksums of {channel}: {(p.stderr or p.stdout).strip()[:200]}")
+    assets = json.loads(p.stdout).get("assets") or []
     return {x["name"]: (x.get("digest") or "").removeprefix("sha256:") for x in assets}
 
 
@@ -636,7 +641,12 @@ def confirm_batch(ids: set[str]) -> list[str]:
         if v["id"] not in ids:
             continue
         ch = v["channel"]
-        digests.setdefault(ch, asset_digests(store_repo(), ch))
+        if ch not in digests:
+            try:
+                digests[ch] = asset_digests(store_repo(), ch)
+            except StoreError as exc:   # not confirmed: the next `store` checks again without a new upload
+                digests[ch] = {}
+                errs.append(str(exc))
         if digests[ch].get(f"{v['id']}.mp4") != v["media"]["sha256"]:
             v["media"]["url"] = None
             write_json(d / "video.json", v)

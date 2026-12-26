@@ -8,7 +8,7 @@ push() { git fetch -q origin main; git merge -q --no-edit origin/main; git push 
 push
 for c in channels/*/; do
   c=$(basename "$c")
-  python3 lib/reel_lib.py store --channel "$c" --jobs 3 --commit >/dev/null || echo "$c: some videos failed; run this again"
+  python3 lib/reel_lib.py store --channel "$c" --jobs 3 --commit | sed -n '/"errors"/,$p' || echo "$c: some videos failed; run this again"
   push
 done
 python3 lib/reel_lib.py check
