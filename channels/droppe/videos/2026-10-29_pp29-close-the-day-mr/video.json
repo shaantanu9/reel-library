@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp29-close-the-day-mr",
+  "channel": "droppe",
+  "title": "डिलिव्हरी संपली. हिशोब नाही. मुलं झोपली. मी अजून मोजतोय. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:34+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2f6c87f80d54b2dba5d86b0f1cebb134365add3d24e45bdd28bff8359c03d8e5",
+    "bytes": 6042045,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "डिलिव्हरी संपली. हिशोब नाही. मुलं झोपली. मी अजून मोजतोय. | Droppe",
+      "description": "डिलिव्हरी संपली. हिशोब नाही.\nमुलं झोपली. मी अजून मोजतोय.\nहिशोब सोपा करा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp29-close-the-day-mr-hf. Post only one of them."
+    }
+  }
+}

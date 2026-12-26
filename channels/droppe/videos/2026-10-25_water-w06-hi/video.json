@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w06-hi",
+  "channel": "droppe",
+  "title": "लड़के को कल की लिस्ट, WhatsApp पर | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:50+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "53f8bd9ebd267488f011149d1a5cbf472cbcd96b94d7a7e16c7966a27796daa2",
+    "bytes": 2951217,
+    "duration_s": 47.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "लड़के को कल की लिस्ट, WhatsApp पर | Droppe",
+      "description": "रोज़ सुबह ज़ुबानी लिस्ट?\nकैन का हिसाब, मोबाइल पर.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

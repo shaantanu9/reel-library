@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp04-proof-at-door-mr-hf",
+  "channel": "droppe",
+  "title": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं. कोणाला खोटं ठरवू? दोघंही माझे. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:13:52+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1738e9ef6f1c90ab6c066119cf218793fe121e0dd5d13c558b18a0d4efe9d110",
+    "bytes": 13587988,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं. कोणाला खोटं ठरवू? दोघंही माझे. | Droppe",
+      "description": "\"आलंच नाही.\" ड्रायव्हर म्हणतो, दिलं.\nकोणाला खोटं ठरवू? दोघंही माझे.\nपुढचा वाद नोंदीवर मिटवा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

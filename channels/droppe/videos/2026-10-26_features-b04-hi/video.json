@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-b04-hi",
+  "channel": "droppe",
+  "title": "शिकायत भूली नहीं जाती हर शिकायत एक लिस्ट में | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:18+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d8b2a9b87e80a7677c2704e13e1afaf7634f4021c4986fde3a0ffb2038803bf2",
+    "bytes": 1883413,
+    "duration_s": 31.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "शिकायत भूली नहीं जाती हर शिकायत एक लिस्ट में | Droppe",
+      "description": "\"कल से बोल रहा हूँ, कैन लीक है!\"\nग्राहक टिकता है, क्योंकि सुना जाता है.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

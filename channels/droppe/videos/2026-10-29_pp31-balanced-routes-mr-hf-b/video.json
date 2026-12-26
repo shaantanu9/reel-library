@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp31-balanced-routes-mr-hf-b",
+  "channel": "droppe",
+  "title": "एकाकडे चाळीस घरं. दुसऱ्याकडे आठ. एक दमतो. एक बसतो. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:18:07+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a8a9d1a47777364248dd50cffcb2b48c3c21e04f1d7d2a9a08e0c7d36fd2d1b3",
+    "bytes": 11421567,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "एकाकडे चाळीस घरं. दुसऱ्याकडे आठ. एक दमतो. एक बसतो. | Droppe",
+      "description": "एकाकडे चाळीस घरं. दुसऱ्याकडे आठ.\nएक दमतो. एक बसतो.\nमाहितीवर वाटप करा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp31-balanced-routes-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

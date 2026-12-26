@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp49-failed-stop-mr-hf-b",
+  "channel": "droppe",
+  "title": "गेट बंद. उत्तर नाही. मिस्ड कॉल म्हणजे नोंद नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:18:55+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b344e2a32c23b81cb590d57972f601ffe1f53e61dbb614584bacdc77faaeb6d4",
+    "bytes": 12975787,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "गेट बंद. उत्तर नाही. मिस्ड कॉल म्हणजे नोंद नाही. | Droppe",
+      "description": "गेट बंद. उत्तर नाही.\nमिस्ड कॉल म्हणजे नोंद नाही.\nप्रत्येक घर, नोंदीत.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp49-failed-stop-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w04-mr",
+  "channel": "droppe",
+  "title": "'उद्या दोन जास्त!' — एक टॅप फोनवर सांगितलं, वहीत राहिलं | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:29:48+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "66f0f6403d435de698af811bca1bc40a4900246bf74a3d58f7c6f5333b973b83",
+    "bytes": 2280527,
+    "duration_s": 49.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "'उद्या दोन जास्त!' — एक टॅप फोनवर सांगितलं, वहीत राहिलं | Droppe",
+      "description": "'उद्या दोन जार जास्त!'\nकॅनचा हिशोब, मोबाईलवर.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

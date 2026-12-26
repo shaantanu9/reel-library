@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-d1-hi",
+  "channel": "droppe",
+  "title": "droppe.app खोलिए. हिंदी चुनिए. 'मेरी दुकान / डेयरी है' दबाइए. | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:02+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6a8100b70b9a1525af38b44a4a6987ce8a164309643cd1123fd2dfe70a0eb6c7",
+    "bytes": 4217132,
+    "duration_s": 65.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "droppe.app खोलिए. हिंदी चुनिए. 'मेरी दुकान / डेयरी है' दबाइए. | Droppe",
+      "description": "droppe.app खोलिए. हिंदी चुनिए. 'मेरी दुकान / डेयरी है' दबाइए.\nकॉपी से आसान. droppe.app\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

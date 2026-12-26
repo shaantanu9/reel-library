@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-31-customer-pp06-trip-seven-bags-mr",
+  "channel": "droppe",
+  "title": "गावाहून आले. दारात 7 पिशव्या. नासलेलं दूध. माझे पैसे. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:26:37+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2ce82e69f46e6276122b880c65d3680c77718e8c4c4958feb6fc9c71f1f508ae",
+    "bytes": 7414420,
+    "duration_s": 37.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "गावाहून आले. दारात 7 पिशव्या. नासलेलं दूध. माझे पैसे. | Droppe",
+      "description": "गावाहून आले. दारात 7 पिशव्या.\nनासलेलं दूध. माझे पैसे.\nपुढच्या प्रवासाआधीच ठरवा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

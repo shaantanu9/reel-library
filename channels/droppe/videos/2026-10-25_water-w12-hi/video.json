@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w12-hi",
+  "channel": "droppe",
+  "title": "₹10 रिफ़िल भी हिसाब में गल्ले में पैसे, कॉपी ख़ाली | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:30:30+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bf300c1bd1d00d8c6715a385be7986cc6b13103f8fadce3e81aaa703c6c962d7",
+    "bytes": 2418626,
+    "duration_s": 48.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "₹10 रिफ़िल भी हिसाब में गल्ले में पैसे, कॉपी ख़ाली | Droppe",
+      "description": "₹10 के रिफ़िल, कितने हुए?\nकैन का हिसाब, मोबाइल पर.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

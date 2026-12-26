@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp45-ready-to-grow-mr",
+  "channel": "droppe",
+  "title": "ग्राहक वाढले. गोंधळ तसाच. वाढायची भीती वाटते. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:13:37+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a3e88c314bba906dc017d53b60172ac1a373b2fab23e9fe37c3496e9e23cc771",
+    "bytes": 6145834,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ग्राहक वाढले. गोंधळ तसाच. वाढायची भीती वाटते. | Droppe",
+      "description": "ग्राहक वाढले. गोंधळ तसाच.\nवाढायची भीती वाटते.\nबिनधास्त वाढा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp45-ready-to-grow-mr-hf. Post only one of them."
+    }
+  }
+}

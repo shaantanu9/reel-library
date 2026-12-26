@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-b03-mr",
+  "channel": "droppe",
+  "title": "जुनी यादी, एकदम आत Excel / CSV यादी जोडा | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:17+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6049b982572a36e653980c2dd38c3ceec6c3f8072e5b07ff42df910d391513d4",
+    "bytes": 1944097,
+    "duration_s": 37.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "जुनी यादी, एकदम आत Excel / CSV यादी जोडा | Droppe",
+      "description": "200 गिऱ्हाईक, एकेक लिहायचे?\nजुनी वही, एकदा आत.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

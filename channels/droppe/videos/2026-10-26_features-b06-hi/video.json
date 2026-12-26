@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-b06-hi",
+  "channel": "droppe",
+  "title": "जितना ऑर्डर, उतनी ही ख़रीद कल का मेन्यू, भाव की रेंज के साथ | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:22+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bcb59c750832c34f6ec503cd5c5c79aaff377cccb356e1aea50a47a314d724ba",
+    "bytes": 2881127,
+    "duration_s": 36.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "जितना ऑर्डर, उतनी ही ख़रीद कल का मेन्यू, भाव की रेंज के साथ | Droppe",
+      "description": "शाम को बची सब्ज़ी फेंकनी?\nजितना ऑर्डर, उतनी ही ख़रीद.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

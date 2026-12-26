@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-r3-hi",
+  "channel": "droppe",
+  "title": "महीना ख़त्म, और बिल के लिए घर-घर चक्कर. | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:27+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "23ba25ab426abda4d82d10c0d8fa36d4cd43948cadbdc7f3f479898879268632",
+    "bytes": 1721642,
+    "duration_s": 27.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "महीना ख़त्म, और बिल के लिए घर-घर चक्कर. | Droppe",
+      "description": "महीना ख़त्म, और बिल के लिए घर-घर चक्कर.\nअख़बार का हिसाब, आसान. droppe.app\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

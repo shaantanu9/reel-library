@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp39-find-customer-fast-mr-hf-b",
+  "channel": "droppe",
+  "title": "\"माझी ऑर्डर?\" अजून शोधतोय. ताई फोनवर थांबल्यात. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:18:35+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "72fefb626d3c563aa3e8a26e31f8386e9e83ef43a8d1e1b56ddd83e21fb943df",
+    "bytes": 11683045,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"माझी ऑर्डर?\" अजून शोधतोय. ताई फोनवर थांबल्यात. | Droppe",
+      "description": "\"माझी ऑर्डर?\" अजून शोधतोय.\nताई फोनवर थांबल्यात.\nउत्तर एका नोंदीतून.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp39-find-customer-fast-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp07-paused-customers-mr-hf-b",
+  "channel": "droppe",
+  "title": "ते गावाला. आम्ही दारात उभे. त्यांनी सांगितलं होतं. मीच विसरलो. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:16:52+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "36ca3e1b7f324c83148395a0af6851eb3310df92d3023b5bb10d801daf806b13",
+    "bytes": 12329073,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ते गावाला. आम्ही दारात उभे. त्यांनी सांगितलं होतं. मीच विसरलो. | Droppe",
+      "description": "ते गावाला. आम्ही दारात उभे.\nत्यांनी सांगितलं होतं. मीच विसरलो.\nएकही फेरी वाया नको.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp07-paused-customers-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-b02-hi",
+  "channel": "droppe",
+  "title": "डिलीवरी बॉय को लिंक, उसे उसके स्टॉप | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:13+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "51384d48b25bc86786355cd84a76b4beb26431e44ac1598889fc29303302bfbe",
+    "bytes": 1781678,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "डिलीवरी बॉय को लिंक, उसे उसके स्टॉप | Droppe",
+      "description": "\"आज किसके यहाँ जाना है?\" — रोज़ सुबह यही फ़ोन\nसुबह के फ़ोन कम.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

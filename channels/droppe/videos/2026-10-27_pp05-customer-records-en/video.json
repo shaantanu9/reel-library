@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-27-pp05-customer-records-en",
+  "channel": "droppe",
+  "title": "Kiran's plan? Somewhere in a notebook. The notebook went home with Raju. | Droppe",
+  "language": "en",
+  "created": "2026-12-26T23:19:11+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2c2be6669d10791640f7f05403de9bec1b64d4233789b7081cab4e24236b91b3",
+    "bytes": 4111031,
+    "duration_s": 21.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Kiran's plan? Somewhere in a notebook. The notebook went home with Raju. | Droppe",
+      "description": "Kiran's plan? Somewhere in a notebook.\nThe notebook went home with Raju.\nBring customer records into Droppe.\n\nScreens show sample data.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

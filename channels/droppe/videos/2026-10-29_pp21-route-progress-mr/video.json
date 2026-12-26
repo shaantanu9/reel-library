@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp21-route-progress-mr",
+  "channel": "droppe",
+  "title": "दुपारचे दोन. किती झालं? माहीत नाही. आता फोन सुरू. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:21+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a0b8954e386f7745abea7739c98adce6cea307e5edf8699d243fee98858c60fc",
+    "bytes": 6497815,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दुपारचे दोन. किती झालं? माहीत नाही. आता फोन सुरू. | Droppe",
+      "description": "दुपारचे दोन. किती झालं? माहीत नाही.\nआता फोन सुरू.\nफोनशिवाय कामावर नजर.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp21-route-progress-mr-hf. Post only one of them."
+    }
+  }
+}

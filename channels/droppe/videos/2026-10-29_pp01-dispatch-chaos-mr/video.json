@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp01-dispatch-chaos-mr",
+  "channel": "droppe",
+  "title": "सकाळी 6. 14 मेसेज. माझी सकाळ गेली. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:11:48+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "271af706552134bc8996617a58e07ad35d92720681c8da785e9644eee039f91b",
+    "bytes": 6519198,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सकाळी 6. 14 मेसेज. माझी सकाळ गेली. | Droppe",
+      "description": "सकाळी 6. 14 मेसेज.\nमाझी सकाळ गेली.\nरोजचं वाटप Droppe वर.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp01-dispatch-chaos-mr-hf. Post only one of them."
+    }
+  }
+}

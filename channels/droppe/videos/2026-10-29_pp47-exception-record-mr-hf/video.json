@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp47-exception-record-mr-hf",
+  "channel": "droppe",
+  "title": "\"घरी कोणी नव्हतं.\" लक्षात ठेवेन. मी कधीच लक्षात ठेवत नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:16:38+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "95086547746293cf45f1fa191ef4e6a282f0c419edd5b2da58d89261f2447bc9",
+    "bytes": 11944658,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"घरी कोणी नव्हतं.\" लक्षात ठेवेन. मी कधीच लक्षात ठेवत नाही. | Droppe",
+      "description": "\"घरी कोणी नव्हतं.\" लक्षात ठेवेन.\nमी कधीच लक्षात ठेवत नाही.\nआठवणीवर सोडू नका.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp20-dispatch-routine-mr-hf-b",
+  "channel": "droppe",
+  "title": "सहा फोन. सहा ड्रायव्हर. रोज. रोज शून्यापासून सुरुवात. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:17:24+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b3742a47272166a9e093072d93480a4a9ee0d3425897451aa1796f1c119f69f2",
+    "bytes": 12682131,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सहा फोन. सहा ड्रायव्हर. रोज. रोज शून्यापासून सुरुवात. | Droppe",
+      "description": "सहा फोन. सहा ड्रायव्हर. रोज.\nरोज शून्यापासून सुरुवात.\nसकाळ ठरलेली.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp20-dispatch-routine-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

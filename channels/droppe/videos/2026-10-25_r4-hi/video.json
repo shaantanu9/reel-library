@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-r4-hi",
+  "channel": "droppe",
+  "title": "होटल वाले का कितना बाकी? कॉपी ढूँढो… | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:33+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3fc8699f6bb00d799d284d8a0d694fd1b6db40dbb2413ff079cde0edd319dcba",
+    "bytes": 1360486,
+    "duration_s": 20.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "होटल वाले का कितना बाकी? कॉपी ढूँढो… | Droppe",
+      "description": "होटल वाले का कितना बाकी? कॉपी ढूँढो…\nसब्ज़ी वालों का हिसाब, मोबाइल पर. droppe.app\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

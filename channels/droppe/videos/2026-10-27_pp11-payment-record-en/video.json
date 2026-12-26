@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-27-pp11-payment-record-en",
+  "channel": "droppe",
+  "title": "Month-end. A shoebox of receipts. Another Sunday gone to sums. | Droppe",
+  "language": "en",
+  "created": "2026-12-26T23:19:19+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9ae578e3fdee534f4c2efa48987b60294c7ab98a9839a62e232e76850dc44623",
+    "bytes": 4086937,
+    "duration_s": 21.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Month-end. A shoebox of receipts. Another Sunday gone to sums. | Droppe",
+      "description": "Month-end. A shoebox of receipts.\nAnother Sunday gone to sums.\nKeep payments easier to review.\n\nScreens show sample data.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

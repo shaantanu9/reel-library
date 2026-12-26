@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-pains-p06-mr",
+  "channel": "droppe",
+  "title": "तक्रार केली, कोणी ऐकलं? दुकानाच्या पानावर: तक्रार | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:50+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "pains",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2576f835d50001339eab4c245414114e2dfc8ba8218f6da521662c35ac4b63cd",
+    "bytes": 1799064,
+    "duration_s": 32.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "तक्रार केली, कोणी ऐकलं? दुकानाच्या पानावर: तक्रार | Droppe",
+      "description": "तक्रार केली, कोणी ऐकलंच नाही?\nतुमची तक्रार हरवत नाही.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

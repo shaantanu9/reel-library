@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-pains-p02-mr",
+  "channel": "droppe",
+  "title": "उन्हाळ्यात फोनच फोन? गिऱ्हाईक स्वतः कॅन बुक करतं | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:43+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "pains",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2cb16926e5cb634b2394e8ddf156a8c9a1bd38e4fffb16c3ca4c7ea2e20ca019",
+    "bytes": 1876620,
+    "duration_s": 30.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "उन्हाळ्यात फोनच फोन? गिऱ्हाईक स्वतः कॅन बुक करतं | Droppe",
+      "description": "उन्हाळा: दिवसभर फोनच फोन\nफोन कमी, कॅन वेळेवर.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-27-pp01-dispatch-chaos-en",
+  "channel": "droppe",
+  "title": "6 AM. 14 messages. Zero orders packed. My morning is gone already. | Droppe",
+  "language": "en",
+  "created": "2026-12-26T23:19:00+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c50c80f4dc1cb69024248123f8e081f307818d968e48d183cfc0bf89e4026376",
+    "bytes": 4197413,
+    "duration_s": 21.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "6 AM. 14 messages. Zero orders packed. My morning is gone already. | Droppe",
+      "description": "6 AM. 14 messages. Zero orders packed.\nMy morning is gone already.\nRun daily dispatch with Droppe.\n\nScreens show sample data.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

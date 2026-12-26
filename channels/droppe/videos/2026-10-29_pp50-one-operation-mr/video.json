@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp50-one-operation-mr",
+  "channel": "droppe",
+  "title": "सगळीकडे गोंधळ. मी बुडतोय. काहीच जोडलेलं नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:13:47+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "dfe9c6796c121be277ffdeae92ad957dad726b71581f2796e4491c789a252e03",
+    "bytes": 6863035,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सगळीकडे गोंधळ. मी बुडतोय. काहीच जोडलेलं नाही. | Droppe",
+      "description": "सगळीकडे गोंधळ. मी बुडतोय.\nकाहीच जोडलेलं नाही.\nधंदा चालवा Droppe वर.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp50-one-operation-mr-hf. Post only one of them."
+    }
+  }
+}

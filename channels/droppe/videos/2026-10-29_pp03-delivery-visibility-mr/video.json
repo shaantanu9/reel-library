@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp03-delivery-visibility-mr",
+  "channel": "droppe",
+  "title": "नववा फोन: कुठे आहे? हातात कॅन. कानाला फोन. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:11:52+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5ef5b409e8428958eae02d03ea6066a47702c68c914c301b38298ab939ba4aa7",
+    "bytes": 6315669,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "नववा फोन: कुठे आहे? हातात कॅन. कानाला फोन. | Droppe",
+      "description": "नववा फोन: कुठे आहे?\nहातात कॅन. कानाला फोन.\nडिलिव्हरीची माहिती सोपी करा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp03-delivery-visibility-mr-hf. Post only one of them."
+    }
+  }
+}

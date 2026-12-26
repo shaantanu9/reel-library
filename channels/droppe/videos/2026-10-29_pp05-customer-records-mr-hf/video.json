@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp05-customer-records-mr-hf",
+  "channel": "droppe",
+  "title": "किरणचा प्लॅन? कुठल्या वहीत? वही राजूच्या घरी गेली. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:13:53+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "418743a594ff9687cff6c2878e6f3bb374d9249a1212ab2ab19f4210c0e9976c",
+    "bytes": 12563266,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "किरणचा प्लॅन? कुठल्या वहीत? वही राजूच्या घरी गेली. | Droppe",
+      "description": "किरणचा प्लॅन? कुठल्या वहीत?\nवही राजूच्या घरी गेली.\nग्राहकांची नोंद Droppe मध्ये.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

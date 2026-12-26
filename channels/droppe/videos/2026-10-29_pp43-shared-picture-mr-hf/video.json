@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp43-shared-picture-mr-hf",
+  "channel": "droppe",
+  "title": "\"स्क्रीनशॉट पाठवा.\" पुन्हा. माझा दिवस, धूसर स्क्रीनशॉटमध्ये. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:16:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9effb0354dfc6f8a3d482fb5dfa14c79ace156f6c951cef7a3864c425798229d",
+    "bytes": 11259168,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"स्क्रीनशॉट पाठवा.\" पुन्हा. माझा दिवस, धूसर स्क्रीनशॉटमध्ये. | Droppe",
+      "description": "\"स्क्रीनशॉट पाठवा.\" पुन्हा.\nमाझा दिवस, धूसर स्क्रीनशॉटमध्ये.\nटीम एकाच पानावर.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

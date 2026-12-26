@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w09-mr",
+  "channel": "droppe",
+  "title": "गिऱ्हाईकाला त्याचा हिशोब, एका लिंकवर | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:30:06+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d44b8caad37efe1229117bd731a701addbd1f9eca5a7f94a70987dea3b261622",
+    "bytes": 2418900,
+    "duration_s": 48.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "गिऱ्हाईकाला त्याचा हिशोब, एका लिंकवर | Droppe",
+      "description": "'१२ तारखेला जार आलाच नाही!'\nकॅनचा हिशोब, मोबाईलवर.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

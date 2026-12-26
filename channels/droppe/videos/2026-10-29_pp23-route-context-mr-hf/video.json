@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp23-route-context-mr-hf",
+  "channel": "droppe",
+  "title": "ताई थांबल्यात. ड्रायव्हर कुठे? कोणत्या घरी, काहीच कळत नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:14:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "96697aaf9e5f9150ebd3d3cfd4792d076d2309777fdc5d401d0cf182c42ab825",
+    "bytes": 14161101,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ताई थांबल्यात. ड्रायव्हर कुठे? कोणत्या घरी, काहीच कळत नाही. | Droppe",
+      "description": "ताई थांबल्यात. ड्रायव्हर कुठे?\nकोणत्या घरी, काहीच कळत नाही.\nरूटच्या जवळ राहा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

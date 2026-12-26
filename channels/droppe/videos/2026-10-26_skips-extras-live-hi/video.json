@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-skips-extras-live-hi",
+  "channel": "droppe",
+  "title": "ग्राहक बोले कल मत देना? एक टैप | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:19:28+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "droppe",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "517d3f2ac2ab9ec37e02920a45d44f1974be78cbd00b689bd9a9f3b203bb75a5",
+    "bytes": 2406842,
+    "duration_s": 39.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ग्राहक बोले कल मत देना? एक टैप | Droppe",
+      "description": "ग्राहक बोले कल मत देना? एक टैप\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

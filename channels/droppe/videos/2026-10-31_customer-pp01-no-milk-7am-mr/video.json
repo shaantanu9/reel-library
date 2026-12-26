@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-31-customer-pp01-no-milk-7am-mr",
+  "channel": "droppe",
+  "title": "सात वाजले. दूध नाही. मुलगा उपाशी गेला. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:26:35+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ea55839996d4c49a328ea05ac8bf918056f993b926e9e80f3be17ee4ae723352",
+    "bytes": 7766404,
+    "duration_s": 37.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सात वाजले. दूध नाही. मुलगा उपाशी गेला. | Droppe",
+      "description": "सात वाजले. दूध नाही.\nमुलगा उपाशी गेला.\nउद्या सकाळी पुन्हा तीच वाट.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

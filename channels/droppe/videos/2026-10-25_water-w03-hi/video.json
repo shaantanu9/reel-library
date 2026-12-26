@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w03-hi",
+  "channel": "droppe",
+  "title": "पानी बंद किया, जार अब भी उसके पास | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:45+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "71141c01e52e5611bb9f3d9a301459a3300816f4ea7ebf7619d65dcfcf98ef3e",
+    "bytes": 2479756,
+    "duration_s": 48.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पानी बंद किया, जार अब भी उसके पास | Droppe",
+      "description": "उसने पानी बंद किया…\nकैन का हिसाब, मोबाइल पर.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

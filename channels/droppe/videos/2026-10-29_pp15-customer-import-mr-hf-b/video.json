@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp15-customer-import-mr-hf-b",
+  "channel": "droppe",
+  "title": "47 वा ग्राहक. अजून टाइपिंग. बदलणं म्हणजे दुसरी नोकरी. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:17:10+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ab8f26ccc324e690dbd051a83bb92355fe308b2900b97b7d0f4c0234a097eb77",
+    "bytes": 13070157,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "47 वा ग्राहक. अजून टाइपिंग. बदलणं म्हणजे दुसरी नोकरी. | Droppe",
+      "description": "47 वा ग्राहक. अजून टाइपिंग.\nबदलणं म्हणजे दुसरी नोकरी.\nवही एकदाच आत घ्या.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp15-customer-import-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp36-idle-to-useful-mr-hf",
+  "channel": "droppe",
+  "title": "ट्रक रिकामा. कॅन कुठे? आमचेच, पण इथे नाहीत. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:15:59+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2f4dabee50c3e0678192538baa4dd78605f7c1baf05191c552cd05f5ffdc923d",
+    "bytes": 12412388,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ट्रक रिकामा. कॅन कुठे? आमचेच, पण इथे नाहीत. | Droppe",
+      "description": "ट्रक रिकामा. कॅन कुठे?\nआमचेच, पण इथे नाहीत.\nआपले कॅन परत आणा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

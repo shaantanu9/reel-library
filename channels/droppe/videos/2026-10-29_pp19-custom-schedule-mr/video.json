@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp19-custom-schedule-mr",
+  "channel": "droppe",
+  "title": "दर दुसरा शुक्रवार. हाच का? फक्त एका चॅटला आठवतं. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:17+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b239bb6c19edba1ca5663febdee1cc5b08033364e0e39bcbc2a15f2482c3769c",
+    "bytes": 5588379,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दर दुसरा शुक्रवार. हाच का? फक्त एका चॅटला आठवतं. | Droppe",
+      "description": "दर दुसरा शुक्रवार. हाच का?\nफक्त एका चॅटला आठवतं.\nआठवण नको. नोंद हवी.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp19-custom-schedule-mr-hf. Post only one of them."
+    }
+  }
+}

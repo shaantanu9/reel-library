@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-r1-hi",
+  "channel": "droppe",
+  "title": "सुबह छह बजे फ़ोन: कल दूध मत देना. | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:13+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7bde2444ec305d2ffb6bc35f0f59260428ab626c7de1ba1a78757fda92b4a513",
+    "bytes": 1343104,
+    "duration_s": 24.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सुबह छह बजे फ़ोन: कल दूध मत देना. | Droppe",
+      "description": "सुबह छह बजे फ़ोन: कल दूध मत देना.\nदूध का हिसाब, मोबाइल पर. droppe.app\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

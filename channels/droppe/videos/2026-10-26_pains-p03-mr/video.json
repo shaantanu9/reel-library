@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-pains-p03-mr",
+  "channel": "droppe",
+  "title": "दिवाळीला दुकान बंद — दोनशे फोन? | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:45+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "pains",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "47c15386c84b2b67ab35293d62973ff33176abbd53818d9be737308d492c5613",
+    "bytes": 1559326,
+    "duration_s": 30.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दिवाळीला दुकान बंद — दोनशे फोन? | Droppe",
+      "description": "दिवाळीला दुकान बंद — दोनशे फोन?\nसुट्टी सांगा, एकदाच.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

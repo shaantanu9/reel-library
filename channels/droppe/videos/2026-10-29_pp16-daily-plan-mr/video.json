@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp16-daily-plan-mr",
+  "channel": "droppe",
+  "title": "कागदावर हो. फोनवर नाही. ड्रायव्हर चुकीचं घेतो. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:12+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b9aac996e5e10f02b2d2053f9574042cc4babb0a2047b829ff68df5b55ad28e2",
+    "bytes": 6455001,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "कागदावर हो. फोनवर नाही. ड्रायव्हर चुकीचं घेतो. | Droppe",
+      "description": "कागदावर हो. फोनवर नाही.\nड्रायव्हर चुकीचं घेतो.\nएकच यादी. एकच सत्य.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp16-daily-plan-mr-hf. Post only one of them."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp25-clear-handoffs-mr-hf-b",
+  "channel": "droppe",
+  "title": "\"मला वाटलं, तू फोन केलास.\" कोणीच नाही. ग्राहक गेला. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:17:37+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "172186b031e5a8111b11b16d2107e5a6605eb050701374655b64b1a02ba167e6",
+    "bytes": 11494722,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"मला वाटलं, तू फोन केलास.\" कोणीच नाही. ग्राहक गेला. | Droppe",
+      "description": "\"मला वाटलं, तू फोन केलास.\"\nकोणीच नाही. ग्राहक गेला.\nजबाबदारी स्पष्ट.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp25-clear-handoffs-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

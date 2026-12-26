@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp28-see-patterns-mr",
+  "channel": "droppe",
+  "title": "इतकं काम. नफा? माहीत नाही. माझ्या शीट्स काही सांगत नाहीत. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:32+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6d04d7033636b34b5b201665e3773cd5873228bc1ae4cb5925d7c3f82bda84e7",
+    "bytes": 6090628,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "इतकं काम. नफा? माहीत नाही. माझ्या शीट्स काही सांगत नाहीत. | Droppe",
+      "description": "इतकं काम. नफा? माहीत नाही.\nमाझ्या शीट्स काही सांगत नाहीत.\nधंदा स्पष्ट बघा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp28-see-patterns-mr-hf. Post only one of them."
+    }
+  }
+}

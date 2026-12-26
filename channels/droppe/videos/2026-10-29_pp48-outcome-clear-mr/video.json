@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp48-outcome-clear-mr",
+  "channel": "droppe",
+  "title": "पोचली? चुकली? कोणालाच माहीत नाही. आणि ग्राहक मलाच विचारतो. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:13:44+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b3455397323ae8d734985e3a64de57e373971e3faf2c5a684beb699250a3218b",
+    "bytes": 5720490,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पोचली? चुकली? कोणालाच माहीत नाही. आणि ग्राहक मलाच विचारतो. | Droppe",
+      "description": "पोचली? चुकली? कोणालाच माहीत नाही.\nआणि ग्राहक मलाच विचारतो.\nप्रत्येक निकाल स्पष्ट.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp48-outcome-clear-mr-hf. Post only one of them."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-27-pp03-delivery-visibility-en",
+  "channel": "droppe",
+  "title": "The ninth \"where is it?\" call. Hands full. Phone ringing. | Droppe",
+  "language": "en",
+  "created": "2026-12-26T23:19:04+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c2a3c10e0bd6cdb6bf2953fb7c113a48a889166b30c9b2cc4171f2d34b4cee73",
+    "bytes": 4121445,
+    "duration_s": 21.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "The ninth \"where is it?\" call. Hands full. Phone ringing. | Droppe",
+      "description": "The ninth \"where is it?\" call.\nHands full. Phone ringing.\nMake delivery updates easier to follow.\n\nScreens show sample data.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp22-see-exceptions-mr-hf",
+  "channel": "droppe",
+  "title": "रात्रीचे आठ. \"कोणी आलंच नाही.\" दुपारी सुटलं असतं. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:14:28+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "2-hyperframes-hook-A",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c758c7f09bcf7bf38ce1669651e7a3b78b9715952e911f306ccfff61f6617427",
+    "bytes": 11619566,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "रात्रीचे आठ. \"कोणी आलंच नाही.\" दुपारी सुटलं असतं. | Droppe",
+      "description": "रात्रीचे आठ. \"कोणी आलंच नाही.\"\nदुपारी सुटलं असतं.\nअडचण लपू देऊ नका.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

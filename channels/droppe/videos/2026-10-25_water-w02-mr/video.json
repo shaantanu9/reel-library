@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w02-mr",
+  "channel": "droppe",
+  "title": "'दोनच जार घेतले होते!' — तारीखवार पुरावा | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:29:43+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce7b857a8beaab4437cc4c437935eb8802a21631222b6260a24ceb938a5514c1",
+    "bytes": 2600028,
+    "duration_s": 49.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "'दोनच जार घेतले होते!' — तारीखवार पुरावा | Droppe",
+      "description": "'दोनच जार घेतले होते!'\nकॅनचा हिशोब, मोबाईलवर.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

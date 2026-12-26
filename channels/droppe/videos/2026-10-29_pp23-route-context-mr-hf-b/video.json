@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp23-route-context-mr-hf-b",
+  "channel": "droppe",
+  "title": "ताई थांबल्यात. ड्रायव्हर कुठे? कोणत्या घरी, काहीच कळत नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:17:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4f9e4b137a467c58a455de88630d85dcc9a56217a48a8d24b44cb9cc60dfd06b",
+    "bytes": 14293585,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ताई थांबल्यात. ड्रायव्हर कुठे? कोणत्या घरी, काहीच कळत नाही. | Droppe",
+      "description": "ताई थांबल्यात. ड्रायव्हर कुठे?\nकोणत्या घरी, काहीच कळत नाही.\nरूटच्या जवळ राहा.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp23-route-context-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

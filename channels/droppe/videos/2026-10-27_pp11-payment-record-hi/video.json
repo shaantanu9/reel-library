@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-27-pp11-payment-record-hi",
+  "channel": "droppe",
+  "title": "महीने का आख़िर. रसीदों का ढेर. रविवार हिसाब में गया. | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:19:23+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7f8955aa7329adc1c42578ad9fda9795304a9f75f27bba37e079f491f6a73e64",
+    "bytes": 4128546,
+    "duration_s": 22.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "महीने का आख़िर. रसीदों का ढेर. रविवार हिसाब में गया. | Droppe",
+      "description": "महीने का आख़िर. रसीदों का ढेर.\nरविवार हिसाब में गया.\nअगला रविवार आपका.\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

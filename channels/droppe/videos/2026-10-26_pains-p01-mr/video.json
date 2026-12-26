@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-pains-p01-mr",
+  "channel": "droppe",
+  "title": "वही भिजली तर? हिशोब तुमच्या खात्यात, वहीत नाही | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:40+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "pains",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "656b1a98f1d1de80a3de555f28f59dde5b1e7b86a134d16a4c1b63bafca5cd6d",
+    "bytes": 1552567,
+    "duration_s": 30.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "वही भिजली तर? हिशोब तुमच्या खात्यात, वहीत नाही | Droppe",
+      "description": "\"वही भिजली, सगळा हिशोब गेला!\"\nहिशोब सुरक्षित, फोन बदलला तरी.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

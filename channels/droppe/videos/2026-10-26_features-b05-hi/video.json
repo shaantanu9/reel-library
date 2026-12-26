@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-b05-hi",
+  "channel": "droppe",
+  "title": "महीने में सच में कितना बचा? जमा, ख़र्च, बचा — एक पेज पर | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:20+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "aff8e8ab13db0f560743e95f028908ce2639394be9a3e9ccd6c402085f3256e0",
+    "bytes": 1840228,
+    "duration_s": 31.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "महीने में सच में कितना बचा? जमा, ख़र्च, बचा — एक पेज पर | Droppe",
+      "description": "महीने में सच में कितना बचा?\nधंधे का सच्चा हिसाब.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

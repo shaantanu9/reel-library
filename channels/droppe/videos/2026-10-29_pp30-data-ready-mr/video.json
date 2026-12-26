@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp30-data-ready-mr",
+  "channel": "droppe",
+  "title": "मध्यरात्र. अजून आकडे कॉपी करतोय. माझाच डेटा, अडकलेला. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:12:36+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "1-classic",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f023bb9a936f138e5b39d13e7aaf2c444f4b1c6d461314d13fe51be29f62dee3",
+    "bytes": 5626964,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "मध्यरात्र. अजून आकडे कॉपी करतोय. माझाच डेटा, अडकलेला. | Droppe",
+      "description": "मध्यरात्र. अजून आकडे कॉपी करतोय.\nमाझाच डेटा, अडकलेला.\nडेटा तुमचा. तुमच्यासोबत.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Older style of pp30-data-ready-mr-hf. Post only one of them."
+    }
+  }
+}

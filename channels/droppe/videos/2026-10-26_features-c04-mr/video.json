@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-c04-mr",
+  "channel": "droppe",
+  "title": "किती बाकी? एका पानावर बाकी किती, कोणत्या दुकानाची — लगेच दिसतं | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:28:35+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "21e5ba0af24dd7dd2891f81c4f60eecc7e9a99b3b83f85d6cd19215e244321e5",
+    "bytes": 1789520,
+    "duration_s": 33.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "किती बाकी? एका पानावर बाकी किती, कोणत्या दुकानाची — लगेच दिसतं | Droppe",
+      "description": "\"महिन्याचे किती झाले हो?\"\nहिशोब स्पष्ट, वाद नाही.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

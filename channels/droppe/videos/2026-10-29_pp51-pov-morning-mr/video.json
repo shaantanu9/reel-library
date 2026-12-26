@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp51-pov-morning-mr",
+  "channel": "droppe",
+  "title": "POV: you run a delivery business. Every. Single. Morning. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:27:03+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c19e16082f82d898c790f37cf18942bb19f492a2efb36f275f7091af8c69da71",
+    "bytes": 4922746,
+    "duration_s": 24.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "POV: you run a delivery business. Every. Single. Morning. | Droppe",
+      "description": "POV: you run a delivery business.\nEvery. Single. Morning.\nStart the day with Droppe.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-water-w11-mr",
+  "channel": "droppe",
+  "title": "वहीतली नावं, मोबाईलवर — पेस्ट करा | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:30:28+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "water",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0dec44fcd19604929788d038b92e2896461a84ab40cd255ceafa43ff5a9cbd69",
+    "bytes": 2350795,
+    "duration_s": 49.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "वहीतली नावं, मोबाईलवर — पेस्ट करा | Droppe",
+      "description": "८० नावं टाईप? वेळ कुठे?\nकॅनचा हिशोब, मोबाईलवर.\ndroppe.app उघडा\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The video's own notes ask for your OK before this feature is promoted."
+    }
+  }
+}

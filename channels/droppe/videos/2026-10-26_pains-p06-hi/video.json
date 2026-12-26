@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-pains-p06-hi",
+  "channel": "droppe",
+  "title": "शिकायत की, किसी ने सुनी? दुकान के पेज पर: शिकायत | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:49+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "pains",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "297a48a21800609dd12f49d4b5a21aedc3055e43d773419fd0556f7e91b70d2b",
+    "bytes": 1807083,
+    "duration_s": 32.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "शिकायत की, किसी ने सुनी? दुकान के पेज पर: शिकायत | Droppe",
+      "description": "शिकायत की, किसी ने सुनी ही नहीं?\nआपकी शिकायत खोती नहीं.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

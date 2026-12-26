@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-c02-hi",
+  "channel": "droppe",
+  "title": "कैन चाहिए? समय चुनिए दिन और समय चुनिए | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:29+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4460ab8027245ed7455d680f472f7c808e5122d6e609c5b95a1ff17d7b86b9a3",
+    "bytes": 2040647,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "कैन चाहिए? समय चुनिए दिन और समय चुनिए | Droppe",
+      "description": "पानी ख़त्म, फ़ोन नहीं लग रहा?\nपानी समय पर, हिसाब सही.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

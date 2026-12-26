@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-25-r5-hi",
+  "channel": "droppe",
+  "title": "ये रजिस्टर जाना-पहचाना लगता है ना? | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:29:36+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "reels",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e40c8f68244980564d23195e4027c1d8743c3b9c6919dad8b31650230ebd23a3",
+    "bytes": 1621323,
+    "duration_s": 30.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ये रजिस्टर जाना-पहचाना लगता है ना? | Droppe",
+      "description": "ये रजिस्टर जाना-पहचाना लगता है ना?\nदूध, पानी, अख़बार, सब्ज़ी. कॉपी से आसान. droppe.app\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-29-pp37-route-closeout-mr-hf-b",
+  "channel": "droppe",
+  "title": "रूट B संपला? पुन्हा फोन. तिसरा फोन. उत्तर नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-26T23:18:31+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "3-hyperframes-hook-B",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48547d4b2d48c4f879bc36af3009098c6ed2af9bd17653b030c66aad716ad125",
+    "bytes": 11993233,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "रूट B संपला? पुन्हा फोन. तिसरा फोन. उत्तर नाही. | Droppe",
+      "description": "रूट B संपला? पुन्हा फोन.\nतिसरा फोन. उत्तर नाही.\nप्रत्येक रूट, नोंदीसह.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Second opening of pp37-route-closeout-mr-hf. Post only one of them: YouTube counts near copies as spam."
+    }
+  }
+}

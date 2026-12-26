@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-26-features-c05-hi",
+  "channel": "droppe",
+  "title": "आपकी सोसायटी में कौन देता है? दूध, पानी, सब्ज़ी — कौन देता है देखिए | Droppe",
+  "language": "hi",
+  "created": "2026-12-26T23:28:36+05:30",
+  "source": {
+    "tool": "boilerplate",
+    "run": "features",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6311dadc993a0f3aa217462af1a8d7d67c4a64de2d9091d25caeee7775e0d1ec",
+    "bytes": 2364038,
+    "duration_s": 33.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आपकी सोसायटी में कौन देता है? दूध, पानी, सब्ज़ी — कौन देता है देखिए | Droppe",
+      "description": "नया घर, नया शहर?\nआपकी सोसायटी की दुकानें, एक जगह.\ndroppe.app खोलिए\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
