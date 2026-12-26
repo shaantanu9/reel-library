@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-preview-english-fluency",
+  "channel": "unmute",
+  "title": "Speak English more fluently | Unmute",
+  "language": "en",
+  "created": "2026-12-26T23:20:20+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "cpp_english-fluency",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "633adb785a532a5766088d3a60256c8de46dd1374aebe46bd24e573ef99e5bb1",
+    "bytes": 2856126,
+    "duration_s": 20.2,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Speak English more fluently | Unmute",
+      "description": "Speak English more fluently\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

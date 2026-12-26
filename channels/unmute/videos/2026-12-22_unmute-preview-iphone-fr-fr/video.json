@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-unmute-preview-iphone-fr-fr",
+  "channel": "unmute",
+  "title": "Unmute : aperçu en français",
+  "language": "fr",
+  "created": "2026-12-26T23:20:17+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "appstore_1_0_5_preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d3e1c275531766cede8ef2c5f505a85adff9a7941fb3c2da09ecf6214ecfdf5e",
+    "bytes": 3302801,
+    "duration_s": 23.37,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Unmute : aperçu en français",
+      "description": "Unmute : aperçu en français\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

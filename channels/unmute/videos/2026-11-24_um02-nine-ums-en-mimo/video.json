@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-11-24-um02-nine-ums-en-mimo",
+  "channel": "unmute",
+  "title": "Nine ums in 30 seconds. Unmute counts them",
+  "language": "en",
+  "created": "2026-12-26T23:28:09+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "53deffebdaa78e4ab7a2681d67164519ee956789d6055c9efa97b6cdddbe30e8",
+    "bytes": 7051049,
+    "duration_s": 19.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Nine ums in 30 seconds. Unmute counts them",
+      "description": "Nine ums in 30 seconds. Unmute counts them\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

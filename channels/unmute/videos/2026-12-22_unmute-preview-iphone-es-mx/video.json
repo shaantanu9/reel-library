@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-unmute-preview-iphone-es-mx",
+  "channel": "unmute",
+  "title": "Unmute: vista previa en español",
+  "language": "es",
+  "created": "2026-12-26T23:20:16+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "appstore_1_0_5_preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1fc8f1d9e164c7a4a090fa3acb75f502fac82c9caa8f0ef5f0f9d366c6cec4db",
+    "bytes": 3304460,
+    "duration_s": 23.37,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Unmute: vista previa en español",
+      "description": "Unmute: vista previa en español\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

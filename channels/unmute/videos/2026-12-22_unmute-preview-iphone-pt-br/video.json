@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-unmute-preview-iphone-pt-br",
+  "channel": "unmute",
+  "title": "Unmute: prévia em português",
+  "language": "pt",
+  "created": "2026-12-26T23:20:18+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "appstore_1_0_5_preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f2e44e0be8db8c08346c9e38aa78bec5aa671756656e08ef86cc6b22ce994b21",
+    "bytes": 3311372,
+    "duration_s": 23.37,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Unmute: prévia em português",
+      "description": "Unmute: prévia em português\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

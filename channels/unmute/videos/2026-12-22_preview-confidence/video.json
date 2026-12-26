@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-preview-confidence",
+  "channel": "unmute",
+  "title": "Speak with confidence | Unmute",
+  "language": "en",
+  "created": "2026-12-26T23:20:19+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "cpp_confidence",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bac401562aaa3ebba70b415cc7f83dcd74aebdd96aaeb215c7bbc7374221dfdb",
+    "bytes": 2510573,
+    "duration_s": 20.27,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Speak with confidence | Unmute",
+      "description": "Speak with confidence\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

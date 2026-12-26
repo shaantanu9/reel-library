@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-11-24-um01-interview-thursday-en-mimo",
+  "channel": "unmute",
+  "title": "Interview Thursday? Say it out loud first | Unmute",
+  "language": "en",
+  "created": "2026-12-26T23:28:08+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f725772053b218bc5dc483d7e16e9120cceea7351e7a4f29324858ec97798db7",
+    "bytes": 5284550,
+    "duration_s": 17.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Interview Thursday? Say it out loud first | Unmute",
+      "description": "Interview Thursday? Say it out loud first\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

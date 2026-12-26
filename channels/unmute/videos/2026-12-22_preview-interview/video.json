@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-preview-interview",
+  "channel": "unmute",
+  "title": "Rehearse your interview out loud | Unmute",
+  "language": "en",
+  "created": "2026-12-26T23:20:21+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "cpp_interview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7b3d32e06a52e6f08b3de099c92c32ddfef791beca6330e14d97aeae8ce47d96",
+    "bytes": 2777851,
+    "duration_s": 18.4,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Rehearse your interview out loud | Unmute",
+      "description": "Rehearse your interview out loud\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

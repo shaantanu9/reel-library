@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-22-preview-presentations",
+  "channel": "unmute",
+  "title": "Practise your presentation | Unmute",
+  "language": "en",
+  "created": "2026-12-26T23:20:22+05:30",
+  "source": {
+    "tool": "unmute_app",
+    "run": "cpp_presentations",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7766128ad0ede4a4a10998eee48487dcea726a9659530fd2dd186566287084a6",
+    "bytes": 2828048,
+    "duration_s": 18.3,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Practise your presentation | Unmute",
+      "description": "Practise your presentation\n\n#unmute #publicspeaking"
+    }
+  },
+  "hashtags": [
+    "#unmute",
+    "#publicspeaking"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
