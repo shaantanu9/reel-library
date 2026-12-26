@@ -40,6 +40,16 @@ def yt(*args: str) -> tuple[int, str]:
     return p.returncode, (p.stdout + p.stderr).strip()
 
 
+def right_channel(channel: str, handle: str) -> None:
+    """Google's sign-in lets a person pick the wrong channel, so ask YouTube which one is connected."""
+    code, out = yt("whoami", "--channel", channel)
+    m = re.search(r'"customUrl":\s*"([^"]*)"', out)
+    if code or not m:
+        rl.die(f"{channel} is not connected: run `upload.py auth --channel {channel}` and pick {handle}. {out[-200:]}")
+    if m[1].lower().lstrip("@") != handle.lower().lstrip("@"):
+        rl.die(f"{channel} is connected to {m[1]}, not {handle}. Nothing sent. Sign in again and pick {handle}")
+
+
 def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[tuple[Path, dict]]:
     vids = rl.videos(channel)
     today = rl.dt.date.today().isoformat()
@@ -117,6 +127,7 @@ def main(argv: list[str] | None = None) -> None:
         rl.die("--go needs --synthetic true|false")
     if not ch["platforms"]["youtube"].get("handle"):
         rl.die(f"{a.channel} has no YouTube handle yet: make the channel, then `reel_lib.py channel {a.channel} --youtube @handle`")
+    right_channel(a.channel, ch["platforms"]["youtube"]["handle"])
     save = [] if a.no_commit else ["--commit", "--push"]
     for d, v in todo:
         if not post(d, v, a, save):

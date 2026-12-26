@@ -10,16 +10,18 @@ from test_bulk import bulk, clips, records
 from test_reel_lib import REPO, lib, run, store  # noqa: F401  (fixtures)
 
 FAKE = '''import json, os, sys
+if sys.argv[1] == "whoami":
+    print(json.dumps({"customUrl": os.environ.get("FAKE_YT_ME", "@Kaabil")})); sys.exit()
 with open(os.environ["FAKE_YT_LOG"], "a") as f: f.write(json.dumps(sys.argv[1:]) + "\\n")
 if os.environ.get("FAKE_YT_LIMIT"): sys.exit("Upload failed: HTTP 400 uploadLimitExceeded")
 if sys.argv[1] == "upload": print("Done: https://youtu.be/vid_%d  privacy=private" % sum(1 for _ in open(os.environ["FAKE_YT_LOG"])))
 '''
 
 
-def post(root, tmp_path, *args, limit=False):
+def post(root, tmp_path, *args, limit=False, me="@Kaabil"):
     (tmp_path / "up.py").write_text(FAKE)
     env = {**os.environ, "REEL_LIBRARY_DIR": str(root), "REEL_YT_UPLOAD": str(tmp_path / "up.py"),
-           "REEL_YT_PYTHON": sys.executable, "FAKE_YT_LOG": str(tmp_path / "log")}
+           "REEL_YT_PYTHON": sys.executable, "FAKE_YT_LOG": str(tmp_path / "log"), "FAKE_YT_ME": me}
     if limit:
         env["FAKE_YT_LIMIT"] = "1"
     return subprocess.run([sys.executable, str(REPO / "lib/post_youtube.py"), "--channel", "kaabil", "--no-commit", *args],
@@ -66,3 +68,10 @@ def test_refuses_without_the_ai_label_or_an_account(lib, tmp_path):  # noqa: F81
     f.write_text(json.dumps(c))
     assert "no YouTube handle" in post(lib, tmp_path, "--go", "--synthetic", "false").stderr
     assert not (tmp_path / "log").exists()
+
+
+def test_refuses_when_another_channel_is_connected(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path)
+    p = post(lib, tmp_path, "--go", "--synthetic", "true", me="@someone-else")
+    assert p.returncode and "not @kaabil" in p.stderr and not (tmp_path / "log").exists()
+    assert records(lib)["Clip 1"]["platforms"]["youtube"]["status"] == "ready"
