@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-16-myind-appstore-preview-cut3",
+  "channel": "myind",
+  "title": "Myind: App Store preview, third cut",
+  "language": "en",
+  "created": "2026-12-27T00:40:29+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "cut3",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2d883ff801748f286561bb0e8f702eccee54ec25ee3f81109bb845bc996a47fa",
+    "bytes": 39763186,
+    "duration_s": 28.5,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Myind: App Store preview, third cut",
+      "description": "Myind: App Store preview, third cut\n\nWebsite: https://www.myind.ai"
+    }
+  },
+  "hashtags": [],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "App Store preview, made for the store page and not for a channel."
+    }
+  }
+}
