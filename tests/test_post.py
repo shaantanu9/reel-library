@@ -1,0 +1,68 @@
+"""Posting to YouTube with a stand-in uploader: nothing here reaches YouTube."""
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+import sys
+
+from test_bulk import bulk, clips, records
+from test_reel_lib import REPO, lib, run, store  # noqa: F401  (fixtures)
+
+FAKE = '''import json, os, sys
+with open(os.environ["FAKE_YT_LOG"], "a") as f: f.write(json.dumps(sys.argv[1:]) + "\\n")
+if os.environ.get("FAKE_YT_LIMIT"): sys.exit("Upload failed: HTTP 400 uploadLimitExceeded")
+if sys.argv[1] == "upload": print("Done: https://youtu.be/vid_%d  privacy=private" % sum(1 for _ in open(os.environ["FAKE_YT_LOG"])))
+'''
+
+
+def post(root, tmp_path, *args, limit=False):
+    (tmp_path / "up.py").write_text(FAKE)
+    env = {**os.environ, "REEL_LIBRARY_DIR": str(root), "REEL_YT_UPLOAD": str(tmp_path / "up.py"),
+           "REEL_YT_PYTHON": sys.executable, "FAKE_YT_LOG": str(tmp_path / "log")}
+    if limit:
+        env["FAKE_YT_LIMIT"] = "1"
+    return subprocess.run([sys.executable, str(REPO / "lib/post_youtube.py"), "--channel", "kaabil", "--no-commit", *args],
+                          capture_output=True, text=True, env=env)
+
+
+def ready(root, tmp_path, cap=2):
+    items = clips(tmp_path, 4)
+    items[0]["hold"] = "not this one"
+    bulk(root, tmp_path, items)
+    f = root / "channels/kaabil/channel.json"
+    c = json.loads(f.read_text())
+    c["platforms"]["youtube"].update(handle="@kaabil", daily_cap=cap)
+    f.write_text(json.dumps(c))
+
+
+def test_posts_up_to_the_cap_and_records_the_links(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path)
+    assert "nothing sent" in post(lib, tmp_path).stdout and not (tmp_path / "log").exists()
+    p = post(lib, tmp_path, "--go", "--synthetic", "true")
+    assert p.returncode == 0, p.stderr
+    r = {k: v["platforms"]["youtube"] for k, v in records(lib).items() if k.startswith("Clip")}
+    assert sorted(x["status"] for x in r.values()) == ["hold", "posted", "posted", "ready"], p.stdout
+    assert r["Clip 0"]["status"] == "hold" and r["Clip 1"]["post_url"].startswith("https://youtu.be/vid_")
+    sent = [json.loads(x) for x in (tmp_path / "log").read_text().splitlines()]
+    assert len(sent) == 2 and sent[0][sent[0].index("--privacy") + 1] == "private"
+    assert "0 video(s)" in post(lib, tmp_path).stdout        # today's cap is used up
+
+
+def test_stops_at_the_daily_limit_and_leaves_the_video_ready(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path)
+    p = post(lib, tmp_path, "--go", "--synthetic", "true", limit=True)
+    assert "STOPPED" in p.stdout, p.stdout + p.stderr
+    assert len((tmp_path / "log").read_text().splitlines()) == 1
+    assert records(lib)["Clip 1"]["platforms"]["youtube"]["status"] == "ready"
+
+
+def test_refuses_without_the_ai_label_or_an_account(lib, tmp_path):  # noqa: F811
+    bulk(lib, tmp_path, clips(tmp_path, 1))
+    assert "--synthetic" in post(lib, tmp_path, "--go").stderr
+    f = lib / "channels/kaabil/channel.json"
+    c = json.loads(f.read_text())
+    c["platforms"]["youtube"]["handle"] = None
+    f.write_text(json.dumps(c))
+    assert "no YouTube handle" in post(lib, tmp_path, "--go", "--synthetic", "false").stderr
+    assert not (tmp_path / "log").exists()

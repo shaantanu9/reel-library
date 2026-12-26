@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build the public page: `build_site.py <out dir>`. Copies site/, the records and posters, and writes data.json.
+"""Build the public page: `build_site.py <out dir> [--local]`. --local also plays files not uploaded yet, on this computer only.
+ Copies site/, the records and posters, and writes data.json.
 GitHub Pages runs it on every push (.github/workflows/pages.yml), so the page always shows the current state."""
 from __future__ import annotations
 
@@ -14,7 +15,7 @@ import reel_lib as rl  # noqa: E402
 KEEP = {"video.json", "script.md", "subs.srt", "poster.jpg"}
 
 
-def main(out: Path) -> None:
+def main(out: Path, local: bool = False) -> None:
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(rl.ROOT / "site", out)
@@ -27,6 +28,9 @@ def main(out: Path) -> None:
             if f.name in KEEP:
                 shutil.copy2(f, out / rel / f.name)
         m = v["media"]
+        if local and not m.get("url") and (d / "video.mp4").is_file():
+            (out / rel / "video.mp4").symlink_to(d / "video.mp4")
+            m = {**m, "url": f"{rel.as_posix()}/video.mp4"}
         rows.append({"id": v["id"], "dir": rel.as_posix(), "ch": v["channel"], "title": v["title"], "lang": v.get("language"),
                      "s": m.get("duration_s"), "w": m.get("width"), "h": m.get("height"), "mb": round(m["bytes"] / 1e6, 1),
                      "url": m.get("url"), "poster": v.get("poster"), "script": v.get("script"), "subs": v.get("subtitles"),
@@ -43,6 +47,7 @@ def main(out: Path) -> None:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        rl.die("usage: build_site.py <out dir>")
-    main(Path(sys.argv[1]).resolve())
+    args = [x for x in sys.argv[1:] if x != "--local"]
+    if len(args) != 1:
+        rl.die("usage: build_site.py <out dir> [--local]")
+    main(Path(args[0]).resolve(), "--local" in sys.argv)

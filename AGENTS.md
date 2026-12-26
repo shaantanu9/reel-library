@@ -1,6 +1,6 @@
 # For upload agents: what to post, where, and how to report back
 
-Updated: 2026-12-18
+Updated: 2026-12-26
 What it is for: the only page an agent that posts videos needs. Everything goes through `lib/reel_lib.py`;
 never edit a `video.json` by hand.
 Related: [README.md](README.md) · [schema/](schema/)
@@ -44,3 +44,6 @@ git push
 ## States per platform
 
 `ready` → `claim` → `scheduled` → `posted` (with `post_url`) or `failed` (with `error`) → `retry` → `ready`.
+`hold` (with the reason in `error`) is never queued; only the owner's word releases it.
+
+For YouTube, `lib/post_youtube.py --channel <id>` runs this whole loop. Without `--go` it only shows the plan.

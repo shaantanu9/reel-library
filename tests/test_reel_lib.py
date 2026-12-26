@@ -23,6 +23,8 @@ def lib(tmp_path):
     shutil.copytree(REPO / "schema", root / "schema")
     shutil.copytree(REPO / "channels" / "kaabil", root / "channels" / "kaabil",
                     ignore=shutil.ignore_patterns("20*"))
+    ch = root / "channels" / "kaabil" / "channel.json"      # this library holds one channel, so nobody to invite
+    ch.write_text(json.dumps({**json.loads(ch.read_text()), "collaborators": []}))
     subprocess.run(["git", "init", "-q", "-b", "main", str(root)], check=True)
     subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=t@t",
                     "commit", "-q", "--allow-empty", "-m", "init"], check=True)
