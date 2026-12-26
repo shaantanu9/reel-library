@@ -15,7 +15,7 @@ Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 | droppe | to make: Droppe, @droppeapp | after the steps below |
 | workpulse | to make: WorkPulse, @workpulse | after the steps below |
 | kaabil | to make: Kaabil.ai, @kaabilai | after the steps below |
-| utsavmandal | @utsavmandal exists already; the owner checks if it is theirs. If not: @utsavmandalapp | after the steps below |
+| utsavmandal | to make: Utsav Mandal, @utsavmandalapp (@utsavmandal belongs to someone else) | after the steps below |
 
 **Blocked since 2026-12-27:** after the first new channel, YouTube asks the owner for a one-time check (a six-second
 video of yourself, or an ID) before it allows more. Approval usually takes a few hours. It is done in YouTube Studio
