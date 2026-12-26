@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-hisheb-en",
+  "channel": "utsavmandal",
+  "title": "Donations come in on UPI — but the accounts are still on paper? 📒 | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:23:56+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "23fb5adad2e0401fc15d55a48d5f14a900c26eba464c7ee17cfe97e9e8aaea0d",
+    "bytes": 2991727,
+    "duration_s": 14.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Donations come in on UPI — but the accounts are still on paper? 📒 | utsavmandal.com",
+      "description": "Donations come in on UPI — but the accounts are still on paper? 📒\nA numbered pavati from any phone, an expense register, the cash tally, a role for every committee member — and Excel for the auditor.\nAccounts ready the day after visarjan. All of it free.\n👉 utsavmandal.com/for-committees\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

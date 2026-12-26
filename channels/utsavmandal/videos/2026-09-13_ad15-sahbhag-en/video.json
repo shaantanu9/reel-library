@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-sahbhag-en",
+  "channel": "utsavmandal",
+  "title": "Devotees take part from anywhere. 🌸 | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:24:35+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "827792d87bc8b69a782781a36be9b1dc664b7c573474176b30c3ab5e518d91aa",
+    "bytes": 2865127,
+    "duration_s": 15.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Devotees take part from anywhere. 🌸 | utsavmandal.com",
+      "description": "Devotees take part from anywhere. 🌸\nSee the aarti times and request an aarti, sign up to bring today's prasad, offer a flower and light a diya — from home.\nAll on your mandal's page — ready in five minutes, free.\n👉 utsavmandal.com — register your mandal\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

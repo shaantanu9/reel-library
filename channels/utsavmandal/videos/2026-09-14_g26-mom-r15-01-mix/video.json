@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-mom-r15-01-mix",
+  "channel": "utsavmandal",
+  "title": "गणपती आले — मंडळाचं page अजून नाही? | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:25:06+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4a2f35d404bcbdbaa9c6734012cb4e48864ef057f0c4c5d51bc53f888c9010bf",
+    "bytes": 2002279,
+    "duration_s": 12.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "गणपती आले — मंडळाचं page अजून नाही? | utsavmandal",
+      "description": "गणपती आले — मंडळाचं page अजून नाही? नोंदणी करा, आरतीच्या वेळा भरा, link share करा — पुढच्या आरतीपूर्वी page live. आरती, दर्शन, वर्गणी, पत्ता — एका page वर. Free.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

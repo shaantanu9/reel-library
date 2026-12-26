@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-aamantran-en",
+  "channel": "utsavmandal",
+  "title": "An invitation that opens with your guest's name. 💌 | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:22:59+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c3d820e4e6e508a19a1e68faba2ad5f1de7d296ef94a924323fbe8d5ceac6161",
+    "bytes": 4358946,
+    "duration_s": 15.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "An invitation that opens with your guest's name. 💌 | utsavmandal.com",
+      "description": "An invitation that opens with your guest's name. 💌\n\"Dear Rahul kaka,\" — one tap, and the whole invitation opens: aarti, programme, address.\nSend every guest their own link on WhatsApp.\nFree, and it opens on any phone — nothing to install.\n👉 utsavmandal.com/invitations\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

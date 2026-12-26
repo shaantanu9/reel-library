@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-link-r15-10-mix",
+  "channel": "utsavmandal",
+  "title": "अध्यक्ष साहेब, दिवसभर तेच फोन — आरती कधी, कार्यक्रम काय, कोणाला भेटायचं? | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:25:01+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1629aa0a3e9b0f5c5b2d43686414e99792a233ef8db26bdb570b15c61801a7a9",
+    "bytes": 2168216,
+    "duration_s": 12.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "अध्यक्ष साहेब, दिवसभर तेच फोन — आरती कधी, कार्यक्रम काय, कोणाला भेटायचं? | utsavmandal",
+      "description": "अध्यक्ष साहेब, दिवसभर तेच फोन — आरती कधी, कार्यक्रम काय, कोणाला भेटायचं? मंडळाचं एक page बनवा आणि link banner वर, WhatsApp वर द्या. आरतीची वेळ, कार्यक्रम, समितीचा फोन — सगळं तिथे. Free.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-ekach-link-mix",
+  "channel": "utsavmandal",
+  "title": "भक्तांचे सगळे प्रश्न — एका link वर! 🙏 | utsavmandal.com",
+  "language": "mr",
+  "created": "2026-12-26T23:23:31+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "55058bbaee5fef5fd126e7b63ea407eb02d4ccb280ac51663f9ebe0198a44c36",
+    "bytes": 2540836,
+    "duration_s": 15.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "भक्तांचे सगळे प्रश्न — एका link वर! 🙏 | utsavmandal.com",
+      "description": "भक्तांचे सगळे प्रश्न — एका link वर! 🙏\nआरती कधी? दर्शन कुठे? कार्यक्रम काय? रोज तेच प्रश्न — आता एकच link.\nतुमच्या मंडळाचं page: आरतीचा time, live दर्शन, पूर्ण schedule, committee चा फोन आणि WhatsApp वर share.\nपाच मिनिटांत तयार, पूर्ण free. वर्गणी direct मंडळाच्या UPI वर.\n👉 utsavmandal.com — मंडळ जोडा\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

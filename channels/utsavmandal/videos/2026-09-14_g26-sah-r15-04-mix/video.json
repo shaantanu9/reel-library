@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-sah-r15-04-mix",
+  "channel": "utsavmandal",
+  "title": "भक्त आता तुमच्या page वरून आरतीची request पाठवतात — आपल्या कुटुंबाच्या नावाने. | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:25:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a2ad10be88acb3626ea54b441033036e72319087459f4d6d411747b41df33c24",
+    "bytes": 1950410,
+    "duration_s": 14.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "भक्त आता तुमच्या page वरून आरतीची request पाठवतात — आपल्या कुटुंबाच्या नावाने. | utsavmandal",
+      "description": "भक्त आता तुमच्या page वरून आरतीची request पाठवतात — आपल्या कुटुंबाच्या नावाने. आरतीच्या वेळा, पूर्ण कार्यक्रम, सगळं एका link वर. मंडळाचं page — free. 👉 utsavmandal.com\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

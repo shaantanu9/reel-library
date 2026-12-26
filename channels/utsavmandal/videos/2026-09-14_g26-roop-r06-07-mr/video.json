@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-roop-r06-07-mr",
+  "channel": "utsavmandal",
+  "title": "तेच पान, हवं ते रूप — रूप कधीही बदला. सगळे डिझाइन मोफत. | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:25:13+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a59aca45cca956ddd9d1f34a5a80741590c8d0289ceb526312d92c8adf91a19e",
+    "bytes": 1918414,
+    "duration_s": 6.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "तेच पान, हवं ते रूप — रूप कधीही बदला. सगळे डिझाइन मोफत. | utsavmandal",
+      "description": "तेच पान, हवं ते रूप — रूप कधीही बदला. सगळे डिझाइन मोफत. 👉 utsavmandal.com/themes\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

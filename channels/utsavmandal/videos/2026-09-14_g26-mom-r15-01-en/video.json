@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-mom-r15-01-en",
+  "channel": "utsavmandal",
+  "title": "Ganpati is here — does your mandal have a page yet? | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:25:04+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c287d67a3411072389cc75bd00500e024d43a1fc7ff6835b4bbaf6e9b49d0c11",
+    "bytes": 2006395,
+    "duration_s": 12.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Ganpati is here — does your mandal have a page yet? | utsavmandal",
+      "description": "Ganpati is here — does your mandal have a page yet? Register, add the aarti times, share the link — live before the next aarti. Aarti, darshan, donations and directions on one page. Free.\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

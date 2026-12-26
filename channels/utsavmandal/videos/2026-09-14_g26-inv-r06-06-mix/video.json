@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-inv-r06-06-mix",
+  "channel": "utsavmandal",
+  "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण — WhatsApp वर पाठवा. Free. | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:24:47+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0649c155025b43d3b51b6e7053c262a3f5e1214e43e67284fbbe7f1341e41f07",
+    "bytes": 1133528,
+    "duration_s": 6.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण — WhatsApp वर पाठवा. Free. | utsavmandal",
+      "description": "पाहुण्याच्या नावाने उघडणारं निमंत्रण — WhatsApp वर पाठवा. Free. 👉 utsavmandal.com/invitations\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

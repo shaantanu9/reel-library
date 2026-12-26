@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-inv-r15-01-mix",
+  "channel": "utsavmandal",
+  "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌 | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:24:50+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e68bfdac9e978bbeb87b45e02a79a5902a024440cc783cfb554313684c87c50c",
+    "bytes": 4113960,
+    "duration_s": 15.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌 | utsavmandal",
+      "description": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌\n\"प्रिय राहुल काका,\" — एक tap, आणि पूर्ण invitation उघडतं: आरती, कार्यक्रम, पत्ता.\nप्रत्येक पाहुण्याला WhatsApp वर त्याच्या नावाची link पाठवा.\nFree, कोणत्याही phone वर उघडतं — काहीही install करायची गरज नाही.\n👉 utsavmandal.com/invitations\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-naav-en",
+  "channel": "utsavmandal",
+  "title": "Your mandal's own name — on the internet. ✨ | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:24:15+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "72fca9837431ecca483368d6bef1dcde3d23e31152648a5358817af1b0a8f861",
+    "bytes": 3736984,
+    "duration_s": 16.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Your mandal's own name — on the internet. ✨ | utsavmandal.com",
+      "description": "Your mandal's own name — on the internet. ✨\nLike shriomkar.utsavmandal.com — print it on the banner, say it on the mic, send it on WhatsApp.\nOnly one mandal can have each name. Check yours in a second.\nStart with a free page, then claim your name — from ₹499 for a month, or ₹1,100 for a year (launch offer until 2 Oct). Nothing renews by itself. Comes with a Verified badge.\n👉 utsavmandal.com/your-name\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

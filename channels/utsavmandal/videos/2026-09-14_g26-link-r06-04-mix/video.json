@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-link-r06-04-mix",
+  "channel": "utsavmandal",
+  "title": "एका link वर सगळी उत्तरं — आरती, दर्शन, कार्यक्रम, वर्गणी. | utsavmandal",
+  "language": "mr",
+  "created": "2026-12-26T23:24:57+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "056659cd668c08c8c81b78a864b3cd8490d17e74670ffb5e73ac3313db70d666",
+    "bytes": 1512037,
+    "duration_s": 6.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "एका link वर सगळी उत्तरं — आरती, दर्शन, कार्यक्रम, वर्गणी. | utsavmandal",
+      "description": "एका link वर सगळी उत्तरं — आरती, दर्शन, कार्यक्रम, वर्गणी. तुमच्या मंडळाचं page, पाच मिनिटांत, free. 👉 utsavmandal.com\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

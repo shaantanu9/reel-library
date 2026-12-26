@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-link-r15-10-en",
+  "channel": "utsavmandal",
+  "title": "Mandal president? The same calls all day | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:24:59+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce605b7fd906698b676796a06f34c7fe177ea71bf987ace178c7a2036578d1ba",
+    "bytes": 2144927,
+    "duration_s": 12.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Mandal president? The same calls all day | utsavmandal",
+      "description": "Mandal president? The same calls all day — what time is aarti, what's on, who do I call? Make one page, put the link on the banner and on WhatsApp. Aarti times, the programme, the committee's numbers — all there. Free.\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

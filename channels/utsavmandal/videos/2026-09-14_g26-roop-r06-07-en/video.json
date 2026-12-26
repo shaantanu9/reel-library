@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-roop-r06-07-en",
+  "channel": "utsavmandal",
+  "title": "Same page, the look you like — switch the design any time. Every design is free. | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:25:11+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7d6f3d6c6c128c06a97d44ce439bb2c0e34c7427d726272d9380015ab731c687",
+    "bytes": 1919007,
+    "duration_s": 6.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Same page, the look you like — switch the design any time. Every design is free. | utsavmandal",
+      "description": "Same page, the look you like — switch the design any time. Every design is free. 👉 utsavmandal.com/themes\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-roop-r15-01-en",
+  "channel": "utsavmandal",
+  "title": "Over fifty website designs for your mandal — all free. 🎨 | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:25:14+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "291a1e9bf29559778509a03fa17b6416f226cf2685cc531e6fd6395c4276342c",
+    "bytes": 5555718,
+    "duration_s": 14.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Over fifty website designs for your mandal — all free. 🎨 | utsavmandal",
+      "description": "Over fifty website designs for your mandal — all free. 🎨\nTemple Gold, Marigold Poster, Paithani, Dhol-Tasha, Peacock… pick the look that suits your mandal.\nYour details stay put — switch the design any time.\n👉 utsavmandal.com/themes\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

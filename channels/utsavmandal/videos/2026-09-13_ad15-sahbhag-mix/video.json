@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-sahbhag-mix",
+  "channel": "utsavmandal",
+  "title": "भक्त कुठूनही सहभागी होतात! 🌸 | utsavmandal.com",
+  "language": "mr",
+  "created": "2026-12-26T23:24:38+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a1a270b365c9702ed6771a66264e4c2676104b1e7e6ca16a044de815f06e568b",
+    "bytes": 2866217,
+    "duration_s": 15.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "भक्त कुठूनही सहभागी होतात! 🌸 | utsavmandal.com",
+      "description": "भक्त कुठूनही सहभागी होतात! 🌸\nआरतीचा time पाहा, आरतीची request करा, आजचा प्रसाद कोण आणणार ते नोंदवा, घरबसल्या फूल वाहा आणि दिवा लावा.\nसगळं तुमच्या मंडळाच्या page वर — पाच मिनिटांत, free.\n👉 utsavmandal.com — मंडळ जोडा\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

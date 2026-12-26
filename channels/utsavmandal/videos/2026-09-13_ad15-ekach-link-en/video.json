@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-ekach-link-en",
+  "channel": "utsavmandal",
+  "title": "Every question devotees ask — one link. 🙏 | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:23:22+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b05a2e27411ee5323307f9b31ab753c42c1b776ef37f3c97dbd1f4d14a835c64",
+    "bytes": 2547553,
+    "duration_s": 15.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Every question devotees ask — one link. 🙏 | utsavmandal.com",
+      "description": "Every question devotees ask — one link. 🙏\nWhat time is aarti? Where's darshan? What's on today? Answer it once, for the whole festival.\nYour mandal's page: aarti timings, live darshan, the full programme, the committee's number and one-tap WhatsApp sharing.\nReady in five minutes, completely free. Donations go straight to your mandal's UPI.\n👉 utsavmandal.com — register your mandal\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

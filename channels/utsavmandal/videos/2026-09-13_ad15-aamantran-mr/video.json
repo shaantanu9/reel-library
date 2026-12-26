@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-aamantran-mr",
+  "channel": "utsavmandal",
+  "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌 | utsavmandal.com",
+  "language": "mr",
+  "created": "2026-12-26T23:23:15+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b821d66ece7cca32b0c4eb3e1ab4377fa7c8415c6c2624b00ce2e718082d9c08",
+    "bytes": 4358339,
+    "duration_s": 15.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌 | utsavmandal.com",
+      "description": "पाहुण्याच्या नावाने उघडणारं निमंत्रण! 💌\n\"प्रिय राहुल काका,\" — एक टॅप, आणि पूर्ण निमंत्रण उघडतं: आरती, कार्यक्रम, पत्ता.\nप्रत्येक पाहुण्याला व्हॉट्सॲपवर त्याच्या नावाची लिंक पाठवा.\nमोफत, कोणत्याही फोनवर उघडतं — काहीही इन्स्टॉल करायची गरज नाही.\n👉 utsavmandal.com/invitations\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

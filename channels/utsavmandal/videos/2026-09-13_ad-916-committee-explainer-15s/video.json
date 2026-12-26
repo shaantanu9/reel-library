@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad-916-committee-explainer-15s",
+  "channel": "utsavmandal",
+  "title": "Running a Ganeshotsav mandal, without the paper | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:22:37+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ad-ready",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f495bcd761373609a2438490994c783a87faf95ce7c57f178f486473a614da11",
+    "bytes": 17469654,
+    "duration_s": 17.54,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Running a Ganeshotsav mandal, without the paper | utsavmandal.com",
+      "description": "Running a Ganeshotsav mandal, without the paper\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

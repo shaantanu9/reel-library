@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-inv-r15-10-en",
+  "channel": "utsavmandal",
+  "title": "Guests coming tomorrow? Send the invitation today — it opens with their name. | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:24:53+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "93d8fce95abf9c88470e2cd269fa03167784ecc2f17c507a6829f30bdd229041",
+    "bytes": 2655636,
+    "duration_s": 13.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Guests coming tomorrow? Send the invitation today — it opens with their name. | utsavmandal",
+      "description": "Guests coming tomorrow? Send the invitation today — it opens with their name. Pick a design, type the name, send it on WhatsApp. Aarti, programme and address in one link. Free.\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-nimantran-mr",
+  "channel": "utsavmandal",
+  "title": "घरच्या गणपतीचं निमंत्रण — प्रत्येक पाहुण्याच्या नावासकट! 🪔 | utsavmandal.com",
+  "language": "mr",
+  "created": "2026-12-26T23:24:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "01424b2e4759882d093b144e57de881c4b98148b4ffbdd72eb22d3347dd0869e",
+    "bytes": 2851193,
+    "duration_s": 14.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "घरच्या गणपतीचं निमंत्रण — प्रत्येक पाहुण्याच्या नावासकट! 🪔 | utsavmandal.com",
+      "description": "घरच्या गणपतीचं निमंत्रण — प्रत्येक पाहुण्याच्या नावासकट! 🪔\nडिझाइन निवडा, पाहुण्याचं नाव लिहा — निमंत्रण त्यांच्याच नावाने उघडतं.\nआरती, कार्यक्रम, पत्ता — सगळं एका लिंकवर. व्हॉट्सॲपवर पाठवा.\nमोफत, आणि कोणत्याही फोनवर उघडतं.\n👉 utsavmandal.com/invitations\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

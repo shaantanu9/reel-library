@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-g26-sah-r15-05-en",
+  "channel": "utsavmandal",
+  "title": "Who brings today's prasad? | utsavmandal",
+  "language": "en",
+  "created": "2026-12-26T23:25:24+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "g26",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "041478f19d34b6ffc1a0af5f042186579f4e2b4edb40321ba6bdd7cbb03d554d",
+    "bytes": 1806580,
+    "duration_s": 14.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Who brings today's prasad? | utsavmandal",
+      "description": "Who brings today's prasad? No more phone calls — devotees sign up on your page themselves, and offer a flower from home. Your mandal's page — free. 👉 utsavmandal.com\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

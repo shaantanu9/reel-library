@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad-916-stress-to-smile-15s",
+  "channel": "utsavmandal",
+  "title": "From stress to a smile: a mandal's Ganeshotsav | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:22:57+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ad-ready",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "34c94eab46d05d87924382d7769fe2977b3f7c767ddcd295d044bf7b095d3fbc",
+    "bytes": 14491791,
+    "duration_s": 17.54,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "From stress to a smile: a mandal's Ganeshotsav | utsavmandal.com",
+      "description": "From stress to a smile: a mandal's Ganeshotsav\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

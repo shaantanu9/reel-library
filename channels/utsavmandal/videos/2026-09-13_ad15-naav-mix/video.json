@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-naav-mix",
+  "channel": "utsavmandal",
+  "title": "तुमच्या मंडळाचं स्वतःचं नाव — internet वर! ✨ | utsavmandal.com",
+  "language": "mr",
+  "created": "2026-12-26T23:24:18+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0cd03918d8fe9fb1fc8abd635bdfb30625de7dc3a32b52f4a9b2fbd6ce94f013",
+    "bytes": 3741021,
+    "duration_s": 16.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "तुमच्या मंडळाचं स्वतःचं नाव — internet वर! ✨ | utsavmandal.com",
+      "description": "तुमच्या मंडळाचं स्वतःचं नाव — internet वर! ✨\nshriomkar.utsavmandal.com सारखं — banner वर छापा, mic वर सांगा, WhatsApp वर पाठवा.\nएका नावाला एकच मंडळ. तुमचं नाव available आहे का, लगेच check करा.\nआधी free page, मग नाव — 1 महिना ₹499 पासून; 1 वर्ष ₹1,100 (launch offer, 2 ऑक्टोबरपर्यंत). काहीही आपोआप renew होत नाही. सोबत Verified badge.\n👉 utsavmandal.com/your-name\n#गणेशोत्सव2026\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-ad15-nimantran-en",
+  "channel": "utsavmandal",
+  "title": "Invite family to your home Ganpati — with each guest's name on it. 🪔 | utsavmandal.com",
+  "language": "en",
+  "created": "2026-12-26T23:24:23+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "voiced",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b458f01c502daf19e735ea76c254cd9c32c66ac724aa55ec4a414204877d32a2",
+    "bytes": 2861380,
+    "duration_s": 14.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Invite family to your home Ganpati — with each guest's name on it. 🪔 | utsavmandal.com",
+      "description": "Invite family to your home Ganpati — with each guest's name on it. 🪔\nPick a design, type their name — the invitation opens with their name.\nAarti, programme and address in one link. Send it on WhatsApp.\nFree, and it opens on any phone.\n👉 utsavmandal.com/invitations\n\nScreens show sample data.\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav #ganpati"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav",
+    "#ganpati"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Ganeshotsav 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}
