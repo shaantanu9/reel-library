@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-24-later-promo-short-1080x1920",
+  "channel": "myind",
+  "title": "Myind: A Private Home for Every File on Your iPhone",
+  "language": "en",
+  "created": "2026-12-26T23:25:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "myind-upload-tomorrow",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ecb964245c944c4e94aa66f3e1a9cda58108cb6888d56f541aea097260f35b02",
+    "bytes": 4500259,
+    "duration_s": 54.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Myind: A Private Home for Every File on Your iPhone",
+      "description": "A private home for every file on your iPhone.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "A short with this title is already public (youtu.be/5H8HqvXwHqA). Check it is not the same one."
+    }
+  }
+}

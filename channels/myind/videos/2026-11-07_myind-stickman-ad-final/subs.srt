@@ -1,0 +1,131 @@
+1
+00:00:00,100 --> 00:00:00,901
+Your phone holds
+
+2
+00:00:00,901 --> 00:00:02,352
+thousands of files.
+
+3
+00:00:02,352 --> 00:00:03,490
+So why can't you find
+
+4
+00:00:03,490 --> 00:00:04,616
+the one you need?
+
+5
+00:00:04,616 --> 00:00:06,277
+The lease is in there somewhere.
+
+6
+00:00:06,277 --> 00:00:07,530
+A screenshot.
+
+7
+00:00:07,530 --> 00:00:09,330
+A PDF from WhatsApp.
+
+8
+00:00:09,330 --> 00:00:10,979
+A photo of a bill.
+
+9
+00:00:11,083 --> 00:00:12,849
+Scrolling won't find it.
+
+10
+00:00:12,952 --> 00:00:14,136
+Meet Myind,
+
+11
+00:00:14,136 --> 00:00:15,530
+the AI file manager
+
+12
+00:00:15,530 --> 00:00:16,912
+that reads your files,
+
+13
+00:00:16,912 --> 00:00:17,945
+so you can find anything
+
+14
+00:00:17,945 --> 00:00:19,339
+by what's inside it.
+
+15
+00:00:19,443 --> 00:00:20,963
+Just ask in plain words:
+
+16
+00:00:20,963 --> 00:00:22,879
+"my lease from last year",
+
+17
+00:00:22,879 --> 00:00:25,248
+or "receipts from Goa".
+
+18
+00:00:25,352 --> 00:00:26,803
+Typos are fine.
+
+19
+00:00:26,803 --> 00:00:28,533
+Scan paper with your camera,
+
+20
+00:00:28,533 --> 00:00:30,948
+and it becomes a searchable PDF.
+
+21
+00:00:30,948 --> 00:00:32,353
+Phone almost full?
+
+22
+00:00:32,353 --> 00:00:33,827
+Myind finds blurry shots,
+
+23
+00:00:33,827 --> 00:00:35,395
+repeats and big files,
+
+24
+00:00:35,395 --> 00:00:36,416
+and only frees up
+
+25
+00:00:36,416 --> 00:00:38,053
+what's safely in your backup.
+
+26
+00:00:38,053 --> 00:00:39,098
+No account.
+
+27
+00:00:39,098 --> 00:00:40,678
+Nothing collected.
+
+28
+00:00:40,689 --> 00:00:42,291
+AI runs on your phone,
+
+29
+00:00:42,291 --> 00:00:43,487
+and your backup lives
+
+30
+00:00:43,487 --> 00:00:45,066
+in your own GitHub.
+
+31
+00:00:45,066 --> 00:00:46,227
+Myind.
+
+32
+00:00:46,227 --> 00:00:47,469
+Find anything.
+
+33
+00:00:47,469 --> 00:00:49,062
+Free.

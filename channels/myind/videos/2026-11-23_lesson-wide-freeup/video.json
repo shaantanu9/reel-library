@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-23-lesson-wide-freeup",
+  "channel": "myind",
+  "title": "Free Up iPhone Space Safely: Remove Only What's in Your Backup | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:21:03+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "topics",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ea2e85ab325b451d8dea21e6d733f04c46a2d71f8be8c1c4b84b53d96f1699e1",
+    "bytes": 4204759,
+    "duration_s": 51.4,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Free Up iPhone Space Safely: Remove Only What's in Your Backup | Myind",
+      "description": "Storage full. Again. Here's how Myind got 1.1 GB back, with nothing lost.\n\n• Step 1: Open Settings, Storage, then Free up this phone\n• Step 2: Pick a folder. Only files whose backup was checked on GitHub can be removed\n• Step 3: Changed your mind? They stay in Recently removed for 30 days\n• Where is my file shows exactly where anything went\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/ge1ruxpt_nM",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

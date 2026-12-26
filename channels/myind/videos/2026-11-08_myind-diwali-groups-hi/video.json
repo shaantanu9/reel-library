@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-diwali-groups-hi",
+  "channel": "myind",
+  "title": "Diwali photos, full quality, only with family | Myind Groups",
+  "language": "hi",
+  "created": "2026-12-26T23:20:53+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c0ca0c41a458ff9ba8c5edfd1735c8ecb0748da8ae8b7a060141ad612f3ca2b1",
+    "bytes": 34807031,
+    "duration_s": 61.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Diwali photos, full quality, only with family | Myind Groups",
+      "description": "Diwali photos, full quality, only with family | Myind Groups\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Your notes say do not post until the 4 Groups bugs are fixed."
+    }
+  }
+}

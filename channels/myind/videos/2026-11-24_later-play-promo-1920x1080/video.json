@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-24-later-play-promo-1920x1080",
+  "channel": "myind",
+  "title": "Myind for Android: Google Play promo",
+  "language": "en",
+  "created": "2026-12-26T23:25:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "myind-upload-tomorrow",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "34b5cd891cbd84f9610fad1933706641cf9b2cf7fe46bdb66703e178ca79d326",
+    "bytes": 3181276,
+    "duration_s": 54.0,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Myind for Android: Google Play promo",
+      "description": "Find any file by asking.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for the Google Play page. Check the Android app is public first."
+    }
+  }
+}

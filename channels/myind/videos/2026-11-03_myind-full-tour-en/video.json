@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-03-myind-full-tour-en",
+  "channel": "myind",
+  "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+  "language": "en",
+  "created": "2026-12-26T23:26:46+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7c90ed10e3066059f51f7dca2e65f1d7d529e3b73e82275b65b57e3356b84f95",
+    "bytes": 26025310,
+    "duration_s": 189.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Myind: Ask Your iPhone Files Anything | Full App Tour (No Account, No Ads)",
+      "description": "Every main feature of Myind, shown working on an iPhone in three minutes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The full tour is already public (youtu.be/ndky-qIIx00), in this voice or the other one."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f21-doctor-report-hi-kokoro",
+  "channel": "myind",
+  "title": "पुरानी report, अभी | The old report, found by what's in it | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:39+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fd5d322bb632a354f028a427ee927f49fe00c47ac68605cf234b7c69b82b8f3f",
+    "bytes": 14739578,
+    "duration_s": 33.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "पुरानी report, अभी | The old report, found by what's in it | Myind",
+      "description": "डॉक्टर पिछली blood report माँग रही हैं, और मुझसे phone में मिल नहीं रही।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

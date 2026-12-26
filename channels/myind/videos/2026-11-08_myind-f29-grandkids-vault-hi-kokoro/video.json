@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f29-grandkids-vault-hi-kokoro",
+  "channel": "myind",
+  "title": "बच्चों के हाथ phone | Grandkids on your phone? Lock the private bits | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:26:59+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7b7631f0d8f0460128bc790f4fee7a77f43156f7dd3902931fffb9a1839ca07a",
+    "bytes": 20020061,
+    "duration_s": 31.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "बच्चों के हाथ phone | Grandkids on your phone? Lock the private bits | Myind",
+      "description": "बच्चे मेरा phone लेकर सब खोल देते हैं: bank papers, pension के कागज़।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

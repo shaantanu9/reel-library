@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f01-ask-counter-hi-kokoro",
+  "channel": "myind",
+  "title": "नाम भूलो, file ढूँढो | Find any file by what's inside | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bce51ac87c25fc4aa91867a911752ed8e546705a943840dedb44aee7650d07d1",
+    "bytes": 14162831,
+    "duration_s": 35.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "नाम भूलो, file ढूँढो | Find any file by what's inside | Myind",
+      "description": "Bank counter पर lease की PDF माँग रहे हैं, और मुझे file का नाम ही याद नहीं।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

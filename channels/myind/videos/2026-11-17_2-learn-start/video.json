@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-17-2-learn-start",
+  "channel": "myind",
+  "title": "How to Get Started with Myind: Find Any File on iPhone by Asking",
+  "language": "en",
+  "created": "2026-12-26T23:20:25+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "learn-videos",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d10fb8654d50882b2ef7fdf7e693f7a56091fff9ddcef9578b4e77b6719872da",
+    "bytes": 6412774,
+    "duration_s": 35.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "How to Get Started with Myind: Find Any File on iPhone by Asking",
+      "description": "Landlord wants every rent receipt, today? One question. All nine. Found. Here's how, in three steps.\n\n• Step 1: On Explore, tap Add. Pick Files, a Folder, or Show everything on this phone\n• Step 2: Myind reads them on your phone\n• Step 3: Ask the way you'd ask a friend, then tap a result to open it\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/Ynn9qcxkDVU",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

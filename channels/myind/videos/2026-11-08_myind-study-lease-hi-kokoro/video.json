@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-study-lease-hi-kokoro",
+  "channel": "myind",
+  "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:50+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0cad9188892a7d26d55d58b0a3021a60a75ae0bec67d907b2ae2a1e661532f08",
+    "bytes": 12135828,
+    "duration_s": 39.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Rent agreement समझो, फिर छोटा quiz | Myind",
+      "description": "Rent agreement समझो, फिर छोटा quiz\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

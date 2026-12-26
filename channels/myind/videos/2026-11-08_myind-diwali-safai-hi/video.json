@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-diwali-safai-hi",
+  "channel": "myind",
+  "title": "दिवाली की सफ़ाई, फ़ोन की भी | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:56+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6ad9faaf8ae253d83b167cd831f3794e04b6006f90ba22629d6f940daa5350cf",
+    "bytes": 31528611,
+    "duration_s": 48.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दिवाली की सफ़ाई, फ़ोन की भी | Myind",
+      "description": "दिवाली की सफ़ाई, फ़ोन की भी\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Diwali 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-03-pp17-free-private-backup-en",
+  "channel": "myind",
+  "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:26:55+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2f9fc427202486b6696c11ddf65dee45a9d77f5f2116a182a495185591316a68",
+    "bytes": 6814047,
+    "duration_s": 31.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Free private backup. With AI search. No monthly storage plan. | Myind",
+      "description": "Free private backup. With AI search.\nNo monthly storage plan.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

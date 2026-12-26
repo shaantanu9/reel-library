@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f27-office-deleted-hi-kokoro",
+  "channel": "myind",
+  "title": "Contract delete हो गया? | Deleted the signed contract? | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:44+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "be94b385832809cf9fa5392f2f2ca4fc0e457beb0b556734e6e783284c48bed1",
+    "bytes": 15552015,
+    "duration_s": 32.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Contract delete हो गया? | Deleted the signed contract? | Myind",
+      "description": "Boss signed contract माँग रहे हैं, और मैंने कल उसे delete कर दिया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

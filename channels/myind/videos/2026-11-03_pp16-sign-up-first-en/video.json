@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-03-pp16-sign-up-first-en",
+  "channel": "myind",
+  "title": "Try our AI. Sign up first. Another company. My files. | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:26:51+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "568cdecb5273708d414ecac9353bd7f4d814c41822275704aca55c0305053c07",
+    "bytes": 6668214,
+    "duration_s": 26.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Try our AI. Sign up first. Another company. My files. | Myind",
+      "description": "Try our AI. Sign up first.\nAnother company. My files.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-17-6-learn-links",
+  "channel": "myind",
+  "title": "Save Links and Videos on iPhone and Keep What They Say | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:20:28+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "learn-videos",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a03dd2ab8c802ccc5407a63c1d9f100fdef2c92ec2f9d8ad4391e1d9c34d45bb",
+    "bytes": 6802671,
+    "duration_s": 36.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Save Links and Videos on iPhone and Keep What They Say | Myind",
+      "description": "Saved a hundred links, and never opened one? Myind keeps what they say, all in one place.\n\n• Step 1: Share a web page or video to Myind, or tap Add and paste it\n• Step 2: Myind reads the page and keeps what it learned. You can even listen\n• Step 3: Learnings shows everything from all your links, on one page\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/GhVrsmdSgas",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

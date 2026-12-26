@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f04-backup-own-hi-kokoro",
+  "channel": "myind",
+  "title": "अपना backup, अपने GitHub में | Your backup, in your own GitHub | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:32+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "35fa26ab9314046b50ec91b6f6b54b24c9d03119c27dd39e2ad11a24ba073849",
+    "bytes": 12744255,
+    "duration_s": 34.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "अपना backup, अपने GitHub में | Your backup, in your own GitHub | Myind",
+      "description": "अपनी ही photos रखने का हर महीने किराया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

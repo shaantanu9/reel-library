@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-23-lesson-wide-bills",
+  "channel": "myind",
+  "title": "Bills Due This Week, With Reminders, on iPhone | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:21:03+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "topics",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "225da28fd1dd3b68937bb44a5e82a775b4364910eb38f9e1fa2b385be44d0644",
+    "bytes": 2829360,
+    "duration_s": 45.37,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Bills Due This Week, With Reminders, on iPhone | Myind",
+      "description": "Missed a bill's due date, again? Here's what's due, and when, in two steps.\n\n• Step 1: Share or paste a bill or payment message to Myind\n• Step 2: Bills shows what's due, and reminds you before the date\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/y_wd7q_Gq_E",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

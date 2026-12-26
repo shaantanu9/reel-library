@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f34-diwali-new-phone-hi-kokoro",
+  "channel": "myind",
+  "title": "दिवाली का नया phone | A new phone for Diwali, everything on it | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:47+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a9146450bfe2f9a76aaca8c2a56d6dde8bd1562543d8427401fc1c79b58b350e",
+    "bytes": 12101391,
+    "duration_s": 36.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दिवाली का नया phone | A new phone for Diwali, everything on it | Myind",
+      "description": "दिवाली पर नया phone मिला, पर पुराने का सब कैसे लाऊँ?\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Diwali 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

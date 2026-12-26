@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-17-5-learn-freeup",
+  "channel": "myind",
+  "title": "Free Up iPhone Storage Safely, Without Losing Files | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:20:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "learn-videos",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9e837c79a854e4d40df1a6f838efe97ec82e25b4921aff8420d8e47be9275910",
+    "bytes": 8882419,
+    "duration_s": 40.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Free Up iPhone Storage Safely, Without Losing Files | Myind",
+      "description": "Storage full. Again. Here's how Myind got 1.1 GB back, with nothing lost.\n\n• Step 1: Open Settings, Storage, then Free up this phone\n• Step 2: Pick a folder. Only files whose backup was checked on GitHub can be removed\n• Step 3: Changed your mind? They stay in Recently removed for 30 days\n• Where is my file shows exactly where anything went\n\nShown with sample data.\nFull 3-minute Myind tour: https://youtu.be/ndky-qIIx00\nWebsite: https://www.myind.ai\nPrivacy: https://www.myind.ai/privacy\n\nFree on iPhone. Coming to the App Store.\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "posted",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": "https://youtu.be/hy2dsV5L2j4",
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

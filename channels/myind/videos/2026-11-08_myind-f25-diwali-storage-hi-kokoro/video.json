@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f25-diwali-storage-hi-kokoro",
+  "channel": "myind",
+  "title": "दिवाली की रात, storage full | Diwali night, storage full | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:42+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b85227f47bfdd56ee41de1f4586785fa10b117194ebe98a54d73398a07296f45",
+    "bytes": 13495385,
+    "duration_s": 33.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दिवाली की रात, storage full | Diwali night, storage full | Myind",
+      "description": "आई पहला दीया जला रही थीं, और phone बोला storage full।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Diwali 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

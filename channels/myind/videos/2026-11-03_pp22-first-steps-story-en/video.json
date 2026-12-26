@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-03-pp22-first-steps-story-en",
+  "channel": "myind",
+  "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:26:57+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6b2a2620262301dee97b488796301719df818215cbd16fac57bed3e2f8192fca",
+    "bytes": 8586385,
+    "duration_s": 32.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Her first steps. Storage full. I missed it, deleting photos. | Myind",
+      "description": "Her first steps. Storage full.\nI missed it, deleting photos.\nMyind: private files that understand you.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

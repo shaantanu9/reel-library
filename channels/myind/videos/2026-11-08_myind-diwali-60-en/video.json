@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-diwali-60-en",
+  "channel": "myind",
+  "title": "This Diwali, clean your phone too | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:20:24+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c41202eed4a0d58066d605ca09b4a5f1636ae69e31e074e8db6dba68ad3e94c8",
+    "bytes": 28772725,
+    "duration_s": 61.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "This Diwali, clean your phone too | Myind",
+      "description": "This Diwali, clean your phone too\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Diwali 2026 is over. Keep for next year, or post on purpose."
+    }
+  }
+}

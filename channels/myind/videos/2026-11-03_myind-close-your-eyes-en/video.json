@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-03-myind-close-your-eyes-en",
+  "channel": "myind",
+  "title": "Close your eyes. Every file you have, in one private place | Myind",
+  "language": "en",
+  "created": "2026-12-26T23:26:44+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0a434dd2dfef771019c5d3d131b804a1e15453a25a62e06ba74ceb5ad01ad708",
+    "bytes": 10236264,
+    "duration_s": 117.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Close your eyes. Every file you have, in one private place | Myind",
+      "description": "Imagine every file in one private place you can search. Now open your eyes.\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same film with the older voice. Post only one of them."
+    }
+  }
+}

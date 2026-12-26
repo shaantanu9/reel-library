@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f35-ai-wants-files-hi-kokoro",
+  "channel": "myind",
+  "title": "हर AI को आपकी files | Every AI wants your files | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:49+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "543b23401ce8a63a8a2af56b68bf9bef5b6de4d8be1008c2e3bc122c47fba7ae",
+    "bytes": 13652128,
+    "duration_s": 35.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "हर AI को आपकी files | Every AI wants your files | Myind",
+      "description": "हर AI app कहता है: sign up कीजिए, files upload कीजिए।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

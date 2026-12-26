@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f22-gst-receipts-hi-kokoro",
+  "channel": "myind",
+  "title": "Receipts, एक folder में | Receipts into one folder, by asking | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:40+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "76d8bcbd87c3c3067018560a7037c9c3fe7cf8f36ba003367204fe05bf11bf82",
+    "bytes": 12362623,
+    "duration_s": 34.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Receipts, एक folder में | Receipts into one folder, by asking | Myind",
+      "description": "CA को सारी receipts एक folder में चाहिए, और दुकान बंद करके भी काम ख़त्म नहीं।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

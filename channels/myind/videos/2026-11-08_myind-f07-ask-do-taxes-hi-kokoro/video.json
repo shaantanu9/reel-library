@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f07-ask-do-taxes-hi-kokoro",
+  "channel": "myind",
+  "title": "बोलिए, काम हो जाएगा | Say it, it's done | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:37+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "989be24acec3ff55442bcb4af37e41ae5e902a0767fe6d106e70a61dc0dc9b28",
+    "bytes": 12310680,
+    "duration_s": 34.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "बोलिए, काम हो जाएगा | Say it, it's done | Myind",
+      "description": "Tax का time, और receipts सौ जगह बिखरी। पूरा Sunday इसी में गया।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

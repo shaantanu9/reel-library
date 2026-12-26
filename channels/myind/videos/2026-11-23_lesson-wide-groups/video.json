@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-23-lesson-wide-groups",
+  "channel": "myind",
+  "title": "Myind Groups: share photos in full quality with people you choose",
+  "language": "en",
+  "created": "2026-12-26T23:21:05+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "topics",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7d5c19993d040d32a5a670f84036fb18be66cc73c6ac3ed6c322d97242b54985",
+    "bytes": 2704141,
+    "duration_s": 56.3,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Myind Groups: share photos in full quality with people you choose",
+      "description": "Myind Groups: share photos in full quality with people you choose\n\nScreens show sample data.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Groups had 4 open bugs when this was filmed. Your notes say do not post until they are fixed."
+    }
+  }
+}

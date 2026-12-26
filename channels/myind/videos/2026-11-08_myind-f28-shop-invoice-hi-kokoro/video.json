@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f28-shop-invoice-hi-kokoro",
+  "channel": "myind",
+  "title": "Customer wait कर रहा है | Last month's bill, while the customer waits | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:46+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "eb5a023e94ea70afdeaec4b3f07dc5ed4b66ef67eb2f1acf29ee62688d851dd8",
+    "bytes": 15215022,
+    "duration_s": 33.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Customer wait कर रहा है | Last month's bill, while the customer waits | Myind",
+      "description": "Customer पिछले महीने का bill माँग रहा है, और bill book में मिल नहीं रहा।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

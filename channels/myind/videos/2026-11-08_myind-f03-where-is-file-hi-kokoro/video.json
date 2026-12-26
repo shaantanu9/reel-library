@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-f03-where-is-file-hi-kokoro",
+  "channel": "myind",
+  "title": "File गई कहाँ? | Where did my file go? | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:20:32+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kokoro",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "acb189c1b4fc81b406e301190f5641105efbadd688a0f30b855411686ad02b22",
+    "bytes": 13504305,
+    "duration_s": 33.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "File गई कहाँ? | Where did my file go? | Myind",
+      "description": "कल तक phone में था। आज कहीं नहीं दिख रहा।\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

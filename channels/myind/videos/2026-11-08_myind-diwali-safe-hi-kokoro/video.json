@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "myind-2026-11-08-myind-diwali-safe-hi-kokoro",
+  "channel": "myind",
+  "title": "दिवाली की यादें, सुरक्षित | Myind",
+  "language": "hi",
+  "created": "2026-12-26T23:26:58+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "explainers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "db6593992bdc39a4f46c9e5063cc3aeac63d909596b75b89369895e850d4b8f3",
+    "bytes": 20572443,
+    "duration_s": 53.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "दिवाली की यादें, सुरक्षित | Myind",
+      "description": "दिवाली की यादें, सुरक्षित\n\nस्क्रीन पर नमूना जानकारी है.\n\nWebsite: https://www.myind.ai\n\n#myind #iphone"
+    }
+  },
+  "hashtags": [
+    "#myind",
+    "#iphone"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Same film with another voice. Post only one of them."
+    }
+  }
+}
