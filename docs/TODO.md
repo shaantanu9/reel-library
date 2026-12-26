@@ -1,11 +1,11 @@
 # TODO
 
-Updated: 2026-12-26
+Updated: 2026-12-27
 What it is for: every owner request and everything planned but not built. Problems: [ISSUES.md](ISSUES.md).
 
 ## Decisions needed from the owner
 
-- Make the YouTube channels for vyblyst, unmute, droppe and remyind, and sign in once for each: [steps](youtube-channels.md).
+- Pass YouTube's one-time check, so six more channels can be made, then sign in once for each: [steps](youtube-channels.md).
 - 77 of the 660 new videos have no saved script, only a caption. Say if they should be transcribed.
 
 - `vyblyst` (13 videos) and `kaabil` (4): the owner will make a dedicated YouTube channel (decided 2026-12-25). Nothing
@@ -16,6 +16,7 @@ What it is for: every owner request and everything planned but not built. Proble
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
 | 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | 🔧 | worktree `video-hub` |
+| 2026-12-27 | "make channels for workpulse, kaabil ai and utsavmandal too" | 👤 | waits for YouTube's check of the owner |
 | 2026-12-26 | "create a channel for each: vyblyst, remyind, unmute, droppe; have an API for all this to work and make it all run" | 🔧 | worktree `video-hub` |
 | 2026-12-26 | "once all videos are uploaded, find where they are and the scripts and all that was used for making them, and make a separate repo for each, so we save all that is needed to make similar videos later" | 🔧 | one private `<app>-video-kit` repo per app |
 | 2026-12-26 | "a proper html page to see all the videos live; make a UI there to know" | 🔧 | worktree `video-hub` |

@@ -1,6 +1,6 @@
 # YouTube channels: what is connected and how to add one
 
-Updated: 2026-12-26
+Updated: 2026-12-27
 What it is for: the owner's steps for a new channel, and which channels can post through the API today.
 Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 
@@ -9,8 +9,17 @@ Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 | myind | @myindai | yes |
 | drishan | @drishanai | yes, its daily job does |
 | shodkk | @shodkkorg | yes |
-| vyblyst, unmute, droppe | not made yet | after the steps below |
-| remyind | not made yet | no finished video yet |
+| vyblyst | @vyblyst (made 2026-12-27) | after its one sign-in, step 3 |
+| remyind | to make: ReMyind, @remyind | no finished video yet |
+| unmute | to make: Unmute, @unmuteapp | after the steps below |
+| droppe | to make: Droppe, @droppeapp | after the steps below |
+| workpulse | to make: WorkPulse, @workpulse | after the steps below |
+| kaabil | to make: Kaabil.ai, @kaabilai | after the steps below |
+| utsavmandal | @utsavmandal exists already; the owner checks if it is theirs. If not: @utsavmandalapp | after the steps below |
+
+**Blocked since 2026-12-27:** after the first new channel, YouTube asks the owner for a one-time check (a six-second
+video of yourself, or an ID) before it allows more. Approval usually takes a few hours. It is done in YouTube Studio
+on the Myind Ai channel.
 
 ## Add a channel (owner, about 5 minutes each)
 
