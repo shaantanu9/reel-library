@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-21-organize-claude-chats-16x9",
+  "channel": "chat-organiser",
+  "title": "Organize Claude chats | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:17+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d9e2ebc065aaf8e2d23aa2966a98a355cd801ac4e83da5b4861eb8338f17b63d",
+    "bytes": 7284981,
+    "duration_s": 14.97,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Organize Claude chats | MyindAI Chat Organiser",
+      "description": "How do you organise your Claude chats? Start with the ones you open again and again.\nPut them in a folder, and star the best. Bookmark the exact message, with a note.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#organize #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#organize",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

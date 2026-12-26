@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-35-backup-chatgpt-chats-16x9",
+  "channel": "chat-organiser",
+  "title": "Backup ChatGPT chats | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:26+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f1bd96ac1230973abdc81d06255d5e254176283c6d27106d666e8c022139e7aa",
+    "bytes": 9094252,
+    "duration_s": 17.6,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Backup ChatGPT chats | MyindAI Chat Organiser",
+      "description": "Do you have a backup of your ChatGPT chats? A year of questions, in one account.\nOr leave auto-save on, and it happens after every answer. Then export everything as one file, and keep it somewhere safe.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#backup #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#backup",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

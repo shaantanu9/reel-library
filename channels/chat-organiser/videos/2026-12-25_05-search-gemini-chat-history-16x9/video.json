@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-05-search-gemini-chat-history-16x9",
+  "channel": "chat-organiser",
+  "title": "Search Gemini chat history | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:09+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "51cf566558c4b5f1aa4035ca094244e7a77d758ae12822df829df4debb5dcad2",
+    "bytes": 6809812,
+    "duration_s": 16.23,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Search Gemini chat history | MyindAI Chat Organiser",
+      "description": "How do you search your Gemini chat history? A long list of titles is not a search.\nSave your chats, then type one word from the title. There it is. The table, the list, every message.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

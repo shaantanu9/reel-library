@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-20-gemini-folders-for-chats-9x16",
+  "channel": "chat-organiser",
+  "title": "Gemini folders for chats | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:46+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d20e4efdaf0ca941b8ae5c667c2a9c05820b9f6519c762c4f2fe22dd90991bc3",
+    "bytes": 5504873,
+    "duration_s": 15.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Gemini folders for chats | MyindAI Chat Organiser",
+      "description": "Looking for folders for your Gemini chats? Without folders, everything is just recent.\nSort your saved chats by topic instead. So a trip looks like a trip.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#organize #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#organize",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

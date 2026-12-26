@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-11-lost-chatgpt-chat-16x9",
+  "channel": "chat-organiser",
+  "title": "Lost ChatGPT chat | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:13+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ca2eb2034ed9669cbd3f0d8376bd7e1528c0b4679b99c50063c709245e3c0fe2",
+    "bytes": 5702256,
+    "duration_s": 16.5,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Lost ChatGPT chat | MyindAI Chat Organiser",
+      "description": "Lost a ChatGPT chat? It hurts most when it was the good one. Next time, keep a copy.\nPress Save chat, and your own copy is kept in your browser. Then find it again with one word.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #backup #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#backup",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

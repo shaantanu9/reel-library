@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-47-ai-prompt-library-16x9",
+  "channel": "chat-organiser",
+  "title": "AI prompt library | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:33+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "84fe08d601e9fc338365bd792103f1c54ea1a8774a22a85543d974b28ae755c6",
+    "bytes": 7724949,
+    "duration_s": 16.7,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "AI prompt library | MyindAI Chat Organiser",
+      "description": "Do you want your own AI prompt library? Not a thousand prompts from a stranger. Yours.\nSave the ones that work, with blanks to fill in. It even spots a question you keep typing again.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#prompts #aitips #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#prompts",
+    "#aitips",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

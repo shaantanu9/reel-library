@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-33-meta-ai-chat-exporter-16x9",
+  "channel": "chat-organiser",
+  "title": "Meta AI chat exporter | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:24+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3c8f75e365de716e17b00237e38fdcaf575e194876a47e67a9f026e1736b0d52",
+    "bytes": 6082790,
+    "duration_s": 14.67,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Meta AI chat exporter | MyindAI Chat Organiser",
+      "description": "Looking for a Meta AI chat exporter? Your good ideas are sitting in that list.\nSave the chat, then copy it as Markdown. Or print it to a PDF.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#export #markdown #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#export",
+    "#markdown",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

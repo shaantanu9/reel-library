@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-14-grok-chat-history-disappeared-9x16",
+  "channel": "chat-organiser",
+  "title": "Grok chat history disappeared | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:43+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d21d68968802ec6f408834d077585b28aad8063d5da27c34f8432090ef3b61ca",
+    "bytes": 9045511,
+    "duration_s": 18.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Grok chat history disappeared | MyindAI Chat Organiser",
+      "description": "Did your Grok history disappear? No extension can bring a deleted chat back. But you can stop losing the next one.\nOr leave auto-save on, and it happens after every answer. Your copies stay in your own library, on your computer.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #backup #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#backup",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Marked 'check first': try this search site by site in the extension before posting."
+    }
+  }
+}

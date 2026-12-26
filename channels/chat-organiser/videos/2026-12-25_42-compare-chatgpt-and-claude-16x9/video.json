@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-42-compare-chatgpt-and-claude-16x9",
+  "channel": "chat-organiser",
+  "title": "Compare ChatGPT and Claude | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:30+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "50b24078df220b192e244a9583a981719498e1814a7d916e64767a63e7690fb2",
+    "bytes": 7768235,
+    "duration_s": 15.77,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Compare ChatGPT and Claude | MyindAI Chat Organiser",
+      "description": "ChatGPT or Claude? Ask both the same question. Then stop switching tabs.\nYour saved answers sit side by side. Keep the better one where you will find it.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#aitools #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#aitools",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

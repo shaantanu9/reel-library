@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-19-claude-folders-for-chats-16x9",
+  "channel": "chat-organiser",
+  "title": "Claude folders for chats | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:16+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8dfffd8eb758bde02af3a05d6ac4d2624b65537d0c5c84982c6ba92a2dda66fa",
+    "bytes": 7086611,
+    "duration_s": 16.93,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Claude folders for chats | MyindAI Chat Organiser",
+      "description": "Do you want folders for your Claude chats? And for ChatGPT too? In the same place?\nThese folders hold chats from every AI you use. Three chats about one trip, from three different AIs.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#organize #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#organize",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

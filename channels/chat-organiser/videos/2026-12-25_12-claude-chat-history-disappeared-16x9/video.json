@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-12-claude-chat-history-disappeared-16x9",
+  "channel": "chat-organiser",
+  "title": "Claude chat history disappeared | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:13+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a1fac2c694b843fc1c64de8e16df50692fc9859d9cd0ab28644aad3c51483be5",
+    "bytes": 7390578,
+    "duration_s": 19.1,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Claude chat history disappeared | MyindAI Chat Organiser",
+      "description": "Did your Claude history disappear? No extension can bring a deleted chat back. But you can stop losing the next one.\nPress Save chat, and your own copy is kept in your browser. Or leave auto-save on, and it happens after every answer.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #backup #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#backup",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-34-how-to-save-chatgpt-conversation-16x9",
+  "channel": "chat-organiser",
+  "title": "How to save ChatGPT conversation | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:25+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7d7e5cc88bc5c76e912e6a13bb2b5dc514012aa7e255fb78d6ef92c75ef8c3d1",
+    "bytes": 6100799,
+    "duration_s": 17.1,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "How to save ChatGPT conversation | MyindAI Chat Organiser",
+      "description": "How do you save a ChatGPT conversation? A browser bookmark only saves the address.\nPress Save chat, and your own copy is kept in your browser. Now you have the real text, not only a link.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#backup #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#backup",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

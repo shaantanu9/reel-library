@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,284
+Still scrolling for that one AI answer?
+
+2
+00:00:02,900 --> 00:00:06,813
+You solved this before. But which chat?
+
+3
+00:00:06,990 --> 00:00:11,420
+Myind: your AI chats in one searchable library
+
+4
+00:00:12,080 --> 00:00:15,457
+Save with 1 click, search everything at once
+
+5
+00:00:16,500 --> 00:00:20,650
+ChatGPT, Claude, Gemini, Grok, Copilot and more
+
+6
+00:00:21,250 --> 00:00:24,745
+No Myind server. Chats stored on your device
+
+7
+00:00:26,000 --> 00:00:28,889
+Imports Claude Code and Cursor sessions too
+
+8
+00:00:29,420 --> 00:00:32,967
+Coming soon to Chrome. Save this: myind.ai
+
+9
+00:00:33,840 --> 00:00:38,768
+Free setup steps + AI prompt on vyblyst.com
+
+10
+00:00:39,600 --> 00:00:41,865
+Comment MYIND for the page. vyblyst.com
+

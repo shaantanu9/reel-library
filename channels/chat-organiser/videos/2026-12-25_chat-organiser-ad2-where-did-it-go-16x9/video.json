@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-chat-organiser-ad2-where-did-it-go-16x9",
+  "channel": "chat-organiser",
+  "title": "Where did that chat go? | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:32+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "myindai-chat-organiser-ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "09f91a3e960c9fba868a443c8a001d71188843a78e15a52db49718b1f1d8d084",
+    "bytes": 3355796,
+    "duration_s": 16.9,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Where did that chat go? | MyindAI Chat Organiser",
+      "description": "Where did it go? Keep every AI chat in one library you can search.\n\nWebsite: https://www.myind.ai/chat-organiser\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/chat-organiser"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

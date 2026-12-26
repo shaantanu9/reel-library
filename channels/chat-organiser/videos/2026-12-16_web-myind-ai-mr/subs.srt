@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,350
+To ek AI answer ajun scroll karun shodhtay?
+
+2
+00:00:03,620 --> 00:00:08,895
+Ha problem aadhich solve kelay. Pan kontya chat madhe?
+
+3
+00:00:09,170 --> 00:00:15,070
+Myind: tumche AI chats eka searchable library madhe
+
+4
+00:00:15,840 --> 00:00:20,690
+1 click madhe save, sagla ekdam search kara
+
+5
+00:00:20,830 --> 00:00:27,530
+ChatGPT, Claude, Gemini, Grok, Copilot ani ajun var vapra
+
+6
+00:00:28,060 --> 00:00:33,585
+Myind server nahi. Chats tumchya device var store
+
+7
+00:00:34,250 --> 00:00:38,575
+Claude Code ani Cursor sessions pan import hotat
+
+8
+00:00:38,760 --> 00:00:43,660
+Chrome var lavkarach yetay. Save kara: myind.ai
+
+9
+00:00:43,910 --> 00:00:49,460
+Free setup steps + AI prompt vyblyst.com var
+
+10
+00:00:50,260 --> 00:00:53,885
+MYIND comment kara, page DM karto. vyblyst.com
+

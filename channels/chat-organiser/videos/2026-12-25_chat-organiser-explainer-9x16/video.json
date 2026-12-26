@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-chat-organiser-explainer-9x16",
+  "channel": "chat-organiser",
+  "title": "MyindAI Chat Organiser: every AI chat, searchable, on your computer",
+  "language": "en",
+  "created": "2026-12-26T23:25:34+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "myindai-chat-organiser-ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2bdd10d5cb7e01d1c79fb9e0bb2779d452e7837136614f5bb11a691be7829d76",
+    "bytes": 13629932,
+    "duration_s": 45.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "MyindAI Chat Organiser: every AI chat, searchable, on your computer",
+      "description": "What it saves, how you find it, and where it is kept.\n\nWebsite: https://www.myind.ai/chat-organiser\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/chat-organiser"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

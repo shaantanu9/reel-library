@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-45-organize-claude-code-sessions-9x16",
+  "channel": "chat-organiser",
+  "title": "Organize Claude Code sessions | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:04+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "878c360e7127ccbabf030ff8e0469a6b42a5c4094a1373d9e94d636bb672a97e",
+    "bytes": 6830782,
+    "duration_s": 16.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Organize Claude Code sessions | MyindAI Chat Organiser",
+      "description": "How do you organise Claude Code sessions? Ten projects. Hundreds of sessions.\nBring them into your library, each with its project. Open one, and copy the command to pick it up again.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#claudecode #developers #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#developers",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

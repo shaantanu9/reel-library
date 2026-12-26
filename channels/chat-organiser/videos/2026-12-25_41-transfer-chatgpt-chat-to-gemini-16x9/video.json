@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-41-transfer-chatgpt-chat-to-gemini-16x9",
+  "channel": "chat-organiser",
+  "title": "Transfer ChatGPT chat to Gemini | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:29+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "601a09210e55bec4669c48d28c67c748594b65ea0044990666d264dea2d28504",
+    "bytes": 7627354,
+    "duration_s": 16.8,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Transfer ChatGPT chat to Gemini | MyindAI Chat Organiser",
+      "description": "Taking a ChatGPT chat over to Gemini? You do not want to explain it all again.\nOpen the saved chat, and press Continue. It opens Gemini and types the chat in. You press send.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#aitools #aitips #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#aitools",
+    "#aitips",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

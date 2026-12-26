@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-08-all-ai-chats-in-one-place-9x16",
+  "channel": "chat-organiser",
+  "title": "All AI chats in one place | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:40+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9687a9a87120aad06d7a3010d4760b6f36a36c9963c4fa4af7d33bf9d44ba1b5",
+    "bytes": 6866084,
+    "duration_s": 15.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "All AI chats in one place | MyindAI Chat Organiser",
+      "description": "All your AI chats in one place? Five sites. Five separate histories.\nThis puts them in one library, with the source on every chat. Then one word searches all of them.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#aitools #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#aitools",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

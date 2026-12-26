@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-01-how-to-search-chatgpt-history-9x16",
+  "channel": "chat-organiser",
+  "title": "How to search ChatGPT history | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:35+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "cfd2518fa912e94abe38ea0d722d05581b0704fd437c1afb10bdb4a3ba60b5a4",
+    "bytes": 7168874,
+    "duration_s": 16.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "How to search ChatGPT history | MyindAI Chat Organiser",
+      "description": "How do you search your ChatGPT history? Not by scrolling up for ten minutes.\nSave your chats once. Then type one word from the title. There it is. The table, the list, every message.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

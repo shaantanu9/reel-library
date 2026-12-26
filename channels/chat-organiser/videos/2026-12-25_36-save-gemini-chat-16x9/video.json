@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-36-save-gemini-chat-16x9",
+  "channel": "chat-organiser",
+  "title": "Save Gemini chat | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ba395135c1ecdd35650ee4f65b16bf896a0ac76d75ecc44d62d4e2cfb7986d4d",
+    "bytes": 5919798,
+    "duration_s": 15.2,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Save Gemini chat | MyindAI Chat Organiser",
+      "description": "Want to save a Gemini chat? The good ones scroll away first.\nPress Save chat, and your own copy is kept in your browser. Put it in a folder, next to your other chats.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#backup #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#backup",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

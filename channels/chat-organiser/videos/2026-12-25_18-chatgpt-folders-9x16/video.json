@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-18-chatgpt-folders-9x16",
+  "channel": "chat-organiser",
+  "title": "ChatGPT folders | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:45+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e9cadd7bb2146a359abda5fdb44242c872f004affec86a1fc138ff93cf297c08",
+    "bytes": 6356146,
+    "duration_s": 16.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ChatGPT folders | MyindAI Chat Organiser",
+      "description": "Want folders for ChatGPT? The recipe is next to the tax question. Again.\nGive every saved chat a folder, whichever AI it came from. Click one, and the rest gets out of the way.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#organize #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#organize",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

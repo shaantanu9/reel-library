@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-chat-organiser-ad1-you-already-asked-9x16",
+  "channel": "chat-organiser",
+  "title": "You already asked an AI this | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:31+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "myindai-chat-organiser-ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c5e1dd435f1b0dce1a4580f08bc5900da2fabfcf97db2f0b1d10e20cf2e37ba4",
+    "bytes": 1970198,
+    "duration_s": 13.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "You already asked an AI this | MyindAI Chat Organiser",
+      "description": "You already asked. Find the answer instead of asking again.\n\nWebsite: https://www.myind.ai/chat-organiser\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/chat-organiser"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

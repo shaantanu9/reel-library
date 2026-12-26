@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-30-export-grok-chat-9x16",
+  "channel": "chat-organiser",
+  "title": "Export Grok chat | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:53+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9b5b374af18c080703a0efad0c19b35567e6a1846cbc776b1525412fb153fd67",
+    "bytes": 5761569,
+    "duration_s": 14.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Export Grok chat | MyindAI Chat Organiser",
+      "description": "Need to export a Grok chat? Selecting it all with the mouse is not a plan.\nSave it, then copy the chat as Markdown. Or print it to a PDF.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#export #markdown #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#export",
+    "#markdown",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Marked 'check first': try this search site by site in the extension before posting."
+    }
+  }
+}

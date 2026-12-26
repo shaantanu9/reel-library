@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-22-ai-chat-organizer-16x9",
+  "channel": "chat-organiser",
+  "title": "AI chat organizer | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:18+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "38fb481e757bd6aa742352aae7499a01f13600149fb3599f0c2012bd4aa5a257",
+    "bytes": 4562332,
+    "duration_s": 14.6,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "AI chat organizer | MyindAI Chat Organiser",
+      "description": "What does an AI chat organiser do? It brings the chats from all your AI sites together.\nSearch them. Sort them into folders. And read them any time.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#aitools #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#aitools",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

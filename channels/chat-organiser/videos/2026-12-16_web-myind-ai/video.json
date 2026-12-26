@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-16-web-myind-ai",
+  "channel": "chat-organiser",
+  "title": "Find that one AI answer again | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:22:33+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "70caef80a84f6bbabc27e3fdd62f79562341e47f6729399915ae35af2530c61c",
+    "bytes": 40158004,
+    "duration_s": 42.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Find that one AI answer again | MyindAI Chat Organiser",
+      "description": "Your AI chats in one searchable library, stored on your device.\n\nWebsite: https://www.myind.ai/chat-organiser\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/chat-organiser"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Says 'coming soon' to the Chrome Web Store; it is public now. Re-record that line first."
+    }
+  }
+}

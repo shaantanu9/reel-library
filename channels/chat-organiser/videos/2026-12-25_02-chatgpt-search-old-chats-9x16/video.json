@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-02-chatgpt-search-old-chats-9x16",
+  "channel": "chat-organiser",
+  "title": "ChatGPT search old chats | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:25:36+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "vertical-9x16",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4e7193e983fbfac1390f3ce9db6caf8c6196d2b3f69166514077d8bdd7ede3b6",
+    "bytes": 7397498,
+    "duration_s": 17.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ChatGPT search old chats | MyindAI Chat Organiser",
+      "description": "Looking for an old ChatGPT chat? You remember the topic. You just forgot when it was.\nSo search by topic. Every saved title that fits comes up. There it is. The table, the list, every message.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

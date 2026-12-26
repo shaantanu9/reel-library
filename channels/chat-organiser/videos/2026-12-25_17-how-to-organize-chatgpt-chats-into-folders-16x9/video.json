@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-17-how-to-organize-chatgpt-chats-into-folders-16x9",
+  "channel": "chat-organiser",
+  "title": "How to organize ChatGPT chats into folders | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:15+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0afc0b50cba89ecb5f65a1bcc61af1ee0eaff48120560e0bb3b326b8268aadbd",
+    "bytes": 6880479,
+    "duration_s": 19.2,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "How to organize ChatGPT chats into folders | MyindAI Chat Organiser",
+      "description": "How do you put ChatGPT chats into folders? Right now it is one long list. Work, recipes, travel, all mixed.\nMake a folder for each part of your life. Travel. Work. Cooking. Open Travel, and only the trip is there.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#organize #productivity #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#organize",
+    "#productivity",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-15-perplexity-history-missing-16x9",
+  "channel": "chat-organiser",
+  "title": "Perplexity history missing | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:14+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ceb87dd4ca1efa21e4da140c4417b722ccae76be40af134f35ff34a83317e70a",
+    "bytes": 8152208,
+    "duration_s": 18.1,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Perplexity history missing | MyindAI Chat Organiser",
+      "description": "Is your Perplexity history missing? An extension cannot bring it back. It can keep a copy of the next answer.\nOr leave auto-save on, and it happens after every answer. Your copies stay in your own library, on your computer.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#chathistory #backup #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#chathistory",
+    "#backup",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Marked 'check first': try this search site by site in the extension before posting."
+    }
+  }
+}

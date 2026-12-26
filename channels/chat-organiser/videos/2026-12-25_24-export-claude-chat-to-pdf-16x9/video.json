@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-24-export-claude-chat-to-pdf-16x9",
+  "channel": "chat-organiser",
+  "title": "Export Claude chat to PDF | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:19+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9ae61a7e9739fa70109783ac62f78681b00b462e790b975a0f0f5f1bcc25f190",
+    "bytes": 7526795,
+    "duration_s": 16.5,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Export Claude chat to PDF | MyindAI Chat Organiser",
+      "description": "Need a Claude chat as a PDF? Copy and paste breaks the table every time.\nOpen the saved chat, press More, then Print / PDF. Tables stay tables. Lists stay lists.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#export #markdown #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#export",
+    "#markdown",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

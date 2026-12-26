@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "chat-organiser-2026-12-25-38-chatgpt-bookmark-messages-16x9",
+  "channel": "chat-organiser",
+  "title": "ChatGPT bookmark messages | MyindAI Chat Organiser",
+  "language": "en",
+  "created": "2026-12-26T23:26:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "wide-16x9",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "90e8376e321f8a6fab24782f7c727b7a20a8b9ae955d5883fdfa80fca35d4a02",
+    "bytes": 7938450,
+    "duration_s": 17.2,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "ChatGPT bookmark messages | MyindAI Chat Organiser",
+      "description": "Can you bookmark one message in ChatGPT? You starred the whole chat. The answer is still lost inside.\nIn your saved copy, bookmark that one message and add a note. One click brings you back to it.\n\nMyindAI Chat Organiser, a Chrome extension. Search for it in the Chrome Web Store.\nNot affiliated with the AI companies named. Screens show sample chats.\n\n#productivity #aitips #chromeextension"
+    }
+  },
+  "hashtags": [
+    "#productivity",
+    "#aitips",
+    "#chromeextension"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
