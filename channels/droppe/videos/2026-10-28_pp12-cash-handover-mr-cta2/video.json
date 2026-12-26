@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-28-pp12-cash-handover-mr-cta2",
+  "channel": "droppe",
+  "title": "\"पैसे दिले ना.\" कधी? किती? रात्री बारा. हिशोब जुळत नाही. | Droppe",
+  "language": "mr",
+  "created": "2026-12-27T00:32:01+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a1b432bac9a0b136c0442cf28381f2997af4cee9344cbf9ddb2a2ba15a489a63",
+    "bytes": 4173531,
+    "duration_s": 24.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "\"पैसे दिले ना.\" कधी? किती? रात्री बारा. हिशोब जुळत नाही. | Droppe",
+      "description": "\"पैसे दिले ना.\" कधी? किती?\nरात्री बारा. हिशोब जुळत नाही.\nआजची रात्र तुमची.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Another cut of pp12-cash-handover-mr. Post only one of them."
+    }
+  }
+}

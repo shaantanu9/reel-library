@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "droppe-2026-10-28-pp02-clear-owner-mr-v3",
+  "channel": "droppe",
+  "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+  "language": "mr",
+  "created": "2026-12-27T00:31:59+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "pain",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "374e9f68345a18be7fc5d496831ee3bc08903585b570debd388416edbd8e18c7",
+    "bytes": 7054681,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "सकाळचे दहा. पाणी अजून आलं नाही. ताई म्हणाल्या, उद्यापासून नको. उद्या कोण? | Droppe",
+      "description": "सकाळचे दहा. पाणी अजून आलं नाही.\nताई म्हणाल्या, उद्यापासून नको. उद्या कोण?\nपुढचा ग्राहक गमावू नका.\n\nWebsite: https://droppe.app\n\n#droppe #smallbusiness #delivery"
+    }
+  },
+  "hashtags": [
+    "#droppe",
+    "#smallbusiness",
+    "#delivery"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://droppe.app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Another cut of pp02-clear-owner-mr. Post only one of them."
+    }
+  }
+}
