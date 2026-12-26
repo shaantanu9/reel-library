@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-04-27-kaabil-ai-post",
+  "channel": "kaabil",
+  "title": "Why your resume gets rejected | Kaabil",
+  "language": "hi",
+  "created": "2026-12-27T00:31:55+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "Downloads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c979f7bb55c32dee18065d71a3ae6c541e78f9f5e4600ac78797a3c244218b4f",
+    "bytes": 36153670,
+    "duration_s": 30.1,
+    "width": 784,
+    "height": 1168
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "Why your resume gets rejected | Kaabil\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Why your resume gets rejected | Kaabil",
+      "description": "Why your resume gets rejected | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made with an AI video tool and shows its watermark. Check before posting."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made with an AI video tool and shows its watermark. Check before posting."
+    }
+  }
+}

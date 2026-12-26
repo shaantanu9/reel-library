@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-05-06-kaabil-new-ios-app",
+  "channel": "kaabil",
+  "title": "Kaabil is on the App Store",
+  "language": "en",
+  "created": "2026-12-27T00:31:54+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "Downloads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6a577d5e61ad16306065b44a7a7b3ee2dd931cf1924f86b60087adeeb8769b15",
+    "bytes": 2948906,
+    "duration_s": 7.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "Kaabil is on the App Store\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Kaabil is on the App Store",
+      "description": "Kaabil is on the App Store\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "It has no sound yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "It has no sound yet."
+    }
+  }
+}

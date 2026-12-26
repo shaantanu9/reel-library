@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-05-20-kaabil-jd-walkthrough",
+  "channel": "kaabil",
+  "title": "What a job description really asks for | Kaabil",
+  "language": "en",
+  "created": "2026-12-27T00:31:52+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "kaabil_jd_walkthrough",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fe55112279454cae69004531630b955573b54f17545015610797457f42612723",
+    "bytes": 3523206,
+    "duration_s": 28.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "instagram": {
+      "text": "What a job description really asks for | Kaabil\n\n#kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "What a job description really asks for | Kaabil",
+      "description": "What a job description really asks for | Kaabil\n\nWebsite: https://kaabil.myind.ai\n\n#kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "It has no sound yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "It has no sound yet."
+    }
+  }
+}
