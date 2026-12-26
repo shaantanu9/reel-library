@@ -5,6 +5,7 @@ What it is for: every problem, its cause, its fix and how far it is proven. To-d
 
 | status | issue | cause | solution | proof |
 |---|---|---|---|---|
+| ✅ | 94 finished videos were not in the library after the first round | The first sweep went by known folders, so a newer folder and some older ones were never listed | Every video file on the Mac was compared with GitHub by checksum, then the rest was read by folder | 809 of 809 checksums equal GitHub's own |
 | ✅ | The VybLyst sign-in connected the Shodkk channel instead | Google's chooser opened on another account and that channel was picked | The wrong connection was removed; `post_youtube.py` asks YouTube which channel is connected and refuses a different one | Test with a wrong channel; nothing had been posted |
 | ✅ | A batch upload landed, but every link was dropped again | `gh release view` 2.58 returns no checksum, so nothing matched. The stand-in in the tests did return one | Checksums come from the REST API; the stand-in now does the same | `chat-organiser` compared with GitHub's own list |
 | ❌ | One finished video cannot be read: `shodkk-explainer-mr-16x9.mp4` | The render is broken | Render it again; the tall cut is in the library | ffprobe refuses the file |

@@ -15,12 +15,12 @@ What it is for: every owner request and everything planned but not built. Proble
 
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
-| 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | ✅ | 715 of 715 stored, each checksum equal to GitHub's own (2026-12-27) |
-| 2026-12-27 | "once all is in GitHub I can delete the local videos, not the code; check if any are missing anywhere" | 🔧 | every local video compared with GitHub by checksum |
+| 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | ✅ | 809 of 809 stored, each checksum equal to GitHub's own (2026-12-27) |
+| 2026-12-27 | "once all is in GitHub I can delete the local videos, not the code; check if any are missing anywhere" | ✅ | every local video compared with GitHub by checksum; 94 missed videos found and stored; videos showing real names went to the private kits; the delete list is kept on the owner's Mac |
 | 2026-12-27 | "make channels for workpulse, kaabil ai and utsavmandal too" | 👤 | waits for YouTube's check of the owner |
 | 2026-12-26 | "create a channel for each: vyblyst, remyind, unmute, droppe; have an API for all this to work and make it all run" | 👤 | VybLyst made; the rest wait for YouTube's check of the owner |
 | 2026-12-26 | "once all videos are uploaded, find where they are and the scripts and all that was used for making them, and make a separate repo for each, so we save all that is needed to make similar videos later" | ✅ | 10 private `<app>-video-kit` repos, each equal to the Mac copy |
-| 2026-12-26 | "a proper html page to see all the videos live; make a UI there to know" | ✅ | live page lists 715 videos, all with a playable file |
+| 2026-12-26 | "a proper html page to see all the videos live; make a UI there to know" | ✅ | live page lists 809 videos, all with a playable file |
 | 2026-12-26 | "each should act as a collaborator in the other videos" | 🟡 | names saved per channel; YouTube has no API for it, so it is set by hand in Studio |
 | 2026-12-25 | add the 38 Drishan Shorts | ✅ stored and claimed by `drishan-daily-job`, which posts them to @drishanai and marks each one posted | `channels/drishan/` |
 | 2026-12-18 | "the video repo to be public ... all the flow for video caption channel where to post public so the agent knows what and how many to pick and which instagram" | ✅ both repos public; videos in `reel-videos` releases; checked from anonymous clones | README, AGENTS.md |
