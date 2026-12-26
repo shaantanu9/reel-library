@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-11-28-drishan-preview-ipad",
+  "channel": "drishan",
+  "title": "Drishan: App Store preview, iPad",
+  "language": "en",
+  "created": "2026-12-27T00:40:22+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "74c93fd376ca5e8fdcf27d492cbb8c2cf6c63734670f9fa7de9801372f8c34f7",
+    "bytes": 22580540,
+    "duration_s": 16.3,
+    "width": 1200,
+    "height": 1600
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Drishan: App Store preview, iPad",
+      "description": "Drishan: App Store preview, iPad\n\nWebsite: https://drishan.myind.ai"
+    }
+  },
+  "hashtags": [],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "App Store preview, made for the store page and not for a channel."
+    }
+  }
+}

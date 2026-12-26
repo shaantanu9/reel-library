@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-15-drishan-preview-ipad-13",
+  "channel": "drishan",
+  "title": "Drishan: App Store preview, iPad 13 inch",
+  "language": "en",
+  "created": "2026-12-27T00:40:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d794bca62bb2a3ee5112656a45deed92cdbe5ec58e6534e17c0977ef2e3eeb46",
+    "bytes": 23256988,
+    "duration_s": 18.33,
+    "width": 1200,
+    "height": 1600
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Drishan: App Store preview, iPad 13 inch",
+      "description": "Drishan: App Store preview, iPad 13 inch\n\nWebsite: https://drishan.myind.ai"
+    }
+  },
+  "hashtags": [],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "App Store preview, made for the store page and not for a channel."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-15-drishan-preview-iphone-69",
+  "channel": "drishan",
+  "title": "Drishan: App Store preview, iPhone 6.9 inch",
+  "language": "en",
+  "created": "2026-12-27T00:40:18+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "preview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "51332102c74825d2c69621f8e72aad10fe8c5309b67f019a5b3559133ad56fba",
+    "bytes": 23289785,
+    "duration_s": 18.33,
+    "width": 886,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Drishan: App Store preview, iPhone 6.9 inch",
+      "description": "Drishan: App Store preview, iPhone 6.9 inch\n\nWebsite: https://drishan.myind.ai"
+    }
+  },
+  "hashtags": [],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "App Store preview, made for the store page and not for a channel."
+    }
+  }
+}
