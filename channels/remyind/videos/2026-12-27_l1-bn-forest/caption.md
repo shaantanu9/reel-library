@@ -1,0 +1,31 @@
+# English from Bengali: tea in the forest
+
+id: `remyind-2026-12-27-l1-bn-forest` · channel: `remyind`
+
+## youtube
+
+Title:
+
+```
+English from Bengali: tea in the forest
+```
+
+Description:
+
+```
+যে শো দেখেন, সেখান থেকেই ইংরেজি শিখুন।
+
+remyind starts the subtitles in Bengali and moves them to English, one word at a time. Pull a yellow word and the English is underneath.
+
+Try it: https://re.myind.ai
+
+Film: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
+
+Website: https://re.myind.ai
+
+LearnEnglish EnglishVocabulary Subtitles LanguageLearning
+```
+
+## Links
+
+- Website: <https://re.myind.ai>

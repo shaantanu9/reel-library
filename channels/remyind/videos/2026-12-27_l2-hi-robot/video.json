@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l2-hi-robot",
+  "channel": "remyind",
+  "title": "English from Hindi: the robot hand",
+  "language": "hi",
+  "created": "2026-12-27T03:57:47+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b2a63836fbe7610fce9c445dabf31924c89c7048f736e2c6489ab189e6f1f5ed",
+    "bytes": 3279053,
+    "duration_s": 16.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Hindi: the robot hand",
+      "description": "Jo shows aap dekhte hain, unhi se English seekhiye.\n\nremyind starts the subtitles in Hindi and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

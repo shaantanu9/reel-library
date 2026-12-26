@@ -1,0 +1,29 @@
+# Your learning stays in your browser
+
+id: `remyind-2026-12-27-f21-private` · channel: `remyind`
+
+## youtube
+
+Title:
+
+```
+Your learning stays in your browser
+```
+
+Description:
+
+```
+Learning a language is a little embarrassing. So nobody else needs to see it. No account. No sign up. Your words and progress stay in your browser.
+
+remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
+
+Try it: https://re.myind.ai
+
+Website: https://re.myind.ai
+
+LearnEnglish EnglishVocabulary Subtitles LanguageLearning
+```
+
+## Links
+
+- Website: <https://re.myind.ai>

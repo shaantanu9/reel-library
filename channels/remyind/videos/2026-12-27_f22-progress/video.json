@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-f22-progress",
+  "channel": "remyind",
+  "title": "See what you know, not just what you watched",
+  "language": "en",
+  "created": "2026-12-27T03:57:33+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0881a7b648e2f59c7fda9451c4a9e9383f2db213169153fd0a7ec1eb9086fde3",
+    "bytes": 1311616,
+    "duration_s": 15.58,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "See what you know, not just what you watched",
+      "description": "How good is your English, really? Remyind counts the words you've locked in, level by level. Your days, your checks, your spoken lines. Small numbers at first. They're honest ones.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

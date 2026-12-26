@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l2-ko-robot",
+  "channel": "remyind",
+  "title": "English from Korean: the robot hand",
+  "language": "ko",
+  "created": "2026-12-27T03:58:03+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9350f0812e877d7ef4c7ea7700465f43fe46ea36538ffd1b7a69408ea071ad4e",
+    "bytes": 3264821,
+    "duration_s": 16.88,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Korean: the robot hand",
+      "description": "이미 보고 있는 영상으로 영어를 배우세요.\n\nremyind starts the subtitles in Korean and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

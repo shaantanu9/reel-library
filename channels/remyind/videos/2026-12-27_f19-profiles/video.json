@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-f19-profiles",
+  "channel": "remyind",
+  "title": "One computer, many learners",
+  "language": "en",
+  "created": "2026-12-27T03:57:32+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fff5edab6692cee563cbb60d2ac001ce9fe0dbc3baa5744a4987d25ecf8a3ce1",
+    "bytes": 2100769,
+    "duration_s": 15.58,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "One computer, many learners",
+      "description": "You're at sixty percent. Your mother is at ten. Same sofa. Same show. Different English. Give everyone their own profile. Own slider, own words, own streak.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

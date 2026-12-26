@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l1-pa-forest",
+  "channel": "remyind",
+  "title": "English from Punjabi: tea in the forest",
+  "language": "pa",
+  "created": "2026-12-27T03:57:58+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "64c32e1538c0c3cb60f1affcae7ca525efd0656c2d9f4e0d6e28389be35688f5",
+    "bytes": 2674530,
+    "duration_s": 18.62,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Punjabi: tea in the forest",
+      "description": "ਜਿਹੜੇ ਸ਼ੋਅ ਤੁਸੀਂ ਦੇਖਦੇ ਹੋ, ਉਨ੍ਹਾਂ ਤੋਂ ਹੀ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖੋ।\n\nremyind starts the subtitles in Punjabi and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

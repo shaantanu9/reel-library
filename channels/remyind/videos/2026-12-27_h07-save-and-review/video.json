@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-h07-save-and-review",
+  "channel": "remyind",
+  "title": "From a scene to your memory",
+  "language": "en",
+  "created": "2026-12-27T03:57:37+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ae087278a355200777827ded1c8edd5323c999de513d4a7bbad7b5d52f1801d7",
+    "bytes": 2955304,
+    "duration_s": 16.79,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "From a scene to your memory",
+      "description": "How does a word get from the screen into your head? First, you meet it in a scene. Then you save it. Then you answer a check. Then it comes back another day. That's when it sticks.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nFilm: VOA Learning English, learningenglish.voanews.com; Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\nLearnEnglish EnglishVocabulary Subtitles LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "LearnEnglish",
+    "EnglishVocabulary",
+    "Subtitles",
+    "LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

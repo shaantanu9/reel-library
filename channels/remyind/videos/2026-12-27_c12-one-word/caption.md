@@ -1,0 +1,31 @@
+# One word tonight
+
+id: `remyind-2026-12-27-c12-one-word` · channel: `remyind`
+
+## youtube
+
+Title:
+
+```
+One word tonight
+```
+
+Description:
+
+```
+You don't have to learn English tonight. Just one word. Pull it off. Hear it. Laugh at the scene. Tomorrow, one more.
+
+remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
+
+Try it: https://re.myind.ai
+
+Film: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
+
+Website: https://re.myind.ai
+
+LearnEnglish EnglishVocabulary Subtitles LanguageLearning
+```
+
+## Links
+
+- Website: <https://re.myind.ai>

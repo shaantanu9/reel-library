@@ -1,0 +1,31 @@
+# What is remyind?
+
+id: `remyind-2026-12-27-h02-what-is-it` · channel: `remyind`
+
+## youtube
+
+Title:
+
+```
+What is remyind?
+```
+
+Description:
+
+```
+What is remyind? It changes the subtitles on videos you already watch. They start in your language. Word by word, they become English. You came for the story. You leave with the words.
+
+remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
+
+Try it: https://re.myind.ai
+
+Film: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
+
+Website: https://re.myind.ai
+
+LearnEnglish EnglishVocabulary Subtitles LanguageLearning
+```
+
+## Links
+
+- Website: <https://re.myind.ai>
