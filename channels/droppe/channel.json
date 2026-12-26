@@ -1,0 +1,34 @@
+{
+  "id": "droppe",
+  "name": "Droppe",
+  "language": "mr",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {
+      "handle": null,
+      "daily_cap": 2,
+      "times": [
+        "12:00",
+        "18:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "Daily deliveries, customers and dues for milk, water-can and other local sellers.",
+  "website": "https://droppe.app",
+  "collaborators": [
+    "vyblyst",
+    "remyind",
+    "unmute",
+    "myind",
+    "drishan",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
+}

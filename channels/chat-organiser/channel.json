@@ -1,0 +1,34 @@
+{
+  "id": "chat-organiser",
+  "name": "MyindAI Chat Organiser",
+  "language": "en",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {
+      "handle": null,
+      "daily_cap": 2,
+      "times": [
+        "12:00",
+        "18:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "A Chrome extension that keeps every AI chat in one library you can search.",
+  "website": "https://www.myind.ai/chat-organiser",
+  "collaborators": [
+    "vyblyst",
+    "remyind",
+    "unmute",
+    "droppe",
+    "myind",
+    "drishan",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "openreply",
+    "utsavmandal"
+  ]
+}

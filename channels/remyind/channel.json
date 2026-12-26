@@ -1,0 +1,33 @@
+{
+  "id": "remyind",
+  "name": "ReMyind",
+  "language": "en",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {
+      "handle": null,
+      "daily_cap": 2,
+      "times": [
+        "12:00",
+        "18:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "No finished video yet.",
+  "collaborators": [
+    "vyblyst",
+    "unmute",
+    "droppe",
+    "myind",
+    "drishan",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
+}

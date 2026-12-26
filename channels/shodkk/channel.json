@@ -1,0 +1,34 @@
+{
+  "id": "shodkk",
+  "name": "Shodkk",
+  "language": "mr",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {
+      "handle": "@shodkkorg",
+      "daily_cap": 2,
+      "times": [
+        "12:00",
+        "18:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "Scholarships and help inside the samaj.",
+  "website": "https://shodkk.org",
+  "collaborators": [
+    "vyblyst",
+    "remyind",
+    "unmute",
+    "droppe",
+    "myind",
+    "drishan",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
+}

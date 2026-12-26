@@ -23,5 +23,19 @@
       "caption_max": 5000,
       "title_max": 100
     }
-  }
+  },
+  "about": "Short films about useful tools and open source.",
+  "collaborators": [
+    "remyind",
+    "unmute",
+    "droppe",
+    "myind",
+    "drishan",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
 }

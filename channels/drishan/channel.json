@@ -5,6 +5,29 @@
   "timezone": "Asia/Kolkata",
   "default_hashtags": [],
   "platforms": {
-    "youtube": {"handle": "@drishanai", "daily_cap": 10, "times": ["19:00"], "caption_max": 5000, "title_max": 100}
-  }
+    "youtube": {
+      "handle": "@drishanai",
+      "daily_cap": 10,
+      "times": [
+        "19:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "Reads, translates and dubs manga, manhwa and webtoons.",
+  "website": "https://drishan.myind.ai",
+  "collaborators": [
+    "vyblyst",
+    "remyind",
+    "unmute",
+    "droppe",
+    "myind",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
 }

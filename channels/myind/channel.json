@@ -1,0 +1,34 @@
+{
+  "id": "myind",
+  "name": "Myind AI",
+  "language": "en",
+  "timezone": "Asia/Kolkata",
+  "default_hashtags": [],
+  "platforms": {
+    "youtube": {
+      "handle": "@myindai",
+      "daily_cap": 2,
+      "times": [
+        "12:00",
+        "18:00"
+      ],
+      "caption_max": 5000,
+      "title_max": 100
+    }
+  },
+  "about": "Find, back up and free up the files on your iPhone.",
+  "website": "https://www.myind.ai",
+  "collaborators": [
+    "vyblyst",
+    "remyind",
+    "unmute",
+    "droppe",
+    "drishan",
+    "shodkk",
+    "kaabil",
+    "workpulse",
+    "chat-organiser",
+    "openreply",
+    "utsavmandal"
+  ]
+}
