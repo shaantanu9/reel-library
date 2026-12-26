@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-a11-start-reel-screen-9x16",
+  "channel": "utsavmandal",
+  "title": "Live before the next aarti | Utsav Mandal",
+  "language": "en",
+  "created": "2026-12-27T00:31:38+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ready-verified",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "17c136467fb45deea3d7f0741fec66b4c8402071aeb8c322d79ffbbc6f945aa5",
+    "bytes": 6112079,
+    "duration_s": 35.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Live before the next aarti | Utsav Mandal",
+      "description": "Live before the next aarti | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027. It has no sound yet."
+    }
+  }
+}

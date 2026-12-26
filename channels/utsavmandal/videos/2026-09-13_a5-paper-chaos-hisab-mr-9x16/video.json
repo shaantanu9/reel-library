@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-a5-paper-chaos-hisab-mr-9x16",
+  "channel": "utsavmandal",
+  "title": "आता काळजी सोडा: पावती पुस्तक आणि हिशोब फोनवर | Utsav Mandal",
+  "language": "mr",
+  "created": "2026-12-27T00:31:27+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ready-verified",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0bc607e3e35d87870526902478a8db25c8148db11f3b905000a9c118f1b5458b",
+    "bytes": 15426188,
+    "duration_s": 15.12,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "आता काळजी सोडा: पावती पुस्तक आणि हिशोब फोनवर | Utsav Mandal",
+      "description": "आता काळजी सोडा: पावती पुस्तक आणि हिशोब फोनवर | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027."
+    }
+  }
+}

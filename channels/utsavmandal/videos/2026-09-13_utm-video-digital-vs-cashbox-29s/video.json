@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-utm-video-digital-vs-cashbox-29s",
+  "channel": "utsavmandal",
+  "title": "Paper receipts or one app for the mandal? | Utsav Mandal",
+  "language": "mr",
+  "created": "2026-12-27T00:31:17+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ads-grok",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d12b27641ee72fbbdc14768a5e0f1c093b057d6be276a58fb2d705d483c53dfd",
+    "bytes": 16306282,
+    "duration_s": 29.04,
+    "width": 720,
+    "height": 1280
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Paper receipts or one app for the mandal? | Utsav Mandal",
+      "description": "Paper receipts or one app for the mandal? | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027."
+    }
+  }
+}

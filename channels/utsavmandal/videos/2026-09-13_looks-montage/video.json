@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-looks-montage",
+  "channel": "utsavmandal",
+  "title": "Many looks for one mandal page | Utsav Mandal",
+  "language": "en",
+  "created": "2026-12-27T00:31:41+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a4e7bf78990761d04a4415e48609572ffb7710691b6fb57c387fa6f0c5e79b0a",
+    "bytes": 10302149,
+    "duration_s": 31.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Many looks for one mandal page | Utsav Mandal",
+      "description": "Many looks for one mandal page | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027. It has no sound yet."
+    }
+  }
+}

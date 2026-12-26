@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-utm-video-marathi-website-demo-15s",
+  "channel": "utsavmandal",
+  "title": "तुमच्या मंडळाचा स्वतःचा वेबसाईट | Utsav Mandal",
+  "language": "mr",
+  "created": "2026-12-27T00:31:23+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ads-grok",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c14764ff912d4f089c4b847c634ad2f24ffa3e1b4db1572fe78bc332940e4f0e",
+    "bytes": 8585742,
+    "duration_s": 15.04,
+    "width": 960,
+    "height": 960
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "तुमच्या मंडळाचा स्वतःचा वेबसाईट | Utsav Mandal",
+      "description": "तुमच्या मंडळाचा स्वतःचा वेबसाईट | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027."
+    }
+  }
+}

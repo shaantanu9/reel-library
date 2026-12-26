@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-looks-invites",
+  "channel": "utsavmandal",
+  "title": "Five invitation designs for a home Ganpati | Utsav Mandal",
+  "language": "en",
+  "created": "2026-12-27T00:31:42+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "55ee5573f0924f9bd6506069d72be3a3506c57a80516daecfa648d545a6ec678",
+    "bytes": 6003550,
+    "duration_s": 28.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Five invitation designs for a home Ganpati | Utsav Mandal",
+      "description": "Five invitation designs for a home Ganpati | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027. It has no sound yet."
+    }
+  }
+}

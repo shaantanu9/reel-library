@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-a8-volunteer-questions-25s-mr-9x16",
+  "channel": "utsavmandal",
+  "title": "Questions every mandal volunteer gets | Utsav Mandal",
+  "language": "mr",
+  "created": "2026-12-27T00:31:35+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ready-verified",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5442f4d3806143510fdb0b071de07590c2ed723b7da0e865e1d7c2aa084c8082",
+    "bytes": 28613791,
+    "duration_s": 27.54,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Questions every mandal volunteer gets | Utsav Mandal",
+      "description": "Questions every mandal volunteer gets | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027."
+    }
+  }
+}

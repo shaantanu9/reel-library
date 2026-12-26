@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-14-looks-pack-2",
+  "channel": "utsavmandal",
+  "title": "Looks for your mandal page, part 2 | Utsav Mandal",
+  "language": "en",
+  "created": "2026-12-27T00:31:44+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e860f249d924b08a01c10e9b07301cf27359c125aff48713da63f7e17aceee6f",
+    "bytes": 12686948,
+    "duration_s": 31.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Looks for your mandal page, part 2 | Utsav Mandal",
+      "description": "Looks for your mandal page, part 2 | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027. It has no sound yet."
+    }
+  }
+}

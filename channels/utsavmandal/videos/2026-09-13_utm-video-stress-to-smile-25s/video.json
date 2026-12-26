@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-utm-video-stress-to-smile-25s",
+  "channel": "utsavmandal",
+  "title": "From a pile of paper to a smile | Utsav Mandal",
+  "language": "mr",
+  "created": "2026-12-27T00:31:20+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ads-grok",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "01f15fd04f6068eacfa136076b9787e8d3894de286542c56f0ec02b61b946592",
+    "bytes": 14970569,
+    "duration_s": 25.04,
+    "width": 720,
+    "height": 1280
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "From a pile of paper to a smile | Utsav Mandal",
+      "description": "From a pile of paper to a smile | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027."
+    }
+  }
+}

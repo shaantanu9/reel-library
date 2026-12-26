@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "utsavmandal-2026-09-13-a1-donate-reel-screen-9x16",
+  "channel": "utsavmandal",
+  "title": "A page devotees open from WhatsApp | Utsav Mandal",
+  "language": "en",
+  "created": "2026-12-27T00:31:36+05:30",
+  "source": {
+    "tool": "studio",
+    "run": "ready-verified",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ed9ffd8153e9821acc15a5134f9531d3fc5586c73aca83a263f2222f727f033d",
+    "bytes": 5983048,
+    "duration_s": 32.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "A page devotees open from WhatsApp | Utsav Mandal",
+      "description": "A page devotees open from WhatsApp | Utsav Mandal\n\nWebsite: https://utsavmandal.com\n\n#utsavmandal #ganeshotsav"
+    }
+  },
+  "hashtags": [
+    "#utsavmandal",
+    "#ganeshotsav"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://utsavmandal.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made for Ganeshotsav 2026. Check dates and prices before posting it for 2027. It has no sound yet."
+    }
+  }
+}
