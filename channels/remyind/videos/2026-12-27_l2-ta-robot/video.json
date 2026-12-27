@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l2-ta-robot",
+  "channel": "remyind",
+  "title": "English from Tamil: the robot hand",
+  "language": "ta",
+  "created": "2026-12-27T03:57:51+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-ta-robot.mp4",
+    "sha256": "b67152a1c2406db5d7bdd4af8dc8031097fb2b8dfbfed13ff4cfa930c629df2e",
+    "bytes": 3218889,
+    "duration_s": 16.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Tamil: the robot hand",
+      "description": "நீங்கள் பார்க்கும் நிகழ்ச்சிகளிலிருந்தே ஆங்கிலம் கற்றுக்கொள்ளுங்கள்.\n\nremyind starts the subtitles in Tamil and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

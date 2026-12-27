@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l2-zh-robot",
+  "channel": "remyind",
+  "title": "English from Mandarin: the robot hand",
+  "language": "zh",
+  "created": "2026-12-27T03:58:05+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-zh-robot.mp4",
+    "sha256": "8b8fe72528a9c4064e4523f98a7f14a0b8142d809311d4cc4ab0146355bf69a0",
+    "bytes": 3244278,
+    "duration_s": 16.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Mandarin: the robot hand",
+      "description": "用你本来就在看的节目学英语。\n\nremyind starts the subtitles in Mandarin and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

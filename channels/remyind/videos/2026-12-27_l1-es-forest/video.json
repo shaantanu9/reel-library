@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-27-l1-es-forest",
+  "channel": "remyind",
+  "title": "English from Spanish: tea in the forest",
+  "language": "es",
+  "created": "2026-12-27T03:57:49+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "films",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l1-es-forest.mp4",
+    "sha256": "6fff3609e4a2ee2e1ba5b9997f8d69bf7fabbb6b24a3198bc819fc557c9433ca",
+    "bytes": 2681391,
+    "duration_s": 18.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "English from Spanish: tea in the forest",
+      "description": "Aprende inglés con las series que ya ves.\n\nremyind starts the subtitles in Spanish and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Text not checked by a native speaker, and the owner has not watched it yet"
+    }
+  }
+}

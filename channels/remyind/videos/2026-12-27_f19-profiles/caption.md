@@ -1,0 +1,31 @@
+# One computer, many learners
+
+id: `remyind-2026-12-27-f19-profiles` · channel: `remyind`
+
+## youtube
+
+Title:
+
+```
+One computer, many learners
+```
+
+Description:
+
+```
+You're at sixty percent. Your mother is at ten. Same sofa. Same show. Different English. Give everyone their own profile. Own slider, own words, own streak.
+
+remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
+
+Try it: https://re.myind.ai
+
+Film: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
+
+Website: https://re.myind.ai
+
+#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning
+```
+
+## Links
+
+- Website: <https://re.myind.ai>
