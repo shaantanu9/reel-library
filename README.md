@@ -1,6 +1,6 @@
 # reel-library
 
-Updated: 2026-12-26
+Updated: 2026-12-27
 What it is for: the public plan of what gets posted where. Every video, per channel, with its captions per platform,
 the account to post it to, how many to post per day and when, and whether each post is done. Upload agents read
 this repo to know **which video, which account, how many, which caption**.
@@ -16,6 +16,11 @@ Related: [AGENTS.md](AGENTS.md) (for upload agents) · videos: [shaantanu9/reel-
 
 Each `video.json` links its video by `media.url` and `media.sha256`; `fetch` downloads it and refuses any file
 whose sha256 differs. No video file is committed here.
+
+## Video kits (private)
+
+One private repo per app holds what is needed to make similar videos again: scripts, scenes, voices, tools and parts.
+Only the owner can open them: `chat-organiser-video-kit`, `drishan-video-kit`, `droppe-video-kit`, `kaabil-video-kit`, `myind-video-kit`, `openreply-video-kit`, `shodkk-video-kit`, `unmute-video-kit`, `utsavmandal-video-kit`, `workpulse-video-kit`.
 
 ## Layout
 
