@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "shodkk-2026-12-27-shodkk-explainer-mr-16x9",
+  "channel": "shodkk",
+  "title": "Shodkk: संपूर्ण माहिती, सुरुवातीपासून शेवटपर्यंत (16:9) | माळी समाज",
+  "language": "mr",
+  "created": "2026-12-27T23:04:08+05:30",
+  "source": {
+    "tool": "MoneyPrinterTurbo",
+    "run": "wide",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f5a9556b4b6dc49772576e21c9cab9e510caf85a79882960d50b59a53461816e",
+    "bytes": 10994142,
+    "duration_s": 218.86,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": null,
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Shodkk: संपूर्ण माहिती, सुरुवातीपासून शेवटपर्यंत (16:9) | माळी समाज",
+      "description": "Shodkk कसं वापरायचं: खातं, शिष्यवृत्ती, मदत, एकाच व्हिडिओत.\n\nस्क्रीनवर नमुना माहिती आहे.\n\nWebsite: https://shodkk.org\n\n#shodkk #malisamaj"
+    }
+  },
+  "hashtags": [
+    "#shodkk",
+    "#malisamaj"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://shodkk.org"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Wide cut of shodkk-explainer-mr, rendered again on 2026-12-27. The owner has not watched it yet."
+    }
+  }
+}
