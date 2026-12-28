@@ -39,13 +39,13 @@
   "engagement": {},
   "platforms": {
     "youtube": {
-      "status": "ready",
+      "status": "hold",
       "planned_for": null,
       "claimed_by": null,
       "claimed_at": null,
       "post_url": null,
       "posted_at": null,
-      "error": null
+      "error": "A Diwali video: keep it for the next Diwali"
     }
   }
 }
