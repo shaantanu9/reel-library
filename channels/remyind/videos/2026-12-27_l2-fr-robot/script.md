@@ -7,5 +7,5 @@
    Subtitle: Je fais des cauchemars (nightmares) où je suis poursuivi par de gigantesques (giant) griffes (claws) robotiques de la mort.
 4. (3.2 s) On screen: Français (English)
    Subtitle: Laisse tomber, Thom. C’est fini (done) entre nous.
-5. (3.7 s) On screen: Français (English)
-   Voice: From French to English, one word at a time.
+5. (6.3 s) On screen: Français (English) / Download remyind / Free. No account.
+   Voice: From French to English, one word at a time. Download remyind. It's free.

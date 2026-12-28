@@ -7,5 +7,5 @@
    Subtitle: พวกเราคือสไปรต์ เรารักษา สมดุล (balance) ของป่า (forest)
 4. (5.4 s) On screen: ไทย (English)
    Subtitle: แน่นอน (Absolutely) เพื่อน (friend) ของป่าก็คือเพื่อนของเรา
-5. (3.8 s) On screen: ไทย (English)
-   Voice: From Thai to English, one word at a time.
+5. (6.4 s) On screen: ไทย (English) / Download remyind / Free. No account.
+   Voice: From Thai to English, one word at a time. Download remyind. It's free.

@@ -8,4 +8,5 @@
    Voice: Somewhere in the middle, it clicks.
 4. (2.0 s) On screen: Find your number.
    Voice: Find your number.
-5. (6.9 s) On screen: Your language (English), word by word
+5. (6.9 s) On screen: Learn English without studying (noticing). / Download remyind / Free. No account.
+   Voice: Learn without studying. Download remyind. It's free.

@@ -7,5 +7,5 @@
    Subtitle: 私たちはスプライト。森の (forest)バランス (balance)を守っている。
 4. (5.4 s) On screen: 日本語 (English)
    Subtitle: もちろん (Absolutely)。森の友達 (friend)は私たちの友達。
-5. (3.6 s) On screen: 日本語 (English)
-   Voice: From Japanese to English, one word at a time.
+5. (6.1 s) On screen: 日本語 (English) / Download remyind / Free. No account.
+   Voice: From Japanese to English, one word at a time. Download remyind. It's free.

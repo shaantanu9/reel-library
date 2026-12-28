@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-s07-one-more-episode",
+  "channel": "remyind",
+  "title": "One more episode, without the guilt",
+  "language": "en",
+  "created": "2026-12-28T17:31:20+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-s07-one-more-episode.mp4",
+    "sha256": "39719bf8c4b9388a254499db0a5c51bacd5dc89e5922365a3b3d63b2f38536f1",
+    "bytes": 3085309,
+    "duration_s": 22.16,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "One more episode, without the guilt",
+      "description": "One more episode. And a little guilt. You said you'd study English tonight. Good. Do both. Same episode. The subtitles start in your language. Word by word, they turn into English. One quick check about the scene, and you're done.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

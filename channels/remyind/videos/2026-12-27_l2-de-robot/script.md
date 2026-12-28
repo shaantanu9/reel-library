@@ -7,5 +7,5 @@
    Subtitle: Ich habe Albträume (nightmares), in denen mich riesige (giant) Roboter-Krallen (claws) des Todes jagen.
 4. (3.2 s) On screen: Deutsch (English)
    Subtitle: Von mir aus, Thom. Mit uns ist es aus (done).
-5. (3.6 s) On screen: Deutsch (English)
-   Voice: From German to English, one word at a time.
+5. (6.0 s) On screen: Deutsch (English) / Download remyind / Free. No account.
+   Voice: From German to English, one word at a time. Download remyind. It's free.

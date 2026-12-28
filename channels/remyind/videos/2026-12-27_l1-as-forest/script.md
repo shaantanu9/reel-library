@@ -7,5 +7,5 @@
    Subtitle: আমি sprites। আমি হাবিৰ (forest) ভাৰসাম্য (balance) ৰাখোঁ।
 4. (5.4 s) On screen: অসমীয়া (English)
    Subtitle: নিশ্চয় (Absolutely)। হাবিৰ বন্ধু (friend) আমাৰো বন্ধু।
-5. (3.6 s) On screen: অসমীয়া (English)
-   Voice: From Assamese to English, one word at a time.
+5. (6.0 s) On screen: অসমীয়া (English) / Download remyind / Free. No account.
+   Voice: From Assamese to English, one word at a time. Download remyind. It's free.

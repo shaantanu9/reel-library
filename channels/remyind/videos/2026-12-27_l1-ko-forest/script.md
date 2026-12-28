@@ -7,5 +7,5 @@
    Subtitle: 우리는 스프라이트야. 숲의 (forest) 균형을 (balance) 지켜.
 4. (5.4 s) On screen: 한국어 (English)
    Subtitle: 물론이지 (Absolutely). 숲의 친구는 (friend) 우리 친구야.
-5. (4.0 s) On screen: 한국어 (English)
-   Voice: From Korean to English, one word at a time.
+5. (6.6 s) On screen: 한국어 (English) / Download remyind / Free. No account.
+   Voice: From Korean to English, one word at a time. Download remyind. It's free.

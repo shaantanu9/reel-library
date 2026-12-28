@@ -7,5 +7,5 @@
    Subtitle: Tengo pesadillas (nightmares) en las que me persiguen unas garras (claws) robóticas gigantes (giant) de la muerte.
 4. (3.2 s) On screen: Español (English)
    Subtitle: Lo que tú digas, Thom. Hemos terminado (done).
-5. (3.6 s) On screen: Español (English)
-   Voice: From Spanish to English, one word at a time.
+5. (6.0 s) On screen: Español (English) / Download remyind / Free. No account.
+   Voice: From Spanish to English, one word at a time. Download remyind. It's free.

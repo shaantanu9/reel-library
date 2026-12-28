@@ -9,6 +9,7 @@
 4. (2.9 s) On screen: Only the hard bits stay yours.
    Voice: Only the hard words stay in your language.
 5. (2.9 s) On screen: Then pull those off too.
-   Subtitle: Tengo pesadillas (nightmares) en las que me persiguen unas garras (claws) robóticas gigantes (giant) de la muerte.
    Voice: Pull them off when you're ready.
-6. (3.4 s) On screen: Your language (English), word by word
+   Subtitle: Tengo pesadillas (nightmares) en las que me persiguen unas garras (claws) robóticas gigantes (giant) de la muerte.
+6. (6.1 s) On screen: Try it on your homework (next video). / Download remyind / Free. No account.
+   Voice: Download remyind for Chrome. It's free. Try it on your next video.

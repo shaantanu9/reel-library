@@ -7,5 +7,5 @@
    Subtitle: Somos sprites. Traemos equilibrio (balance) al bosque (forest).
 4. (5.4 s) On screen: Español (English)
    Subtitle: Claro (Absolutely). Un amigo (friend) del bosque es amigo nuestro.
-5. (3.6 s) On screen: Español (English)
-   Voice: From Spanish to English, one word at a time.
+5. (6.0 s) On screen: Español (English) / Download remyind / Free. No account.
+   Voice: From Spanish to English, one word at a time. Download remyind. It's free.

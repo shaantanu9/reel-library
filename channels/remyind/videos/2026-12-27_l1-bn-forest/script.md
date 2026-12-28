@@ -7,5 +7,5 @@
    Subtitle: আমরা sprites। আমরা বনের (forest) ভারসাম্য (balance) রাখি।
 4. (5.4 s) On screen: বাংলা (English)
    Subtitle: অবশ্যই (Absolutely)। বনের বন্ধু (friend) আমাদেরও বন্ধু।
-5. (4.0 s) On screen: বাংলা (English)
-   Voice: From Bengali to English, one word at a time.
+5. (6.6 s) On screen: বাংলা (English) / Download remyind / Free. No account.
+   Voice: From Bengali to English, one word at a time. Download remyind. It's free.

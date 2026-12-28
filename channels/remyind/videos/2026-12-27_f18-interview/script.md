@@ -10,4 +10,5 @@
    Voice: Read the question, see a hint, then speak or type your answer.
 5. (2.0 s) On screen: Get it wrong here. Not there.
    Voice: Get it wrong here, not there.
-6. (3.4 s) On screen: Your language (English), word by word
+6. (5.1 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

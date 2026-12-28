@@ -7,5 +7,5 @@
    Subtitle: ମୁଁ ଦୁଃସ୍ୱପ୍ନ (nightmares) ଦେଖେ ଯେ ମୃତ୍ୟୁର ଏହି ବିଶାଳ (giant) ରୋବଟ ପଞ୍ଝା (claws) ମୋ ପଛରେ ଗୋଡ଼ାଉଛି।
 4. (3.2 s) On screen: ଓଡ଼ିଆ (English)
    Subtitle: ଯାହା ହେଉ, ଟମ୍। ଆମ ସମ୍ପର୍କ ଶେଷ (done)।
-5. (3.6 s) On screen: ଓଡ଼ିଆ (English)
-   Voice: From Odia to English, one word at a time.
+5. (6.0 s) On screen: ଓଡ଼ିଆ (English) / Download remyind / Free. No account.
+   Voice: From Odia to English, one word at a time. Download remyind. It's free.

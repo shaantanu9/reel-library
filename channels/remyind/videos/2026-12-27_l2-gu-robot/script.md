@@ -7,5 +7,5 @@
    Subtitle: મને ખરાબ સપનાં (nightmares) આવે છે કે મોતના આ વિશાળ (giant) રોબોટ પંજા (claws) મારી પાછળ પડ્યા છે.
 4. (3.2 s) On screen: ગુજરાતી (English)
    Subtitle: જવા દે, ટોમ. આપણું પૂરું (done).
-5. (3.8 s) On screen: ગુજરાતી (English)
-   Voice: From Gujarati to English, one word at a time.
+5. (6.5 s) On screen: ગુજરાતી (English) / Download remyind / Free. No account.
+   Voice: From Gujarati to English, one word at a time. Download remyind. It's free.

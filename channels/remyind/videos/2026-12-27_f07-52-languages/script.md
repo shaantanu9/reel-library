@@ -8,4 +8,5 @@
    Voice: Spanish. Korean. Thai. Swahili. Hindi. Polish.
 4. (3.6 s) On screen: Pick yours. Press play.
    Voice: Pick yours, press play, and let English move in slowly.
-5. (3.4 s) On screen: Your language (English), word by word
+5. (5.1 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

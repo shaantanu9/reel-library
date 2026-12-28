@@ -7,5 +7,5 @@
    Subtitle: Wij zijn sprites. Wij houden het bos (forest) in balans (balance).
 4. (5.4 s) On screen: Nederlands (English)
    Subtitle: Zeker (Absolutely). Een vriend (friend) van het bos is onze vriend.
-5. (3.6 s) On screen: Nederlands (English)
-   Voice: From Dutch to English, one word at a time.
+5. (6.0 s) On screen: Nederlands (English) / Download remyind / Free. No account.
+   Voice: From Dutch to English, one word at a time. Download remyind. It's free.

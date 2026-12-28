@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-f20-before-you-watch.mp4",
-    "sha256": "f41426d8d66958406ec550663c8dfc079e047e2eaa0c4be109b8f91e53350b8d",
-    "bytes": 1958007,
-    "duration_s": 16.44,
+    "sha256": "30465a1ea571a7b5c58f258d3a5231766b250e1f55101df1be71801fe75f06b6",
+    "bytes": 2093725,
+    "duration_s": 18.58,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "Meet the hard words before you press play",
-      "description": "What if you met the hard words before the film did it for you? When the captions load, remyind can list the new words in that video. Save the ones you want. Then press play, and notice them arrive.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "What if you met the hard words before the film did it for you? When the captions load, remyind can list the new words in that video. Save the ones you want. Then press play, and notice them arrive.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

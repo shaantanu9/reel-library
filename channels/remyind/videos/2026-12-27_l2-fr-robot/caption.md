@@ -17,7 +17,7 @@ Apprenez l’anglais avec les séries que vous regardez déjà.
 
 remyind starts the subtitles in French and moves them to English, one word at a time. Pull a yellow word and the English is underneath.
 
-Try it: https://re.myind.ai
+Download remyind for Chrome (free, no account): https://re.myind.ai
 
 Film: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org
 

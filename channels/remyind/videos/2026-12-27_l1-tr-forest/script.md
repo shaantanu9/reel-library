@@ -7,5 +7,5 @@
    Subtitle: Biz sprite’ız. Ormanın (forest) dengesini (balance) koruruz.
 4. (5.4 s) On screen: Türkçe (English)
    Subtitle: Kesinlikle (Absolutely). Ormanın dostu (friend) bizim de dostumuzdur.
-5. (3.9 s) On screen: Türkçe (English)
-   Voice: From Turkish to English, one word at a time.
+5. (6.5 s) On screen: Türkçe (English) / Download remyind / Free. No account.
+   Voice: From Turkish to English, one word at a time. Download remyind. It's free.

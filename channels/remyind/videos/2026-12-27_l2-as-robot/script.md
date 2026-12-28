@@ -7,5 +7,5 @@
    Subtitle: মই দুঃস্বপ্ন (nightmares) দেখোঁ যে মৃত্যুৰ এই বিশাল (giant) ৰবট নখবোৰে (claws) মোক খেদি আহিছে।
 4. (3.2 s) On screen: অসমীয়া (English)
    Subtitle: যি হয় হওক, টম। আমাৰ মাজত সকলো শেষ (done)।
-5. (3.6 s) On screen: অসমীয়া (English)
-   Voice: From Assamese to English, one word at a time.
+5. (6.0 s) On screen: অসমীয়া (English) / Download remyind / Free. No account.
+   Voice: From Assamese to English, one word at a time. Download remyind. It's free.

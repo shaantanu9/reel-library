@@ -7,5 +7,5 @@
    Subtitle: ನಾವು sprites. ಕಾಡಿನ (forest) ಸಮತೋಲನ (balance) ಕಾಪಾಡುತ್ತೇವೆ.
 4. (5.4 s) On screen: ಕನ್ನಡ (English)
    Subtitle: ಖಂಡಿತ (Absolutely). ಕಾಡಿನ ಗೆಳೆಯ (friend) ನಮಗೂ ಗೆಳೆಯ.
-5. (3.6 s) On screen: ಕನ್ನಡ (English)
-   Voice: From Kannada to English, one word at a time.
+5. (5.8 s) On screen: ಕನ್ನಡ (English) / Download remyind / Free. No account.
+   Voice: From Kannada to English, one word at a time. Download remyind. It's free.

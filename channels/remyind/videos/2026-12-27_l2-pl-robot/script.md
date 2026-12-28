@@ -7,5 +7,5 @@
    Subtitle: Mam koszmary (nightmares), że gonią mnie gigantyczne (giant) mechaniczne szpony (claws) śmierci.
 4. (3.2 s) On screen: Polski (English)
    Subtitle: Jak chcesz, Thom. Z nami koniec (done).
-5. (3.8 s) On screen: Polski (English)
-   Voice: From Polish to English, one word at a time.
+5. (6.5 s) On screen: Polski (English) / Download remyind / Free. No account.
+   Voice: From Polish to English, one word at a time. Download remyind. It's free.

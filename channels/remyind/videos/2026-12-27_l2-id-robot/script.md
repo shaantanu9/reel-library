@@ -7,5 +7,5 @@
    Subtitle: Aku sering mimpi buruk (nightmares) dikejar cakar (claws) raksasa (giant) robot pembawa maut.
 4. (3.2 s) On screen: Bahasa Indonesia (English)
    Subtitle: Terserah, Thom. Kita selesai (done).
-5. (3.6 s) On screen: Bahasa Indonesia (English)
-   Voice: From Indonesian to English, one word at a time.
+5. (6.2 s) On screen: Bahasa Indonesia (English) / Download remyind / Free. No account.
+   Voice: From Indonesian to English, one word at a time. Download remyind. It's free.

@@ -8,4 +8,5 @@
    Voice: No account. No sign up.
 4. (2.8 s) On screen: It stays in your browser.
    Voice: Your words and progress stay in your browser.
-5. (5.4 s) On screen: Your language (English), word by word
+5. (5.4 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

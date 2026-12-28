@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-ja-robot.mp4",
-    "sha256": "9622ce7cecfd7fafa7bf5567eeaa1c31c04f8604c7804241e5e172c38314585e",
-    "bytes": 3271484,
-    "duration_s": 16.53,
+    "sha256": "70ff8672e4e61d5c40af18137d7c5bfddb43a83e45564e004fa687cfb5077d2d",
+    "bytes": 3397382,
+    "duration_s": 19.03,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from Japanese: the robot hand",
-      "description": "いつも見ている動画で英語を学ぼう。\n\nremyind starts the subtitles in Japanese and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "いつも見ている動画で英語を学ぼう。\n\nremyind starts the subtitles in Japanese and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

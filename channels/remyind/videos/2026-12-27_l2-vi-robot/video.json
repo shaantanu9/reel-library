@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-vi-robot.mp4",
-    "sha256": "bc0fc22e10b1ae446cd503199ab14b0fbf4329f02477b1495c8061c879581235",
-    "bytes": 3327747,
-    "duration_s": 16.79,
+    "sha256": "6d6eab2dd56ca750c290626469a064c436b467e6319b8a1cca50db93078a560e",
+    "bytes": 3466756,
+    "duration_s": 19.49,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from Vietnamese: the robot hand",
-      "description": "Học tiếng Anh từ những chương trình bạn vẫn xem.\n\nremyind starts the subtitles in Vietnamese and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Học tiếng Anh từ những chương trình bạn vẫn xem.\n\nremyind starts the subtitles in Vietnamese and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

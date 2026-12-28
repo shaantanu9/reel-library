@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-f09-ask-language.mp4",
-    "sha256": "07b9d03b72d9318318bb2fce3198f9f31560d3bd5092ce3472fd71cd56cff14d",
-    "bytes": 1539896,
-    "duration_s": 15.58,
+    "sha256": "11f038ad9d24a98476717359de6f965ca84ae2688f1efb1eb5e1208267428735",
+    "bytes": 1618732,
+    "duration_s": 15.67,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "It asks instead of guessing",
-      "description": "Apps love to guess who you are. Wrong country. Wrong language. Again. If remyind isn't sure, it asks one question. Which language do you think in? That's it.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Apps love to guess who you are. Wrong country. Wrong language. Again. If remyind isn't sure, it asks one question. Which language do you think in? That's it.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

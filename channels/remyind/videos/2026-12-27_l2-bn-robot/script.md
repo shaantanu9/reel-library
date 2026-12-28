@@ -7,5 +7,5 @@
    Subtitle: আমি দুঃস্বপ্ন (nightmares) দেখি, মৃত্যুর এই বিশাল (giant) রোবট থাবাগুলো (claws) আমাকে তাড়া করছে।
 4. (3.2 s) On screen: বাংলা (English)
    Subtitle: যা খুশি করো, টম। আমাদের সব শেষ (done)।
-5. (4.0 s) On screen: বাংলা (English)
-   Voice: From Bengali to English, one word at a time.
+5. (6.6 s) On screen: বাংলা (English) / Download remyind / Free. No account.
+   Voice: From Bengali to English, one word at a time. Download remyind. It's free.

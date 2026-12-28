@@ -7,5 +7,5 @@
    Subtitle: மரணத்தின் இந்த ராட்சத (giant) ரோபோ நகங்கள் (claws) என்னைத் துரத்துவது போல் கெட்ட கனவுகள் (nightmares) வருகின்றன.
 4. (3.2 s) On screen: தமிழ் (English)
    Subtitle: என்னவோ போ, டாம். நமக்குள் எல்லாம் முடிந்தது (done).
-5. (3.6 s) On screen: தமிழ் (English)
-   Voice: From Tamil to English, one word at a time.
+5. (5.7 s) On screen: தமிழ் (English) / Download remyind / Free. No account.
+   Voice: From Tamil to English, one word at a time. Download remyind. It's free.

@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-f10-subtitle-file.mp4",
-    "sha256": "cc9fccd2d4174b39b5fbabf7c1cab6325203f468457ccae86a2ef15d5ea3236f",
-    "bytes": 1315242,
-    "duration_s": 17.17,
+    "sha256": "ee7101111f79db25ff32ba1a6a764f234b4252736e65d0fa7576474bdac2df3c",
+    "bytes": 1431577,
+    "duration_s": 19.15,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "Your own video, your own subtitle file",
-      "description": "Got a film on your computer and a subtitle file? Open both in the local player. It reads S R T, V T T, T T M L and A S S files. Your video stays on your computer.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Got a film on your computer and a subtitle file? Open both in the local player. It reads S R T, V T T, T T M L and A S S files. Your video stays on your computer.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

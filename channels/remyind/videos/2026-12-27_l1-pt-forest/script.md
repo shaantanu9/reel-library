@@ -7,5 +7,5 @@
    Subtitle: Somos sprites. Trazemos equilíbrio (balance) à floresta (forest).
 4. (5.4 s) On screen: Português (English)
    Subtitle: Claro (Absolutely). Um amigo (friend) da floresta é nosso amigo.
-5. (3.8 s) On screen: Português (English)
-   Voice: From Portuguese to English, one word at a time.
+5. (6.5 s) On screen: Português (English) / Download remyind / Free. No account.
+   Voice: From Portuguese to English, one word at a time. Download remyind. It's free.

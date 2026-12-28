@@ -7,5 +7,5 @@
    Subtitle: ہم sprites ہیں۔ ہم جنگل (forest) کا توازن (balance) رکھتے ہیں۔
 4. (5.4 s) On screen: اردو (English)
    Subtitle: بالکل (Absolutely)۔ جنگل کا دوست (friend) ہمارا بھی دوست ہے۔
-5. (3.6 s) On screen: اردو (English)
-   Voice: From Urdu to English, one word at a time.
+5. (6.1 s) On screen: اردو (English) / Download remyind / Free. No account.
+   Voice: From Urdu to English, one word at a time. Download remyind. It's free.

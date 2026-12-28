@@ -8,4 +8,5 @@
    Voice: It isn't you. Nobody showed you the middle.
 4. (2.0 s) On screen: There’s a middle now.
    Voice: There's a middle now.
-5. (5.4 s) On screen: Your language (English), word by word
+5. (5.4 s) On screen: Learn English without studying (noticing). / Download remyind / Free. No account.
+   Voice: Learn without studying. Download remyind. It's free.

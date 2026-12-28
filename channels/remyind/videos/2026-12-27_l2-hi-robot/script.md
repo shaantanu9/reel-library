@@ -7,5 +7,5 @@
    Subtitle: Mujhe daraavne sapne (nightmares) aate hain ki maut ke ye vishaal (giant) robot panje (claws) mera peecha kar rahe hain.
 4. (3.2 s) On screen: Hindi, in English letters (English)
    Subtitle: Chhodo, Thom. Hamara rishta khatam (done).
-5. (3.6 s) On screen: Hindi, in English letters (English)
-   Voice: From Hindi to English, one word at a time.
+5. (6.1 s) On screen: Hindi, in English letters (English) / Download remyind / Free. No account.
+   Voice: From Hindi to English, one word at a time. Download remyind. It's free.

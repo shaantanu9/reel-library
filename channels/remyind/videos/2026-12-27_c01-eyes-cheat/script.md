@@ -8,4 +8,5 @@
    Voice: So we made it one line.
 4. (3.4 s) On screen: No cheating. No getting lost.
    Voice: No easy way out. But no getting lost, either.
-5. (4.0 s) On screen: Your language (English), word by word
+5. (5.2 s) On screen: Learn English without studying (noticing). / Download remyind / Free. No account.
+   Voice: Learn without studying. Download remyind. It's free.

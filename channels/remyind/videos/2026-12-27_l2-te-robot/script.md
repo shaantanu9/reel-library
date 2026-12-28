@@ -7,5 +7,5 @@
    Subtitle: ఈ భారీ (giant) రోబో మృత్యు పంజాలు (claws) నన్ను తరుముతున్నట్టు పీడకలలు (nightmares) వస్తున్నాయి.
 4. (3.2 s) On screen: తెలుగు (English)
    Subtitle: ఏదో ఒకటిలే, టామ్. మన మధ్య అంతా అయిపోయింది (done).
-5. (3.7 s) On screen: తెలుగు (English)
-   Voice: From Telugu to English, one word at a time.
+5. (6.3 s) On screen: తెలుగు (English) / Download remyind / Free. No account.
+   Voice: From Telugu to English, one word at a time. Download remyind. It's free.

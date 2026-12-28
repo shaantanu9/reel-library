@@ -7,5 +7,5 @@
    Subtitle: અમે sprites છીએ. અમે જંગલનું (forest) સંતુલન (balance) રાખીએ છીએ.
 4. (5.4 s) On screen: ગુજરાતી (English)
    Subtitle: ચોક્કસ (Absolutely). જંગલનો મિત્ર (friend) અમારો પણ મિત્ર છે.
-5. (3.8 s) On screen: ગુજરાતી (English)
-   Voice: From Gujarati to English, one word at a time.
+5. (6.5 s) On screen: ગુજરાતી (English) / Download remyind / Free. No account.
+   Voice: From Gujarati to English, one word at a time. Download remyind. It's free.

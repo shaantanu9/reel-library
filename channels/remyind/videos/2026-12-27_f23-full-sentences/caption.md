@@ -17,7 +17,7 @@ Word by word can sound a bit like a robot. On YouTube, remyind gives you whole s
 
 remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
 
-Try it: https://re.myind.ai
+Download remyind for Chrome (free, no account): https://re.myind.ai
 
 Film: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org; Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
 

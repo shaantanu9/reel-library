@@ -7,5 +7,5 @@
    Subtitle: മരണത്തിന്റെ ഈ ഭീമൻ (giant) റോബോട്ട് നഖങ്ങൾ (claws) എന്നെ ഓടിക്കുന്നതായി ഞാൻ ദുഃസ്വപ്നങ്ങൾ (nightmares) കാണാറുണ്ട്.
 4. (3.2 s) On screen: മലയാളം (English)
    Subtitle: എന്തെങ്കിലുമാകട്ടെ, ടോം. നമ്മൾ തമ്മിലുള്ളതെല്ലാം കഴിഞ്ഞു (done).
-5. (3.8 s) On screen: മലയാളം (English)
-   Voice: From Malayalam to English, one word at a time.
+5. (6.3 s) On screen: മലയാളം (English) / Download remyind / Free. No account.
+   Voice: From Malayalam to English, one word at a time. Download remyind. It's free.

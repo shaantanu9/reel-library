@@ -10,4 +10,5 @@
    Voice: The small line below is your safety net.
 5. (2.5 s) On screen: Read the big one first.
    Voice: Read the big one first. Always.
-6. (3.4 s) On screen: Your language (English), word by word
+6. (5.7 s) On screen: Try it on your homework (next video). / Download remyind / Free. No account.
+   Voice: Download remyind for Chrome. It's free. Try it on your next video.

@@ -10,4 +10,5 @@
    Voice: You say the meaning in your head, then look.
 5. (2.6 s) On screen: Words you met in a video.
    Voice: Every word is one you met in a video.
-6. (3.4 s) On screen: Your language (English), word by word
+6. (5.0 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

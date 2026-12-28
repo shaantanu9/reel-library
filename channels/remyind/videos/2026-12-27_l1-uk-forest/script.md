@@ -7,5 +7,5 @@
    Subtitle: Ми спрайти. Ми бережемо рівновагу (balance) лісу (forest).
 4. (5.4 s) On screen: Українська (English)
    Subtitle: Звичайно (Absolutely). Друг (friend) лісу і наш друг.
-5. (3.6 s) On screen: Українська (English)
-   Voice: From Ukrainian to English, one word at a time.
+5. (6.0 s) On screen: Українська (English) / Download remyind / Free. No account.
+   Voice: From Ukrainian to English, one word at a time. Download remyind. It's free.

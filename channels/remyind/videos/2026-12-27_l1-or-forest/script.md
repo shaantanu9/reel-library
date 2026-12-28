@@ -7,5 +7,5 @@
    Subtitle: ଆମେ sprites। ଆମେ ଜଙ୍ଗଲର (forest) ସନ୍ତୁଳନ (balance) ରଖୁ।
 4. (5.4 s) On screen: ଓଡ଼ିଆ (English)
    Subtitle: ନିଶ୍ଚୟ (Absolutely)। ଜଙ୍ଗଲର ସାଙ୍ଗ (friend) ଆମର ମଧ୍ୟ ସାଙ୍ଗ।
-5. (3.6 s) On screen: ଓଡ଼ିଆ (English)
-   Voice: From Odia to English, one word at a time.
+5. (6.0 s) On screen: ଓଡ଼ିଆ (English) / Download remyind / Free. No account.
+   Voice: From Odia to English, one word at a time. Download remyind. It's free.

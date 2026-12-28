@@ -5,8 +5,9 @@
 2. (2.3 s) On screen: Grab it. Pull.
    Voice: Really. Grab the yellow word and pull.
 3. (2.9 s) On screen: English was underneath.
-   Subtitle: ¿Les gustaría un té (tea) de menta (peppermint)?
    Voice: The English was underneath the whole time.
+   Subtitle: ¿Les gustaría un té (tea) de menta (peppermint)?
 4. (3.3 s) On screen: The video waits.
    Voice: The video waits. You hear the word. It's saved for later.
-5. (4.2 s) On screen: Your language (English), word by word
+5. (4.7 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

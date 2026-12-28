@@ -7,5 +7,5 @@
    Subtitle: Am coșmaruri (nightmares) în care mă fugăresc niște gheare (claws) robotice uriașe (giant) ale morții.
 4. (3.2 s) On screen: Română (English)
    Subtitle: Cum vrei tu, Thom. S-a terminat (done) între noi.
-5. (3.8 s) On screen: Română (English)
-   Voice: From Romanian to English, one word at a time.
+5. (6.3 s) On screen: Română (English) / Download remyind / Free. No account.
+   Voice: From Romanian to English, one word at a time. Download remyind. It's free.

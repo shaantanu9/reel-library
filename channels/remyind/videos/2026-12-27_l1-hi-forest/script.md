@@ -7,5 +7,5 @@
    Subtitle: Hum sprites hain. Hum jangal (forest) ka santulan (balance) rakhte hain.
 4. (5.4 s) On screen: Hindi, in English letters (English)
    Subtitle: Bilkul (Absolutely). Jangal ka dost (friend) hamara dost hai.
-5. (3.6 s) On screen: Hindi, in English letters (English)
-   Voice: From Hindi to English, one word at a time.
+5. (6.1 s) On screen: Hindi, in English letters (English) / Download remyind / Free. No account.
+   Voice: From Hindi to English, one word at a time. Download remyind. It's free.

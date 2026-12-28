@@ -8,4 +8,5 @@
    Voice: Pull a word, and it turns into English.
 4. (2.7 s) On screen: Same video. Now it teaches.
    Voice: Same video. Same player. Now it teaches.
-5. (6.3 s) On screen: Your language (English), word by word
+5. (6.3 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

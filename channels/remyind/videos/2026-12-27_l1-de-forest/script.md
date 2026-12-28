@@ -7,5 +7,5 @@
    Subtitle: Wir sind Sprites. Wir halten den Wald (forest) im Gleichgewicht (balance).
 4. (5.4 s) On screen: Deutsch (English)
    Subtitle: Natürlich (Absolutely). Ein Freund (friend) des Waldes ist unser Freund.
-5. (3.6 s) On screen: Deutsch (English)
-   Voice: From German to English, one word at a time.
+5. (6.0 s) On screen: Deutsch (English) / Download remyind / Free. No account.
+   Voice: From German to English, one word at a time. Download remyind. It's free.

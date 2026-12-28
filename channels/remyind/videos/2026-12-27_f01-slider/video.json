@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-f01-slider.mp4",
-    "sha256": "ba18a3c7a050b4a53247d00ae56502998923cbcc01a51a6ba88743085bafc3d4",
-    "bytes": 2774754,
-    "duration_s": 17.0,
+    "sha256": "38587798b651c75008fe2f749b3bf69f8c3493743d9f72055bce835b79124744",
+    "bytes": 2879523,
+    "duration_s": 18.71,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "One slider decides how much English you see",
-      "description": "One slider. That's the whole idea. At zero, the subtitles are in your language. At twenty, one English word joins in. At sixty, most of the line is English. And one day, you leave it at one hundred.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "One slider. That's the whole idea. At zero, the subtitles are in your language. At twenty, one English word joins in. At sixty, most of the line is English. And one day, you leave it at one hundred.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

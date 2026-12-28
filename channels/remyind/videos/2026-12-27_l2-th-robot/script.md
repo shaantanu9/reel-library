@@ -7,5 +7,5 @@
    Subtitle: ฉันฝันร้าย (nightmares)ว่าโดนกรงเล็บ (claws)มรณะของหุ่นยนต์ยักษ์ (giant)ไล่ล่า
 4. (3.2 s) On screen: ไทย (English)
    Subtitle: ตามใจนายเถอะ ทอม เราจบกัน (done)แล้ว
-5. (3.8 s) On screen: ไทย (English)
-   Voice: From Thai to English, one word at a time.
+5. (6.4 s) On screen: ไทย (English) / Download remyind / Free. No account.
+   Voice: From Thai to English, one word at a time. Download remyind. It's free.

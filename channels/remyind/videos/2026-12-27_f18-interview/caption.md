@@ -17,7 +17,7 @@ Tell me about yourself. Four words, and your English disappears. There's an inte
 
 remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
 
-Try it: https://re.myind.ai
+Download remyind for Chrome (free, no account): https://re.myind.ai
 
 Website: https://re.myind.ai
 

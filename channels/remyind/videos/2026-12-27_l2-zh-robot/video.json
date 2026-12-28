@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-zh-robot.mp4",
-    "sha256": "8b8fe72528a9c4064e4523f98a7f14a0b8142d809311d4cc4ab0146355bf69a0",
-    "bytes": 3244278,
-    "duration_s": 16.5,
+    "sha256": "52ce1058a74e8175f007a5d7e4e754bcadfdbf22b10489382ad4398b0891072a",
+    "bytes": 3372166,
+    "duration_s": 18.75,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from Mandarin: the robot hand",
-      "description": "用你本来就在看的节目学英语。\n\nremyind starts the subtitles in Mandarin and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "用你本来就在看的节目学英语。\n\nremyind starts the subtitles in Mandarin and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

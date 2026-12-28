@@ -7,5 +7,5 @@
    Subtitle: Siamo sprite. Portiamo equilibrio (balance) nella foresta (forest).
 4. (5.4 s) On screen: Italiano (English)
    Subtitle: Certo (Absolutely). Un amico (friend) della foresta è nostro amico.
-5. (3.6 s) On screen: Italiano (English)
-   Voice: From Italian to English, one word at a time.
+5. (5.9 s) On screen: Italiano (English) / Download remyind / Free. No account.
+   Voice: From Italian to English, one word at a time. Download remyind. It's free.

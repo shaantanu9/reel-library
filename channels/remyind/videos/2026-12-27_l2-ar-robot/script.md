@@ -7,5 +7,5 @@
    Subtitle: تراودني كوابيس (nightmares) بأن مخالب (claws) الموت الآلية العملاقة (giant) هذه تطاردني.
 4. (3.2 s) On screen: العربية (English)
    Subtitle: كما تشاء يا توم. انتهينا (done).
-5. (3.6 s) On screen: العربية (English)
-   Voice: From Arabic to English, one word at a time.
+5. (6.2 s) On screen: العربية (English) / Download remyind / Free. No account.
+   Voice: From Arabic to English, one word at a time. Download remyind. It's free.

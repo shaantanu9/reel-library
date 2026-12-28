@@ -7,5 +7,5 @@
    Subtitle: Ho degli incubi (nightmares) in cui mi inseguono dei giganteschi (giant) artigli (claws) robotici della morte.
 4. (3.2 s) On screen: Italiano (English)
    Subtitle: Come ti pare, Thom. Tra noi è finita (done).
-5. (3.6 s) On screen: Italiano (English)
-   Voice: From Italian to English, one word at a time.
+5. (5.9 s) On screen: Italiano (English) / Download remyind / Free. No account.
+   Voice: From Italian to English, one word at a time. Download remyind. It's free.

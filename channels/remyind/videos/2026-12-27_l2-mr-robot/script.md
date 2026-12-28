@@ -7,5 +7,5 @@
    Subtitle: Mala bhayanak swapna (nightmares) padtat ki mrutyuche he mahakay (giant) yantramanavi panje (claws) majha pathlag karat aahet.
 4. (3.2 s) On screen: Marathi, in English letters (English)
    Subtitle: Jau de, Thom. Aapla nata sampla (done).
-5. (4.0 s) On screen: Marathi, in English letters (English)
-   Voice: From Marathi to English, one word at a time.
+5. (6.7 s) On screen: Marathi, in English letters (English) / Download remyind / Free. No account.
+   Voice: From Marathi to English, one word at a time. Download remyind. It's free.

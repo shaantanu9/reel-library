@@ -7,5 +7,5 @@
    Subtitle: Anh toàn gặp ác mộng (nightmares) bị mấy cái móng vuốt (claws) robot tử thần khổng lồ (giant) rượt đuổi.
 4. (3.2 s) On screen: Tiếng Việt (English)
    Subtitle: Sao cũng được, Thom. Chúng ta kết thúc (done) rồi.
-5. (3.9 s) On screen: Tiếng Việt (English)
-   Voice: From Vietnamese to English, one word at a time.
+5. (6.6 s) On screen: Tiếng Việt (English) / Download remyind / Free. No account.
+   Voice: From Vietnamese to English, one word at a time. Download remyind. It's free.

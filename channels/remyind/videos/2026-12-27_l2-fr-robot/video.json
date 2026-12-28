@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-fr-robot.mp4",
-    "sha256": "51f3c4494287b45d58cb3cf4793a05ec135f60aa28bd5db0fc127fec1458351a",
-    "bytes": 3221105,
-    "duration_s": 16.65,
+    "sha256": "4dd1b18e65308759c8f55993ab77592d4c0ba415451ca75f25ff3711bbf76cd1",
+    "bytes": 3355605,
+    "duration_s": 19.21,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from French: the robot hand",
-      "description": "Apprenez l’anglais avec les séries que vous regardez déjà.\n\nremyind starts the subtitles in French and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Apprenez l’anglais avec les séries que vous regardez déjà.\n\nremyind starts the subtitles in French and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

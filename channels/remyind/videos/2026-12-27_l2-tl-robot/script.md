@@ -7,5 +7,5 @@
    Subtitle: Binabangungot (nightmares) ako na hinahabol ako ng mga higanteng (giant) kuko (claws) ng robot na nakamamatay.
 4. (3.2 s) On screen: Filipino (English)
    Subtitle: Bahala ka, Thom. Tapos na (done) tayo.
-5. (3.8 s) On screen: Filipino (English)
-   Voice: From Filipino to English, one word at a time.
+5. (6.3 s) On screen: Filipino (English) / Download remyind / Free. No account.
+   Voice: From Filipino to English, one word at a time. Download remyind. It's free.

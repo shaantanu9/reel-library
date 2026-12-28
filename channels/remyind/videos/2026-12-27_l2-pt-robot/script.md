@@ -7,5 +7,5 @@
    Subtitle: Eu tenho pesadelos (nightmares) em que sou perseguido por garras (claws) robóticas gigantes (giant) da morte.
 4. (3.2 s) On screen: Português (English)
    Subtitle: Tanto faz, Thom. A gente terminou (done).
-5. (3.8 s) On screen: Português (English)
-   Voice: From Portuguese to English, one word at a time.
+5. (6.5 s) On screen: Português (English) / Download remyind / Free. No account.
+   Voice: From Portuguese to English, one word at a time. Download remyind. It's free.

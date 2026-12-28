@@ -7,5 +7,5 @@
    Subtitle: Мені сняться кошмари (nightmares), що за мною женуться гігантські (giant) механічні кігті (claws) смерті.
 4. (3.2 s) On screen: Українська (English)
    Subtitle: Як скажеш, Томе. Між нами все скінчено (done).
-5. (3.6 s) On screen: Українська (English)
-   Voice: From Ukrainian to English, one word at a time.
+5. (6.0 s) On screen: Українська (English) / Download remyind / Free. No account.
+   Voice: From Ukrainian to English, one word at a time. Download remyind. It's free.

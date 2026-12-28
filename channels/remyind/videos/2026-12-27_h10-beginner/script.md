@@ -8,4 +8,5 @@
    Voice: Every line makes sense, because it's your language.
 4. (2.7 s) On screen: One English word at a time.
    Voice: Then let one English word in at a time.
-5. (4.5 s) On screen: Your language (English), word by word
+5. (5.7 s) On screen: Try it on your homework (next video). / Download remyind / Free. No account.
+   Voice: Download remyind for Chrome. It's free. Try it on your next video.

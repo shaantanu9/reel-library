@@ -7,5 +7,5 @@
    Subtitle: మేము sprites. అడవి (forest) సమతుల్యతను (balance) కాపాడతాం.
 4. (5.4 s) On screen: తెలుగు (English)
    Subtitle: తప్పకుండా (Absolutely). అడవి మిత్రుడు (friend) మాకూ మిత్రుడే.
-5. (3.7 s) On screen: తెలుగు (English)
-   Voice: From Telugu to English, one word at a time.
+5. (6.3 s) On screen: తెలుగు (English) / Download remyind / Free. No account.
+   Voice: From Telugu to English, one word at a time. Download remyind. It's free.

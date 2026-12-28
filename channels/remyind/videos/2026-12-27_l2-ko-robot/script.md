@@ -7,5 +7,5 @@
    Subtitle: 거대한 (giant) 죽음의 로봇 발톱에 (claws) 쫓기는 악몽을 (nightmares) 꿔.
 4. (3.2 s) On screen: 한국어 (English)
    Subtitle: 마음대로 해, 톰. 우린 끝이야 (done).
-5. (4.0 s) On screen: 한국어 (English)
-   Voice: From Korean to English, one word at a time.
+5. (6.6 s) On screen: 한국어 (English) / Download remyind / Free. No account.
+   Voice: From Korean to English, one word at a time. Download remyind. It's free.

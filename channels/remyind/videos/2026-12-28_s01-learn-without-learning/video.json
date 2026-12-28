@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-s01-learn-without-learning",
+  "channel": "remyind",
+  "title": "Learn without learning",
+  "language": "en",
+  "created": "2026-12-28T17:31:12+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-s01-learn-without-learning.mp4",
+    "sha256": "2b53075778ebc59da2c21011d49eb9fb969ec0429aef1392ad05cf95e06ccf68",
+    "bytes": 3787712,
+    "duration_s": 28.62,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Learn without learning",
+      "description": "You started learning English again. Day one. For the fourth time. You're not lazy. You're tired. Nobody wants homework at nine at night. But you'll still watch something. So let that teach you. The subtitles start in your language. Then one English word slips in. Then another. Tap a word. Hear it. Save it. And the story goes on. You came for the story. The English came along.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

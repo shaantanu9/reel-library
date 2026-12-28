@@ -7,5 +7,5 @@
    Subtitle: Мы спрайты. Мы храним равновесие (balance) леса (forest).
 4. (5.4 s) On screen: Русский (English)
    Subtitle: Конечно (Absolutely). Друг (friend) леса и наш друг.
-5. (3.6 s) On screen: Русский (English)
-   Voice: From Russian to English, one word at a time.
+5. (6.0 s) On screen: Русский (English) / Download remyind / Free. No account.
+   Voice: From Russian to English, one word at a time. Download remyind. It's free.

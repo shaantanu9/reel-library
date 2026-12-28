@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-s03-fourth-time",
+  "channel": "remyind",
+  "title": "You looked up that word. Four times",
+  "language": "en",
+  "created": "2026-12-28T17:31:15+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-s03-fourth-time.mp4",
+    "sha256": "3eddae8cd987760a5b842b2396a6e665d91c509eee6299eec18bfc577f03885b",
+    "bytes": 2236701,
+    "duration_s": 22.74,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "You looked up that word. Four times",
+      "description": "You looked up this word on Monday. And Tuesday. And today. Your memory is fine. The word just had no story. Meet it in a scene, and you have something to hold on to. Save it with one tap. Then remyind shows it to you again, before it slips away.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

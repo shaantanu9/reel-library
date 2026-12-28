@@ -10,4 +10,5 @@
    Voice: At sixty, most of the line is English.
 5. (2.5 s) On screen: 100%. You did that.
    Voice: And one day, you leave it at one hundred.
-6. (3.4 s) On screen: Your language (English), word by word
+6. (5.1 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

@@ -7,5 +7,5 @@
    Subtitle: Suntem sprites. Aducem echilibru (balance) în pădure (forest).
 4. (5.4 s) On screen: Română (English)
    Subtitle: Desigur (Absolutely). Un prieten (friend) al pădurii e prietenul nostru.
-5. (3.8 s) On screen: Română (English)
-   Voice: From Romanian to English, one word at a time.
+5. (6.3 s) On screen: Română (English) / Download remyind / Free. No account.
+   Voice: From Romanian to English, one word at a time. Download remyind. It's free.

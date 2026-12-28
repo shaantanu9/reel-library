@@ -7,5 +7,5 @@
    Subtitle: ഞങ്ങൾ sprites. കാടിന്റെ (forest) സന്തുലനം (balance) കാക്കുന്നു.
 4. (5.4 s) On screen: മലയാളം (English)
    Subtitle: തീർച്ചയായും (Absolutely). കാടിന്റെ സുഹൃത്ത് (friend) ഞങ്ങളുടെയും സുഹൃത്താണ്.
-5. (3.8 s) On screen: മലയാളം (English)
-   Voice: From Malayalam to English, one word at a time.
+5. (6.3 s) On screen: മലയാളം (English) / Download remyind / Free. No account.
+   Voice: From Malayalam to English, one word at a time. Download remyind. It's free.

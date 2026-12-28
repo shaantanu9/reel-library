@@ -8,4 +8,5 @@
    Voice: Then export them to Anki, or to a spreadsheet.
 4. (3.0 s) On screen: Your words are yours.
    Voice: Your words are yours. Take them anywhere.
-5. (4.5 s) On screen: Your language (English), word by word
+5. (5.4 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

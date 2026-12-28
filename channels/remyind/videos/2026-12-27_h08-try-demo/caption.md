@@ -17,7 +17,7 @@ You can try this without installing anything. Go to re dot myind dot A I. Pick y
 
 remyind is a browser extension that teaches English with the videos you already watch, starting from your own language.
 
-Try it: https://re.myind.ai
+Download remyind for Chrome (free, no account): https://re.myind.ai
 
 Film: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org
 

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-s02-everyone-laughed",
+  "channel": "remyind",
+  "title": "Everyone laughed. You were still reading",
+  "language": "en",
+  "created": "2026-12-28T17:31:14+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-s02-everyone-laughed.mp4",
+    "sha256": "31105dc0c6a7588ac93486b897b7190a9a4bc2fbbdcfcdfc2f087288999f01b8",
+    "bytes": 3662827,
+    "duration_s": 23.42,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Everyone laughed. You were still reading",
+      "description": "Everyone laughed. You were still reading. So you laughed too. A second late. All English is too fast. All your own language, and no English stays. remyind gives you one line you can follow, with a little English inside. When it gets easy, add more. You follow the scene. The words come with it.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

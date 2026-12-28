@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-ro-robot.mp4",
-    "sha256": "675a41aa47c8f4f7fd5cf75c69365f95c177f2bc7a761664550e6a1efe706de8",
-    "bytes": 3254001,
-    "duration_s": 16.65,
+    "sha256": "736ab2d3f55e26c50d9686bd063e6a927972be02398e6c96af1745b54895e053",
+    "bytes": 3377390,
+    "duration_s": 19.17,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from Romanian: the robot hand",
-      "description": "Învață engleză din serialele la care te uiți deja.\n\nremyind starts the subtitles in Romanian and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Învață engleză din serialele la care te uiți deja.\n\nremyind starts the subtitles in Romanian and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

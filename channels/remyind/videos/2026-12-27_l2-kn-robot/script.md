@@ -7,5 +7,5 @@
    Subtitle: ಸಾವಿನ ಈ ದೈತ್ಯ (giant) ರೋಬೋಟ್ ಪಂಜಗಳು (claws) ನನ್ನನ್ನು ಅಟ್ಟಿಸಿಕೊಂಡು ಬರುವ ಕೆಟ್ಟ ಕನಸುಗಳು (nightmares) ಬೀಳುತ್ತವೆ.
 4. (3.2 s) On screen: ಕನ್ನಡ (English)
    Subtitle: ಏನಾದರೂ ಮಾಡಿಕೋ, ಟಾಮ್. ನಮ್ಮ ಸಂಬಂಧ ಮುಗಿಯಿತು (done).
-5. (3.6 s) On screen: ಕನ್ನಡ (English)
-   Voice: From Kannada to English, one word at a time.
+5. (5.8 s) On screen: ಕನ್ನಡ (English) / Download remyind / Free. No account.
+   Voice: From Kannada to English, one word at a time. Download remyind. It's free.

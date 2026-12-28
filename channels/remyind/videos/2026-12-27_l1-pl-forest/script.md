@@ -7,5 +7,5 @@
    Subtitle: Jesteśmy sprite’ami. Dbamy o równowagę (balance) w lesie (forest).
 4. (5.4 s) On screen: Polski (English)
    Subtitle: Oczywiście (Absolutely). Przyjaciel (friend) lasu jest naszym przyjacielem.
-5. (3.8 s) On screen: Polski (English)
-   Voice: From Polish to English, one word at a time.
+5. (6.5 s) On screen: Polski (English) / Download remyind / Free. No account.
+   Voice: From Polish to English, one word at a time. Download remyind. It's free.

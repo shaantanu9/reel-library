@@ -8,4 +8,5 @@
    Voice: If you pause every sentence, move down.
 4. (3.8 s) On screen: Moving down isn’t failing.
    Voice: Moving down isn't failing. It's how you keep watching.
-5. (3.7 s) On screen: Your language (English), word by word
+5. (6.1 s) On screen: Try it on your homework (next video). / Download remyind / Free. No account.
+   Voice: Download remyind for Chrome. It's free. Try it on your next video.

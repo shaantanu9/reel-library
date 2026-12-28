@@ -7,5 +7,5 @@
    Subtitle: Aamhi sprites aahot. Aamhi jangalacha (forest) samtol (balance) rakhto.
 4. (5.4 s) On screen: Marathi, in English letters (English)
    Subtitle: Nakkich (Absolutely). Jangalacha mitra (friend) to aamcha mitra.
-5. (4.0 s) On screen: Marathi, in English letters (English)
-   Voice: From Marathi to English, one word at a time.
+5. (6.7 s) On screen: Marathi, in English letters (English) / Download remyind / Free. No account.
+   Voice: From Marathi to English, one word at a time. Download remyind. It's free.

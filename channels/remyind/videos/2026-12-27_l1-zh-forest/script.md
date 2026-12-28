@@ -7,5 +7,5 @@
    Subtitle: 我们是精灵，守护森林 (forest)的平衡 (balance)。
 4. (5.4 s) On screen: 中文 (English)
    Subtitle: 当然 (Absolutely)。森林的朋友 (friend)就是我们的朋友。
-5. (3.6 s) On screen: 中文 (English)
-   Voice: From Mandarin to English, one word at a time.
+5. (5.8 s) On screen: 中文 (English) / Download remyind / Free. No account.
+   Voice: From Mandarin to English, one word at a time. Download remyind. It's free.

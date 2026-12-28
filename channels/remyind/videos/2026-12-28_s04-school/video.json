@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-s04-school",
+  "channel": "remyind",
+  "title": "Years of English class, and still the subtitles",
+  "language": "en",
+  "created": "2026-12-28T17:31:17+05:30",
+  "source": {
+    "tool": "remyind-canvas",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-s04-school.mp4",
+    "sha256": "42def763970e2f34e89c5b7b7117a1db089c51ff45363afd0ff34d444c7a7de3",
+    "bytes": 3007760,
+    "duration_s": 19.19,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Years of English class, and still the subtitles",
+      "description": "Ten years of English at school. You can fill in the blanks. You can't follow a film. Because real people don't talk like a worksheet. So learn from the people who are talking. Lost? Press Too fast. Comfortable? Press Got this. The line follows you.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org; Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not watched it yet"
+    }
+  }
+}

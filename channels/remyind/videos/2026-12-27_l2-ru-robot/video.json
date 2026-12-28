@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-l2-ru-robot.mp4",
-    "sha256": "2a5cc990f6f99e7d8045f9f4c0bd5c88424c472c747e8b4da72f474351b5cfb0",
-    "bytes": 3201712,
-    "duration_s": 16.5,
+    "sha256": "9cd3cfbb73451c90eeae4efb433f2467a00831125b64eea37e17bd1578dc1fe4",
+    "bytes": 3325695,
+    "duration_s": 18.83,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "English from Russian: the robot hand",
-      "description": "Учи английский по видео, которые и так смотришь.\n\nremyind starts the subtitles in Russian and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nTry it: https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Учи английский по видео, которые и так смотришь.\n\nremyind starts the subtitles in Russian and moves them to English, one word at a time. Pull a yellow word and the English is underneath.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nFilm: Tears of Steel, Blender Foundation, CC BY 3.0, mango.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

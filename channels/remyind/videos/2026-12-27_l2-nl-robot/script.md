@@ -7,5 +7,5 @@
    Subtitle: Ik heb nachtmerries (nightmares) waarin ik word achtervolgd door gigantische (giant) robot-klauwen (claws) des doods.
 4. (3.2 s) On screen: Nederlands (English)
    Subtitle: Zoek het maar uit, Thom. Wij zijn klaar (done).
-5. (3.6 s) On screen: Nederlands (English)
-   Voice: From Dutch to English, one word at a time.
+5. (6.0 s) On screen: Nederlands (English) / Download remyind / Free. No account.
+   Voice: From Dutch to English, one word at a time. Download remyind. It's free.

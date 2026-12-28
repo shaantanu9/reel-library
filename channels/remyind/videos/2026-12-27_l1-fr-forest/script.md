@@ -7,5 +7,5 @@
    Subtitle: Nous sommes des sprites. Nous gardons l’équilibre (balance) de la forêt (forest).
 4. (5.4 s) On screen: Français (English)
    Subtitle: Absolument (Absolutely). Un ami (friend) de la forêt est notre ami.
-5. (3.7 s) On screen: Français (English)
-   Voice: From French to English, one word at a time.
+5. (6.3 s) On screen: Français (English) / Download remyind / Free. No account.
+   Voice: From French to English, one word at a time. Download remyind. It's free.

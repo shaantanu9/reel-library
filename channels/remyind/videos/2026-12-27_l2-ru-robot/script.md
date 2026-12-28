@@ -7,5 +7,5 @@
    Subtitle: Мне снятся кошмары (nightmares), что за мной гонятся гигантские (giant) механические когти (claws) смерти.
 4. (3.2 s) On screen: Русский (English)
    Subtitle: Как скажешь, Том. Между нами всё кончено (done).
-5. (3.6 s) On screen: Русский (English)
-   Voice: From Russian to English, one word at a time.
+5. (6.0 s) On screen: Русский (English) / Download remyind / Free. No account.
+   Voice: From Russian to English, one word at a time. Download remyind. It's free.

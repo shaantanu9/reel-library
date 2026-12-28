@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-27-f22-progress.mp4",
-    "sha256": "0881a7b648e2f59c7fda9451c4a9e9383f2db213169153fd0a7ec1eb9086fde3",
-    "bytes": 1311616,
-    "duration_s": 15.58,
+    "sha256": "ea19b010579bf18b3b8ceb22809d562eba22a6796b6bf7fdff50c5d23298db4a",
+    "bytes": 1373914,
+    "duration_s": 16.29,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "See what you know, not just what you watched",
-      "description": "How good is your English, really? Remyind counts the words you've locked in, level by level. Your days, your checks, your spoken lines. Small numbers at first. They're honest ones.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nTry it: https://re.myind.ai\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "How good is your English, really? Remyind counts the words you've locked in, level by level. Your days, your checks, your spoken lines. Small numbers at first. They're honest ones.\n\nremyind is a browser extension that teaches English with the videos you already watch, starting from your own language.\n\nDownload remyind for Chrome (free, no account): https://re.myind.ai\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [

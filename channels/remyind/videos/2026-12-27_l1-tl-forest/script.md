@@ -7,5 +7,5 @@
    Subtitle: Kami ay mga sprite. Binabantayan namin ang balanse (balance) ng gubat (forest).
 4. (5.4 s) On screen: Filipino (English)
    Subtitle: Siyempre (Absolutely). Ang kaibigan (friend) ng gubat ay kaibigan namin.
-5. (3.8 s) On screen: Filipino (English)
-   Voice: From Filipino to English, one word at a time.
+5. (6.3 s) On screen: Filipino (English) / Download remyind / Free. No account.
+   Voice: From Filipino to English, one word at a time. Download remyind. It's free.

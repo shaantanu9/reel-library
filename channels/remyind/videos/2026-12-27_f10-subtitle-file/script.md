@@ -8,4 +8,5 @@
    Voice: It reads S R T, V T T, T T M L and A S S files.
 4. (2.4 s) On screen: It stays on your computer.
    Voice: Your video stays on your computer.
-5. (3.4 s) On screen: Your language (English), word by word
+5. (5.4 s) On screen: Learn English from what you study (watch). / Download remyind / Free. No account.
+   Voice: Download remyind. It's free, and you don't need an account.

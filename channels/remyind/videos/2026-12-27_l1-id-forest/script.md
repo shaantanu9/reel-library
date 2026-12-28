@@ -7,5 +7,5 @@
    Subtitle: Kami sprite. Kami menjaga keseimbangan (balance) hutan (forest).
 4. (5.4 s) On screen: Bahasa Indonesia (English)
    Subtitle: Tentu saja (Absolutely). Teman (friend) hutan adalah teman kami.
-5. (3.6 s) On screen: Bahasa Indonesia (English)
-   Voice: From Indonesian to English, one word at a time.
+5. (6.2 s) On screen: Bahasa Indonesia (English) / Download remyind / Free. No account.
+   Voice: From Indonesian to English, one word at a time. Download remyind. It's free.
