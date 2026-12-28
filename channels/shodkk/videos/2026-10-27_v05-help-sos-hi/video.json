@@ -40,12 +40,12 @@
   "engagement": {},
   "platforms": {
     "youtube": {
-      "status": "scheduled",
+      "status": "posted",
       "planned_for": null,
       "claimed_by": "post-youtube",
       "claimed_at": "2026-12-28T20:14:35+05:30",
-      "post_url": null,
-      "posted_at": null,
+      "post_url": "https://youtu.be/8qKBx617mno",
+      "posted_at": "2026-12-28T20:14:57+05:30",
       "error": null
     }
   }
