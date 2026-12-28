@@ -8,7 +8,7 @@ Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 |---|---|---|
 | myind | @myindai | yes, signed in; nothing posts it daily yet (see below) |
 | drishan | @drishanai | yes, its daily job does |
-| shodkk | @shodkkorg | yes, signed in; nothing posts it daily yet (see below) |
+| shodkk | @shodkkorg | yes; 2 a day at 18:00 since 2026-12-28 (`lib/post_daily.sh`) |
 | vyblyst | @vyblyst (made 2026-12-27) | after its one sign-in, step 3 |
 | remyind | to make: ReMyind, @remyind | 118 finished videos, all on hold for the owner to watch |
 | unmute | to make: Unmute, @unmuteapp | after the steps below |

@@ -5,6 +5,7 @@ What it is for: every owner request and everything planned but not built. Proble
 
 ## Decisions needed from the owner
 
+- Shodkk: are the monthly scholarship rounds running, with 50 places and Rs 200 each? 10 videos that say so are on hold, and 4 more name a 7 November date that has passed.
 - Pass YouTube's one-time check, so six more channels can be made, then sign in once for each: [steps](youtube-channels.md).
 - 77 of the 660 new videos have no saved script, only a caption. Say if they should be transcribed.
 
@@ -15,7 +16,7 @@ What it is for: every owner request and everything planned but not built. Proble
 
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
-| 2026-12-28 | "on youtube also, are we not sharing the content properly; work on that, make it working" | 👤 | cause: only Drishan had a daily job (30 posted); Myind and Shodkk are signed in but nothing posted them. `lib/post_daily.sh` built and planned, waits for the owner's yes to post in public; VybLyst waits for its sign-in; the others have no channel yet |
+| 2026-12-28 | "on youtube also, are we not sharing the content properly; work on that, make it working" | 👤 | cause: only Drishan had a daily job (30 posted); Myind and Shodkk are signed in but nothing posted them. Shodkk is on: first 2 public 2026-12-28 (M352xOoLA4g, PtPQ86TfpkY), then 2 a day at 18:00; Myind waits for the owner's yes; VybLyst waits for its sign-in; the others have no channel yet |
 | 2026-12-27 | ReMyind videos: "scroll like reel", improve them, add the explainer, a CTA on all ("download remyind, install free, improve learning"), a "learn without learning" story, "make 1 proper working", and a channel | 👤 | reel page `site/reels.html`; tool in the private ReMyind kit; all 118 made with the spoken and pressed "Download remyind" ending (110 remade, 7 stories, 1 explainer), 118 pass the picture and sound checks, name heard right in all 118; owner said yes 2026-12-28 to replacing the 110 here, adding the 8 and publishing the reel page (all stay on hold); the channel waits for the owner (YouTube) |
 | 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | ✅ | 809 of 809 stored, each checksum equal to GitHub's own (2026-12-27) |
 | 2026-12-27 | "once all is in GitHub I can delete the local videos, not the code; check if any are missing anywhere" | ✅ | every local video compared with GitHub by checksum; 94 missed videos found and stored; videos showing real names went to the private kits; the delete list is kept on the owner's Mac |
