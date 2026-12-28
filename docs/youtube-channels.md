@@ -1,16 +1,16 @@
 # YouTube channels: what is connected and how to add one
 
-Updated: 2026-12-27
+Updated: 2026-12-28
 What it is for: the owner's steps for a new channel, and which channels can post through the API today.
 Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 
 | channel | YouTube | can post |
 |---|---|---|
-| myind | @myindai | yes |
+| myind | @myindai | yes, signed in; nothing posts it daily yet (see below) |
 | drishan | @drishanai | yes, its daily job does |
-| shodkk | @shodkkorg | yes |
+| shodkk | @shodkkorg | yes, signed in; nothing posts it daily yet (see below) |
 | vyblyst | @vyblyst (made 2026-12-27) | after its one sign-in, step 3 |
-| remyind | to make: ReMyind, @remyind | no finished video yet |
+| remyind | to make: ReMyind, @remyind | 118 finished videos, all on hold for the owner to watch |
 | unmute | to make: Unmute, @unmuteapp | after the steps below |
 | droppe | to make: Droppe, @droppeapp | after the steps below |
 | workpulse | to make: WorkPulse, @workpulse | after the steps below |
@@ -20,6 +20,19 @@ Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 **Blocked since 2026-12-27:** after the first new channel, YouTube asks the owner for a one-time check (a six-second
 video of yourself, or an ID) before it allows more. Approval usually takes a few hours. It is done in YouTube Studio
 on the Myind Ai channel.
+
+## Post every day
+
+`lib/post_daily.sh` posts the next ready videos of the channels you name, up to each channel's daily limit.
+Drishan has its own daily job, so leave it out here.
+
+```sh
+lib/post_daily.sh --plan myind shodkk          # what would go up; nothing is sent
+lib/post_daily.sh --install 18 myind shodkk    # every day at 18:00
+lib/post_daily.sh --remove                     # stop it
+```
+
+Vertical videos go first. A title that is already on the channel, or is the wide twin of a vertical one, is left out.
 
 ## Add a channel (owner, about 5 minutes each)
 
