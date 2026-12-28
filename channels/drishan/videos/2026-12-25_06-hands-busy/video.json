@@ -37,12 +37,12 @@
   "engagement": {},
   "platforms": {
     "youtube": {
-      "status": "scheduled",
+      "status": "posted",
       "planned_for": null,
       "claimed_by": "drishan-daily-job",
       "claimed_at": "2026-12-25T17:43:08+05:30",
-      "post_url": null,
-      "posted_at": null,
+      "post_url": "https://youtu.be/uFPTKWuXcuM",
+      "posted_at": "2026-12-28T19:25:20+05:30",
       "error": null
     }
   },
