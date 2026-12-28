@@ -7,7 +7,7 @@
   "platforms": {
     "youtube": {
       "handle": "@myindai",
-      "daily_cap": 2,
+      "daily_cap": 10,
       "times": [
         "12:00",
         "18:00"

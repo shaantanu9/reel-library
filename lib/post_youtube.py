@@ -67,7 +67,9 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     today = rl.dt.date.today().isoformat()
     used = sum((v["platforms"].get("youtube") or {}).get("claimed_at", "")[:10] == today
                for _, v in vids if (v["platforms"].get("youtube") or {}).get("claimed_at"))
-    free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - used)
+    # videos another job has claimed for later use the same YouTube daily limit, so they go first
+    waiting = sum((v["platforms"].get("youtube") or {}).get("status") == "scheduled" for _, v in vids)
+    free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - max(used, waiting))
     ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready"]
     # vertical first (Shorts), then oldest first; the wide twin of a vertical video has the same title and is left out
     ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0), dv[1]["created"]))
@@ -98,7 +100,7 @@ def post(d: Path, v: dict, a, save: list[str]) -> bool:
         path = lib("fetch", v["id"]).splitlines()[-1]
         args = ["upload", "--channel", a.channel, "--file", path, "--title", cap["title"],
                 "--description", cap["description"], "--privacy", a.privacy, "--made-for-kids", "false",
-                "--synthetic", a.synthetic, "--tags", ",".join(t.lstrip("#") for t in v.get("hashtags") or [])]
+                "--synthetic", a.synthetic, "--tags", cap.get("tags") or ",".join(t.lstrip("#") for t in v.get("hashtags") or [])]
         if v.get("language"):
             args += ["--language", v["language"]]
         code, out = yt(*args)

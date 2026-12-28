@@ -7,7 +7,7 @@
   "platforms": {
     "youtube": {
       "handle": "@shodkkorg",
-      "daily_cap": 2,
+      "daily_cap": 10,
       "times": [
         "12:00",
         "18:00"
@@ -16,7 +16,7 @@
       "title_max": 100
     }
   },
-  "about": "Scholarships and help inside the samaj.",
+  "about": "Help, school books and family trees inside the samaj.",
   "website": "https://shodkk.org",
   "collaborators": [
     "vyblyst",
