@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-block-documentary",
+  "channel": "remyind",
+  "title": "Can your TV teach you English? A short documentary",
+  "language": "en",
+  "created": "2026-12-28T10:30:21+05:30",
+  "source": {
+    "tool": "voxel-maker",
+    "run": "remyind-documentary",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "84f92b93698da0614cbed49061f1e6a8425d851fda49e53e5247e0b6b98149ab",
+    "bytes": 43942168,
+    "duration_s": 66.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "Can your TV teach you English? A short documentary",
+      "description": "In 1999, two Dutch researchers tested 246 schoolchildren. The group that watched an English film with Dutch subtitles learned the most English words. This short film follows that idea from the Netherlands to India's song subtitles, and to remyind.\n\nSources:\nKoolstra & Beentjes 1999: https://doi.org/10.1007/BF02299476\nRupérez Micola and others 2019: https://doi.org/10.1016/j.jebo.2018.12.019\nSame Language Subtitling: https://ssir.org/articles/entry/lifelong_reading_for_a_billion_people\n\nThese studies did not test remyind.\n\nFree, no account. For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.\n\nTry it: https://re.myind.ai\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not listened to it yet"
+    }
+  }
+}

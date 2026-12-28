@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "remyind-2026-12-28-block-ad",
+  "channel": "remyind",
+  "title": "What if your next show taught you English?",
+  "language": "en",
+  "created": "2026-12-28T10:30:18+05:30",
+  "source": {
+    "tool": "voxel-maker",
+    "run": "remyind-ad",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "85e297324ab46b0fee7f3b65041aa7111a3b9fb70901d86bddff245242a5bb39",
+    "bytes": 14459219,
+    "duration_s": 24.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": null,
+  "captions": {
+    "youtube": {
+      "title": "What if your next show taught you English?",
+      "description": "Your next show could be your next English lesson.\n\nremyind starts the subtitles in your language. Then, word by word, they turn into English.\n\nFree, no account. For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.\n\nTry it: https://re.myind.ai\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+    }
+  },
+  "hashtags": [
+    "#LearnEnglish",
+    "#EnglishVocabulary",
+    "#Subtitles",
+    "#LanguageLearning"
+  ],
+  "alt_text": "",
+  "links": {
+    "homepage": "https://re.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "The owner has not listened to it yet"
+    }
+  }
+}
