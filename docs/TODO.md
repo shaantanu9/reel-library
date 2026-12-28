@@ -5,7 +5,6 @@ What it is for: every owner request and everything planned but not built. Proble
 
 ## Decisions needed from the owner
 
-- Shodkk: are the monthly scholarship rounds running, with 50 places and Rs 200 each? 10 videos that say so are on hold, and 4 more name a 7 November date that has passed.
 - Pass YouTube's one-time check, so six more channels can be made, then sign in once for each: [steps](youtube-channels.md).
 - 77 of the 660 new videos have no saved script, only a caption. Say if they should be transcribed.
 
@@ -16,6 +15,8 @@ What it is for: every owner request and everything planned but not built. Proble
 
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
+| 2026-12-28 | Shodkk scholarships: "no, it is not running; stop those videos and other ads, work on the flow" | 🔧 | every Shodkk video about scholarships or donations is on hold; the poster also leaves out any video that uses a word from `not_running` in `channels/shodkk/channel.json` (tested); the pictures of the remaining videos are being looked at; no Shodkk ad is live in the 3 Meta accounts |
+| 2026-12-28 | "for now first Shodkk, use this channel, create the API and start uploading the Shodkk videos" | ✅ | the API and sign-in already existed; 2 public, then 2 a day at 18:00 |
 | 2026-12-28 | "on youtube also, are we not sharing the content properly; work on that, make it working" | 👤 | cause: only Drishan had a daily job (30 posted); Myind and Shodkk are signed in but nothing posted them. Shodkk is on: first 2 public 2026-12-28 (M352xOoLA4g, PtPQ86TfpkY), then 2 a day at 18:00; Myind waits for the owner's yes; VybLyst waits for its sign-in; the others have no channel yet |
 | 2026-12-27 | ReMyind videos: "scroll like reel", improve them, add the explainer, a CTA on all ("download remyind, install free, improve learning"), a "learn without learning" story, "make 1 proper working", and a channel | 👤 | reel page `site/reels.html`; tool in the private ReMyind kit; all 118 made with the spoken and pressed "Download remyind" ending (110 remade, 7 stories, 1 explainer), 118 pass the picture and sound checks, name heard right in all 118; owner said yes 2026-12-28 to replacing the 110 here, adding the 8 and publishing the reel page (all stay on hold); the channel waits for the owner (YouTube) |
 | 2026-12-26 | "upload all these videos to reel-videos / reel-library with all scripts and the end to end flow; search the PC for other videos and upload them at proper locations" | ✅ | 809 of 809 stored, each checksum equal to GitHub's own (2026-12-27) |
@@ -32,6 +33,8 @@ What it is for: every owner request and everything planned but not built. Proble
 | 2026-12-18 | "make the repo and link to the bot, repo holds the video for now; later a new repo for video with links so the bot knows what to download; make it all flow, confirm, I will test end to end" | 🟡 built; tested locally (owner test guide kept in the private bot repo); not pushed; no Telegram-started render yet; no real platform post | this repo, the render bot (private repo) |
 
 ## P1
+
+- Shodkk: when a scholarship round really opens, remove its words from `not_running`, release those videos, and reword the ones that name a date, amount or number of places.
 
 - An upload agent per platform (Instagram, YouTube) that runs the AGENTS.md loop.
 - Channel choice per job in the bot (now one channel from `.env`).
