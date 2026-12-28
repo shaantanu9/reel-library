@@ -19,5 +19,8 @@
    On screen: The studies above did not test remyind
 10. Voice: This is it on YouTube. Yellow is the next word to turn.
    On screen: Real recording of the extension. Film: Sprite Fright, Blender Studio, CC BY 4.0
-11. Voice: Your next episode could be your next lesson. Learning is free.
-   On screen: For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.
+11. Voice: Your next episode could be your next lesson.
+12. Voice: On your computer, open the Chrome Web Store. Search remyind. Press Add to Chrome.
+   On screen: Steps: Open the Chrome Web Store on your computer / Search remyind / Press Add to Chrome
+13. Voice: Get remyind today. It's free, and you don't need an account.
+   On screen: Add to Chrome. Free. No account. For Chrome on your computer. re.myind.ai. Works on YouTube and Netflix. The video needs English subtitles.

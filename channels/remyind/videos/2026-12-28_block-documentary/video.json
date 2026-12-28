@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-block-documentary.mp4",
-    "sha256": "84f92b93698da0614cbed49061f1e6a8425d851fda49e53e5247e0b6b98149ab",
-    "bytes": 43942168,
-    "duration_s": 66.27,
+    "sha256": "5dd4cfdd6c0b4b71ab1027df5bfacb9d55030303d797400249cbc5ff663d9c08",
+    "bytes": 52486537,
+    "duration_s": 78.4,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "Can your TV teach you English? A short documentary",
-      "description": "In 1999, two Dutch researchers tested 246 schoolchildren. The group that watched an English film with Dutch subtitles learned the most English words. This short film follows that idea from the Netherlands to India's song subtitles, and to remyind.\n\nSources:\nKoolstra & Beentjes 1999: https://doi.org/10.1007/BF02299476\nRupérez Micola and others 2019: https://doi.org/10.1016/j.jebo.2018.12.019\nSame Language Subtitling: https://ssir.org/articles/entry/lifelong_reading_for_a_billion_people\n\nThese studies did not test remyind.\n\nFree, no account. For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.\n\nTry it: https://re.myind.ai\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "In 1999, two Dutch researchers tested 246 schoolchildren. The group that watched an English film with Dutch subtitles learned the most English words. This short film follows that idea from the Netherlands to India's song subtitles, and to remyind. These studies did not test remyind.\n\nAdd to Chrome (free, no account): https://chromewebstore.google.com/detail/remyind-learn-english-fro/kpjlechcfkcpkflaojmmdecioaabgbfm\n\nHow to install:\n1. Open the Chrome Web Store on your computer\n2. Search remyind\n3. Press Add to Chrome\n\nFor Chrome on your computer. Works on YouTube and Netflix. The video needs English subtitles.\n\nRelated:\nSee how it works: https://re.myind.ai/start\nKoolstra & Beentjes 1999: https://doi.org/10.1007/BF02299476\nRupérez Micola and others 2019: https://doi.org/10.1016/j.jebo.2018.12.019\nSame Language Subtitling: https://ssir.org/articles/entry/lifelong_reading_for_a_billion_people\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [
@@ -47,7 +47,7 @@
       "claimed_at": null,
       "post_url": null,
       "posted_at": null,
-      "error": "The owner has not listened to it yet"
+      "error": "Waits for the owner's word to post, and for a YouTube account"
     }
   }
 }

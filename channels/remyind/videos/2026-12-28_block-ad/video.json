@@ -13,9 +13,9 @@
   "media": {
     "file": "video.mp4",
     "url": "https://github.com/shaantanu9/reel-videos/releases/download/remyind/remyind-2026-12-28-block-ad.mp4",
-    "sha256": "85e297324ab46b0fee7f3b65041aa7111a3b9fb70901d86bddff245242a5bb39",
-    "bytes": 14459219,
-    "duration_s": 24.03,
+    "sha256": "a3ac4f49aac6cf9cdbe79a4430c6a4d576cc56a7b858090182de457720bfea89",
+    "bytes": 17823090,
+    "duration_s": 34.13,
     "width": 1080,
     "height": 1920
   },
@@ -25,7 +25,7 @@
   "captions": {
     "youtube": {
       "title": "What if your next show taught you English?",
-      "description": "Your next show could be your next English lesson.\n\nremyind starts the subtitles in your language. Then, word by word, they turn into English.\n\nFree, no account. For YouTube and Netflix, in Chrome on a computer. Videos need English subtitles.\n\nTry it: https://re.myind.ai\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
+      "description": "Your next show could be your next English lesson. remyind starts the subtitles in your language. Then, word by word, they turn into English.\n\nAdd to Chrome (free, no account): https://chromewebstore.google.com/detail/remyind-learn-english-fro/kpjlechcfkcpkflaojmmdecioaabgbfm\n\nHow to install:\n1. Open the Chrome Web Store on your computer\n2. Search remyind\n3. Press Add to Chrome\n\nFor Chrome on your computer. Works on YouTube and Netflix. The video needs English subtitles.\n\nRelated:\nSee how it works: https://re.myind.ai/start\n\nFilm clip: Sprite Fright, Blender Studio, CC BY 4.0, studio.blender.org\n\nWebsite: https://re.myind.ai\n\n#LearnEnglish #EnglishVocabulary #Subtitles #LanguageLearning"
     }
   },
   "hashtags": [
@@ -47,7 +47,7 @@
       "claimed_at": null,
       "post_url": null,
       "posted_at": null,
-      "error": "The owner has not listened to it yet"
+      "error": "Waits for the owner's word to post, and for a YouTube account"
     }
   }
 }
