@@ -54,6 +54,14 @@ def title_key(v: dict) -> str:
     return " ".join(v["captions"]["youtube"]["title"].casefold().split())
 
 
+def off_air(d: Path, v: dict, ch: dict) -> str:
+    """The first of the channel's `not_running` words this video uses in its title, caption or script, or ''."""
+    text = v["title"] + "\n" + "\n".join(v["captions"]["youtube"].values())
+    if v.get("script") and (d / v["script"]).is_file():
+        text += "\n" + (d / v["script"]).read_text(encoding="utf-8")
+    return next((w for w in ch.get("not_running") or [] if w.casefold() in text.casefold()), "")
+
+
 def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[tuple[Path, dict]]:
     vids = rl.videos(channel)
     today = rl.dt.date.today().isoformat()
@@ -63,10 +71,14 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready"]
     # vertical first (Shorts), then oldest first; the wide twin of a vertical video has the same title and is left out
     ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0), dv[1]["created"]))
+    stopped = [(v["id"], w) for d, v in ready if (w := off_air(d, v, ch))]
+    for vid, w in stopped:
+        print(f"left out {vid}: it talks about \"{w}\", which is not running")
+    ready = [dv for dv in ready if dv[1]["id"] not in {x[0] for x in stopped}]
     if wanted:
         ready = [dv for dv in ready if dv[1]["id"] == wanted]
         if not ready:
-            rl.die(f"{wanted} is not ready on YouTube (posted, on hold, or not in {channel})")
+            rl.die(f"{wanted} is not ready on YouTube (posted, on hold, about something not running, or not in {channel})")
     else:
         seen, fresh = {title_key(v) for _, v in vids if v["platforms"].get("youtube", {}).get("status") in ("posted", "scheduled")}, []
         for d, v in ready:   # the same title twice on one channel looks like spam to YouTube

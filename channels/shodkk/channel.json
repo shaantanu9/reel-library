@@ -30,5 +30,13 @@
     "chat-organiser",
     "openreply",
     "utsavmandal"
+  ],
+  "not_running": [
+    "scholarship",
+    "शिष्यवृत्ती",
+    "छात्रवृत्ति",
+    "shishyavrutti",
+    "दान प्रमाण",
+    "₹200"
   ]
 }

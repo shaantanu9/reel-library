@@ -88,3 +88,14 @@ def test_the_same_title_goes_up_only_once(lib, tmp_path):  # noqa: F811
     assert p.stdout.count("One title") == 1 and "2 video(s)" in p.stdout, p.stdout
     post(lib, tmp_path, "--go", "--synthetic", "true")
     assert "0 video(s)" in post(lib, tmp_path).stdout        # its twin stays back after the first one is posted
+
+
+def test_a_video_about_something_not_running_is_left_out(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path, cap=5)
+    f = lib / "channels/kaabil/channel.json"
+    f.write_text(json.dumps({**json.loads(f.read_text()), "not_running": ["clip 1"]}))
+    p = post(lib, tmp_path)
+    assert "left out" in p.stdout and "2 video(s)" in p.stdout, p.stdout
+    assert post(lib, tmp_path, "--go", "--synthetic", "true").returncode == 0
+    r = {k: v["platforms"]["youtube"]["status"] for k, v in records(lib).items()}
+    assert r["Clip 1"] == "ready" and r["Clip 2"] == "posted"
