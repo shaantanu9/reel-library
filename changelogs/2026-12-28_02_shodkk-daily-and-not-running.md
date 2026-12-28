@@ -11,7 +11,7 @@ poster refuses new ones by itself.
 ## Changes
 
 - `not_running` in `channel.json`: words for things a channel does not offer now. `off_air()` in `lib/post_youtube.py` leaves out a video that uses one in its title, caption or script, and says which.
-- Videos about scholarships or donations put on hold, including 3 that only show it on screen.
+- Videos about scholarships or donations put on hold, including 7 that only show it on screen.
 - 13 titles that ran two phrases together are separated.
 
 ## Files Modified
