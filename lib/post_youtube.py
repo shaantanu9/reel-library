@@ -50,6 +50,10 @@ def right_channel(channel: str, handle: str) -> None:
         rl.die(f"{channel} is connected to {m[1]}, not {handle}. Nothing sent. Sign in again and pick {handle}")
 
 
+def title_key(v: dict) -> str:
+    return " ".join(v["captions"]["youtube"]["title"].casefold().split())
+
+
 def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[tuple[Path, dict]]:
     vids = rl.videos(channel)
     today = rl.dt.date.today().isoformat()
@@ -57,11 +61,19 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
                for _, v in vids if (v["platforms"].get("youtube") or {}).get("claimed_at"))
     free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - used)
     ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready"]
-    ready.sort(key=lambda dv: dv[1]["created"])
+    # vertical first (Shorts), then oldest first; the wide twin of a vertical video has the same title and is left out
+    ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0), dv[1]["created"]))
     if wanted:
         ready = [dv for dv in ready if dv[1]["id"] == wanted]
         if not ready:
             rl.die(f"{wanted} is not ready on YouTube (posted, on hold, or not in {channel})")
+    else:
+        seen, fresh = {title_key(v) for _, v in vids if v["platforms"].get("youtube", {}).get("status") in ("posted", "scheduled")}, []
+        for d, v in ready:   # the same title twice on one channel looks like spam to YouTube
+            if title_key(v) not in seen:
+                seen.add(title_key(v))
+                fresh.append((d, v))
+        ready = fresh
     return ready[:min(free, limit or free)]
 
 

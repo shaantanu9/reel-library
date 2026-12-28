@@ -75,3 +75,16 @@ def test_refuses_when_another_channel_is_connected(lib, tmp_path):  # noqa: F811
     p = post(lib, tmp_path, "--go", "--synthetic", "true", me="@someone-else")
     assert p.returncode and "not @kaabil" in p.stderr and not (tmp_path / "log").exists()
     assert records(lib)["Clip 1"]["platforms"]["youtube"]["status"] == "ready"
+
+
+def test_the_same_title_goes_up_only_once(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path, cap=5)
+    for f in lib.glob("channels/kaabil/videos/*/video.json"):
+        v = json.loads(f.read_text())
+        if v["title"] in ("Clip 1", "Clip 2"):
+            v["captions"]["youtube"]["title"] = "One title"
+            f.write_text(json.dumps(v))
+    p = post(lib, tmp_path)
+    assert p.stdout.count("One title") == 1 and "2 video(s)" in p.stdout, p.stdout
+    post(lib, tmp_path, "--go", "--synthetic", "true")
+    assert "0 video(s)" in post(lib, tmp_path).stdout        # its twin stays back after the first one is posted
