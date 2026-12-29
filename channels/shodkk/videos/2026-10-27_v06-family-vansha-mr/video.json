@@ -40,10 +40,10 @@
   "engagement": {},
   "platforms": {
     "youtube": {
-      "status": "failed",
+      "status": "ready",
       "planned_for": null,
-      "claimed_by": "post-youtube",
-      "claimed_at": "2026-12-29T18:00:06+05:30",
+      "claimed_by": null,
+      "claimed_at": null,
       "post_url": null,
       "posted_at": null,
       "error": "daily limit"
