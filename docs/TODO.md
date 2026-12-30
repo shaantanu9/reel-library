@@ -1,6 +1,6 @@
 # TODO
 
-Updated: 2026-12-28
+Updated: 2026-12-31
 What it is for: every owner request and everything planned but not built. Problems: [ISSUES.md](ISSUES.md).
 
 ## Decisions needed from the owner
@@ -15,6 +15,7 @@ What it is for: every owner request and everything planned but not built. Proble
 
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
+| 2026-12-31 | "make 50 videos for each app (Kaabil, Unmute, Drishan, Relog, Myind file manager, WorkPulse, VybLyst): real pains people search for, result first, then the story, SEO keywords" and "push all to reel-library" | 🔧 | 350 scripts written; films are added channel by channel, every one on hold until the owner has watched it |
 | 2026-12-28 | "titles, details and keywords that already get traffic in search; upload 10 a day as the API allows; for Shodkk and all other reel-library videos" | 🟡 | titles, descriptions and tags from real searches for 60 videos ([words](youtube-search-words.md)); 2026-12-28: 10 Shodkk and 10 Myind public; daily run at 18:00 for Shodkk, Myind and Drishan. Not done: about 310 videos of 7 apps have no connected channel; 48 Myind Mac videos wait for 1.3 in the store |
 | 2026-12-28 | Shodkk scholarships: "no, it is not running; stop those videos and other ads, work on the flow" | ✅ | every Shodkk video about scholarships or donations is on hold; the poster also leaves out any video that uses a word from `not_running` in `channels/shodkk/channel.json` (tested); 10 frames of every remaining video were looked at, and 7 that only show it on screen are held too; no Shodkk ad is live in the 3 Meta accounts |
 | 2026-12-28 | "for now first Shodkk, use this channel, create the API and start uploading the Shodkk videos" | ✅ | the API and sign-in already existed; 2 public, then 2 a day at 18:00 |
