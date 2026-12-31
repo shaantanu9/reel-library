@@ -7,37 +7,37 @@ Did I take my pill today? Don't try to remember. Look. Fourteen days, on one scr
 Did I take my tablet? Or was that yesterday?
 
 3
-00:00:08,473 --> 00:00:09,553
+00:00:08,500 --> 00:00:09,580
 Your reminder says done.
 
 4
-00:00:09,800 --> 00:00:13,820
+00:00:09,833 --> 00:00:13,853
 I tick it to stop the noise. Then the phone rings, and I forget.
 
 5
-00:00:14,067 --> 00:00:17,487
+00:00:14,200 --> 00:00:17,620
 That's the trouble with a tick. It's easy to give before you do the thing.
 
 6
-00:00:17,733 --> 00:00:20,053
+00:00:17,867 --> 00:00:20,187
 So should I take one more, to be safe?
 
 7
-00:00:20,300 --> 00:00:23,560
+00:00:20,533 --> 00:00:23,713
 No. Don't guess. Read the leaflet, or ask your pharmacist.
 
 8
-00:00:23,900 --> 00:00:27,060
+00:00:24,067 --> 00:00:27,227
 Relog works differently. Set a reminder in two taps.
 
 9
-00:00:27,300 --> 00:00:35,180
+00:00:27,467 --> 00:00:35,347
 When it's due, it asks for a live photo. The photo closes the reminder, not a tick. And if you need to skip, one tap does it, with no guilt.
 
 10
-00:00:35,420 --> 00:00:39,160
+00:00:35,600 --> 00:00:39,340
 It isn't a medical device, just an honest record you can check tonight.
 
 11
-00:00:39,400 --> 00:00:46,740
+00:00:39,700 --> 00:00:47,040
 Try one honest reminder with Relog. It's free on the App Store. Search Relog photo proof, tap Get, and take your first photo.

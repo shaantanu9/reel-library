@@ -1,47 +1,47 @@
 1
-00:00:00,133 --> 00:00:05,553
+00:00:00,133 --> 00:00:05,573
 You ignore reminders because a swipe is free. Fourteen days shows which ones you did, skipped or missed.
 
 2
-00:00:05,900 --> 00:00:07,900
+00:00:05,933 --> 00:00:07,933
 Your screen says thirty-one reminders.
 
 3
-00:00:08,167 --> 00:00:11,427
+00:00:08,200 --> 00:00:11,460
 They're wallpaper now. Very informative wallpaper.
 
 4
-00:00:11,667 --> 00:00:13,847
+00:00:11,800 --> 00:00:13,980
 One says call the bank. It's from spring.
 
 5
-00:00:14,100 --> 00:00:16,900
+00:00:14,233 --> 00:00:17,033
 I've been consistent. I've ignored it every day.
 
 6
-00:00:17,167 --> 00:00:20,427
+00:00:17,300 --> 00:00:20,560
 His thumb had learned to clear them before his eyes had read them.
 
 7
-00:00:20,667 --> 00:00:24,327
+00:00:20,900 --> 00:00:24,560
 Delete the dreams. Keep three, and put each where you can really do it.
 
 8
-00:00:24,567 --> 00:00:26,447
+00:00:24,800 --> 00:00:26,680
 You want me to delete learn the violin?
 
 9
-00:00:26,800 --> 00:00:30,460
+00:00:27,033 --> 00:00:30,693
 Start Relog with only the few that matter, each at a time you're really there.
 
 10
-00:00:30,700 --> 00:00:36,260
+00:00:30,933 --> 00:00:36,493
 Swiping the alert away doesn't finish it. The reminder wants a live photo, or a skip with your reason.
 
 11
-00:00:36,500 --> 00:00:41,280
+00:00:36,733 --> 00:00:41,513
 Those reasons are useful. If you keep skipping at five, five is probably the wrong time.
 
 12
-00:00:41,533 --> 00:00:48,293
+00:00:41,867 --> 00:00:48,647
 Stop guessing tonight. Get Relog. It's free, with no account. Search Relog photo proof on the App Store, and tap Get.
