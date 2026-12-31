@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-31-q14-practice-english-alone",
+  "channel": "unmute",
+  "title": "How can I practice English speaking alone?",
+  "language": "en",
+  "created": "2026-12-31T10:45:28+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b1abd824c1b2c271edba166a5c9908fa5ea8b3639ca8f352f9c917375d14fe19",
+    "bytes": 11915368,
+    "duration_s": 46.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How can I practice English speaking alone?",
+      "description": "Read a short paragraph aloud, then close it and say it again in your own words. Describe what you see while doing chores. Record a minute and listen back.\n\nThis video answers: how can I practice English speaking alone, practice english speaking alone, how to practise speaking english by yourself, english speaking practice at home, speak english without a partner.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#publicspeaking",
+    "#communicationskills",
+    "#interviewtips",
+    "#speakingpractice",
+    "#confidence"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://unmute.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-31-q38-speaking-speed",
+  "channel": "unmute",
+  "title": "What is a good speaking speed for a presentation?",
+  "language": "en",
+  "created": "2026-12-31T10:45:47+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "79fba4c593bd4da89759ae9e141426c9bbc7f08ff5f9fbee5f942460dfd36d0e",
+    "bytes": 12153516,
+    "duration_s": 47.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What is a good speaking speed for a presentation?",
+      "description": "Roughly 130 to 160 words a minute suits most presentations in English. Go slower for hard ideas or listeners new to the language. Time one minute of your talk and count.\n\nThis video answers: words per minute presentation, ideal speaking rate, good speaking speed for presentation, words per minute presentation speed.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#publicspeaking",
+    "#communicationskills",
+    "#interviewtips",
+    "#speakingpractice",
+    "#confidence"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://unmute.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

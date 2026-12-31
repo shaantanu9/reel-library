@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-31-q21-speak-up-meetings",
+  "channel": "unmute",
+  "title": "How do I speak up in meetings?",
+  "language": "en",
+  "created": "2026-12-31T10:45:31+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9629d3a9561a7814a42e1ba9a530e54b5b73b7759d2bedcda4022a44a14acf36",
+    "bytes": 12526911,
+    "duration_s": 48.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I speak up in meetings?",
+      "description": "Prepare one point or question before the meeting and say it in the first few minutes. A short question counts. It gets harder the longer you wait.\n\nThis video answers: how to speak up in meetings, how to contribute in meetings, how to speak in meetings.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#publicspeaking",
+    "#communicationskills",
+    "#interviewtips",
+    "#speakingpractice",
+    "#confidence"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://unmute.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

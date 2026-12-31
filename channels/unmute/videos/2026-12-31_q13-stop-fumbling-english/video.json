@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-31-q13-stop-fumbling-english",
+  "channel": "unmute",
+  "title": "How do I stop fumbling while speaking English?",
+  "language": "en",
+  "created": "2026-12-31T10:45:27+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3cd3d8fc3dcf448cd6160b635615f66a32762945f6fd7b8ba5168ce1586b3d7e",
+    "bytes": 12778531,
+    "duration_s": 49.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I stop fumbling while speaking English?",
+      "description": "Fumbling often comes from building long sentences while translating. Keep sentences short, learn whole phrases you use every day, and rehearse them aloud until they come out in one piece.\n\nThis video answers: how to stop fumbling while speaking English, fumbling while speaking english, how to speak english fluently, english fluency practice.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#publicspeaking",
+    "#communicationskills",
+    "#interviewtips",
+    "#speakingpractice",
+    "#confidence"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://unmute.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

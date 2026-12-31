@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "unmute-2026-12-31-q22-meetings-with-confidence",
+  "channel": "unmute",
+  "title": "How do I speak in meetings with confidence?",
+  "language": "en",
+  "created": "2026-12-31T10:45:32+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9729ab0eb09799bbb5751ebc98a920054fc8ec810e7069cffddafe5992535059",
+    "bytes": 12528907,
+    "duration_s": 48.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I speak in meetings with confidence?",
+      "description": "Say the point first, then one reason, then stop. Drop openers like this may be silly. Keep your pace steady and let your sentence end going down, not up.\n\nThis video answers: how to speak in meetings with confidence, how to sound confident in meetings, meeting communication skills.\n\nGet Unmute: https://apps.apple.com/app/id6763444426\n1. Search “Unmute Speak Daily” on the App Store\n2. Tap Get\n3. Read one minute aloud\nCost: Free to try. iPhone. Needs: iPhone with iOS 15 or later.\n\nMade by the makers of Unmute. Cartoon, computer voice.\n\nWebsite: https://unmute.myind.ai\n\n#shorts #publicspeaking #communicationskills #interviewtips #speakingpractice #confidence"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#publicspeaking",
+    "#communicationskills",
+    "#interviewtips",
+    "#speakingpractice",
+    "#confidence"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://unmute.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}
