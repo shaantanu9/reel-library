@@ -3,15 +3,15 @@
 Yes, an app can read manga out loud. Watch the word light up, right inside the bubble.
 
 2
-00:00:05,333 --> 00:00:07,833
+00:00:05,333 --> 00:00:07,853
 One more chapter. But my eyes are burning.
 
 3
-00:00:08,100 --> 00:00:10,540
+00:00:08,100 --> 00:00:10,440
 Then let somebody read it to you, like I used to.
 
 4
-00:00:10,800 --> 00:00:15,220
+00:00:10,700 --> 00:00:15,120
 Nani, a screen reader can't read a comic. The words are inside the picture!
 
 5
@@ -19,21 +19,21 @@ Nani, a screen reader can't read a comic. The words are inside the picture!
 He's right. Most read aloud tools look for text, and a comic page is just an image. So they skip it, or get the order wrong.
 
 6
-00:00:23,033 --> 00:00:24,973
+00:00:23,033 --> 00:00:25,033
 In my day, I did all the voices.
 
 7
-00:00:25,333 --> 00:00:28,773
+00:00:25,400 --> 00:00:28,840
 Drishan does them too. Every character gets a voice, and keeps it.
 
 8
-00:00:29,013 --> 00:00:31,793
+00:00:29,100 --> 00:00:31,880
 It can translate a chapter, right inside the bubbles.
 
 9
-00:00:32,033 --> 00:00:38,493
+00:00:32,133 --> 00:00:38,593
 Open your own pages, a PDF, or a comic file. Even hear it in Hinglish, if that's how you talk at home.
 
 10
-00:00:38,733 --> 00:00:45,633
+00:00:38,933 --> 00:00:45,693
 Hear your first page now. Search Drishan on the App Store, tap Get, and press play. The sample chapter is already inside.
