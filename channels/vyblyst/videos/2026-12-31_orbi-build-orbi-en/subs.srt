@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,594
+Label an issue. Get a merged PR.
+
+2
+00:00:03,240 --> 00:00:05,851
+You wrote up the bug. Never found time to fix it.
+
+3
+00:00:07,660 --> 00:00:12,036
+Meet Orbi: a labelled GitHub issue becomes a merged PR
+
+4
+00:00:12,410 --> 00:00:15,461
+Few know it yet. Open source, v0.7.95, December 2026
+
+5
+00:00:16,160 --> 00:00:20,090
+First: GitHub Issues are your whole task list
+
+6
+00:00:20,580 --> 00:00:23,151
+Then: a timer runs it. No babysitting.
+
+7
+00:00:24,340 --> 00:00:28,223
+And: nothing merges without independent review and green CI
+
+8
+00:00:28,760 --> 00:00:29,909
+Here's what it looks like
+
+9
+00:00:30,840 --> 00:00:34,751
+One command installs the CLI. Save this for your next bug.
+
+10
+00:00:35,600 --> 00:00:37,841
+Comment ORBI for the page · vyblyst.com
+

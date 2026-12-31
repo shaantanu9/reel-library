@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,446
+Still fixing Word formatting after AI?
+
+2
+00:00:02,570 --> 00:00:06,055
+You paste a contract in, and the formatting disappears.
+
+3
+00:00:06,660 --> 00:00:12,035
+Meet docx-cli: your AI edits Word files without rebuilding them.
+
+4
+00:00:12,410 --> 00:00:16,353
+Few people know it yet. Open source, MIT license.
+
+5
+00:00:17,500 --> 00:00:21,445
+First: fills contracts and forms, keeps your fonts.
+
+6
+00:00:22,250 --> 00:00:25,684
+Then: comments on the exact clause, plus replies.
+
+7
+00:00:27,000 --> 00:00:30,836
+And: real tracked changes you can accept or reject.
+
+8
+00:00:31,760 --> 00:00:34,690
+Comment DOCXCLI and I'll DM you the page.
+

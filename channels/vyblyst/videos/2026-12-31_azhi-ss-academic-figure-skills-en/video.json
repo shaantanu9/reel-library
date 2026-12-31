@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-azhi-ss-academic-figure-skills-en",
+  "channel": "vyblyst",
+  "title": "Academic Figure Skills for Claude Code: Turn AI paper figures into editable PowerPoint",
+  "language": "en",
+  "created": "2026-12-31T15:33:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-azhi-ss-academic-figure-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "490be516cf30ae4ccf2b50ce081f91e1609ed20911055182a9ea7fea69751f0c",
+    "bytes": 12611145,
+    "duration_s": 35.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "PowerPoint or LaTeX: where do your paper figures end up?\n\nAcademic Figure Skills is a set of three agent skills that analyze material, draw academic paper figures and turn them into editable PowerPoint. It's for researchers and developers who use Claude Code, Codex, Cursor or Gemini CLI.\n\nWhat it does\n• No style picked? See 6 previews first\n• Richer colors, same boxes, text and arrows\n• Every box and arrow gets checked\n\nSetup in short\n1. See the available skills without installing: npx skills add Azhi-ss/academic-figure-skills -l\n2. Install all three globally: npx skills add Azhi-ss/academic-figure-skills -g --all\n3. Confirm the install: npx skills list -g\n4. Open your agent and ask it to analyze your repo or paper and then draw a figure.\n\nComment ACADEMICFIGU and I'll DM you the link and the full steps.\n\nhttps://github.com/Azhi-ss/academic-figure-skills\nMore: vyblyst.com\n\n#opensource #claudecode #codex #cursor #academicwriting"
+    },
+    "youtube": {
+      "title": "Academic Figure Skills for Claude Code: Turn AI paper figures into editable PowerPoint",
+      "description": "Academic Figure Skills is a set of three agent skills that analyze material, draw academic paper figures and turn them into editable PowerPoint. It's for researchers and developers who use Claude Code, Codex, Cursor or Gemini CLI.\n\nGet it: https://github.com/Azhi-ss/academic-figure-skills\nWebsite: https://www.skills.sh/azhi-ss/academic-figure-skills\nOn VybLyst: https://vyblyst.com/saas/academic-figure-skills\n\nWhat it does\n• No style picked? See 6 previews first\n• Richer colors, same boxes, text and arrows\n• Every box and arrow gets checked\n\nHow to set it up\n1. See the available skills without installing: npx skills add Azhi-ss/academic-figure-skills -l\n2. Install all three globally: npx skills add Azhi-ss/academic-figure-skills -g --all\n3. Confirm the install: npx skills list -g\n4. Open your agent and ask it to analyze your repo or paper and then draw a figure.\n5. If you haven't named a style or given a reference image, pick one from the six previews.\n6. Compare the finished figure with your source material and ask for targeted fixes.\n7. If you want editable text, say yes when it offers to make a PowerPoint.\n\nYou know it worked when: npx skills list -g shows fig-analyze, fig-draw and fig-pptx.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Academic Figure Skills from https://github.com/Azhi-ss/academic-figure-skills. First, check my OS and whether npx is available, and tell me which agent you are and whether you can generate images. Read the README. Then list the skills with: npx skills add Azhi-ss/academic-figure-skills -l. Install them with: npx skills add Azhi-ss/academic-figure-skills -g --all. Verify it works by running npx skills list -g and confirming fig-analyze, fig-draw and fig-pptx appear. Explain each step briefly and ask before changing anything else. Finally, ask me for a paper or repo, analyze it, and show me the style previews before drawing.\n\nGood to know\n• 278 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v4.6.0 (2026-12-04)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #claudecode #codex",
+      "tags": "academic figure skills, academic-figure-skills github, claude code ppt skills, claude code powerpoint, ai powerpoint, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#claudecode",
+    "#codex",
+    "#cursor",
+    "#academicwriting"
+  ],
+  "alt_text": "Vertical video with captions about Academic Figure Skills. It turns AI figures into PowerPoint with real text boxes.",
+  "links": {
+    "source": "https://github.com/Azhi-ss/academic-figure-skills",
+    "homepage": "https://www.skills.sh/azhi-ss/academic-figure-skills",
+    "listing": "https://vyblyst.com/saas/academic-figure-skills"
+  },
+  "engagement": {
+    "keyword": "ACADEMICFIGU",
+    "pinned_comment": "Comment ACADEMICFIGU for the link, and tell me: PowerPoint or LaTeX?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/Azhi-ss/academic-figure-skills\nIt draws paper figures and can turn them into editable PowerPoint.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 278
+}

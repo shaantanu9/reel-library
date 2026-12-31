@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,492
+Still re-prompting AI to nudge one button?
+
+2
+00:00:02,900 --> 00:00:06,157
+You ask for more spacing. Then again. And again.
+
+3
+00:00:07,660 --> 00:00:11,484
+Meet feega: click your running app, your code changes
+
+4
+00:00:12,410 --> 00:00:16,407
+Few people know it yet. Open source, Apache-2.0
+
+5
+00:00:16,830 --> 00:00:20,439
+1. Your agent learns to set up your project
+
+6
+00:00:21,250 --> 00:00:24,360
+2. It learns to write markup you can edit visually
+
+7
+00:00:25,340 --> 00:00:29,460
+3. Say "this element" and your agent finds the line
+
+8
+00:00:30,760 --> 00:00:35,158
+Comment FEEGA for the page. Compare alternatives on vyblyst.com
+

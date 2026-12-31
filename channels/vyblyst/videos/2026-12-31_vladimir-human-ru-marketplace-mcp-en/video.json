@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vladimir-human-ru-marketplace-mcp-en",
+  "channel": "vyblyst",
+  "title": "ru-marketplace-mcp skill for AI agents: Your cheapest iPhone might be a flash drive",
+  "language": "en",
+  "created": "2026-12-31T15:33:22+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vladimir-human-ru-marketplace-mcp",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "855121335ada1bc8bb7c51e38e3ee6fe160a5008dcd2e7e86fe1fffe4c5936c8",
+    "bytes": 14999752,
+    "duration_s": 38.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you hunt deals for: tech or groceries?\n\nru-marketplace-mcp is a set of read-only MCP servers that let an AI agent search and compare prices across Russian and Chinese stores. It is for developers and shoppers who use an MCP client and want to check real purchase prices.\n\nWhat it does\n• Compare groceries by price per kilo\n• Cross-border? Customs duty gets added\n• Wallet-only prices don't win the ranking\n\nSetup in short\n1. Install Python 3.12 or newer and uv.\n2. Preview the setup plan: uvx ru-marketplace-mcp setup --dry-run\n3. Run the setup: uvx ru-marketplace-mcp setup (it finds your MCP clients and uses the compact compare profile).\n4. Check the install offline: uvx ru-marketplace-mcp doctor --local\n\nComment RUMARKETPLAC and I'll DM you the link and the full steps.\n\nhttps://github.com/Vladimir-Human/ru-marketplace-mcp\nMore: vyblyst.com\n\n#opensource #mcp #aiagents #python #claudecode"
+    },
+    "youtube": {
+      "title": "ru-marketplace-mcp skill for AI agents: Your cheapest iPhone might be a flash drive",
+      "description": "ru-marketplace-mcp is a set of read-only MCP servers that let an AI agent search and compare prices across Russian and Chinese stores. It is for developers and shoppers who use an MCP client and want to check real purchase prices.\n\nGet it: https://github.com/Vladimir-Human/ru-marketplace-mcp\nWebsite: https://pypi.org/project/ru-marketplace-mcp/\nOn VybLyst: https://vyblyst.com/saas/ru-marketplace-mcp\n\nWhat it does\n• Compare groceries by price per kilo\n• Cross-border? Customs duty gets added\n• Wallet-only prices don't win the ranking\n\nHow to set it up\n1. Install Python 3.12 or newer and uv.\n2. Preview the setup plan: uvx ru-marketplace-mcp setup --dry-run\n3. Run the setup: uvx ru-marketplace-mcp setup (it finds your MCP clients and uses the compact compare profile).\n4. Check the install offline: uvx ru-marketplace-mcp doctor --local\n5. Some stores need your local Chrome. Use a separate Chrome profile without mail or banking.\n6. Keep these servers out of agent sessions with tools that can read private data and send it out without your confirmation.\n7. Ask your agent to run compare_prices for a product you want.\n\nYou know it worked when: The doctor command passes and your agent returns offers from compare_prices.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ru-marketplace-mcp from https://github.com/Vladimir-Human/ru-marketplace-mcp. My goal is to compare product prices across Russian and Chinese stores from my AI client. First, check my OS, whether Python 3.12+ and uv are installed, and which MCP client I use. Then run `uvx ru-marketplace-mcp setup --dry-run` and show me the plan. After I approve, run `uvx ru-marketplace-mcp setup`. Verify it works by running `uvx ru-marketplace-mcp doctor --local`, then call compare_prices for a product I choose. Explain each step briefly. Read the README security notes first, and tell me if any store needs a local Chrome profile or a login.\n\nGood to know\n• 272 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.1.2 (2026-12-24)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #mcp #aiagents",
+      "tags": "ru marketplace mcp skill, ru-marketplace-mcp github, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#mcp",
+    "#aiagents",
+    "#python",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about ru-marketplace-mcp. It stops flash drives posing as cheap iPhones.",
+  "links": {
+    "source": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
+    "homepage": "https://pypi.org/project/ru-marketplace-mcp/",
+    "listing": "https://vyblyst.com/saas/ru-marketplace-mcp"
+  },
+  "engagement": {
+    "keyword": "RUMARKETPLAC",
+    "pinned_comment": "Comment RUMARKETPLAC for the link, and tell me: tech or groceries?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/Vladimir-Human/ru-marketplace-mcp\nIt lets your AI compare prices across Russian and Chinese stores, read-only.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 269
+}

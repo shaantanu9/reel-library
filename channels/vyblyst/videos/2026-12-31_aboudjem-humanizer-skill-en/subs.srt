@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,533
+Your draft sounds like AI. Which words?
+
+2
+00:00:02,900 --> 00:00:06,116
+Your AI-assisted README feels off, and you can't say why.
+
+3
+00:00:06,660 --> 00:00:10,926
+Humanizer skill quotes your AI-sounding words, then rewrites your draft.
+
+4
+00:00:11,080 --> 00:00:13,548
+Still under the radar. v0.8.5, Dec 16. MIT license.
+
+5
+00:00:14,160 --> 00:00:16,117
+First: pick from 5 rewrite voices.
+
+6
+00:00:16,580 --> 00:00:20,083
+Then: score drafts 0 to 100. Lower reads more human.
+
+7
+00:00:20,670 --> 00:00:24,132
+And the CLI check fails rewrites that lost a number or date.
+
+8
+00:00:25,420 --> 00:00:28,678
+The bundled example drops from 57 to 6.
+
+9
+00:00:28,840 --> 00:00:32,484
+One command installs it. Save this for your next publish.
+
+10
+00:00:33,260 --> 00:00:39,782
+Comment HUMANIZERSKI for setup steps + AI prompt. vyblyst.com
+

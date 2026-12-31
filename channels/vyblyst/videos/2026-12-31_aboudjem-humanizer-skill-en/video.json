@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-aboudjem-humanizer-skill-en",
+  "channel": "vyblyst",
+  "title": "humanizer-skill for AI agents: Which words make your draft sound like AI?",
+  "language": "en",
+  "created": "2026-12-31T15:33:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-aboudjem-humanizer-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4ae7069a7008501028cb333a3491e5f994815f344494e012eb42eac6c49d43fe",
+    "bytes": 13914998,
+    "duration_s": 40.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where do you use AI most: README, blog or email?\n\nHumanizer is a skill that finds the words that sound like AI in your text and rewrites them. It is for people who publish READMEs, blog posts or emails written with AI help.\n\nWhat it does\n• Pick from 5 rewrite voices.\n• Score drafts 0 to 100. Lower reads more human.\n• The CLI check fails rewrites that lost a number or date.\n\nSetup in short\n1. In a terminal, run: npx skills add Aboudjem/humanizer-skill -g\n2. Pick your agent in the menu.\n3. In your agent, run: /humanizer --file draft.md --voice casual (use your own file name).\n4. Read the rewrite in chat. Your file stays unchanged unless you add --mode edit.\n\nComment HUMANIZERSKI and I'll DM you the link and the full steps.\n\nhttps://github.com/Aboudjem/humanizer-skill\nMore: vyblyst.com\n\n#opensource #aiwriting #claudecode #devtools #writingtools"
+    },
+    "youtube": {
+      "title": "humanizer-skill for AI agents: Which words make your draft sound like AI?",
+      "description": "Humanizer is a skill that finds the words that sound like AI in your text and rewrites them. It is for people who publish READMEs, blog posts or emails written with AI help.\n\nGet it: https://github.com/Aboudjem/humanizer-skill\nWebsite: https://adam-boudjemaa.com/tools/humanizer-skill\nOn VybLyst: https://vyblyst.com/saas/humanizer-skill\n\nWhat it does\n• Pick from 5 rewrite voices.\n• Score drafts 0 to 100. Lower reads more human.\n• The CLI check fails rewrites that lost a number or date.\n\nHow to set it up\n1. In a terminal, run: npx skills add Aboudjem/humanizer-skill -g\n2. Pick your agent in the menu.\n3. In your agent, run: /humanizer --file draft.md --voice casual (use your own file name).\n4. Read the rewrite in chat. Your file stays unchanged unless you add --mode edit.\n5. Optional CLI: git clone https://github.com/Aboudjem/humanizer-skill && cd humanizer-skill\n6. Score a file: node cli/index.js score examples/blog-post/before.md\n7. Check facts on the example: node cli/index.js compare --before examples/blog-post/before.md --after examples/blog-post/after.md --check-facts\n\nYou know it worked when: /humanizer returns a rewrite of your draft in chat, and your original file is unchanged.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up humanizer-skill from https://github.com/Aboudjem/humanizer-skill so I can find AI-sounding words in my drafts and rewrite them. First, check my OS, whether Node and npx are available, and which coding agent I use. Read the README before running anything. Then install it with: npx skills add Aboudjem/humanizer-skill -g (add -a with my agent's code from the README if your terminal is not interactive). Verify it works by running /humanizer on a short draft I give you, in the casual voice, without editing my file. If you cannot run slash commands, tell me what to type. Explain each step briefly and ask before changing anything else.\n\nGood to know\n• 357 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.8.5 (2026-12-16)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiwriting #claudecode",
+      "tags": "humanizer skill, humanizer-skill github, ai humanizer, ai humanizer free, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiwriting",
+    "#claudecode",
+    "#devtools",
+    "#writingtools"
+  ],
+  "alt_text": "Vertical video with captions about humanizer-skill. It quotes the exact words that make your draft sound like AI.",
+  "links": {
+    "source": "https://github.com/Aboudjem/humanizer-skill",
+    "homepage": "https://adam-boudjemaa.com/tools/humanizer-skill",
+    "listing": "https://vyblyst.com/saas/humanizer-skill"
+  },
+  "engagement": {
+    "keyword": "HUMANIZERSKI",
+    "pinned_comment": "Comment HUMANIZERSKI for the link. And tell me: README, blog or email?",
+    "dm_reply": "Thanks! Here's Humanizer skill: https://github.com/Aboudjem/humanizer-skill\nIt quotes AI-sounding words and rewrites your draft.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 357
+}

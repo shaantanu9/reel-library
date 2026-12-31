@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-orbi-build-orbi-en",
+  "channel": "vyblyst",
+  "title": "Orbi (open source): Label a GitHub Issue, get a merged PR",
+  "language": "en",
+  "created": "2026-12-31T15:33:19+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-orbi-build-orbi",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3e72976ecfd083321d05b27f2b50ec1f4b96ab944df6dedfa788e70ffdeaa3d1",
+    "bytes": 13432214,
+    "duration_s": 38.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Would you let AI merge your code? Yes or no?\n\nOrbi is an open-source, self-hostable system that takes a labelled GitHub Issue to a reviewed, merged pull request. It is for developers and makers who deliver their work through GitHub.\n\nWhat it does\n• GitHub Issues are your whole task list\n• A timer runs it. No babysitting.\n• Nothing merges without independent review and green CI\n\nSetup in short\n1. Check that uv and Pi (with its provider) work, and that GitHub CLI 2.99 or newer is logged in. You need a systemd user session on Linux or launchd on macOS (macOS is not yet verified on real hardware).\n2. Run: git clone https://github.com/orbi-build/orbi.git && cd orbi\n3. Run: uv tool install --force --reinstall --editable --python python3 . (if your system Python is older than 3.14, use --python 3.14).\n4. Run: cp src/orbi/example_config.toml orbi.toml, then set source_repos = [\"OWNER/REPO\"]. Check Getting started to choose the right mode.\n\nComment ORBI and I'll DM you the link and the full steps.\n\nhttps://github.com/orbi-build/orbi\nMore: vyblyst.com\n\n#opensource #github #aiagents #coding #devtools"
+    },
+    "youtube": {
+      "title": "Orbi (open source): Label a GitHub Issue, get a merged PR",
+      "description": "Orbi is an open-source, self-hostable system that takes a labelled GitHub Issue to a reviewed, merged pull request. It is for developers and makers who deliver their work through GitHub.\n\nGet it: https://github.com/orbi-build/orbi\nWebsite: https://orbi.build\nOn VybLyst: https://vyblyst.com/saas/orbi\n\nWhat it does\n• GitHub Issues are your whole task list\n• A timer runs it. No babysitting.\n• Nothing merges without independent review and green CI\n\nHow to set it up\n1. Check that uv and Pi (with its provider) work, and that GitHub CLI 2.99 or newer is logged in. You need a systemd user session on Linux or launchd on macOS (macOS is not yet verified on real hardware).\n2. Run: git clone https://github.com/orbi-build/orbi.git && cd orbi\n3. Run: uv tool install --force --reinstall --editable --python python3 . (if your system Python is older than 3.14, use --python 3.14).\n4. Run: cp src/orbi/example_config.toml orbi.toml, then set source_repos = [\"OWNER/REPO\"]. Check Getting started to choose the right mode.\n5. Run: orbi setup --config orbi.toml\n6. Run one tick by hand: PYTHONPATH=src python3 -m orbi.runner --config orbi.toml\n7. Run: orbi doctor --config orbi.toml\n8. Write an Issue with a goal and acceptance criteria, then label it ai-ready.\n\nYou know it worked when: orbi doctor reports a healthy deployment, and a test Issue labelled ai-ready leads to a pull request.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Orbi from https://github.com/orbi-build/orbi on my computer. Check my OS first, then check that uv, Pi and its provider, and GitHub CLI 2.99 or newer are working. Read the README and Getting started guide, and ask me which repository and which mode I want. Then run: git clone https://github.com/orbi-build/orbi.git && cd orbi, followed by uv tool install --force --reinstall --editable --python python3 . (use --python 3.14 if my Python is older). Copy src/orbi/example_config.toml to orbi.toml, set source_repos, and run orbi setup --config orbi.toml. Ask before any step that changes my GitHub repository. Verify it works by running one manual tick and then orbi doctor --config orbi.toml. Explain each step briefly.\n\nGood to know\n• 276 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n• Latest release: v0.7.95 (2026-12-25)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #aiagents",
+      "tags": "orbi, orbi github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#aiagents",
+    "#coding",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about Orbi. It turns a labelled GitHub issue into a merged pull request.",
+  "links": {
+    "source": "https://github.com/orbi-build/orbi",
+    "homepage": "https://orbi.build",
+    "listing": "https://vyblyst.com/saas/orbi"
+  },
+  "engagement": {
+    "keyword": "ORBI",
+    "pinned_comment": "Comment ORBI for the link. And tell us: would you let AI merge your code, yes or no?",
+    "dm_reply": "Thanks! Orbi: https://github.com/orbi-build/orbi\nIt takes a labelled GitHub Issue to a reviewed, merged PR.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 276
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,633
+Your AI agent can research TikTok now
+
+2
+00:00:02,900 --> 00:00:06,600
+One quick search, then an hour of scrolling
+
+3
+00:00:07,320 --> 00:00:12,187
+jev-social researches Instagram, TikTok, LinkedIn. Never likes or posts.
+
+4
+00:00:12,410 --> 00:00:16,616
+Few know it yet. Repo is open source, MIT
+
+5
+00:00:16,830 --> 00:00:19,945
+Ask in plain words, even how many results
+
+6
+00:00:20,920 --> 00:00:23,661
+It searches using your own Chrome
+
+7
+00:00:24,670 --> 00:00:27,353
+You get a report with source links
+
+8
+00:00:29,090 --> 00:00:35,560
+Comment JEVSOCIAL for steps + AI prompt. vyblyst.com
+

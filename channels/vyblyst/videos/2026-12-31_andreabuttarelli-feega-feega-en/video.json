@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-andreabuttarelli-feega-feega-en",
+  "channel": "vyblyst",
+  "title": "feega skill for Claude Code: Stop re-prompting for tiny UI tweaks",
+  "language": "en",
+  "created": "2026-12-31T15:33:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-andreabuttarelli-feega-feega",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5802273d7dc59e0d65cf40bee16750f75c2fe6a8270bf152529eb5f94a355cda",
+    "bytes": 12168809,
+    "duration_s": 35.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you re-prompt most: spacing, colour or alignment?\n\nfeega is an agent skill that helps your AI coding agent set up Feega visual editing and write markup Feega can edit back. It is for people building web apps with tools like React, Next.js, Vue or SvelteKit who want to tweak the UI by clicking.\n\nWhat it does\n• 1. Your agent learns to set up your project\n• 2. It learns to write markup you can edit visually\n• 3. Say \"this element\" and your agent finds the line\n\nSetup in short\n1. Check you have Node 20 or newer and a supported project, such as React (Vite), Next.js, Vue (Vite), SvelteKit, Nuxt 4 or Astro 5. Angular and Create React App are not supported.\n2. Install the skill: npx skills add andreabuttarelli/feega --skill feega\n3. For Next.js, Nuxt or Astro, ask your agent to add the feega-source-map dev dependency and update the config. Vite, SvelteKit and React Router skip this.\n4. In your app folder, run: npx feega\n\nComment FEEGA and I'll DM you the link and the full steps.\n\nhttps://github.com/andreabuttarelli/feega/tree/main/skills/feega\nMore: vyblyst.com\n\n#webdev #vibecoding #opensource #reactjs #nextjs"
+    },
+    "youtube": {
+      "title": "feega skill for Claude Code: Stop re-prompting for tiny UI tweaks",
+      "description": "feega is an agent skill that helps your AI coding agent set up Feega visual editing and write markup Feega can edit back. It is for people building web apps with tools like React, Next.js, Vue or SvelteKit who want to tweak the UI by clicking.\n\nGet it: https://github.com/andreabuttarelli/feega/tree/main/skills/feega\nOn VybLyst: https://vyblyst.com/saas/feega\n\nWhat it does\n• 1. Your agent learns to set up your project\n• 2. It learns to write markup you can edit visually\n• 3. Say \"this element\" and your agent finds the line\n\nHow to set it up\n1. Check you have Node 20 or newer and a supported project, such as React (Vite), Next.js, Vue (Vite), SvelteKit, Nuxt 4 or Astro 5. Angular and Create React App are not supported.\n2. Install the skill: npx skills add andreabuttarelli/feega --skill feega\n3. For Next.js, Nuxt or Astro, ask your agent to add the feega-source-map dev dependency and update the config. Vite, SvelteKit and React Router skip this.\n4. In your app folder, run: npx feega\n5. In the editor, click an element and change it.\n6. Review the change in your code diff or under Changes in Feega, where you can undo it.\n7. Optional, for Claude Code: claude mcp add feega -- npx -y feega mcp\n\nYou know it worked when: You click an element, change it, and see the matching edit in your source code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the feega agent skill in my web project. Repo: https://github.com/andreabuttarelli/feega/tree/main/skills/feega. First, check my OS, that I have Node 20 or newer, and that my framework is supported (Angular, Create React App and static HTML without Vite are not). Then install the skill with: npx skills add andreabuttarelli/feega --skill feega. Read the skill and follow its setup steps for my framework, changing the config only if needed. Then have me run npx feega, or run it in the background. Verify it works by having me click an element, make a small change, and check the source diff. Explain each step briefly.\n\nGood to know\n• 253 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#webdev #vibecoding #opensource",
+      "tags": "feega skill, feega github, claude code design, claude code skills for web design, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#webdev",
+    "#vibecoding",
+    "#opensource",
+    "#reactjs",
+    "#nextjs"
+  ],
+  "alt_text": "Vertical video with captions about feega. Click your running app, and your code changes.",
+  "links": {
+    "source": "https://github.com/andreabuttarelli/feega/tree/main/skills/feega",
+    "listing": "https://vyblyst.com/saas/feega"
+  },
+  "engagement": {
+    "keyword": "FEEGA",
+    "pinned_comment": "Comment FEEGA for the link. And tell me: spacing, colour or alignment?",
+    "dm_reply": "Thanks for commenting! Here's the feega skill: https://github.com/andreabuttarelli/feega/tree/main/skills/feega\nIt helps your agent set up visual editing, so small UI tweaks need fewer prompts.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 249
+}

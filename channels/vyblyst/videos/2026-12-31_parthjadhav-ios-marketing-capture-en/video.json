@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-parthjadhav-ios-marketing-capture-en",
+  "channel": "vyblyst",
+  "title": "iOS Marketing Capture skill for Claude Code: One build, screenshots in every language",
+  "language": "en",
+  "created": "2026-12-31T15:33:15+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-parthjadhav-ios-marketing-capture",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "71b4d0bcdc3ca46b79edd531a4daf25de268c462257adaaee3e569ed9b6cde7d",
+    "bytes": 11941198,
+    "duration_s": 36.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "How many languages is your app in?\n\niOS Marketing Capture is a skill for AI coding agents that automates marketing screenshot capture for SwiftUI iOS apps. It is for developers who want screenshots of their screens and UI elements across all their locales.\n\nWhat it does\n• Debug-only code, so your released app stays clean\n• Demo data fills screens, so nothing looks empty\n• Widgets, cards, charts as transparent PNGs\n\nSetup in short\n1. Check the requirements: Xcode 16+, an iOS 17+ deployment target, a matching simulator runtime and Python 3.\n2. Install the skill: npx skills add ParthJadhav/ios-marketing-capture\n3. Open your SwiftUI app project in your AI coding agent, such as Claude Code or Cursor.\n4. Ask: Capture marketing screenshots for my app across all locales.\n\nComment IOSMARKETING and I'll DM you the link and the full steps.\n\nhttps://github.com/ParthJadhav/ios-marketing-capture\nMore: vyblyst.com\n\n#iosdev #swiftui #xcode #appstore #localization"
+    },
+    "youtube": {
+      "title": "iOS Marketing Capture skill for Claude Code: One build, screenshots in every language",
+      "description": "iOS Marketing Capture is a skill for AI coding agents that automates marketing screenshot capture for SwiftUI iOS apps. It is for developers who want screenshots of their screens and UI elements across all their locales.\n\nGet it: https://github.com/ParthJadhav/ios-marketing-capture\nOn VybLyst: https://vyblyst.com/saas/ios-marketing-capture\n\nWhat it does\n• Debug-only code, so your released app stays clean\n• Demo data fills screens, so nothing looks empty\n• Widgets, cards, charts as transparent PNGs\n\nHow to set it up\n1. Check the requirements: Xcode 16+, an iOS 17+ deployment target, a matching simulator runtime and Python 3.\n2. Install the skill: npx skills add ParthJadhav/ios-marketing-capture\n3. Open your SwiftUI app project in your AI coding agent, such as Claude Code or Cursor.\n4. Ask: Capture marketing screenshots for my app across all locales.\n5. Answer the agent's questions about screens, elements, locales, device, appearance and seed data.\n6. Review the code it adds, including the DEBUG-only capture system and scripts/capture-marketing.sh.\n7. Check the images in the marketing/ folder, organised by locale.\n\nYou know it worked when: You should see PNG screenshots in a marketing/ folder, with a separate subfolder for each locale.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the iOS Marketing Capture skill for my SwiftUI iOS app. Repo: https://github.com/ParthJadhav/ios-marketing-capture. First, check my OS, Xcode version (16+ needed), iOS deployment target (17+), simulator runtimes and Python 3. Then install it with: npx skills add ParthJadhav/ios-marketing-capture. Read the skill's instructions and follow them. Before writing any code, ask me which screens, UI elements, locales, device, appearance and demo data I want. Keep the capture system gated to DEBUG builds. Verify it works by running the capture and listing the PNG files created for each locale. Explain each step briefly as you go.\n\nGood to know\n• 266 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#iosdev #swiftui #xcode",
+      "tags": "ios marketing capture skill, ios-marketing-capture github, claude code marketing, claude code marketing skills, claude code copywriting, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#iosdev",
+    "#swiftui",
+    "#xcode",
+    "#appstore",
+    "#localization"
+  ],
+  "alt_text": "Vertical video with captions about iOS Marketing Capture. One build, and your AI agent screenshots every language.",
+  "links": {
+    "source": "https://github.com/ParthJadhav/ios-marketing-capture",
+    "listing": "https://vyblyst.com/saas/ios-marketing-capture"
+  },
+  "engagement": {
+    "keyword": "IOSMARKETING",
+    "pinned_comment": "Comment IOSMARKETING for the link. And tell me: how many languages is your app in?",
+    "dm_reply": "Thanks! Here it is: https://github.com/ParthJadhav/ios-marketing-capture\nIt helps your AI agent capture screenshots across your app's languages.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 266
+}

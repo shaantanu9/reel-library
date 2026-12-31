@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-xianyu110-ecommerce-image-skills-en",
+  "channel": "vyblyst",
+  "title": "Ecommerce Image Skills for Claude Code: One product photo, six store-ready images",
+  "language": "en",
+  "created": "2026-12-31T15:33:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-xianyu110-ecommerce-image-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c31eadaf93a7408576d336e9aa99ab6e0df4370985556d0e953d2fdf66aaedaf",
+    "bytes": 12798272,
+    "duration_s": 35.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which store do you sell on? One word 👇\n\nEcommerce Image Skills is a set of 12 Agent Skills that turn a casual product photo into ecommerce images inside Claude Code, Codex, Cursor or another agent that reads SKILL.md. It's for sellers and makers who need main images, lifestyle scenes, banners and detail pages.\n\nWhat it does\n• Platform specs built in, from Amazon to Taobao\n• Batch background swaps with a budget cap\n• Shape, colour, logo, text go into every prompt\n\nSetup in short\n1. Open a terminal where you use your coding agent.\n2. Run: npx skills add xianyu110/ecommerce-image-skills\n3. Or clone https://github.com/xianyu110/ecommerce-image-skills and copy the folders in skills/ into your agent's skills folder.\n4. Use your agent's built-in image tool, or set GPTIMAGE_API_KEY for an OpenAI-compatible provider you trust.\n\nComment ECOMMERCEIMA and I'll DM you the link and the full steps.\n\nhttps://github.com/xianyu110/ecommerce-image-skills\nMore: vyblyst.com\n\n#ecommerce #amazonseller #productphotography #claudecode #aitools"
+    },
+    "youtube": {
+      "title": "Ecommerce Image Skills for Claude Code: One product photo, six store-ready images",
+      "description": "Ecommerce Image Skills is a set of 12 Agent Skills that turn a casual product photo into ecommerce images inside Claude Code, Codex, Cursor or another agent that reads SKILL.md. It's for sellers and makers who need main images, lifestyle scenes, banners and detail pages.\n\nGet it: https://github.com/xianyu110/ecommerce-image-skills\nWebsite: https://gptimage2.asia/ecommerce\nOn VybLyst: https://vyblyst.com/saas/ecommerce-image-skills\n\nWhat it does\n• Platform specs built in, from Amazon to Taobao\n• Batch background swaps with a budget cap\n• Shape, colour, logo, text go into every prompt\n\nHow to set it up\n1. Open a terminal where you use your coding agent.\n2. Run: npx skills add xianyu110/ecommerce-image-skills\n3. Or clone https://github.com/xianyu110/ecommerce-image-skills and copy the folders in skills/ into your agent's skills folder.\n4. Use your agent's built-in image tool, or set GPTIMAGE_API_KEY for an OpenAI-compatible provider you trust.\n5. Put a product photo in your project, for example ./photos/bottle.jpg.\n6. Ask: Use amazon-white-background on ./photos/bottle.jpg and run the check script.\n7. Check the product, logo and text, and confirm current marketplace rules before uploading.\n\nYou know it worked when: It works when your agent lists the skills and produces a main image that you have run through the check script.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up Ecommerce Image Skills for me from https://github.com/xianyu110/ecommerce-image-skills. Check my OS and which coding agent I use first. Read the README and skill files before running anything. Then install with: npx skills add xianyu110/ecommerce-image-skills. Check whether you have a built-in image tool. If not, tell me how to set GPTIMAGE_API_KEY and GPTIMAGE_BASE_URL with a provider I trust, and never print or commit my key. Warn me before any paid API call. Verify it works by listing the installed skills, then running amazon-white-background on one product photo I give you and running its check script. Explain each step briefly.\n\nGood to know\n• 274 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ecommerce #amazonseller #productphotography",
+      "tags": "ecommerce image skills, ecommerce-image-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ecommerce",
+    "#amazonseller",
+    "#productphotography",
+    "#claudecode",
+    "#aitools"
+  ],
+  "alt_text": "Vertical video with captions about Ecommerce Image Skills. It locks your product, then designs around it.",
+  "links": {
+    "source": "https://github.com/xianyu110/ecommerce-image-skills",
+    "homepage": "https://gptimage2.asia/ecommerce",
+    "listing": "https://vyblyst.com/saas/ecommerce-image-skills"
+  },
+  "engagement": {
+    "keyword": "ECOMMERCEIMA",
+    "pinned_comment": "Comment ECOMMERCEIMA for the link, and tell me in one word: which store do you sell on?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/xianyu110/ecommerce-image-skills\nIt gives your coding agent 12 skills for product images.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 270
+}

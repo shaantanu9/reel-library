@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-socai-io-jev-social-jev-social-en",
+  "channel": "vyblyst",
+  "title": "jev-social skill for AI agents: Your AI agent can research TikTok",
+  "language": "en",
+  "created": "2026-12-31T15:33:15+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-socai-io-jev-social-jev-social",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "85e5f6cc153f8fbe6eaf389336018f1307994dfaf1455e4e3ff5f3a00ea007e3",
+    "bytes": 13152985,
+    "duration_s": 36.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Research first: Instagram, TikTok or LinkedIn?\n\njev-social is an agent skill for read-only research on Instagram, TikTok and LinkedIn, using your local Chrome. It is for people whose AI coding agent needs posts, profiles, comments or a source-linked report.\n\nWhat it does\n• Ask in plain words, even how many results\n• It searches using your own Chrome\n• You get a report with source links\n\nSetup in short\n1. Check that you have Node.js 22 or newer.\n2. Have a local socai CLI that supports your platform, and sign in to the platform in your browser if it requires it.\n3. Pick a decision provider: your own OpenRouter key with Jev access (may cost money), or a local TypeSafe-compatible server. Never paste the key into chat.\n4. Add the skill: npx skills add socai-io/jev-social --skill jev-social\n\nComment JEVSOCIAL and I'll DM you the link and the full steps.\n\nhttps://github.com/socai-io/jev-social/tree/main/skills/jev-social\nMore: vyblyst.com\n\n#aiagents #agentskills #opensource #socialresearch #developers"
+    },
+    "youtube": {
+      "title": "jev-social skill for AI agents: Your AI agent can research TikTok",
+      "description": "jev-social is an agent skill for read-only research on Instagram, TikTok and LinkedIn, using your local Chrome. It is for people whose AI coding agent needs posts, profiles, comments or a source-linked report.\n\nGet it: https://github.com/socai-io/jev-social/tree/main/skills/jev-social\nOn VybLyst: https://vyblyst.com/saas/jev-social\n\nWhat it does\n• Ask in plain words, even how many results\n• It searches using your own Chrome\n• You get a report with source links\n\nHow to set it up\n1. Check that you have Node.js 22 or newer.\n2. Have a local socai CLI that supports your platform, and sign in to the platform in your browser if it requires it.\n3. Pick a decision provider: your own OpenRouter key with Jev access (may cost money), or a local TypeSafe-compatible server. Never paste the key into chat.\n4. Add the skill: npx skills add socai-io/jev-social --skill jev-social\n5. Check readiness: npx github:socai-io/jev-social#8369621fd81e4e0f96be1b825900dc4f4b3a9efc status\n6. If setup is missing, run: npx github:socai-io/jev-social#8369621fd81e4e0f96be1b825900dc4f4b3a9efc onboard\n7. Ask your agent for a small research task with a limit of 4 results.\n\nYou know it worked when: The status check shows a ready provider and platform support, and a test search returns source links with a clear run status.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the jev-social agent skill from https://github.com/socai-io/jev-social/tree/main/skills/jev-social. First check my OS, Node.js version (22 or newer), socai CLI and browser. Explain each step briefly and ask before installing or downloading anything. Add the skill with: npx skills add socai-io/jev-social --skill jev-social. Then follow its SKILL.md to check readiness and run onboarding if needed. Help me choose a decision provider and tell me about possible costs. Never ask me to paste an API key into this chat. Keep everything read-only. Verify it works by running the status check and then one small search with a limit of 4 results.\n\nGood to know\n• 263 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #agentskills #opensource",
+      "tags": "jev social skill, jev-social github, linkedin post ai, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#agentskills",
+    "#opensource",
+    "#socialresearch",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about jev-social. It researches Instagram, TikTok and LinkedIn, but never likes or posts.",
+  "links": {
+    "source": "https://github.com/socai-io/jev-social/tree/main/skills/jev-social",
+    "listing": "https://vyblyst.com/saas/jev-social"
+  },
+  "engagement": {
+    "keyword": "JEVSOCIAL",
+    "pinned_comment": "Comment JEVSOCIAL for the link. Research first: Instagram, TikTok or LinkedIn?",
+    "dm_reply": "Thanks for commenting! Here's jev-social: https://github.com/socai-io/jev-social/tree/main/skills/jev-social\nIt gives your AI agent read-only social research with source links.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 259
+}

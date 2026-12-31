@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,284
+Your AI can invent fake citations
+
+2
+00:00:02,570 --> 00:00:05,717
+You check one reference. The paper doesn't exist.
+
+3
+00:00:06,320 --> 00:00:10,272
+research-agent-skills: your AI learns to check its citations
+
+4
+00:00:10,410 --> 00:00:13,657
+You're early: v2.0.0 landed Dec 25 · MIT
+
+5
+00:00:13,830 --> 00:00:17,331
+First: less AI-sounding text, more your voice
+
+6
+00:00:17,580 --> 00:00:20,830
+Then: scripts recompute your p-values
+
+7
+00:00:21,000 --> 00:00:24,074
+Small test: flagged 10 of 10 bad references
+
+8
+00:00:25,090 --> 00:00:26,724
+Just ask in plain language
+
+9
+00:00:27,180 --> 00:00:30,159
+One command. Save this for your next paper.
+
+10
+00:00:30,930 --> 00:00:37,553
+Comment RESEARCHAGEN for setup + AI prompt · vyblyst.com
+

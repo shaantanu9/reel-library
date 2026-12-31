@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,394
+Your AI agent can have its own inbox
+
+2
+00:00:03,240 --> 00:00:07,256
+Agent email, but not in your personal inbox
+
+3
+00:00:07,990 --> 00:00:12,480
+atomicmail: your AI signs up for its own email
+
+4
+00:00:13,410 --> 00:00:18,013
+Still early: open source, MIT, TypeScript
+
+5
+00:00:18,160 --> 00:00:22,309
+1. It registers its own @atomicmail.ai address
+
+6
+00:00:22,580 --> 00:00:25,798
+2. Reads, searches, sends, replies, attachments included
+
+7
+00:00:26,000 --> 00:00:30,229
+3. Sends meeting invites and collects the answers
+
+8
+00:00:31,090 --> 00:00:37,605
+Comment ATOMICMAIL for setup + AI prompt. vyblyst.com
+

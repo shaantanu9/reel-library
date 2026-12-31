@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,369
+Slow vector search? Don't add nodes yet
+
+2
+00:00:02,900 --> 00:00:05,364
+Search is crawling. Another server?
+
+3
+00:00:06,320 --> 00:00:10,366
+Qdrant Skills: your agent learns when and why, not how
+
+4
+00:00:11,080 --> 00:00:15,006
+Few know it yet: open source, v0.1.0 from March 2026
+
+5
+00:00:15,830 --> 00:00:19,640
+Irrelevant results? Your agent gets a path to diagnose them
+
+6
+00:00:19,920 --> 00:00:23,463
+Switch embedding models without downtime
+
+7
+00:00:23,670 --> 00:00:28,437
+50M vectors, slow node? Compress and scale up first
+
+8
+00:00:29,090 --> 00:00:32,957
+One command installs it. Save this for slow-search days
+
+9
+00:00:33,840 --> 00:00:36,067
+Comment SKILLS and I'll DM you the page
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-staystrongluo-eng-lceda-layout-skill-en",
+  "channel": "vyblyst",
+  "title": "lceda-layout-skill for AI agents: Passed DRC? Your PCB routing can still be messy",
+  "language": "en",
+  "created": "2026-12-31T15:33:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-staystrongluo-eng-lceda-layout-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2fc0982a88188d48aee00629a3d34d0f02e4a0a87eb949de69d5189e23d18ebd",
+    "bytes": 13796390,
+    "duration_s": 37.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you trust AI to route your PCB? Yes or no?\n\nLCEDA Layout Skill gives AI agents PCB layout rules, a command-line DRC loop and checking tools for EasyEDA Pro. It is for hardware developers and makers who want to review or guide AI-routed boards.\n\nWhat it does\n• Python alone builds a clickable review page\n• With EasyEDA Pro, your AI runs strict DRC\n• It flags what DRC misses: traces through capacitors\n\nSetup in short\n1. Install Python 3. For PDF datasheet extraction, also run: pip install pypdf\n2. Add the skill: npx skills add staystrongluo-eng/lceda-layout-skill\n3. To get the tools and sample cases, run: git clone --depth 1 https://github.com/staystrongluo-eng/lceda-layout-skill.git, then cd lceda-layout-skill\n4. Try the offline report: python tools/visual_report.py --input cases/case2_buck_mcu_4layer/input/AI_HEAD_R7.zip --output work/r7_review.html --save-audit work/r7_audit.json\n\nComment LCEDALAYOUTS and I'll DM you the link and the full steps.\n\nhttps://github.com/staystrongluo-eng/lceda-layout-skill\nMore: vyblyst.com\n\n#PCBDesign #EasyEDA #LCEDA #Electronics #HardwareDesign"
+    },
+    "youtube": {
+      "title": "lceda-layout-skill for AI agents: Passed DRC? Your PCB routing can still be messy",
+      "description": "LCEDA Layout Skill gives AI agents PCB layout rules, a command-line DRC loop and checking tools for EasyEDA Pro. It is for hardware developers and makers who want to review or guide AI-routed boards.\n\nGet it: https://github.com/staystrongluo-eng/lceda-layout-skill\nOn VybLyst: https://vyblyst.com/saas/lceda-layout-skill\n\nWhat it does\n• Python alone builds a clickable review page\n• With EasyEDA Pro, your AI runs strict DRC\n• It flags what DRC misses: traces through capacitors\n\nHow to set it up\n1. Install Python 3. For PDF datasheet extraction, also run: pip install pypdf\n2. Add the skill: npx skills add staystrongluo-eng/lceda-layout-skill\n3. To get the tools and sample cases, run: git clone --depth 1 https://github.com/staystrongluo-eng/lceda-layout-skill.git, then cd lceda-layout-skill\n4. Try the offline report: python tools/visual_report.py --input cases/case2_buck_mcu_4layer/input/AI_HEAD_R7.zip --output work/r7_review.html --save-audit work/r7_audit.json\n5. Open work/r7_review.html in your browser to switch layers, zoom and locate flagged samples.\n6. For official DRC, install EasyEDA Pro (the README lists lceda-pro 4.1.128 as verified).\n7. Check the connection: python tools/cli_bridge.py --doctor\n8. Ask your AI to load SKILL.md and pause after each phase for your approval.\n\nYou know it worked when: The HTML review page opens in your browser, and with EasyEDA Pro installed, the doctor check returns \"ok\": true.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up LCEDA Layout Skill from https://github.com/staystrongluo-eng/lceda-layout-skill so you can guide and review my EasyEDA Pro PCB layout. First check my OS and whether Python 3, Node with npx, Git and EasyEDA Pro are installed. Install the skill with: npx skills add staystrongluo-eng/lceda-layout-skill. Clone the repo so we have the tools and sample cases. Read the README and SKILL.md before running anything. Verify it works by generating the offline HTML report from the AI_HEAD_R7 sample and, if EasyEDA Pro is installed, running python tools/cli_bridge.py --doctor and confirming it returns \"ok\": true. Explain each step briefly and ask me before changing any of my project files.\n\nGood to know\n• 249 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v0.6.0 (2026-12-16)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PCBDesign #EasyEDA #LCEDA",
+      "tags": "lceda layout skill, lceda-layout-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PCBDesign",
+    "#EasyEDA",
+    "#LCEDA",
+    "#Electronics",
+    "#HardwareDesign"
+  ],
+  "alt_text": "Vertical video with captions about lceda-layout-skill. Passing DRC isn't the same as good routing.",
+  "links": {
+    "source": "https://github.com/staystrongluo-eng/lceda-layout-skill",
+    "listing": "https://vyblyst.com/saas/lceda-layout-skill"
+  },
+  "engagement": {
+    "keyword": "LCEDALAYOUTS",
+    "pinned_comment": "Comment LCEDALAYOUTS for the link, and tell me: do you trust AI routing, yes or no?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/staystrongluo-eng/lceda-layout-skill\nIt gives your AI layout rules and checks for EasyEDA Pro.\nMore: vyblyst.com\nBuilding your own project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 244
+}

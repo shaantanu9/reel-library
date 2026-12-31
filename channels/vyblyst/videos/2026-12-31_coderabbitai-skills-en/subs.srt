@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,670
+Who reviews your AI's code?
+
+2
+00:00:02,240 --> 00:00:05,699
+Your agent changes lots of files. What slipped through?
+
+3
+00:00:06,660 --> 00:00:11,230
+CodeRabbit Skills puts code review inside your coding agent
+
+4
+00:00:11,410 --> 00:00:15,571
+Few people know this yet. v1.3.0 landed December 16
+
+5
+00:00:16,160 --> 00:00:20,422
+First: works with 35+ agents, including Claude Code and Cursor
+
+6
+00:00:20,580 --> 00:00:24,261
+Then say "Review my code" and see problems by severity
+
+7
+00:00:24,670 --> 00:00:28,016
+And if you choose, it fixes issues, then reviews again
+
+8
+00:00:28,760 --> 00:00:33,370
+One command adds the skills. Save this; CodeRabbit CLI needed
+
+9
+00:00:33,510 --> 00:00:35,737
+Comment SKILLS and I'll DM you the page
+

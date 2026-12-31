@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-qdrant-skills-en",
+  "channel": "vyblyst",
+  "title": "qdrant skills for Claude Code: Slow vector search? Don't add nodes yet",
+  "language": "en",
+  "created": "2026-12-31T15:33:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-qdrant-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f736d710a5a9e1b6c36bcc5dc544825053c0cb37ee3b3b12312ecc2dc1b6397b",
+    "bytes": 12594231,
+    "duration_s": 36.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Speed or relevance: what hurts more?\n\nQdrant Skills are agent skills that help coding agents make Qdrant vector search decisions, such as scaling, search quality and model migration. They are for developers building with Qdrant.\n\nWhat it does\n• Irrelevant results? Your agent gets a path to diagnose them\n• Switch embedding models without downtime\n• 50M vectors, slow node? Compress and scale up first\n\nSetup in short\n1. Open a terminal in the project where you use your coding agent.\n2. Install the Advisor: npx skills add qdrant/skills/meta/qdrant-advisor\n3. In Claude Code, you can instead run /plugin marketplace add qdrant/skills, then /plugin install qdrant-advisor@qdrant\n4. For the full offline set, run: npx skills add qdrant/skills\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/qdrant/skills\nMore: vyblyst.com\n\n#qdrant #vectorsearch #vectordatabase #aiagents #claudecode"
+    },
+    "youtube": {
+      "title": "qdrant skills for Claude Code: Slow vector search? Don't add nodes yet",
+      "description": "Qdrant Skills are agent skills that help coding agents make Qdrant vector search decisions, such as scaling, search quality and model migration. They are for developers building with Qdrant.\n\nGet it: https://github.com/qdrant/skills\nWebsite: https://skills.qdrant.tech\nOn VybLyst: https://vyblyst.com/saas/qdrant-skills\n\nWhat it does\n• Irrelevant results? Your agent gets a path to diagnose them\n• Switch embedding models without downtime\n• 50M vectors, slow node? Compress and scale up first\n\nHow to set it up\n1. Open a terminal in the project where you use your coding agent.\n2. Install the Advisor: npx skills add qdrant/skills/meta/qdrant-advisor\n3. In Claude Code, you can instead run /plugin marketplace add qdrant/skills, then /plugin install qdrant-advisor@qdrant\n4. For the full offline set, run: npx skills add qdrant/skills\n5. Ask your agent: My search results are returning irrelevant matches\n6. On the claude.ai web app, add to your prompt: Use skills.qdrant.tech\n\nYou know it worked when: Ask a Qdrant question and see the Advisor load matching guidance from skills.qdrant.tech.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Qdrant Skills from https://github.com/qdrant/skills. First, check my OS, which coding agent I am using, and whether npx is available. Read the README before changing anything. Then install the Qdrant Advisor with: npx skills add qdrant/skills/meta/qdrant-advisor. Ask me before creating or changing any cloud resource, and never ask me to paste an API key into the chat. Verify it works by checking that the qdrant-advisor skill is installed, then use it to answer: \"My search results are returning irrelevant matches.\" Tell me which guidance it loaded from skills.qdrant.tech. Explain each step briefly as you go.\n\nGood to know\n• 278 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.1.0 (2026-03-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#qdrant #vectorsearch #vectordatabase",
+      "tags": "skills, qdrant skills, claude code deploy, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#qdrant",
+    "#vectorsearch",
+    "#vectordatabase",
+    "#aiagents",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about skills. Qdrant Skills teach your coding agent when and why, not how.",
+  "links": {
+    "source": "https://github.com/qdrant/skills",
+    "homepage": "https://skills.qdrant.tech",
+    "listing": "https://vyblyst.com/saas/qdrant-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me in one word: speed or relevance?",
+    "dm_reply": "Thanks for commenting! Qdrant Skills: https://github.com/qdrant/skills\nIt helps your coding agent make better vector search decisions.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 278
+}

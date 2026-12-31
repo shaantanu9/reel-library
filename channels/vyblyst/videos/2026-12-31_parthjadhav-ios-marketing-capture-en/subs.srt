@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,396
+Still screenshotting every language by hand?
+
+2
+00:00:02,570 --> 00:00:06,502
+Change one screen, and every screenshot is old
+
+3
+00:00:06,660 --> 00:00:10,790
+One build. Your AI agent shoots every language
+
+4
+00:00:11,410 --> 00:00:14,760
+Open source, for SwiftUI. Few know it yet
+
+5
+00:00:15,500 --> 00:00:19,412
+Debug-only code, so your released app stays clean
+
+6
+00:00:19,920 --> 00:00:23,143
+Demo data fills screens, so nothing looks empty
+
+7
+00:00:23,670 --> 00:00:27,145
+Widgets, cards, charts as transparent PNGs
+
+8
+00:00:27,420 --> 00:00:28,512
+Here's what's inside
+
+9
+00:00:28,840 --> 00:00:31,862
+One command installs it. Save this for release day
+
+10
+00:00:32,600 --> 00:00:35,436
+Comment IOSMARKETING for the page · vyblyst.com
+

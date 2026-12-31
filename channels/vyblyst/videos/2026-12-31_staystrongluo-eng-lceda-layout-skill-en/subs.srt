@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,311
+Passed DRC? Your routing can still be messy
+
+2
+00:00:03,570 --> 00:00:07,271
+AI routed your board. Would you fab it?
+
+3
+00:00:07,990 --> 00:00:12,578
+LCEDA Layout Skill: passing DRC isn't good routing
+
+4
+00:00:12,740 --> 00:00:16,529
+Still early: v0.6.0 landed in December
+
+5
+00:00:17,160 --> 00:00:20,988
+Python alone builds a clickable review page
+
+6
+00:00:21,250 --> 00:00:25,208
+With EasyEDA Pro, your AI runs strict DRC
+
+7
+00:00:25,340 --> 00:00:29,161
+It flags what DRC misses: traces through capacitors
+
+8
+00:00:29,420 --> 00:00:30,460
+Here's the project
+
+9
+00:00:30,840 --> 00:00:33,800
+One command installs it. Save this for later
+
+10
+00:00:34,600 --> 00:00:37,350
+Comment LCEDALAYOUTS for the page · vyblyst.com
+

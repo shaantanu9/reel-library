@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,497
+One casual photo → 6 platform-ready images
+
+2
+00:00:02,900 --> 00:00:05,587
+You snap your product. Then the design work begins.
+
+3
+00:00:06,320 --> 00:00:10,426
+Ecommerce Image Skills: locks your product, then designs around it
+
+4
+00:00:10,740 --> 00:00:13,924
+Few know it yet. Open source, MIT licence.
+
+5
+00:00:14,500 --> 00:00:17,776
+First: platform specs built in, from Amazon to Taobao
+
+6
+00:00:18,250 --> 00:00:20,902
+Then: batch background swaps with a budget cap
+
+7
+00:00:22,000 --> 00:00:25,265
+And shape, colour, logo, text go into every prompt
+
+8
+00:00:26,090 --> 00:00:28,073
+Real outputs from these skills
+
+9
+00:00:28,840 --> 00:00:31,792
+One command installs it. Save this for your next listing.
+
+10
+00:00:32,600 --> 00:00:35,361
+Comment ECOMMERCEIMA and I'll DM you the page
+
