@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-better-auth-skills-best-practices-en",
+  "channel": "vyblyst",
+  "title": "best-practices skill for AI agents: Stop your AI guessing your Better Auth setup",
+  "language": "en",
+  "created": "2026-12-31T15:56:45+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-better-auth-skills-best-practices",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2f5def892122cb00feb7ad0590b6dbff59d0e97dc0751605aee2b305872cb10a",
+    "bytes": 12262928,
+    "duration_s": 37.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI get auth right? Yes or no?\n\nbest-practices is an agent skill, a text file of instructions that an AI coding agent loads, for Better Auth integration. It is for developers setting up TypeScript authentication with help from an AI agent.\n\nWhat it does\n• 1. Env variables and config options in one place\n• 2. A setup path that ends with a working check\n• 3. Your AI checks your version first\n\nSetup in short\n1. In your project, run: npx skills add better-auth/skills --skill best-practices\n2. Ask your agent to set up Better Auth, and let it check your installed version.\n3. Install the library: npm install better-auth\n4. Set BETTER_AUTH_SECRET (min 32 characters) and BETTER_AUTH_URL.\n\nComment BESTPRACTICE and I'll DM you the link and the full steps.\n\nhttps://github.com/better-auth/skills/tree/main/better-auth/best-practices\nMore: vyblyst.com\n\n#betterauth #typescript #aiagents #webdev #authentication"
+    },
+    "youtube": {
+      "title": "best-practices skill for AI agents: Stop your AI guessing your Better Auth setup",
+      "description": "best-practices is an agent skill, a text file of instructions that an AI coding agent loads, for Better Auth integration. It is for developers setting up TypeScript authentication with help from an AI agent.\n\nGet it: https://github.com/better-auth/skills/tree/main/better-auth/best-practices\nOn VybLyst: https://vyblyst.com/saas/better-auth-skills\n\nWhat it does\n• 1. Env variables and config options in one place\n• 2. A setup path that ends with a working check\n• 3. Your AI checks your version first\n\nHow to set it up\n1. In your project, run: npx skills add better-auth/skills --skill best-practices\n2. Ask your agent to set up Better Auth, and let it check your installed version.\n3. Install the library: npm install better-auth\n4. Set BETTER_AUTH_SECRET (min 32 characters) and BETTER_AUTH_URL.\n5. Create auth.ts with your database and config, then add the route handler for your framework.\n6. Run the migration for your setup. With the built-in adapter: npx auth@latest migrate\n7. Call GET /api/auth/ok to verify.\n\nYou know it worked when: GET /api/auth/ok returns { status: \"ok\" }.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Better Auth in this project using the best-practices agent skill from https://github.com/better-auth/skills/tree/main/better-auth/best-practices. First check my OS, framework, database and package manifest or lockfile. Install the skill with: npx skills add better-auth/skills --skill best-practices. Then load it and follow its setup workflow. Use documentation that matches my installed Better Auth version. If it isn't installed, run npm install better-auth. Set BETTER_AUTH_SECRET and BETTER_AUTH_URL, create auth.ts, add the route handler, and run the correct migration for my database adapter. Ask before changing existing auth code or my database. Verify it works by calling GET /api/auth/ok. Explain each step briefly.\n\nGood to know\n• 241 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#betterauth #typescript #aiagents",
+      "tags": "best practices skill, better-auth skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#betterauth",
+    "#typescript",
+    "#aiagents",
+    "#webdev",
+    "#authentication"
+  ],
+  "alt_text": "Vertical video with captions about best-practices. It tells your AI to check your Better Auth version first.",
+  "links": {
+    "source": "https://github.com/better-auth/skills/tree/main/better-auth/best-practices",
+    "listing": "https://vyblyst.com/saas/better-auth-skills"
+  },
+  "engagement": {
+    "keyword": "BESTPRACTICE",
+    "pinned_comment": "Comment BESTPRACTICE for the link. Does your AI get auth right: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/better-auth/skills/tree/main/better-auth/best-practices\nIt helps your AI agent set up Better Auth using docs that match your version.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 60
+}

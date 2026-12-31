@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,604
+One product photo becomes a ready-to-post video
+
+2
+00:00:02,900 --> 00:00:05,541
+You've got product photos, but no script or editor
+
+3
+00:00:06,320 --> 00:00:10,614
+Ecommerce Video Skills: teaches your AI agent to edit video
+
+4
+00:00:10,740 --> 00:00:14,132
+Few people know it yet. Open source, MIT
+
+5
+00:00:14,830 --> 00:00:17,820
+First: add English lines, render an English version
+
+6
+00:00:18,250 --> 00:00:22,421
+Then: turn a viral transcript into your product's storyboard
+
+7
+00:00:23,000 --> 00:00:27,121
+Voice, captions, music in your video. No API key
+
+8
+00:00:27,760 --> 00:00:29,851
+This demo started from one phone photo
+
+9
+00:00:30,510 --> 00:00:33,802
+Install with one command. Save this for later
+
+10
+00:00:34,930 --> 00:00:41,538
+Comment ECOMMERCEVID for setup steps + AI prompt. vyblyst.com
+

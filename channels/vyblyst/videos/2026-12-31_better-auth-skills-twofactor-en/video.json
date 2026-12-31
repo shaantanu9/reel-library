@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-better-auth-skills-twofactor-en",
+  "channel": "vyblyst",
+  "title": "twoFactor skill for AI agents: Still adding 2FA by hand?",
+  "language": "en",
+  "created": "2026-12-31T15:56:48+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-better-auth-skills-twofactor",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "67255c2cf1490a264665c6e73e115a3d91f0ce2880fe7b27d62c16e07b9e5f53",
+    "bytes": 9346670,
+    "duration_s": 33.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "App codes or SMS codes: which do you use?\n\ntwoFactor is an agent skill, a text file of instructions that teaches an AI coding agent to set up two-factor authentication with Better Auth. It's for developers adding authenticator app codes, email or SMS codes and backup codes to email and password accounts.\n\nWhat it does\n• Codes by authenticator app, email or SMS\n• Lost phone? Backup codes get users in\n• Trusted device: no codes for 30 days by default\n\nSetup in short\n1. In your project, run: npx skills add better-auth/skills --skill twoFactor\n2. Add the twoFactor() plugin to your Better Auth server config, with an issuer name.\n3. Add the twoFactorClient() plugin to your client config and send users to your /2fa page.\n4. Run npx auth@latest migrate for the built-in adapter. For Drizzle or Prisma, generate and push instead.\n\nComment TWOFACTOR and I'll DM you the link and the full steps.\n\nhttps://github.com/better-auth/skills/tree/main/better-auth/twoFactor\nMore: vyblyst.com\n\n#betterauth #2fa #aiagents #agentskills #webdev"
+    },
+    "youtube": {
+      "title": "twoFactor skill for AI agents: Still adding 2FA by hand?",
+      "description": "twoFactor is an agent skill, a text file of instructions that teaches an AI coding agent to set up two-factor authentication with Better Auth. It's for developers adding authenticator app codes, email or SMS codes and backup codes to email and password accounts.\n\nGet it: https://github.com/better-auth/skills/tree/main/better-auth/twoFactor\nOn VybLyst: https://vyblyst.com/saas/better-auth-skills\n\nWhat it does\n• Codes by authenticator app, email or SMS\n• Lost phone? Backup codes get users in\n• Trusted device: no codes for 30 days by default\n\nHow to set it up\n1. In your project, run: npx skills add better-auth/skills --skill twoFactor\n2. Add the twoFactor() plugin to your Better Auth server config, with an issuer name.\n3. Add the twoFactorClient() plugin to your client config and send users to your /2fa page.\n4. Run npx auth@latest migrate for the built-in adapter. For Drizzle or Prisma, generate and push instead.\n5. Check that the twoFactorSecret column exists on the user table.\n6. For email or SMS codes, add a sendOTP function under otpOptions.\n7. Enable 2FA for a test user, show the QR code and backup codes, then verify a TOTP code.\n\nYou know it worked when: After signing in with email and password, you're asked for a code, and a correct one signs you in.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add two-factor authentication to my app using Better Auth and the twoFactor agent skill: https://github.com/better-auth/skills/tree/main/better-auth/twoFactor. First check my OS, framework, database adapter and existing Better Auth setup. Install the skill with: npx skills add better-auth/skills --skill twoFactor. Then follow it: add twoFactor() with an issuer on the server, add twoFactorClient() on the client, run the right database migration, and build the enable, /2fa verification and backup code screens. Ask me before changing my database. Verify it works by checking the twoFactorSecret column and testing a full sign-in with an authenticator app. Explain each step briefly.\n\nGood to know\n• 241 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#betterauth #2fa #aiagents",
+      "tags": "twofactor skill, better-auth skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#betterauth",
+    "#2fa",
+    "#aiagents",
+    "#agentskills",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about twoFactor. It's a cheat sheet your AI agent reads before building two-factor login.",
+  "links": {
+    "source": "https://github.com/better-auth/skills/tree/main/better-auth/twoFactor",
+    "listing": "https://vyblyst.com/saas/better-auth-skills"
+  },
+  "engagement": {
+    "keyword": "TWOFACTOR",
+    "pinned_comment": "Comment TWOFACTOR for the link. And tell me: app or SMS?",
+    "dm_reply": "Thanks for commenting! Here's twoFactor: https://github.com/better-auth/skills/tree/main/better-auth/twoFactor\nIt teaches your AI agent Better Auth's 2FA setup.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 3
+}

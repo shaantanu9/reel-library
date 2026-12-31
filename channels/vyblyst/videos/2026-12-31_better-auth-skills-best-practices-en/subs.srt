@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,601
+AI guessing your auth code?
+
+2
+00:00:02,240 --> 00:00:05,715
+You ask for login. The code doesn't match your version.
+
+3
+00:00:07,320 --> 00:00:11,406
+Meet best-practices: a skill that coaches your AI on Better Auth
+
+4
+00:00:12,080 --> 00:00:15,789
+Few people know it yet. Public in better-auth/skills
+
+5
+00:00:16,500 --> 00:00:21,357
+1. Env variables and config options in one place
+
+6
+00:00:21,580 --> 00:00:24,846
+2. A setup path that ends with a working check
+
+7
+00:00:26,340 --> 00:00:29,859
+3. Your AI checks your version first
+
+8
+00:00:31,090 --> 00:00:37,140
+Comment BESTPRACTICE for steps + AI prompt. vyblyst.com
+

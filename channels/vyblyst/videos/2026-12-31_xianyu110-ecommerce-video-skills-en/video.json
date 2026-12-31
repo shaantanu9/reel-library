@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-xianyu110-ecommerce-video-skills-en",
+  "channel": "vyblyst",
+  "title": "Ecommerce Video Skills for Claude Code: One product photo to a finished vertical video",
+  "language": "en",
+  "created": "2026-12-31T15:56:52+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-xianyu110-ecommerce-video-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7c050779bc006f73476b9d9286568ce84344c6da01a9ea38a495dad8bba4b8e6",
+    "bytes": 14102947,
+    "duration_s": 42.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you sell products online? Yes or no?\n\nIt is a set of 13 agent skills for making short ecommerce videos, from hooks and storyboards to a local ffmpeg render. It is for sellers and makers who use Claude Code, Codex or Cursor.\n\nWhat it does\n• Add English lines, render an English version\n• Turn a viral transcript into your product's storyboard\n• Voice, captions, music in your video. No API key\n\nSetup in short\n1. Install the skills: npx skills add xianyu110/ecommerce-video-skills\n2. To run the examples, clone the repo: git clone https://github.com/xianyu110/ecommerce-video-skills.git && cd ecommerce-video-skills\n3. Install FFmpeg with libass support.\n4. Install the Python packages: pip install -r requirements.txt\n\nComment ECOMMERCEVID and I'll DM you the link and the full steps.\n\nhttps://github.com/xianyu110/ecommerce-video-skills\nMore: vyblyst.com\n\n#ecommerce #aivideo #agentskills #claudecode #tiktokshop"
+    },
+    "youtube": {
+      "title": "Ecommerce Video Skills for Claude Code: One product photo to a finished vertical video",
+      "description": "It is a set of 13 agent skills for making short ecommerce videos, from hooks and storyboards to a local ffmpeg render. It is for sellers and makers who use Claude Code, Codex or Cursor.\n\nGet it: https://github.com/xianyu110/ecommerce-video-skills\nWebsite: https://video-skills.momoai.asia\nOn VybLyst: https://vyblyst.com/saas/ecommerce-video-skills\n\nWhat it does\n• Add English lines, render an English version\n• Turn a viral transcript into your product's storyboard\n• Voice, captions, music in your video. No API key\n\nHow to set it up\n1. Install the skills: npx skills add xianyu110/ecommerce-video-skills\n2. To run the examples, clone the repo: git clone https://github.com/xianyu110/ecommerce-video-skills.git && cd ecommerce-video-skills\n3. Install FFmpeg with libass support.\n4. Install the Python packages: pip install -r requirements.txt\n5. Render the example: python scripts/assemble.py examples/aura-bottle/storyboard.json -o out/aura.mp4\n6. Open out/aura.mp4 and check the voice-over, captions and music.\n7. Give your agent your product photos and ask it to use selling-point-storyboard to make a 15-second storyboard.json.\n8. Ask it to use ffmpeg-auto-assemble to render your video.\n\nYou know it worked when: out/aura.mp4 plays as a vertical video with voice-over, captions and background music.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Ecommerce Video Skills from https://github.com/xianyu110/ecommerce-video-skills so I can make a short vertical video from my product photos. Check my OS first, and check whether git, Node (for npx), Python, pip and FFmpeg with libass are available. Read the README before running anything. Install the skills with: npx skills add xianyu110/ecommerce-video-skills. Clone the repo, then run pip install -r requirements.txt inside it. Verify it works by running: python scripts/assemble.py examples/aura-bottle/storyboard.json -o out/aura.mp4, and confirm the MP4 exists and plays. Then ask me for my product photos and real selling points, make a 15-second storyboard.json, and render it. Do not invent product claims. Explain each step briefly and ask before changing system settings.\n\nGood to know\n• 234 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ecommerce #aivideo #agentskills",
+      "tags": "ecommerce video skills, ecommerce-video-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ecommerce",
+    "#aivideo",
+    "#agentskills",
+    "#claudecode",
+    "#tiktokshop"
+  ],
+  "alt_text": "Vertical video with captions about Ecommerce Video Skills. It teaches your AI agent to edit video.",
+  "links": {
+    "source": "https://github.com/xianyu110/ecommerce-video-skills",
+    "homepage": "https://video-skills.momoai.asia",
+    "listing": "https://vyblyst.com/saas/ecommerce-video-skills"
+  },
+  "engagement": {
+    "keyword": "ECOMMERCEVID",
+    "pinned_comment": "Comment ECOMMERCEVID for the link. Also, do you sell online: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/xianyu110/ecommerce-video-skills\nIt helps your AI agent turn product photos into vertical videos.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 234
+}

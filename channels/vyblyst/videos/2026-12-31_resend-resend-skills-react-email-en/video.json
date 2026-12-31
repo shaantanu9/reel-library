@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-resend-resend-skills-react-email-en",
+  "channel": "vyblyst",
+  "title": "react-email skill for AI agents: Teach your AI agent the rules of HTML email",
+  "language": "en",
+  "created": "2026-12-31T15:56:42+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-resend-resend-skills-react-email",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "23e20d3d728b2b8f521688c4840e132684ae0f97765c0ca11b5608b2de9c78c7",
+    "bytes": 9543656,
+    "duration_s": 34.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which inbox breaks your emails most?\n\nreact-email is an agent skill, a text file of instructions that helps an AI coding agent build HTML emails with React components. It is for developers and makers who need welcome emails, password resets, order confirmations or newsletters.\n\nWhat it does\n• It asks your brand color, logo and tone\n• Styles in pixels, since email clients don't support rem\n• It swaps flexbox and grid for rows, columns or tables\n\nSetup in short\n1. In your project, run: npx skills add resend/resend-skills --skill react-email\n2. Ask your coding agent for an email, such as a welcome email.\n3. Give it your brand color, logo (PNG or JPG), style and production URL.\n4. For a new email project, run: npx create-email@latest\n\nComment REACTEMAIL and I'll DM you the link and the full steps.\n\nhttps://github.com/resend/resend-skills/tree/main/skills/react-email\nMore: vyblyst.com\n\n#reactemail #reactjs #webdev #aiagents #opensource"
+    },
+    "youtube": {
+      "title": "react-email skill for AI agents: Teach your AI agent the rules of HTML email",
+      "description": "react-email is an agent skill, a text file of instructions that helps an AI coding agent build HTML emails with React components. It is for developers and makers who need welcome emails, password resets, order confirmations or newsletters.\n\nGet it: https://github.com/resend/resend-skills/tree/main/skills/react-email\nOn VybLyst: https://vyblyst.com/saas/resend-skills\n\nWhat it does\n• It asks your brand color, logo and tone\n• Styles in pixels, since email clients don't support rem\n• It swaps flexbox and grid for rows, columns or tables\n\nHow to set it up\n1. In your project, run: npx skills add resend/resend-skills --skill react-email\n2. Ask your coding agent for an email, such as a welcome email.\n3. Give it your brand color, logo (PNG or JPG), style and production URL.\n4. For a new email project, run: npx create-email@latest\n5. Then run: cd react-email-starter, npm install, npm run dev\n6. For an existing project, run npm i react-email and add the script: email dev --dir emails --port 3000\n7. Open localhost:3000 and preview the templates from your emails folder.\n\nYou know it worked when: Your welcome email appears in the preview at localhost:3000.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the react-email agent skill and build my first email. Skill link: https://github.com/resend/resend-skills/tree/main/skills/react-email . First, check my operating system, package manager and whether this folder already has a project. Install the skill with: npx skills add resend/resend-skills --skill react-email . Then read the skill and follow it. Before writing code, ask me for my brand color, logo, style preference and production URL. Set up React Email, create a welcome email in the emails folder, and use email-safe layouts and styling. Verify it works by starting the preview server and confirming the template shows at localhost:3000. Explain each step briefly.\n\nGood to know\n• 229 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactemail #reactjs #webdev",
+      "tags": "react email skill, resend-skills github, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactemail",
+    "#reactjs",
+    "#webdev",
+    "#aiagents",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about react-email. It's a text file that teaches your AI agent the rules of email.",
+  "links": {
+    "source": "https://github.com/resend/resend-skills/tree/main/skills/react-email",
+    "listing": "https://vyblyst.com/saas/resend-skills"
+  },
+  "engagement": {
+    "keyword": "REACTEMAIL",
+    "pinned_comment": "Comment REACTEMAIL for the link. And tell me in one word: which inbox breaks your emails most?",
+    "dm_reply": "Thanks! Here's the React Email skill: https://github.com/resend/resend-skills/tree/main/skills/react-email\nIt teaches your coding agent email-safe styling and layouts.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 57
+}

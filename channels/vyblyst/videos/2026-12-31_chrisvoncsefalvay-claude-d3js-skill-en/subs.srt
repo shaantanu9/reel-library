@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,982
+Asking Claude for D3 charts?
+
+2
+00:00:02,570 --> 00:00:06,035
+You want a custom chart, so you open Claude
+
+3
+00:00:07,320 --> 00:00:11,840
+claude-d3js-skill: a Claude skill just for D3.js
+
+4
+00:00:12,740 --> 00:00:16,265
+Few people know this yet. Listed as JavaScript
+
+5
+00:00:16,830 --> 00:00:20,061
+First: aimed at one library, D3.js
+
+6
+00:00:20,580 --> 00:00:23,581
+Then: read its files before you try it
+
+7
+00:00:25,000 --> 00:00:29,021
+And: no license listed, so ask before reusing
+
+8
+00:00:29,760 --> 00:00:32,515
+Comment CLAUDED3JSSK for the page
+

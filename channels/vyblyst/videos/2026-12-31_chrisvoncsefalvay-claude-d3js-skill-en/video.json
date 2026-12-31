@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-chrisvoncsefalvay-claude-d3js-skill-en",
+  "channel": "vyblyst",
+  "title": "claude-d3js-skill for AI agents: A Claude skill just for D3.js",
+  "language": "en",
+  "created": "2026-12-31T15:56:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-chrisvoncsefalvay-claude-d3js-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8672f22522c4847373f7ead858c003360d53d2696ae541bd6177ebb76a4d5f20",
+    "bytes": 7229313,
+    "duration_s": 33.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you make more: bar or line?\n\nclaude-d3js-skill is described as a Claude skill for d3.js. It's for people who use Claude and work with D3.js.\n\nWhat it does\n• Aimed at one library, D3.js\n• Read its files before you try it\n• No license listed, so ask before reusing\n\nSetup in short\n1. Open https://github.com/chrisvoncsefalvay/claude-d3js-skill.\n2. Read the files to see what the skill tells Claude to do.\n3. Check the license status. None was listed when this guide was written.\n4. Paste the prompt below into your AI assistant to find the right setup method for your system.\n\nComment CLAUDED3JSSK and I'll DM you the link and the full steps.\n\nhttps://github.com/chrisvoncsefalvay/claude-d3js-skill\nMore: vyblyst.com\n\n#d3js #claude #claudeskills #javascript #dataviz"
+    },
+    "youtube": {
+      "title": "claude-d3js-skill for AI agents: A Claude skill just for D3.js",
+      "description": "claude-d3js-skill is described as a Claude skill for d3.js. It's for people who use Claude and work with D3.js.\n\nGet it: https://github.com/chrisvoncsefalvay/claude-d3js-skill\nOn VybLyst: https://vyblyst.com/saas/claude-d3js-skill\n\nWhat it does\n• Aimed at one library, D3.js\n• Read its files before you try it\n• No license listed, so ask before reusing\n\nHow to set it up\n1. Open https://github.com/chrisvoncsefalvay/claude-d3js-skill.\n2. Read the files to see what the skill tells Claude to do.\n3. Check the license status. None was listed when this guide was written.\n4. Paste the prompt below into your AI assistant to find the right setup method for your system.\n5. Review each proposed change before you approve it.\n6. Test the skill by asking Claude for a small D3.js bar chart.\n\nYou know it worked when: Claude can see the skill, and your sample D3.js bar chart displays correctly.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Claude skill at https://github.com/chrisvoncsefalvay/claude-d3js-skill. First, check my OS and which Claude app or tool I use. Then inspect the repository files and tell me what the skill does and whether any script would run on my machine. Check whether a license is listed. Do not guess install commands, paths or flags: use the repository's own instructions, or Claude's current official documentation on skills. Explain each step briefly and ask before changing anything. Verify it works by confirming Claude can see the skill, then make a small D3.js bar chart with sample data.\n\nGood to know\n• 266 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#d3js #claude #claudeskills",
+      "tags": "claude d3js skill, claude-d3js-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#d3js",
+    "#claude",
+    "#claudeskills",
+    "#javascript",
+    "#dataviz"
+  ],
+  "alt_text": "Vertical video with captions about claude-d3js-skill. There's a Claude skill just for D3.js.",
+  "links": {
+    "source": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+    "listing": "https://vyblyst.com/saas/claude-d3js-skill"
+  },
+  "engagement": {
+    "keyword": "CLAUDED3JSSK",
+    "pinned_comment": "Comment CLAUDED3JSSK for the link. Also, one word: bar or line?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/chrisvoncsefalvay/claude-d3js-skill\nIt's a Claude skill for D3.js, worth a look if you build charts.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 266
+}

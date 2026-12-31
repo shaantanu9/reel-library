@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,668
+Your AI can interview you before building login
+
+2
+00:00:03,240 --> 00:00:05,875
+You ask AI for login. It guesses your setup.
+
+3
+00:00:06,990 --> 00:00:11,295
+create-auth: scans your project, plans login before code
+
+4
+00:00:11,740 --> 00:00:14,950
+Public on GitHub. Few people know it yet.
+
+5
+00:00:16,160 --> 00:00:19,949
+It spots your framework and database for you
+
+6
+00:00:20,580 --> 00:00:23,404
+You get a checklist plan and approve it first
+
+7
+00:00:25,000 --> 00:00:28,708
+Then it sets up routes, database and login pages
+
+8
+00:00:29,420 --> 00:00:32,123
+Comment CREATEAUTH for the page · vyblyst.com
+

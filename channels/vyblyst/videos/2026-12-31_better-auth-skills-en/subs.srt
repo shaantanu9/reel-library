@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,466
+Public on GitHub? Not a free pass.
+
+2
+00:00:03,240 --> 00:00:07,095
+You almost copy it straight into your project
+
+3
+00:00:08,320 --> 00:00:11,672
+Meet skills: visible, but check your rights
+
+4
+00:00:13,080 --> 00:00:16,863
+Few people know it yet. Files are public.
+
+5
+00:00:17,830 --> 00:00:21,000
+First: published under the better-auth account
+
+6
+00:00:22,250 --> 00:00:26,144
+Then: 39 forks already made
+
+7
+00:00:26,670 --> 00:00:30,944
+Big one: no licence listed. Check before reuse.
+
+8
+00:00:31,760 --> 00:00:33,987
+Comment SKILLS for the page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,242
+Retrying an email can send it twice
+
+2
+00:00:02,900 --> 00:00:06,465
+Send fails, you retry… did they get two?
+
+3
+00:00:07,660 --> 00:00:12,044
+resend: a text file that warns your AI about email traps
+
+4
+00:00:12,410 --> 00:00:16,026
+Open source, MIT. Few people know it yet.
+
+5
+00:00:16,830 --> 00:00:21,475
+1. Safe test addresses protect your sender reputation
+
+6
+00:00:21,920 --> 00:00:25,265
+2. Incoming mail: it fetches the body separately
+
+7
+00:00:26,000 --> 00:00:30,842
+3. Idempotency keys stop retries duplicating emails
+
+8
+00:00:31,090 --> 00:00:33,555
+Comment RESEND for the page. vyblyst.com
+

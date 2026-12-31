@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-better-auth-skills-create-auth-en",
+  "channel": "vyblyst",
+  "title": "create-auth skill for AI agents: Your AI can plan your login before it codes",
+  "language": "en",
+  "created": "2026-12-31T15:56:47+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-better-auth-skills-create-auth",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "25ef2b95d25b66b30f960824d6cc82f3351f5e1d08f53d2967b461d9ae7f9424",
+    "bytes": 10495222,
+    "duration_s": 32.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which framework do you use?\n\ncreate-auth is an agent skill, a text file of instructions that guides your AI coding agent through adding Better Auth. It is for developers adding login or sign-up to a TypeScript or JavaScript app.\n\nWhat it does\n• It spots your framework and database for you\n• You get a checklist plan and approve it first\n• It sets up routes, database and login pages\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add better-auth/skills --skill create-auth\n3. Open the project in your AI coding agent and ask it to add authentication with Better Auth.\n4. Answer the planning questions about sign-in methods, features, pages and style.\n\nComment CREATEAUTH and I'll DM you the link and the full steps.\n\nhttps://github.com/better-auth/skills/tree/main/better-auth/create-auth\nMore: vyblyst.com\n\n#betterauth #webdev #typescript #aicoding #agentskills"
+    },
+    "youtube": {
+      "title": "create-auth skill for AI agents: Your AI can plan your login before it codes",
+      "description": "create-auth is an agent skill, a text file of instructions that guides your AI coding agent through adding Better Auth. It is for developers adding login or sign-up to a TypeScript or JavaScript app.\n\nGet it: https://github.com/better-auth/skills/tree/main/better-auth/create-auth\nOn VybLyst: https://vyblyst.com/saas/better-auth-skills\n\nWhat it does\n• It spots your framework and database for you\n• You get a checklist plan and approve it first\n• It sets up routes, database and login pages\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add better-auth/skills --skill create-auth\n3. Open the project in your AI coding agent and ask it to add authentication with Better Auth.\n4. Answer the planning questions about sign-in methods, features, pages and style.\n5. Read the checklist plan and confirm it.\n6. Add BETTER_AUTH_SECRET, BETTER_AUTH_URL, DATABASE_URL and any OAuth keys to your environment variables.\n7. Run the database migration command that matches your adapter.\n8. Test sign-up and sign-in.\n\nYou know it worked when: You can sign up, sign in and sign out in your running app.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add authentication to my app with Better Auth, using the create-auth skill from https://github.com/better-auth/skills/tree/main/better-auth/create-auth. First check my OS and project folder. Then install the skill with: npx skills add better-auth/skills --skill create-auth. Load it and follow it. Scan my project for the framework, database, package manager and any existing auth. Ask me only what you cannot detect. Show me a checklist plan and wait for my confirmation before writing code. Explain each step briefly. Tell me which environment variables and OAuth credentials I must add myself. Verify it works by running the migrations, starting the app, and testing sign-up and sign-in.\n\nGood to know\n• 241 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#betterauth #webdev #typescript",
+      "tags": "create auth skill, better-auth skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#betterauth",
+    "#webdev",
+    "#typescript",
+    "#aicoding",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about create-auth. It scans your project and plans login before writing code.",
+  "links": {
+    "source": "https://github.com/better-auth/skills/tree/main/better-auth/create-auth",
+    "listing": "https://vyblyst.com/saas/better-auth-skills"
+  },
+  "engagement": {
+    "keyword": "CREATEAUTH",
+    "pinned_comment": "Comment CREATEAUTH for the link. And tell me in one word: which framework do you use?",
+    "dm_reply": "Thanks! Here's create-auth: https://github.com/better-auth/skills/tree/main/better-auth/create-auth\nIt makes your agent plan your login before writing code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 15
+}

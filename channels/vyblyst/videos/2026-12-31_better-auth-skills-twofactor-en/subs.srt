@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,520
+Still wiring up 2FA by hand?
+
+2
+00:00:02,900 --> 00:00:07,073
+Login works. Then someone asks for 2FA. Evening gone.
+
+3
+00:00:07,320 --> 00:00:11,906
+twoFactor: a cheat sheet your AI agent reads before building 2FA
+
+4
+00:00:12,080 --> 00:00:14,831
+Few people know it yet. Public on GitHub.
+
+5
+00:00:15,830 --> 00:00:19,772
+Codes by authenticator app, email or SMS
+
+6
+00:00:20,250 --> 00:00:24,762
+Lost phone? Backup codes get users in
+
+7
+00:00:25,340 --> 00:00:29,429
+Trusted device: no codes for 30 days by default
+
+8
+00:00:30,420 --> 00:00:32,836
+Comment TWOFACTOR for the page · vyblyst.com
+

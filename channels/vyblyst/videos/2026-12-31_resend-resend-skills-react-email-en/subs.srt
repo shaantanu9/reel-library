@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,116
+Flexbox can wreck your email layout
+
+2
+00:00:02,570 --> 00:00:06,007
+You ask AI for a welcome email. It codes a website.
+
+3
+00:00:07,660 --> 00:00:12,092
+React Email: a text file that teaches your agent email rules
+
+4
+00:00:12,410 --> 00:00:16,129
+Few know it yet. Its repo is open source (MIT).
+
+5
+00:00:16,500 --> 00:00:20,365
+First, it asks your brand color, logo and tone
+
+6
+00:00:21,250 --> 00:00:25,612
+Then: styles in pixels, since email clients don't support rem
+
+7
+00:00:26,000 --> 00:00:30,421
+And it swaps flexbox and grid for rows, columns or tables
+
+8
+00:00:31,090 --> 00:00:33,791
+Comment REACTEMAIL and I'll DM you the page
+
