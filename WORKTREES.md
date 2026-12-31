@@ -6,3 +6,4 @@ What it is for: which task runs in which worktree.
 | path | branch | task | owner | started | status | depends on |
 |---|---|---|---|---|---|---|
 | `.claude/worktrees/video-hub` | `feature/video-hub` | bulk store, new channels, collaborators, posting runner, HTML page | extension session | 2026-12-26 | merged 2026-12-27 | - |
+| `.claude/worktrees/vyblyst-skills` | `feature/vyblyst-skill-reels` | VybLyst skill reels (up to 634) filed by `tools/skills_library.py` in the reels kit | reels kit session | 2026-12-31 | active | - |
