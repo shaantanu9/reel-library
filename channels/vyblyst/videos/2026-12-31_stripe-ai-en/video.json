@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-stripe-ai-en",
+  "channel": "vyblyst",
+  "title": "ai skill for Claude Code: Teach your coding agent Stripe",
+  "language": "en",
+  "created": "2026-12-31T12:48:51+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-stripe-ai",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9710c897775e1552f681c560162e9007cb5b31c6818d5442f10e2160910bec87",
+    "bytes": 11385130,
+    "duration_s": 36.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you build with? One word 👇\n\nStripe AI is a repository of Stripe agent plugins, skills and benchmarks. It's for developers and makers who build products on Stripe with coding agents.\n\nWhat it does\n• 1. Skills for Stripe's latest best practices\n• 2. Connect to Stripe's hosted MCP server\n• 3. Official plugins for Claude Code, Codex, Cursor\n\nSetup in short\n1. Open your project and pick your coding agent. Some older packages in this repo are deprecated, so use the plugins, skills or hosted MCP server.\n2. Claude Code: run `claude plugin install stripe@claude-plugins-official`.\n3. Codex: run `codex plugin add stripe@openai-curated`.\n4. Cursor: run `/add-plugin stripe`, or install through the Cursor marketplace.\n\nComment LINK and I'll DM you the link and the full steps.\n\nhttps://github.com/stripe/ai\nMore: vyblyst.com\n\n#stripe #aiagents #claudecode #cursor #codex"
+    },
+    "youtube": {
+      "title": "ai skill for Claude Code: Teach your coding agent Stripe",
+      "description": "Stripe AI is a repository of Stripe agent plugins, skills and benchmarks. It's for developers and makers who build products on Stripe with coding agents.\n\nGet it: https://github.com/stripe/ai\nWebsite: https://docs.stripe.com/agents\nOn VybLyst: https://vyblyst.com/saas/ai\n\nWhat it does\n• 1. Skills for Stripe's latest best practices\n• 2. Connect to Stripe's hosted MCP server\n• 3. Official plugins for Claude Code, Codex, Cursor\n\nHow to set it up\n1. Open your project and pick your coding agent. Some older packages in this repo are deprecated, so use the plugins, skills or hosted MCP server.\n2. Claude Code: run `claude plugin install stripe@claude-plugins-official`.\n3. Codex: run `codex plugin add stripe@openai-curated`.\n4. Cursor: run `/add-plugin stripe`, or install through the Cursor marketplace.\n5. Grok Build: run `grok plugin install stripe --trust`.\n6. To install skills manually, run `npx skills add https://docs.stripe.com`.\n7. Manual skills don't auto-update, so run `npx skills update -y` for the latest versions.\n8. For MCP, connect your client to `https://mcp.stripe.com` and authorize with OAuth.\n\nYou know it worked when: Your agent lists the Stripe plugin or skills as installed.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Stripe's agent tooling in this project, using https://github.com/stripe/ai as the source. First, check my operating system and which coding agent I use. Then pick the matching install command from the README. For Claude Code: `claude plugin install stripe@claude-plugins-official`. For Codex: `codex plugin add stripe@openai-curated`. For Cursor: `/add-plugin stripe`. For manual skills: `npx skills add https://docs.stripe.com`. If I want MCP, help me connect to https://mcp.stripe.com with OAuth. Do not use the deprecated packages listed in the README. Ask before running any command. Verify it works by confirming the Stripe plugin or skills appear in my agent. Explain each step briefly.\n\nGood to know\n• 2,181 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#stripe #aiagents #claudecode",
+      "tags": "ai skill, ai github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#stripe",
+    "#aiagents",
+    "#claudecode",
+    "#cursor",
+    "#codex"
+  ],
+  "alt_text": "Vertical video with captions about ai. Stripe publishes its own instructions for coding agents.",
+  "links": {
+    "source": "https://github.com/stripe/ai",
+    "homepage": "https://docs.stripe.com/agents",
+    "listing": "https://vyblyst.com/saas/ai"
+  },
+  "engagement": {
+    "keyword": "LINK",
+    "pinned_comment": "Comment LINK for the link, and tell me in one word: which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/stripe/ai\nIt gives your coding agent Stripe's skills and plugins.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

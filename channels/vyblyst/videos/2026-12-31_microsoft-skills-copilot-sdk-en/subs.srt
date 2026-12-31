@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,954
+Your app can run GitHub Copilot
+
+2
+00:00:02,570 --> 00:00:06,201
+You love Copilot. Now you want it inside your app.
+
+3
+00:00:07,660 --> 00:00:12,220
+copilot-sdk: a cheat sheet that teaches your coding agent
+
+4
+00:00:12,740 --> 00:00:16,501
+Its repo (microsoft/skills): 3,300+ stars · MIT
+
+5
+00:00:17,830 --> 00:00:21,730
+1. Replies stream live to your users
+
+6
+00:00:22,250 --> 00:00:25,667
+2. Copilot can call your own functions
+
+7
+00:00:26,340 --> 00:00:29,447
+3. Your code can allow or block every tool
+
+8
+00:00:31,090 --> 00:00:33,755
+Comment COPILOTSDK and I'll DM you the page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,115
+Slow website? Stop guessing why.
+
+2
+00:00:02,240 --> 00:00:05,481
+You watch it crawl and wonder what's holding it up
+
+3
+00:00:06,990 --> 00:00:11,022
+web-perf turns your AI agent into a website speed auditor
+
+4
+00:00:11,740 --> 00:00:15,614
+Open source, from a repo with 3,800+ stars
+
+5
+00:00:16,500 --> 00:00:20,373
+First: flags accessibility gaps, like unnamed buttons
+
+6
+00:00:20,580 --> 00:00:24,032
+Then: traces page load, finds what blocks rendering
+
+7
+00:00:25,000 --> 00:00:28,730
+Best part: specific fixes, like which image to compress
+
+8
+00:00:29,420 --> 00:00:31,708
+Comment WEBPERF for the page. vyblyst.com
+

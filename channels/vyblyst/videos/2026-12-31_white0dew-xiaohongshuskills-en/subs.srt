@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,416
+Your terminal can now post to Xiaohongshu
+
+2
+00:00:02,900 --> 00:00:06,095
+Filling the upload form by hand. Again.
+
+3
+00:00:07,320 --> 00:00:11,910
+Your terminal or AI agent can run Xiaohongshu
+
+4
+00:00:12,080 --> 00:00:16,378
+Open source, MIT, 3,700+ stars
+
+5
+00:00:16,830 --> 00:00:20,456
+Several accounts, separate logins
+
+6
+00:00:21,250 --> 00:00:24,746
+Export views and likes to CSV
+
+7
+00:00:25,670 --> 00:00:28,704
+Search, read comments, and reply
+
+8
+00:00:30,090 --> 00:00:33,229
+Python + Chrome, tested only on Windows
+
+9
+00:00:33,510 --> 00:00:36,296
+Comment XIAOHONGSHUS for the page
+

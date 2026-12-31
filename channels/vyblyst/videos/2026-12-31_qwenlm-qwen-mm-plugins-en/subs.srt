@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,363
+Your coding agent can now watch videos
+
+2
+00:00:02,900 --> 00:00:06,104
+You share a recording, then explain it yourself
+
+3
+00:00:06,660 --> 00:00:11,257
+Qwen-MM-Plugins gives your agent eyes for video and documents
+
+4
+00:00:11,410 --> 00:00:14,953
+Few know it yet: open source, 3,200+ stars
+
+5
+00:00:15,500 --> 00:00:18,392
+First: tutorial videos become illustrated PDF notes
+
+6
+00:00:18,920 --> 00:00:22,520
+Then: with adapters, it runs real cameras and arms
+
+7
+00:00:23,000 --> 00:00:26,474
+And: a demo video becomes a reusable agent skill
+
+8
+00:00:27,420 --> 00:00:28,917
+Just tag a file and ask
+
+9
+00:00:30,180 --> 00:00:33,122
+One command installs it. Save this.
+
+10
+00:00:33,930 --> 00:00:36,751
+Comment QWENMMPLUGIN and I'll DM you
+

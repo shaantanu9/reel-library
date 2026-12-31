@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-react-en",
+  "channel": "vyblyst",
+  "title": "markstream-react skill for AI agents: Streaming AI replies in React? Give your agent this",
+  "language": "en",
+  "created": "2026-12-31T12:48:33+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-react",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "cb0b64323a2493193c6209c9579accdbd6f3965edd2cdbfe4c1f71706c1679fb",
+    "bytes": 11128493,
+    "duration_s": 32.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "React or Next.js: which are you building with?\n\nmarkstream-react is an agent skill, a text file of instructions that helps an AI coding agent add the beta markstream-react renderer to an app. It is for developers building with React 18+ or Next.js who want to show streaming Markdown.\n\nWhat it does\n• Where Next.js needs client-only code.\n• HTML and Mermaid stay in safe mode by default.\n• Live replies stream smoothly, old messages skip pacing.\n\nSetup in short\n1. Check that your app uses React 18+ or a compatible Next.js version, and that a beta renderer is acceptable.\n2. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-react\n3. Ask your coding agent to use the markstream-react skill. It should install markstream-react plus only the optional peers you need.\n4. Import markstream-react/index.css from your app shell or client entry.\n\nComment MARKSTREAMRE and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-react\nMore: vyblyst.com\n\n#reactjs #nextjs #aiagents #opensource #webdev"
+    },
+    "youtube": {
+      "title": "markstream-react skill for AI agents: Streaming AI replies in React? Give your agent this",
+      "description": "markstream-react is an agent skill, a text file of instructions that helps an AI coding agent add the beta markstream-react renderer to an app. It is for developers building with React 18+ or Next.js who want to show streaming Markdown.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-react\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Where Next.js needs client-only code.\n• HTML and Mermaid stay in safe mode by default.\n• Live replies stream smoothly, old messages skip pacing.\n\nHow to set it up\n1. Check that your app uses React 18+ or a compatible Next.js version, and that a beta renderer is acceptable.\n2. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-react\n3. Ask your coding agent to use the markstream-react skill. It should install markstream-react plus only the optional peers you need.\n4. Import markstream-react/index.css from your app shell or client entry.\n5. Pick the entrypoint: markstream-react (client), markstream-react/next (Next.js) or markstream-react/server (server rendering without client hooks).\n6. Start with the content prop. Use smooth streaming for live replies and turn it off for finished history.\n7. Run a small dev, build or typecheck command to confirm it works.\n\nYou know it worked when: Your dev, build or typecheck command passes and a streamed Markdown reply renders correctly in your app.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add streaming Markdown to my React or Next.js app using the markstream-react agent skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-react . First check my OS, React version and whether this is a Next.js app. Tell me that the renderer is beta before installing. Install the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-react . Then follow it: install only the optional peers I need, import markstream-react/index.css, choose the right entrypoint, start with the content prop, and keep the safe HTML and Mermaid strict defaults. Verify it works by running a dev, build or typecheck command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #nextjs #aiagents",
+      "tags": "markstream react skill, markstream-vue github, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactjs",
+    "#nextjs",
+    "#aiagents",
+    "#opensource",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about markstream-react. It's a cheat sheet your AI agent reads before wiring your chat.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-react",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMRE",
+    "pinned_comment": "Comment MARKSTREAMRE for the link. And tell me in one word: React or Next?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-react\nIt guides your AI agent through adding streaming Markdown to React or Next.js.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,649
+AI guessing your Azure code?
+
+2
+00:00:02,240 --> 00:00:06,074
+You ask for Azure AI code, then fix it yourself.
+
+3
+00:00:06,990 --> 00:00:11,184
+azure-ai-projects-py: a cheat sheet your AI reads for Azure
+
+4
+00:00:11,740 --> 00:00:15,759
+Its repo: 3,300+ stars, MIT licensed
+
+5
+00:00:16,160 --> 00:00:20,225
+First: Azure sign-in instead of API keys
+
+6
+00:00:20,580 --> 00:00:24,717
+Then: agents with clear version labels
+
+7
+00:00:25,000 --> 00:00:28,553
+Best: it shows how to test answer quality
+
+8
+00:00:29,760 --> 00:00:32,398
+Comment AZUREAIPROJE and I'll DM you the page
+

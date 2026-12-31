@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-redhat-et-ripwire-en",
+  "channel": "vyblyst",
+  "title": "ripwire (open source): Give your coding agent a map first",
+  "language": "en",
+  "created": "2026-12-31T12:49:01+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-redhat-et-ripwire",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "56882a3a190f6e583a17803ea128ec067f96c4caf7ae04c209f3876cd0953763",
+    "bytes": 16039285,
+    "duration_s": 41.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you code with?\n\nripwire is an open-source command-line tool and MCP server that gives coding agents a map of your code. It's for developers who work with agents like Claude Code, especially on large codebases.\n\nWhat it does\n• One program, no server\n• Before editing: what could break, which tests to run\n• After editing: flags only what got worse\n\nSetup in short\n1. Open https://github.com/redhat-et/ripwire and find the one-line install command in the README.\n2. Run it in your terminal. For Claude Code, installing also adds a session-start hook with the workflow instructions.\n3. To skip that hook, set RIPWIRE_NO_WORKFLOW_HOOK=1 for the one-line installer.\n4. Using another agent? Paste the README's starter text at the start of each coding session.\n\nComment RIPWIRE and I'll DM you the link and the full steps.\n\nhttps://github.com/redhat-et/ripwire\nMore: vyblyst.com\n\n#opensource #github #codingagents #claudecode #devtools"
+    },
+    "youtube": {
+      "title": "ripwire (open source): Give your coding agent a map first",
+      "description": "ripwire is an open-source command-line tool and MCP server that gives coding agents a map of your code. It's for developers who work with agents like Claude Code, especially on large codebases.\n\nGet it: https://github.com/redhat-et/ripwire\nOn VybLyst: https://vyblyst.com/saas/ripwire\n\nWhat it does\n• One program, no server\n• Before editing: what could break, which tests to run\n• After editing: flags only what got worse\n\nHow to set it up\n1. Open https://github.com/redhat-et/ripwire and find the one-line install command in the README.\n2. Run it in your terminal. For Claude Code, installing also adds a session-start hook with the workflow instructions.\n3. To skip that hook, set RIPWIRE_NO_WORKFLOW_HOOK=1 for the one-line installer.\n4. Using another agent? Paste the README's starter text at the start of each coding session.\n5. Go to your project folder and run: ripwire .\n6. Before changing a symbol, run: ripwire . --impact=X (replace X with its name).\n7. Before finishing, run: ripwire . --quality-delta\n\nYou know it worked when: Running `ripwire .` in your project folder returns a map of the important parts of your code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ripwire from https://github.com/redhat-et/ripwire on my computer. First, check my OS and shell. Then read the README and use its official one-line install command. Don't guess or invent any command or flag. Tell me what the installer will change before you run it, including the Claude Code session-start hook, and ask whether I want it. After installing, go to my project folder and run `ripwire .` to verify it works. Then show me how to use `--impact` and `--quality-delta` on this project. Explain each step briefly, and stop and tell me if anything fails.\n\nGood to know\n• 2,663 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.7.3 (2026-12-22)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #codingagents",
+      "tags": "ripwire, ripwire github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#codingagents",
+    "#claudecode",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about ripwire. It gives your coding agent a map before it reads the code.",
+  "links": {
+    "source": "https://github.com/redhat-et/ripwire",
+    "listing": "https://vyblyst.com/saas/ripwire"
+  },
+  "engagement": {
+    "keyword": "RIPWIRE",
+    "pinned_comment": "Comment RIPWIRE for the link, and tell me in one word: which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's ripwire: https://github.com/redhat-et/ripwire\nIt gives your coding agent a map before it reads your code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

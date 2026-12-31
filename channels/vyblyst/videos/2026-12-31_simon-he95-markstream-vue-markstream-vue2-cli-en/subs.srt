@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,011
+Stuck on Webpack 4 with AI chat?
+
+2
+00:00:02,900 --> 00:00:06,623
+You paste a Vite-style worker import, and your old Vue app can't.
+
+3
+00:00:07,990 --> 00:00:13,087
+Meet markstream-vue2-cli: it teaches your AI agent Vue 2 isn't Vite.
+
+4
+00:00:14,080 --> 00:00:18,036
+Few know this yet. The repo has 3,000+ stars, open source.
+
+5
+00:00:18,830 --> 00:00:22,665
+First: your agent installs only the extras your features need.
+
+6
+00:00:22,920 --> 00:00:27,424
+Then: AI replies stream smoothly with the built-in option.
+
+7
+00:00:27,670 --> 00:00:31,939
+And diagrams and math get CDN workers that suit Webpack 4.
+
+8
+00:00:32,420 --> 00:00:35,225
+Comment MARKSTREAMVU for the page. vyblyst.com
+

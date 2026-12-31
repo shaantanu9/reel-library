@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,145
+Still cutting talking videos by hand?
+
+2
+00:00:02,570 --> 00:00:05,618
+One take filmed. Whole evening gone editing.
+
+3
+00:00:06,990 --> 00:00:11,558
+chengfeng-videocut-skills: teaches your agent video editing
+
+4
+00:00:11,740 --> 00:00:15,107
+Open source · 3,300+ stars on GitHub
+
+5
+00:00:15,500 --> 00:00:19,051
+Installer won't overwrite your existing setup
+
+6
+00:00:19,580 --> 00:00:23,071
+Skills for subtitles, visuals and export
+
+7
+00:00:23,340 --> 00:00:26,473
+A skill made for cutting talking-head videos
+
+8
+00:00:27,420 --> 00:00:29,986
+Comment CHENGFENGVID for the page · vyblyst.com
+

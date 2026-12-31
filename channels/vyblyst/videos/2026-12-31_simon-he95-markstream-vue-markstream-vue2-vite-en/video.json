@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-vue2-vite-en",
+  "channel": "vyblyst",
+  "title": "markstream-vue2-vite skill for AI agents: Teach your AI agent Vue 2 + Vite Markdown setup",
+  "language": "en",
+  "created": "2026-12-31T12:48:40+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-vue2-vite",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6526362498abf3f13117f9e8ab94f6342f390d83f956053d15ecde2edd7499f0",
+    "bytes": 11762091,
+    "duration_s": 34.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Are you still on Vue 2: yes or no?\n\nmarkstream-vue2-vite is an agent skill, a text file of instructions that an AI coding agent loads. It is for developers adding markstream-vue2 to a Vue 2 app built with Vite.\n\nWhat it does\n• Tailwind or UnoCSS reset goes before Markstream CSS\n• Mermaid and KaTeX: bundled Vite workers over CDN\n• Live replies stream smoothly. Old history skips pacing.\n\nSetup in short\n1. Confirm your project is Vue 2 with Vite-based tooling.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-vue2-vite\n3. Ask your AI coding agent to integrate markstream-vue2 using the skill.\n4. Have it install markstream-vue2 plus only the optional peers you need.\n\nComment MARKSTREAMVU and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite\nMore: vyblyst.com\n\n#vuejs #vue2 #vite #markdown #aiagents"
+    },
+    "youtube": {
+      "title": "markstream-vue2-vite skill for AI agents: Teach your AI agent Vue 2 + Vite Markdown setup",
+      "description": "markstream-vue2-vite is an agent skill, a text file of instructions that an AI coding agent loads. It is for developers adding markstream-vue2 to a Vue 2 app built with Vite.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Tailwind or UnoCSS reset goes before Markstream CSS\n• Mermaid and KaTeX: bundled Vite workers over CDN\n• Live replies stream smoothly. Old history skips pacing.\n\nHow to set it up\n1. Confirm your project is Vue 2 with Vite-based tooling.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-vue2-vite\n3. Ask your AI coding agent to integrate markstream-vue2 using the skill.\n4. Have it install markstream-vue2 plus only the optional peers you need.\n5. Import markstream-vue2/index.css after your resets, including Tailwind or UnoCSS.\n6. If you need bundled workers, use Vite ?worker or ?worker&inline imports.\n7. Run the smallest useful Vite dev or build command to validate.\n\nYou know it worked when: Your Vite dev or build command succeeds and your Markdown renders with its styles applied.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me integrate markstream-vue2 into my Vue 2 + Vite app. First check my OS, then confirm this repo really uses Vue 2 with Vite-based tooling. Add the agent skill with: npx skills add Simon-He95/markstream-vue --skill markstream-vue2-vite (source: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite). Follow that skill. Install markstream-vue2 plus only the optional peers I need. Import markstream-vue2/index.css after any resets. Use bundled Vite worker imports if Mermaid or KaTeX need them. Keep html-policy safe and Mermaid strict mode on. Verify it works by running the smallest useful Vite dev or build command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#vuejs #vue2 #vite",
+      "tags": "markstream vue2 vite skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#vuejs",
+    "#vue2",
+    "#vite",
+    "#markdown",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about markstream-vue2-vite. It's a cheat sheet for your AI agent, not for you.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMVU",
+    "pinned_comment": "Comment MARKSTREAMVU for the link. Also, are you still on Vue 2: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite\nIt guides your AI agent through Vue 2 + Vite workers and CSS.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

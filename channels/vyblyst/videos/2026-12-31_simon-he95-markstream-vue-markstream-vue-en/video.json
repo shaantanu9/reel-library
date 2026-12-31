@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-vue-en",
+  "channel": "vyblyst",
+  "title": "markstream-vue skill for AI agents: Teach your AI agent streaming Markdown in Vue 3",
+  "language": "en",
+  "created": "2026-12-31T12:48:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-vue",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4ce67055bcd587300639b1eaa1cb8538d7cbcffc7789dc3fb2006c713d5053f4",
+    "bytes": 12359406,
+    "duration_s": 35.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI chat hijack your scroll: yes or no?\n\nmarkstream-vue is an agent skill that tells an AI coding agent how to add the markstream-vue streaming Markdown renderer to an app. It is for developers using plain Vue 3, typically with Vite, not Nuxt.\n\nWhat it does\n• Styles get imported explicitly, not by magic\n• Chat mode paces AI replies as they stream\n• Follows new text, you can still scroll up\n\nSetup in short\n1. Check that your project is Vue 3 and not Nuxt.\n2. Install the skill: npx skills add Simon-He95/markstream-vue --skill markstream-vue\n3. Ask your AI coding agent to add markstream-vue, installing only the optional peers your features need.\n4. Import markstream-vue/index.css after your resets. With Tailwind or UnoCSS, use @import 'markstream-vue/index.css' layer(components);\n\nComment MARKSTREAMVU and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue\nMore: vyblyst.com\n\n#vuejs #vue3 #aiagents #opensource #webdev"
+    },
+    "youtube": {
+      "title": "markstream-vue skill for AI agents: Teach your AI agent streaming Markdown in Vue 3",
+      "description": "markstream-vue is an agent skill that tells an AI coding agent how to add the markstream-vue streaming Markdown renderer to an app. It is for developers using plain Vue 3, typically with Vite, not Nuxt.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Styles get imported explicitly, not by magic\n• Chat mode paces AI replies as they stream\n• Follows new text, you can still scroll up\n\nHow to set it up\n1. Check that your project is Vue 3 and not Nuxt.\n2. Install the skill: npx skills add Simon-He95/markstream-vue --skill markstream-vue\n3. Ask your AI coding agent to add markstream-vue, installing only the optional peers your features need.\n4. Import markstream-vue/index.css after your resets. With Tailwind or UnoCSS, use @import 'markstream-vue/index.css' layer(components);\n5. Start with the content prop, and use mode=\"chat\" for AI chat or SSE output.\n6. For a non-virtual chat that follows new output, use useStickToBottom from markstream-vue/utils.\n7. Run a small dev, build or typecheck command to validate.\n\nYou know it worked when: Your AI reply renders as styled Markdown while streaming, and you can still scroll up to read earlier text.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add streaming Markdown to my app using the markstream-vue agent skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue\nFirst, check my OS and confirm this project is Vue 3 and not Nuxt. Then install the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-vue\nFollow the skill to install markstream-vue, adding only the optional peers I need. Import its CSS explicitly after my resets. Use the content prop with mode=\"chat\" for AI replies. Make the chat follow new output while preserving manual scrollback. Keep the safe HTML policy. Verify it works by running a dev, build or typecheck command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#vuejs #vue3 #aiagents",
+      "tags": "markstream vue skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#vuejs",
+    "#vue3",
+    "#aiagents",
+    "#opensource",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about markstream-vue. It's a skill that teaches your AI coding agent streaming Markdown.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMVU",
+    "pinned_comment": "Comment MARKSTREAMVU for the link. Does your AI chat hijack your scroll: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue\nIt guides your AI agent through streaming Markdown in Vue 3.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

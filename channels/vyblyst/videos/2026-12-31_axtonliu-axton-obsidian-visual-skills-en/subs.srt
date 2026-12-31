@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,437
+Still dragging boxes to make diagrams?
+
+2
+00:00:02,570 --> 00:00:05,039
+You know the idea, but drawing it takes forever
+
+3
+00:00:05,990 --> 00:00:09,829
+Obsidian Visual Skills: you describe it, Claude Code draws it
+
+4
+00:00:10,410 --> 00:00:14,292
+Open source (MIT) with 3,700+ GitHub stars
+
+5
+00:00:14,500 --> 00:00:17,981
+Mermaid charts with syntax error prevention built in
+
+6
+00:00:18,580 --> 00:00:21,880
+Turn an article into a Canvas mind map
+
+7
+00:00:22,670 --> 00:00:26,250
+Plain words to hand-drawn diagrams you can animate
+
+8
+00:00:26,760 --> 00:00:27,738
+Here's what it makes
+
+9
+00:00:28,510 --> 00:00:32,377
+2 commands to install. Save this for your next diagram
+
+10
+00:00:32,930 --> 00:00:35,771
+Comment AXTONOBSIDIA for the page · vyblyst.com
+

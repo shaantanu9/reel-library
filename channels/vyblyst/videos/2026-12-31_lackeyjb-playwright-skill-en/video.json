@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-lackeyjb-playwright-skill-en",
+  "channel": "vyblyst",
+  "title": "Playwright Skill for Claude Code: Let your coding agent write the browser test",
+  "language": "en",
+  "created": "2026-12-31T12:48:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-lackeyjb-playwright-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f24eef5d61f98a13bbaf8b323b204954f24fc535b39c66a2f3610eefe8863da0",
+    "bytes": 10843152,
+    "duration_s": 35.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still test by hand? Yes or no?\n\nPlaywright Skill is an Agent Skill that lets coding agents write and run Playwright browser automation. It is for developers and makers who want to test or automate web pages by asking their agent.\n\nWhat it does\n• Keep its scripts and rerun them anytime\n• Watch the browser click through your app live\n• You just ask. It writes custom code for it\n\nSetup in short\n1. Make sure Node.js is installed.\n2. Run: npx skills add lackeyjb/playwright-skill --skill playwright-skill --global --yes\n3. Open the installed skill directory.\n4. Run: npm run setup (this installs Playwright and Chromium).\n\nComment PLAYWRIGHTSK and I'll DM you the link and the full steps.\n\nhttps://github.com/lackeyjb/playwright-skill\nMore: vyblyst.com\n\n#playwright #webtesting #automation #claudecode #aiagents"
+    },
+    "youtube": {
+      "title": "Playwright Skill for Claude Code: Let your coding agent write the browser test",
+      "description": "Playwright Skill is an Agent Skill that lets coding agents write and run Playwright browser automation. It is for developers and makers who want to test or automate web pages by asking their agent.\n\nGet it: https://github.com/lackeyjb/playwright-skill\nOn VybLyst: https://vyblyst.com/saas/playwright-skill\n\nWhat it does\n• Keep its scripts and rerun them anytime\n• Watch the browser click through your app live\n• You just ask. It writes custom code for it\n\nHow to set it up\n1. Make sure Node.js is installed.\n2. Run: npx skills add lackeyjb/playwright-skill --skill playwright-skill --global --yes\n3. Open the installed skill directory.\n4. Run: npm run setup (this installs Playwright and Chromium).\n5. In Claude Code, run /help to confirm the skill is loaded.\n6. Ask your agent: \"Test if google.com loads\".\n\nYou know it worked when: A visible browser opens, loads google.com, and your agent reports the result.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up Playwright Skill for me from https://github.com/lackeyjb/playwright-skill. First check my operating system, whether Node.js is installed, and which coding agent I am using. Then install the skill with: npx skills add lackeyjb/playwright-skill --skill playwright-skill --global --yes. Next, find the installed skill directory and run npm run setup there to install Playwright and Chromium. Verify it works by confirming the skill is loaded and then running a simple browser task: test if google.com loads. Explain each step briefly, and if anything fails, show me the error and how you plan to fix it.\n\nGood to know\n• 3,390 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v5.0.0 (2026-08-11)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#playwright #webtesting #automation",
+      "tags": "playwright skill, playwright-skill github, claude code playwright, claude code testing, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#playwright",
+    "#webtesting",
+    "#automation",
+    "#claudecode",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about Playwright Skill. Your coding agent writes the browser test, then runs it.",
+  "links": {
+    "source": "https://github.com/lackeyjb/playwright-skill",
+    "listing": "https://vyblyst.com/saas/playwright-skill"
+  },
+  "engagement": {
+    "keyword": "PLAYWRIGHTSK",
+    "pinned_comment": "Comment PLAYWRIGHTSK for the link. Do you still test by hand: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's Playwright Skill: https://github.com/lackeyjb/playwright-skill\nYour coding agent writes and runs browser automation for you.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

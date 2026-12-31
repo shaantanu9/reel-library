@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-microsoft-skills-azure-ai-openai-dotnet-en",
+  "channel": "vyblyst",
+  "title": "azure-ai-openai-dotnet skill for AI agents: An agent skill for Azure OpenAI in .NET",
+  "language": "en",
+  "created": "2026-12-31T12:48:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-microsoft-skills-azure-ai-openai-dotnet",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d1618822853ce0590db75f2732b23e290d108f1b65057533f85741e143dc7c34",
+    "bytes": 10673988,
+    "duration_s": 35.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still use API keys in production?\n\nIt is an agent skill: a text file of instructions that an AI coding agent loads to work with the Azure OpenAI SDK for .NET. It is for .NET developers building chat, embeddings, image or audio features.\n\nWhat it does\n• Code to stream chat replies as they're written.\n• Answers from your own data, with citations.\n• Best: Entra ID sign-in, so production skips API keys.\n\nSetup in short\n1. In your project, run: npx skills add microsoft/skills --skill azure-ai-openai-dotnet\n2. Add the SDK: dotnet add package Azure.AI.OpenAI\n3. Set AZURE_OPENAI_ENDPOINT to your Azure OpenAI endpoint.\n4. Set AZURE_OPENAI_DEPLOYMENT_NAME to your model deployment name.\n\nComment AZUREAIOPENA and I'll DM you the link and the full steps.\n\nhttps://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet\nMore: vyblyst.com\n\n#dotnet #csharp #azureopenai #agentskills #aicoding"
+    },
+    "youtube": {
+      "title": "azure-ai-openai-dotnet skill for AI agents: An agent skill for Azure OpenAI in .NET",
+      "description": "It is an agent skill: a text file of instructions that an AI coding agent loads to work with the Azure OpenAI SDK for .NET. It is for .NET developers building chat, embeddings, image or audio features.\n\nGet it: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet\nOn VybLyst: https://vyblyst.com/saas/microsoft-skills\n\nWhat it does\n• Code to stream chat replies as they're written.\n• Answers from your own data, with citations.\n• Best: Entra ID sign-in, so production skips API keys.\n\nHow to set it up\n1. In your project, run: npx skills add microsoft/skills --skill azure-ai-openai-dotnet\n2. Add the SDK: dotnet add package Azure.AI.OpenAI\n3. Set AZURE_OPENAI_ENDPOINT to your Azure OpenAI endpoint.\n4. Set AZURE_OPENAI_DEPLOYMENT_NAME to your model deployment name.\n5. Choose sign-in: Microsoft Entra ID (recommended for production), or set AZURE_OPENAI_API_KEY for key auth.\n6. Open your AI coding agent and ask for a basic chat completion in C#.\n7. Run the code and check that a reply prints.\n\nYou know it worked when: Your program runs and prints a reply from your model deployment.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the azure-ai-openai-dotnet agent skill in my .NET project. The source is https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet. First, check my OS and confirm that .NET and npx work. Then install the skill with: npx skills add microsoft/skills --skill azure-ai-openai-dotnet. Add the SDK with: dotnet add package Azure.AI.OpenAI. Help me set AZURE_OPENAI_ENDPOINT and AZURE_OPENAI_DEPLOYMENT_NAME, and use Microsoft Entra ID sign-in instead of an API key where possible. Never put secrets in the code. Then write a small C# chat completion example that follows the skill. Verify it works by running it and showing me the reply. Explain each step briefly and ask before changing existing files.\n\nGood to know\n• 3,398 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#dotnet #csharp #azureopenai",
+      "tags": "azure ai openai dotnet skill, microsoft skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#dotnet",
+    "#csharp",
+    "#azureopenai",
+    "#agentskills",
+    "#aicoding"
+  ],
+  "alt_text": "Vertical video with captions about azure-ai-openai-dotnet. A skill is just a text file your agent loads.",
+  "links": {
+    "source": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet",
+    "listing": "https://vyblyst.com/saas/microsoft-skills"
+  },
+  "engagement": {
+    "keyword": "AZUREAIOPENA",
+    "pinned_comment": "Comment AZUREAIOPENA for the link, and tell me: API keys in production, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet\nIt gives your AI agent Azure OpenAI instructions for .NET.\nMore: vyblyst.com\nGot an open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

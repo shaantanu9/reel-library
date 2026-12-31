@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,756
+Still re-explaining Azure SDKs to your AI?
+
+2
+00:00:02,900 --> 00:00:06,249
+Your agent codes, yet misses your SDK's patterns
+
+3
+00:00:06,660 --> 00:00:10,639
+Your AI knows the patterns. Skills wake them up.
+
+4
+00:00:11,080 --> 00:00:14,525
+Open source, 3,000+ stars
+
+5
+00:00:14,830 --> 00:00:17,968
+Give your AI a role, like planner
+
+6
+00:00:18,580 --> 00:00:22,103
+Ready-made MCP setups for docs and GitHub
+
+7
+00:00:22,340 --> 00:00:25,619
+Pick only what you need from 174 skills
+
+8
+00:00:27,090 --> 00:00:27,872
+Here's a look
+
+9
+00:00:28,510 --> 00:00:31,578
+One command installs them. Save this.
+
+10
+00:00:32,260 --> 00:00:37,913
+Comment SKILLS. Claim your project on vyblyst.com
+

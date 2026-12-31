@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,838
+Still rebuilding your code's design system in Figma?
+
+2
+00:00:03,240 --> 00:00:07,282
+Your code moved on. Your Figma file didn't.
+
+3
+00:00:08,320 --> 00:00:13,865
+It teaches your AI agent what to build, and in what order
+
+4
+00:00:14,080 --> 00:00:18,351
+Its repo has 2,600+ stars
+
+5
+00:00:19,500 --> 00:00:23,196
+Ask for one component. It stays that small.
+
+6
+00:00:24,250 --> 00:00:27,554
+It updates only what drifted
+
+7
+00:00:28,340 --> 00:00:31,809
+Variables match your code, with light and dark modes
+
+8
+00:00:32,760 --> 00:00:35,595
+Comment FIGMAGENERAT and I'll DM you the page
+

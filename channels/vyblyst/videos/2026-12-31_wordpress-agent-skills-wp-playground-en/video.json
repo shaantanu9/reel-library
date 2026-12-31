@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-wordpress-agent-skills-wp-playground-en",
+  "channel": "vyblyst",
+  "title": "wp-playground skill for AI agents: Teach your AI agent WordPress Playground",
+  "language": "en",
+  "created": "2026-12-31T12:48:45+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-wordpress-agent-skills-wp-playground",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "40a1fbbaaed1a6ea9b57d776e2f6d6b5c719951c3af85daf2f1043619472d93a",
+    "bytes": 11792340,
+    "duration_s": 34.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you test more plugins or themes?\n\nwp-playground is an agent skill, a set of instructions that helps an AI coding agent pick the right WordPress Playground workflow. It's for WordPress developers who want disposable test sites, share links or debugging help.\n\nWhat it does\n• A share link for a browser preview\n• Local run stuck? It knows where to look, including Xdebug\n• Test your plugin on different WordPress and PHP versions\n\nSetup in short\n1. Check that Node.js 20.18 or newer and npm/npx are installed.\n2. In your project folder, run: npx skills add WordPress/agent-skills --skill wp-playground\n3. Open your AI coding agent in that project.\n4. Say what you want: a local run, share link, snapshot or debugging.\n\nComment WPPLAYGROUND and I'll DM you the link and the full steps.\n\nhttps://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground\nMore: vyblyst.com\n\n#wordpress #wordpressdev #aiagents #webdev #php"
+    },
+    "youtube": {
+      "title": "wp-playground skill for AI agents: Teach your AI agent WordPress Playground",
+      "description": "wp-playground is an agent skill, a set of instructions that helps an AI coding agent pick the right WordPress Playground workflow. It's for WordPress developers who want disposable test sites, share links or debugging help.\n\nGet it: https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground\nOn VybLyst: https://vyblyst.com/saas/wordpress-agent-skills\n\nWhat it does\n• A share link for a browser preview\n• Local run stuck? It knows where to look, including Xdebug\n• Test your plugin on different WordPress and PHP versions\n\nHow to set it up\n1. Check that Node.js 20.18 or newer and npm/npx are installed.\n2. In your project folder, run: npx skills add WordPress/agent-skills --skill wp-playground\n3. Open your AI coding agent in that project.\n4. Say what you want: a local run, share link, snapshot or debugging.\n5. Give the plugin or theme path, plus WordPress and PHP versions if they matter.\n6. Check the plugin, theme or page inside the Playground instance.\n7. Never point Playground at production data.\n\nYou know it worked when: Your plugin, theme or Blueprint changes show up inside the Playground instance.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the wp-playground agent skill from https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground. First, check my OS and confirm that Node.js 20.18 or newer and npm/npx are available. Then install the skill with: npx skills add WordPress/agent-skills --skill wp-playground. Read the skill's instructions and ask me whether I want a local CLI run, a share link, a snapshot or debugging. Ask for my plugin or theme path and the WordPress and PHP versions I care about. Use WordPress Playground only with disposable data, never production. Verify it works by checking that my plugin or theme loads in the Playground instance. Explain each step briefly.\n\nGood to know\n• 2,498 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#wordpress #wordpressdev #aiagents",
+      "tags": "wp playground skill, wordpress agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#wordpress",
+    "#wordpressdev",
+    "#aiagents",
+    "#webdev",
+    "#php"
+  ],
+  "alt_text": "Vertical video with captions about wp-playground. It's a text file that teaches your AI agent WordPress Playground.",
+  "links": {
+    "source": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground",
+    "listing": "https://vyblyst.com/saas/wordpress-agent-skills"
+  },
+  "engagement": {
+    "keyword": "WPPLAYGROUND",
+    "pinned_comment": "Comment WPPLAYGROUND for the link, or answer in one word: plugins or themes?",
+    "dm_reply": "Thanks! Here's wp-playground: https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-playground\nIt guides your AI agent to the right WordPress Playground workflow.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vshulcz-deja-vu-en",
+  "channel": "vyblyst",
+  "title": "deja-vu (open source): Your coding agent already saved that fix",
+  "language": "en",
+  "created": "2026-12-31T12:49:05+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vshulcz-deja-vu",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4626c3a8ac0bcff9b2ef6192ce5711652203e6bd60cebe93db94de41339b2217",
+    "bytes": 13834486,
+    "duration_s": 38.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\ndeja-vu is a local memory tool that indexes the session logs your coding agents already save on disk. It's for developers who use Claude Code, Codex, Cursor, OpenCode, Gemini CLI or other supported agents.\n\nWhat it does\n• Search sessions from before you installed it. No API key.\n• Hand unfinished work from Claude Code to Codex\n• Agent overwrote uncommitted code? You can often recover it.\n\nSetup in short\n1. On macOS or Linux with Homebrew, run: brew install deja-vu && deja install --auto\n2. On Windows, run: winget install vshulcz.deja-vu, then: deja install --auto\n3. Note that the install command wires MCP and hooks into detected agents, writes guidance files and builds the index.\n4. Search your history, for example: deja \"jwt refresh token\"\n\nComment DEJAVU and I'll DM you the link and the full steps.\n\nhttps://github.com/vshulcz/deja-vu\nMore: vyblyst.com\n\n#claudecode #codex #cursor #aicoding #opensource"
+    },
+    "youtube": {
+      "title": "deja-vu (open source): Your coding agent already saved that fix",
+      "description": "deja-vu is a local memory tool that indexes the session logs your coding agents already save on disk. It's for developers who use Claude Code, Codex, Cursor, OpenCode, Gemini CLI or other supported agents.\n\nGet it: https://github.com/vshulcz/deja-vu\nWebsite: https://vshulcz.github.io/deja-vu/\nOn VybLyst: https://vyblyst.com/saas/deja-vu\n\nWhat it does\n• Search sessions from before you installed it. No API key.\n• Hand unfinished work from Claude Code to Codex\n• Agent overwrote uncommitted code? You can often recover it.\n\nHow to set it up\n1. On macOS or Linux with Homebrew, run: brew install deja-vu && deja install --auto\n2. On Windows, run: winget install vshulcz.deja-vu, then: deja install --auto\n3. Note that the install command wires MCP and hooks into detected agents, writes guidance files and builds the index.\n4. Search your history, for example: deja \"jwt refresh token\"\n5. Run deja with no arguments to open interactive search.\n6. Run deja doctor to check which agents are wired.\n\nYou know it worked when: Searching a phrase from an old session with deja returns that session.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up deja-vu, a local memory tool for coding agents, from https://github.com/vshulcz/deja-vu. Check my OS first and read the README. On macOS or Linux with Homebrew, the install command is: brew install deja-vu && deja install --auto. On Windows, use: winget install vshulcz.deja-vu, then deja install --auto. Before running anything, tell me which agent configs, hooks and guidance files it will change, and wait for my approval. Then verify it works by running deja doctor and searching for a phrase from one of my past sessions. Explain each step briefly.\n\nGood to know\n• 2,063 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.27.0 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#claudecode #codex #cursor",
+      "tags": "deja vu, deja-vu github, gemini api tutorial, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#codex",
+    "#cursor",
+    "#aicoding",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about deja-vu. Your agents already keep a diary, and this searches it.",
+  "links": {
+    "source": "https://github.com/vshulcz/deja-vu",
+    "homepage": "https://vshulcz.github.io/deja-vu/",
+    "listing": "https://vyblyst.com/saas/deja-vu"
+  },
+  "engagement": {
+    "keyword": "DEJAVU",
+    "pinned_comment": "Comment DEJAVU for the link. Which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's deja-vu: https://github.com/vshulcz/deja-vu\nIt searches the coding-agent sessions already on your disk.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,681
+No official API? Someone may have solved it.
+
+2
+00:00:03,240 --> 00:00:06,856
+You want local control of your smart plug. No official way.
+
+3
+00:00:07,990 --> 00:00:12,527
+find-reverse-engineered: your AI agent searches 17,000+ reverse-engineered projects
+
+4
+00:00:13,080 --> 00:00:16,486
+Its repo has 2,000+ stars. You're early.
+
+5
+00:00:17,500 --> 00:00:20,941
+Search a product, filter by language or stars
+
+6
+00:00:21,580 --> 00:00:25,483
+Your agent skips archived tools and favors recent updates
+
+7
+00:00:25,670 --> 00:00:29,713
+Before using anything, it reads install and login steps
+
+8
+00:00:30,090 --> 00:00:32,845
+Comment FINDREVERSEE and I'll DM you the page
+

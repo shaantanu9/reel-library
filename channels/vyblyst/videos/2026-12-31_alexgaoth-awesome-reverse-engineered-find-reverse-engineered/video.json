@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-alexgaoth-awesome-reverse-engineered-find-reverse-engineered",
+  "channel": "vyblyst",
+  "title": "find-reverse-engineered skill: No official API? Let your AI agent search for one that works",
+  "language": "en",
+  "created": "2026-12-31T12:48:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-alexgaoth-awesome-reverse-engineered-find-reverse-engineered",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "30cf3f4056992f82986155c9e6e170cf43b85b7d36189269e072599537a28977",
+    "bytes": 12067185,
+    "duration_s": 33.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which app or device? One word.\n\nIt's an agent skill that searches an index of 17,000+ open-source reverse-engineered projects. It's for developers and makers who need to work with an app, device or file format that has no official API or only a limited one.\n\nWhat it does\n• Search a product, filter by language or stars\n• Your agent skips archived tools and favors recent updates\n• Before using anything, it reads install and login steps\n\nSetup in short\n1. Install the skill: npx skills add alexgaoth/awesome-reverse-engineered --skill find-reverse-engineered\n2. Open the skill folder (the one with SKILL.md) and run a first search: python3 scripts/re_index.py search tuya local\n3. The first run downloads the index and caches it for 24 hours.\n4. Pick a project that does your exact job, isn't archived, was updated recently and has a suitable license.\n\nComment FINDREVERSEE and I'll DM you the link and the full steps.\n\nhttps://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered\nMore: vyblyst.com\n\n#opensource #reverseengineering #aiagents #claudecode #developers"
+    },
+    "youtube": {
+      "title": "find-reverse-engineered skill: No official API? Let your AI agent search for one that works",
+      "description": "It's an agent skill that searches an index of 17,000+ open-source reverse-engineered projects. It's for developers and makers who need to work with an app, device or file format that has no official API or only a limited one.\n\nGet it: https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered\nOn VybLyst: https://vyblyst.com/saas/awesome-reverse-engineered\n\nWhat it does\n• Search a product, filter by language or stars\n• Your agent skips archived tools and favors recent updates\n• Before using anything, it reads install and login steps\n\nHow to set it up\n1. Install the skill: npx skills add alexgaoth/awesome-reverse-engineered --skill find-reverse-engineered\n2. Open the skill folder (the one with SKILL.md) and run a first search: python3 scripts/re_index.py search tuya local\n3. The first run downloads the index and caches it for 24 hours.\n4. Pick a project that does your exact job, isn't archived, was updated recently and has a suitable license.\n5. Read about it first: python3 scripts/re_index.py info owner/repo (replace owner/repo with your pick).\n6. Read the code before running it, and use it only with your own accounts, devices and data.\n\nYou know it worked when: A search for \"tuya local\" returns matching projects from the index.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the find-reverse-engineered agent skill for me. Source: https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered\nCheck my OS first, and check that Python 3 and npx are available. Then install it with: npx skills add alexgaoth/awesome-reverse-engineered --skill find-reverse-engineered\nVerify it works by running a search for \"tuya local\" with the skill's scripts/re_index.py and showing me the results. Then ask what app, device or file format I need. Check for an official API first. Warn me about terms of use and account risks, and don't use my credentials in any tool you haven't read. Explain each step briefly.\n\nGood to know\n• 2,038 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #reverseengineering #aiagents",
+      "tags": "find reverse engineered skill, awesome-reverse-engineered github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#reverseengineering",
+    "#aiagents",
+    "#claudecode",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about find-reverse-engineered. It lets your AI agent search seventeen thousand reverse-engineered projects.",
+  "links": {
+    "source": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered",
+    "listing": "https://vyblyst.com/saas/awesome-reverse-engineered"
+  },
+  "engagement": {
+    "keyword": "FINDREVERSEE",
+    "pinned_comment": "Comment FINDREVERSEE for the link. And which app or device would you pick, in one word?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered\nIt helps your agent find tools when there's no official API.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

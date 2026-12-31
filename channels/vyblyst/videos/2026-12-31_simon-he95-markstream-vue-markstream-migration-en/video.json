@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-migration-en",
+  "channel": "vyblyst",
+  "title": "markstream-migration skill for AI agents: Swap your Markdown renderer without guessing",
+  "language": "en",
+  "created": "2026-12-31T12:48:28+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-migration",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "180da446266edc700aa4fac587648f23e4504adc987e8444e79ab879ff1dae43",
+    "bytes": 12167753,
+    "duration_s": 33.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which Markdown renderer do you use today?\n\nmarkstream-migration is an agent skill that guides an AI coding agent through moving an existing Markdown renderer to Markstream, or upgrading markstream-vue 1.x to 2.x. It is for developers whose app already renders Markdown.\n\nWhat it does\n• Every call site to touch, listed\n• Swap first, keep what users see, extras later\n• It flags what won't match, no fake parity\n\nSetup in short\n1. Open a terminal in the project that already renders Markdown.\n2. Run: npx skills add Simon-He95/markstream-vue --skill markstream-migration\n3. Ask your AI coding agent to use the markstream-migration skill.\n4. Have it inspect package.json, the lockfile, imports and renderer props to choose the route.\n\nComment MARKSTREAMMI and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-migration\nMore: vyblyst.com\n\n#markdown #vuejs #reactjs #webdev #opensource"
+    },
+    "youtube": {
+      "title": "markstream-migration skill for AI agents: Swap your Markdown renderer without guessing",
+      "description": "markstream-migration is an agent skill that guides an AI coding agent through moving an existing Markdown renderer to Markstream, or upgrading markstream-vue 1.x to 2.x. It is for developers whose app already renders Markdown.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-migration\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Every call site to touch, listed\n• Swap first, keep what users see, extras later\n• It flags what won't match, no fake parity\n\nHow to set it up\n1. Open a terminal in the project that already renders Markdown.\n2. Run: npx skills add Simon-He95/markstream-vue --skill markstream-migration\n3. Ask your AI coding agent to use the markstream-migration skill.\n4. Have it inspect package.json, the lockfile, imports and renderer props to choose the route.\n5. Review its list of call sites, custom renderers, plugins and HTML rules.\n6. Let it swap the renderer or upgrade the version before adding new features.\n7. Run the smallest relevant tests or build, then review the remaining TODOs.\n\nYou know it worked when: The relevant tests or build pass, your Markdown renders as expected, and any gaps are listed as TODOs.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the markstream-migration agent skill in this project. Source: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-migration . First, check my OS and tools. Then install it with: npx skills add Simon-He95/markstream-vue --skill markstream-migration . Load the skill and inspect package.json, the lockfile, imports and renderer props before changing any code. Tell me whether this is a move from another renderer or a markstream-vue 1.x to 2.x upgrade. List every file you expect to touch and wait for my approval. Preserve current behavior and HTML safety rules, and flag anything that won't match. Verify it works by running the smallest relevant tests or build. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#markdown #vuejs #reactjs",
+      "tags": "markstream migration skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#markdown",
+    "#vuejs",
+    "#reactjs",
+    "#webdev",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about markstream-migration. It's a playbook that teaches your AI agent to move you to Markstream.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-migration",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMMI",
+    "pinned_comment": "Comment MARKSTREAMMI for the link, and tell me: which Markdown renderer do you use?",
+    "dm_reply": "Thanks! Here's markstream-migration: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-migration\nIt guides your AI agent through moving to Markstream while preserving behavior.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

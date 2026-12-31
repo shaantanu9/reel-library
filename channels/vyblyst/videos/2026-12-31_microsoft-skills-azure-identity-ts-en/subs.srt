@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,497
+Still explaining Azure logins to your AI?
+
+2
+00:00:02,900 --> 00:00:06,337
+You ask for sign-in code, then double-check every line.
+
+3
+00:00:06,660 --> 00:00:11,125
+azure-identity-ts: a cheat sheet your AI reads for Azure logins
+
+4
+00:00:11,740 --> 00:00:15,357
+Few know it yet. Its repo has 3,300+ stars.
+
+5
+00:00:16,160 --> 00:00:19,948
+First: browser and device code login examples
+
+6
+00:00:20,250 --> 00:00:24,767
+Then: a backup plan, managed identity, then Azure CLI
+
+7
+00:00:25,000 --> 00:00:29,853
+Best: managed identity means no secrets to manage in production
+
+8
+00:00:30,090 --> 00:00:32,799
+Comment AZUREIDENTIT for the page · vyblyst.com
+

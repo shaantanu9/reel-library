@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-nuxt-en",
+  "channel": "vyblyst",
+  "title": "markstream-nuxt skill for AI agents: Streaming AI chat Markdown in Nuxt, set up by your agent",
+  "language": "en",
+  "created": "2026-12-31T12:48:31+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-nuxt",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d7a0abcf72c222dfcd09e0f72c9b0577d8746f7d4cdb52f1257bf5aed8379adf",
+    "bytes": 12223673,
+    "duration_s": 34.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which Nuxt are you on: 3 or 4?\n\nmarkstream-nuxt is an agent skill, a text file of instructions your AI coding agent loads to integrate markstream-vue into a Nuxt 3 or 4 app. It's for developers who need SSR-safe streaming Markdown, such as in AI chat.\n\nWhat it does\n• 1. Browser-only extras stay on the client\n• 2. Chat mode paces your AI replies\n• 3. Auto streaming waits for mount: no mismatch from pacing\n\nSetup in short\n1. Confirm your app runs Nuxt 3 or Nuxt 4.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-nuxt\n3. Ask your agent to install markstream-vue with only the optional peers your features need.\n4. Keep browser-only peers behind client-only wrappers, .client plugins or guarded setup paths.\n\nComment MARKSTREAMNU and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-nuxt\nMore: vyblyst.com\n\n#nuxt #vuejs #webdev #aicoding #markdown"
+    },
+    "youtube": {
+      "title": "markstream-nuxt skill for AI agents: Streaming AI chat Markdown in Nuxt, set up by your agent",
+      "description": "markstream-nuxt is an agent skill, a text file of instructions your AI coding agent loads to integrate markstream-vue into a Nuxt 3 or 4 app. It's for developers who need SSR-safe streaming Markdown, such as in AI chat.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-nuxt\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• 1. Browser-only extras stay on the client\n• 2. Chat mode paces your AI replies\n• 3. Auto streaming waits for mount: no mismatch from pacing\n\nHow to set it up\n1. Confirm your app runs Nuxt 3 or Nuxt 4.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-nuxt\n3. Ask your agent to install markstream-vue with only the optional peers your features need.\n4. Keep browser-only peers behind client-only wrappers, .client plugins or guarded setup paths.\n5. Import markstream-vue/index.css from a client-safe app shell or plugin.\n6. Start with content, and use mode=\"chat\" for AI chat or SSE output.\n7. Check it with the smallest relevant Nuxt dev, build or typecheck command.\n\nYou know it worked when: Your Nuxt dev, build or typecheck passes, and streamed Markdown renders styled without a hydration mismatch.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up streaming Markdown in my Nuxt app using the markstream-nuxt agent skill from https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-nuxt. First check my OS and confirm this project uses Nuxt 3 or Nuxt 4. Then add the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-nuxt. Follow its workflow: install markstream-vue with only the optional peers my features need, keep browser-only code client-side, import markstream-vue/index.css from a client-safe place, and use mode=\"chat\" for AI replies. Keep the safe HTML policy. Verify it works by running the smallest relevant Nuxt dev, build or typecheck command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#nuxt #vuejs #webdev",
+      "tags": "markstream nuxt skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#nuxt",
+    "#vuejs",
+    "#webdev",
+    "#aicoding",
+    "#markdown"
+  ],
+  "alt_text": "Vertical video with captions about markstream-nuxt. It's a text file that teaches your AI agent streaming Markdown in Nuxt.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-nuxt",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMNU",
+    "pinned_comment": "Comment MARKSTREAMNU for the link. And tell me: Nuxt 3 or 4?",
+    "dm_reply": "Thanks! Here's markstream-nuxt: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-nuxt\nIt guides your AI agent through SSR-safe streaming Markdown in Nuxt.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

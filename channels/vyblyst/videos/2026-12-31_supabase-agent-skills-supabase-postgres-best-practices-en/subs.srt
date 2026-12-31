@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,632
+AI writing your SQL? Give it rules.
+
+2
+00:00:02,900 --> 00:00:06,052
+One new table... what did your agent miss?
+
+3
+00:00:07,660 --> 00:00:11,775
+supabase-postgres-best-practices: Supabase's Postgres rulebook for your AI agent
+
+4
+00:00:12,410 --> 00:00:16,174
+Few know it yet: MIT repo, 3,000+ stars
+
+5
+00:00:16,830 --> 00:00:21,010
+First: rules for schemas and column types
+
+6
+00:00:21,250 --> 00:00:25,291
+Query crawling? Rules for indexes and EXPLAIN plans
+
+7
+00:00:26,000 --> 00:00:30,100
+Users seeing rows that aren't theirs? RLS is covered
+
+8
+00:00:30,760 --> 00:00:33,546
+Comment SUPABASEPOST for the page · vyblyst.com
+

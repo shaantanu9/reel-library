@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-vue2-en",
+  "channel": "vyblyst",
+  "title": "markstream-vue2 skill for AI agents: Streaming Markdown in Vue 2, set up by your AI agent",
+  "language": "en",
+  "created": "2026-12-31T12:48:39+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-vue2",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6e15cbb559a45d555da727143f0365c89a0b8ce4c846faed05eb9307bd27213d",
+    "bytes": 12042926,
+    "duration_s": 35.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Is your app on Vue 2.6 or 2.7?\n\nmarkstream-vue2 is an agent skill: a text file of instructions that guides an AI coding agent through adding streaming Markdown to a Vue app. It's for developers working on Vue 2.6 or 2.7.\n\nWhat it does\n• Composition API package only if Vue 2.6 needs it\n• Styles imported after your CSS resets\n• Live replies stream smoothly, old history just fades in\n\nSetup in short\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-vue2\n2. Ask your agent to confirm the app uses Vue 2.6 or 2.7. For Vue CLI / Webpack 4, prefer markstream-vue2-cli. For Vite worker imports, prefer markstream-vue2-vite.\n3. Have it install markstream-vue2. Add @vue/composition-api only if a Vue 2.6 app uses Composition API patterns.\n4. Import markstream-vue2/index.css after your CSS resets.\n\nComment MARKSTREAMVU and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2\nMore: vyblyst.com\n\n#vuejs #vue2 #markdown #aiagents #aichat"
+    },
+    "youtube": {
+      "title": "markstream-vue2 skill for AI agents: Streaming Markdown in Vue 2, set up by your AI agent",
+      "description": "markstream-vue2 is an agent skill: a text file of instructions that guides an AI coding agent through adding streaming Markdown to a Vue app. It's for developers working on Vue 2.6 or 2.7.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Composition API package only if Vue 2.6 needs it\n• Styles imported after your CSS resets\n• Live replies stream smoothly, old history just fades in\n\nHow to set it up\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-vue2\n2. Ask your agent to confirm the app uses Vue 2.6 or 2.7. For Vue CLI / Webpack 4, prefer markstream-vue2-cli. For Vite worker imports, prefer markstream-vue2-vite.\n3. Have it install markstream-vue2. Add @vue/composition-api only if a Vue 2.6 app uses Composition API patterns.\n4. Import markstream-vue2/index.css after your CSS resets.\n5. Render with MarkdownRender and pass your text as content. For chat, use smooth streaming while replies arrive and turn it off for history.\n6. Keep html-policy set to safe and Mermaid strict mode on.\n7. Run the smallest useful dev or build command to check the result.\n\nYou know it worked when: Your dev or build command succeeds and Markdown renders correctly in your Vue 2 app.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up streaming Markdown in my Vue 2 app using the markstream-vue2 agent skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2\nFirst check my OS, Vue version and build tool. If I use Vue CLI / Webpack 4 or Vite worker imports, tell me which variant fits better. Install the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-vue2\nThen follow it. Add @vue/composition-api only if needed, import markstream-vue2/index.css after my resets, and render with MarkdownRender. Keep the safe HTML policy and Mermaid strict mode. Verify it works by running the smallest useful dev or build command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#vuejs #vue2 #markdown",
+      "tags": "markstream vue2 skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#vuejs",
+    "#vue2",
+    "#markdown",
+    "#aiagents",
+    "#aichat"
+  ],
+  "alt_text": "Vertical video with captions about markstream-vue2. It's a text file that teaches AI agents Vue 2 streaming Markdown.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMVU",
+    "pinned_comment": "Comment MARKSTREAMVU for the link. And tell me: Vue 2.6 or 2.7?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2\nIt guides your AI agent through streaming Markdown setup in Vue 2.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

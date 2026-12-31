@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,549
+Still building WordPress test sites by hand?
+
+2
+00:00:02,900 --> 00:00:06,830
+You want to test one plugin. Suddenly, a whole server.
+
+3
+00:00:07,990 --> 00:00:11,874
+wp-playground: a text file that teaches your AI agent WordPress Playground
+
+4
+00:00:12,410 --> 00:00:15,970
+Few know it yet. Its repo has 2,400+ stars
+
+5
+00:00:16,830 --> 00:00:20,001
+First: a share link for a browser preview
+
+6
+00:00:21,250 --> 00:00:25,301
+Local run stuck? It knows where to look, including Xdebug
+
+7
+00:00:26,340 --> 00:00:30,552
+Test your plugin on different WordPress and PHP versions
+
+8
+00:00:31,090 --> 00:00:33,956
+Comment WPPLAYGROUND for the page · vyblyst.com
+

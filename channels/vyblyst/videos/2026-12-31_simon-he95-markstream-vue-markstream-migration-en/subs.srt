@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,039
+Scared to swap your Markdown renderer?
+
+2
+00:00:02,570 --> 00:00:07,063
+One library swap, and your custom blocks act differently
+
+3
+00:00:07,320 --> 00:00:12,386
+markstream-migration: a playbook for your AI agent to move to Markstream
+
+4
+00:00:12,740 --> 00:00:16,691
+You're early. Repo: 3,000+ stars, MIT licensed
+
+5
+00:00:16,830 --> 00:00:20,040
+First: every call site to touch, listed
+
+6
+00:00:20,920 --> 00:00:25,184
+Then: swap first, keep what users see, extras later
+
+7
+00:00:26,000 --> 00:00:29,596
+And: it flags what won't match, no fake parity
+
+8
+00:00:30,760 --> 00:00:33,345
+Comment MARKSTREAMMI and I'll DM you the page
+

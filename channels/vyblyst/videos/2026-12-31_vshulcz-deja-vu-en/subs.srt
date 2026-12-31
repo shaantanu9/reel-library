@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,493
+Your coding agent already saved that fix
+
+2
+00:00:02,900 --> 00:00:05,920
+You fixed it last week. Your new chat has no clue.
+
+3
+00:00:07,320 --> 00:00:11,050
+Meet deja-vu: your agents keep a diary. This searches it.
+
+4
+00:00:12,080 --> 00:00:15,337
+Still early: 2,000+ stars, open source (MIT)
+
+5
+00:00:15,830 --> 00:00:19,282
+Search sessions from before you installed it. No API key.
+
+6
+00:00:19,920 --> 00:00:22,907
+Hand unfinished work from Claude Code to Codex
+
+7
+00:00:23,670 --> 00:00:27,285
+Agent overwrote uncommitted code? You can often recover it.
+
+8
+00:00:28,090 --> 00:00:30,288
+Type a few words, find that old session
+
+9
+00:00:31,510 --> 00:00:34,461
+One command to install. Save this for later.
+
+10
+00:00:35,260 --> 00:00:37,728
+Comment DEJAVU for the page · vyblyst.com
+

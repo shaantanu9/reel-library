@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,763
+Streaming AI replies in React? Stop guessing.
+
+2
+00:00:02,900 --> 00:00:06,504
+You add AI chat, then your agent guesses Markdown streaming.
+
+3
+00:00:07,320 --> 00:00:12,053
+markstream-react: a cheat sheet your AI agent reads first.
+
+4
+00:00:12,410 --> 00:00:16,429
+Its repo: 3,000+ stars, MIT licensed.
+
+5
+00:00:16,830 --> 00:00:20,588
+First: where Next.js needs client-only code.
+
+6
+00:00:20,920 --> 00:00:25,056
+Then: HTML and Mermaid stay in safe mode by default.
+
+7
+00:00:25,340 --> 00:00:29,006
+And: live replies stream smoothly, old messages skip pacing.
+
+8
+00:00:29,420 --> 00:00:32,041
+Comment MARKSTREAMRE for the page. vyblyst.com
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,756
+Still explaining WordPress security to your AI?
+
+2
+00:00:02,900 --> 00:00:05,800
+You ask for a plugin, then spot a missing nonce check
+
+3
+00:00:06,990 --> 00:00:11,174
+wp-plugin-development: plugin rules for your AI. Nonces aren't permission checks.
+
+4
+00:00:11,740 --> 00:00:15,300
+Few know it yet. Its repo has 2,400+ stars
+
+5
+00:00:16,160 --> 00:00:20,450
+1. Options go through the Settings API
+
+6
+00:00:20,580 --> 00:00:24,619
+2. Uninstall removes intended data, and nothing else
+
+7
+00:00:25,000 --> 00:00:29,294
+3. Nonces, permission checks, sanitizing, escaping, safer SQL
+
+8
+00:00:29,760 --> 00:00:32,671
+Comment WPPLUGINDEVE and I'll DM you the page
+

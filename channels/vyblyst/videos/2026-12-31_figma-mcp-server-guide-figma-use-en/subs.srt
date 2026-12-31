@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,189
+Your AI keeps fumbling Figma edits?
+
+2
+00:00:02,570 --> 00:00:05,888
+One small change, and your agent throws errors.
+
+3
+00:00:06,990 --> 00:00:10,958
+figma-use: a rulebook your AI loads before touching Figma.
+
+4
+00:00:11,410 --> 00:00:14,980
+Still early: the repo it's from has 2,600+ stars.
+
+5
+00:00:15,500 --> 00:00:19,563
+1. It tells your agent to reuse matching components.
+
+6
+00:00:19,920 --> 00:00:24,004
+2. Load fonts first, then edit text. Fewer errors.
+
+7
+00:00:24,340 --> 00:00:27,917
+3. Your agent confirms the right layer before editing.
+
+8
+00:00:28,760 --> 00:00:31,121
+Comment FIGMAUSE and I'll DM you the page.
+

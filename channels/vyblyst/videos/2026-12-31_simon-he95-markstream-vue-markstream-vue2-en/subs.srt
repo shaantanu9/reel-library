@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,342
+Still on Vue 2 and building AI chat?
+
+2
+00:00:03,240 --> 00:00:07,061
+AI replies streaming as Markdown, but your app runs Vue 2
+
+3
+00:00:07,990 --> 00:00:12,943
+markstream-vue2: a text file teaching AI agents Vue 2 streaming Markdown
+
+4
+00:00:13,080 --> 00:00:17,099
+Its repo: 3,000+ stars, MIT licensed
+
+5
+00:00:17,500 --> 00:00:22,801
+Composition API package only if Vue 2.6 needs it
+
+6
+00:00:23,250 --> 00:00:26,867
+Styles imported after your CSS resets
+
+7
+00:00:27,000 --> 00:00:31,145
+Live replies stream smoothly, old history just fades in
+
+8
+00:00:32,090 --> 00:00:34,895
+Comment MARKSTREAMVU for the page · vyblyst.com
+

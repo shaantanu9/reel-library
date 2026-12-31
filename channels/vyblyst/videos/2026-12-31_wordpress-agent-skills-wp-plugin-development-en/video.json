@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-wordpress-agent-skills-wp-plugin-development-en",
+  "channel": "vyblyst",
+  "title": "wp-plugin-development skill for AI agents: Teach your AI agent WordPress plugin rules",
+  "language": "en",
+  "created": "2026-12-31T12:48:43+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-wordpress-agent-skills-wp-plugin-development",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c639ec22ae6df27d2ded279b2a54a90ee1d910a52bd1dfc0290bb2ab7097138a",
+    "bytes": 10512010,
+    "duration_s": 33.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI check permissions: yes or no?\n\nwp-plugin-development is an agent skill: instructions an AI coding agent loads for WordPress plugin work. It is for developers building, fixing or packaging plugins.\n\nWhat it does\n• 1. Options go through the Settings API\n• 2. Uninstall removes intended data, and nothing else\n• 3. Nonces, permission checks, sanitizing, escaping, safer SQL\n\nSetup in short\n1. Open a terminal in your plugin project.\n2. Run: npx skills add WordPress/agent-skills --skill wp-plugin-development\n3. Open the project in your AI coding agent and ask it to use the wp-plugin-development skill.\n4. Tell it the main plugin file, single site or multisite, and your target WordPress and PHP versions.\n\nComment WPPLUGINDEVE and I'll DM you the link and the full steps.\n\nhttps://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development\nMore: vyblyst.com\n\n#WordPress #WordPressPlugin #WebDev #PHP #AIagents"
+    },
+    "youtube": {
+      "title": "wp-plugin-development skill for AI agents: Teach your AI agent WordPress plugin rules",
+      "description": "wp-plugin-development is an agent skill: instructions an AI coding agent loads for WordPress plugin work. It is for developers building, fixing or packaging plugins.\n\nGet it: https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development\nOn VybLyst: https://vyblyst.com/saas/wordpress-agent-skills\n\nWhat it does\n• 1. Options go through the Settings API\n• 2. Uninstall removes intended data, and nothing else\n• 3. Nonces, permission checks, sanitizing, escaping, safer SQL\n\nHow to set it up\n1. Open a terminal in your plugin project.\n2. Run: npx skills add WordPress/agent-skills --skill wp-plugin-development\n3. Open the project in your AI coding agent and ask it to use the wp-plugin-development skill.\n4. Tell it the main plugin file, single site or multisite, and your target WordPress and PHP versions.\n5. Ask it to locate the plugin and review its structure, lifecycle hooks, settings and security.\n6. Check that the plugin activates without notices, settings save correctly and uninstall removes only intended data.\n7. Run your repo's lint and tests, such as PHPUnit or PHPCS, if present.\n\nYou know it worked when: Your agent can read the wp-plugin-development skill and refers to its guidance when reviewing your plugin.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the wp-plugin-development agent skill from https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development. First, check my operating system and whether the tools needed to run npx are available. Then install it with: npx skills add WordPress/agent-skills --skill wp-plugin-development. Verify it works by confirming the skill files are present and that you can read them. Next, ask me for my main plugin file, whether it runs on single site or multisite, and my target WordPress and PHP versions. Use the skill to review structure, hooks, uninstall behavior, settings and security. Explain each step briefly, and ask before changing my code.\n\nGood to know\n• 2,498 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#WordPress #WordPressPlugin #WebDev",
+      "tags": "wp plugin development skill, wordpress agent-skills, claude code security, claude code security review, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#WordPress",
+    "#WordPressPlugin",
+    "#WebDev",
+    "#PHP",
+    "#AIagents"
+  ],
+  "alt_text": "Vertical video with captions about wp-plugin-development. Nonces aren't permission checks.",
+  "links": {
+    "source": "https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development",
+    "listing": "https://vyblyst.com/saas/wordpress-agent-skills"
+  },
+  "engagement": {
+    "keyword": "WPPLUGINDEVE",
+    "pinned_comment": "Comment WPPLUGINDEVE for the link. Does your AI check permissions: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-plugin-development\nIt gives your AI agent WordPress plugin and security guidance.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

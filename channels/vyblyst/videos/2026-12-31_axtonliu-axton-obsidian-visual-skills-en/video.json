@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-axtonliu-axton-obsidian-visual-skills-en",
+  "channel": "vyblyst",
+  "title": "axton-obsidian-visual-skills for Claude Code: Describe it, and Claude Code draws the diagram",
+  "language": "en",
+  "created": "2026-12-31T12:49:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-axtonliu-axton-obsidian-visual-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4d876b82b3c4f09df35a3ff23548e70e82ff06c98193402f5e6498d55d524c66",
+    "bytes": 11874162,
+    "duration_s": 36.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you use most: Canvas, Excalidraw or Mermaid?\n\nA pack of Claude Code skills that generates Canvas, Excalidraw and Mermaid diagrams from text. It's for Obsidian users and anyone who wants diagrams without drawing them by hand, and the author marks it as experimental.\n\nWhat it does\n• Mermaid charts with syntax error prevention built in\n• Turn an article into a Canvas mind map\n• Plain words to hand-drawn diagrams you can animate\n\nSetup in short\n1. Install the Claude Code CLI and Obsidian. For Excalidraw diagrams, also add the Excalidraw plugin in Obsidian.\n2. In Claude Code, run: /plugin marketplace add axtonliu/axton-obsidian-visual-skills\n3. Then run: /plugin install obsidian-visual-skills\n4. Restart Claude Code to load the skills.\n\nComment AXTONOBSIDIA and I'll DM you the link and the full steps.\n\nhttps://github.com/axtonliu/axton-obsidian-visual-skills\nMore: vyblyst.com\n\n#Obsidian #ClaudeCode #Excalidraw #Mermaid #OpenSource"
+    },
+    "youtube": {
+      "title": "axton-obsidian-visual-skills for Claude Code: Describe it, and Claude Code draws the diagram",
+      "description": "A pack of Claude Code skills that generates Canvas, Excalidraw and Mermaid diagrams from text. It's for Obsidian users and anyone who wants diagrams without drawing them by hand, and the author marks it as experimental.\n\nGet it: https://github.com/axtonliu/axton-obsidian-visual-skills\nOn VybLyst: https://vyblyst.com/saas/axton-obsidian-visual-skills\n\nWhat it does\n• Mermaid charts with syntax error prevention built in\n• Turn an article into a Canvas mind map\n• Plain words to hand-drawn diagrams you can animate\n\nHow to set it up\n1. Install the Claude Code CLI and Obsidian. For Excalidraw diagrams, also add the Excalidraw plugin in Obsidian.\n2. In Claude Code, run: /plugin marketplace add axtonliu/axton-obsidian-visual-skills\n3. Then run: /plugin install obsidian-visual-skills\n4. Restart Claude Code to load the skills.\n5. Ask for a diagram, for example: \"Create an Excalidraw flowchart showing the CI/CD pipeline\".\n6. Open the generated file in Obsidian.\n\nYou know it worked when: You ask for a flowchart, and the generated file opens as a diagram in Obsidian.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Claude Code skills pack from https://github.com/axtonliu/axton-obsidian-visual-skills so I can generate Canvas, Excalidraw and Mermaid diagrams from text. First check my OS and confirm that Claude Code and Obsidian are installed. For Excalidraw, check that the Obsidian Excalidraw plugin is installed. The README's recommended install is these two Claude Code commands: /plugin marketplace add axtonliu/axton-obsidian-visual-skills and then /plugin install obsidian-visual-skills. Tell me when to restart Claude Code. Verify it works by creating a small Excalidraw flowchart that I can open in Obsidian. Explain each step briefly, and ask me before changing any files.\n\nGood to know\n• 3,711 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.2.1 (2026-02-12)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Obsidian #ClaudeCode #Excalidraw",
+      "tags": "axton obsidian visual skills, axton-obsidian-visual-skills github, claude code obsidian, claude code obsidian second brain, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Obsidian",
+    "#ClaudeCode",
+    "#Excalidraw",
+    "#Mermaid",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about axton-obsidian-visual-skills. You describe it, and Claude Code draws it.",
+  "links": {
+    "source": "https://github.com/axtonliu/axton-obsidian-visual-skills",
+    "listing": "https://vyblyst.com/saas/axton-obsidian-visual-skills"
+  },
+  "engagement": {
+    "keyword": "AXTONOBSIDIA",
+    "pinned_comment": "Comment AXTONOBSIDIA for the link. And tell me in one word: Canvas, Excalidraw or Mermaid?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/axtonliu/axton-obsidian-visual-skills\nIt turns text into Canvas, Excalidraw and Mermaid diagrams with Claude Code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

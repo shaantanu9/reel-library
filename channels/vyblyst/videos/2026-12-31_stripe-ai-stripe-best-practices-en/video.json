@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-stripe-ai-stripe-best-practices-en",
+  "channel": "vyblyst",
+  "title": "stripe-best-practices skill for AI agents: Stripe Tax on, zero tax collected?",
+  "language": "en",
+  "created": "2026-12-31T12:48:50+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-stripe-ai-stripe-best-practices",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9355ddbc0f543a6e30f5ad9af8ffac45a51e32f90e773ec6530b563af02e1fab",
+    "bytes": 10600078,
+    "duration_s": 32.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Have you verified your Stripe tax setup? Yes or no?\n\nstripe-best-practices is an agent skill: a text file of instructions that your AI coding agent loads to guide Stripe integration decisions. It is for developers who plan, build, test or review Stripe payments, subscriptions, marketplaces or tax.\n\nWhat it does\n• A map to the right API for your agent\n• Limited keys, never full-access ones\n• It verifies tax setup. No registration, no tax.\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add stripe/ai --skill stripe-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use stripe-best-practices to plan or review your Stripe integration.\n\nComment STRIPEBESTPR and I'll DM you the link and the full steps.\n\nhttps://github.com/stripe/ai/tree/main/skills/stripe-best-practices\nMore: vyblyst.com\n\n#stripe #aiagents #opensource #webdev #saas"
+    },
+    "youtube": {
+      "title": "stripe-best-practices skill for AI agents: Stripe Tax on, zero tax collected?",
+      "description": "stripe-best-practices is an agent skill: a text file of instructions that your AI coding agent loads to guide Stripe integration decisions. It is for developers who plan, build, test or review Stripe payments, subscriptions, marketplaces or tax.\n\nGet it: https://github.com/stripe/ai/tree/main/skills/stripe-best-practices\nOn VybLyst: https://vyblyst.com/saas/ai\n\nWhat it does\n• A map to the right API for your agent\n• Limited keys, never full-access ones\n• It verifies tax setup. No registration, no tax.\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add stripe/ai --skill stripe-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use stripe-best-practices to plan or review your Stripe integration.\n5. Use a separate sandbox for new development, not the shared test mode sandbox.\n6. Create a secret key with only the permissions your integration needs.\n7. Before enabling automatic tax, have the agent follow the tax reference's setup and verification steps.\n\nYou know it worked when: Your agent can name the skill and cites its rules, such as leaving out payment_method_types in a standard online payment.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the stripe-best-practices agent skill from https://github.com/stripe/ai/tree/main/skills/stripe-best-practices in this project. First check my operating system and whether npx is available. Then run: npx skills add stripe/ai --skill stripe-best-practices. Verify it worked by confirming the skill files exist and that you can read them. Then use the skill to review my Stripe integration, or help me plan one if there is none. Read the relevant reference file before answering or writing code. Use a sandbox, never ask me to paste live keys into chat, and recommend keys with limited permissions. Explain each step briefly and ask before changing any code.\n\nGood to know\n• 2,181 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#stripe #aiagents #opensource",
+      "tags": "stripe best practices skill, ai github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#stripe",
+    "#aiagents",
+    "#opensource",
+    "#webdev",
+    "#saas"
+  ],
+  "alt_text": "Vertical video with captions about stripe-best-practices. It's Stripe's own rulebook for your AI coding agent.",
+  "links": {
+    "source": "https://github.com/stripe/ai/tree/main/skills/stripe-best-practices",
+    "listing": "https://vyblyst.com/saas/ai"
+  },
+  "engagement": {
+    "keyword": "STRIPEBESTPR",
+    "pinned_comment": "Comment STRIPEBESTPR for the link. Have you verified your Stripe tax: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/stripe/ai/tree/main/skills/stripe-best-practices\nIt gives your AI agent Stripe's rules before it writes payment code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-figma-mcp-server-guide-figma-use-en",
+  "channel": "vyblyst",
+  "title": "figma-use skill for AI agents: The rulebook your AI loads before editing Figma",
+  "language": "en",
+  "created": "2026-12-31T12:48:49+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-figma-mcp-server-guide-figma-use",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "08c65c70e55aa68ae59d7624679bd5413b9b2665fd9fa241c94ffd9734e6f272",
+    "bytes": 10952253,
+    "duration_s": 31.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI agent edit your Figma files? Yes or no?\n\nfigma-use is an agent skill, a set of instructions for running Figma Plugin API scripts through the use_figma tool. It's for developers and designers who want an AI coding agent to inspect or edit Figma files.\n\nWhat it does\n• 1. It tells your agent to reuse matching components.\n• 2. Load fonts first, then edit text. Fewer errors.\n• 3. Your agent confirms the right layer before editing.\n\nSetup in short\n1. Open your project in an AI coding agent that supports skills.\n2. Run: npx skills add figma/mcp-server-guide --skill figma-use\n3. Make sure Figma MCP tools, including use_figma, are available to your agent.\n4. Ask your agent to load figma-use before any use_figma call.\n\nComment FIGMAUSE and I'll DM you the link and the full steps.\n\nhttps://github.com/figma/mcp-server-guide/tree/main/skills/figma-use\nMore: vyblyst.com\n\n#figma #aiagents #mcp #uidesign #developers"
+    },
+    "youtube": {
+      "title": "figma-use skill for AI agents: The rulebook your AI loads before editing Figma",
+      "description": "figma-use is an agent skill, a set of instructions for running Figma Plugin API scripts through the use_figma tool. It's for developers and designers who want an AI coding agent to inspect or edit Figma files.\n\nGet it: https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use\nOn VybLyst: https://vyblyst.com/saas/mcp-server-guide\n\nWhat it does\n• 1. It tells your agent to reuse matching components.\n• 2. Load fonts first, then edit text. Fewer errors.\n• 3. Your agent confirms the right layer before editing.\n\nHow to set it up\n1. Open your project in an AI coding agent that supports skills.\n2. Run: npx skills add figma/mcp-server-guide --skill figma-use\n3. Make sure Figma MCP tools, including use_figma, are available to your agent.\n4. Ask your agent to load figma-use before any use_figma call.\n5. Start with a read-only task, such as inspecting your file's structure.\n6. For visible design changes, the skill also calls for figma-generate-design, so check that your agent has it.\n\nYou know it worked when: Your agent loads figma-use and returns your Figma file's page names without changing anything.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the figma-use agent skill from https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use. First check my OS and which AI coding agent I'm using. Then install it with: npx skills add figma/mcp-server-guide --skill figma-use. Check that Figma MCP tools, including use_figma, are available, and tell me if anything is missing. Load figma-use before any use_figma call. Verify it works with a read-only inspection of a Figma file I give you: return the page names and do not change anything. Explain each step briefly, and ask me before running any command or editing any file.\n\nGood to know\n• 2,684 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#figma #aiagents #mcp",
+      "tags": "figma use skill, mcp-server-guide github, claude code figma, claude code figma design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#figma",
+    "#aiagents",
+    "#mcp",
+    "#uidesign",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about figma-use. It's a rulebook your AI loads before touching Figma.",
+  "links": {
+    "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use",
+    "listing": "https://vyblyst.com/saas/mcp-server-guide"
+  },
+  "engagement": {
+    "keyword": "FIGMAUSE",
+    "pinned_comment": "Comment FIGMAUSE for the link. Does your AI edit Figma yet: yes or no?",
+    "dm_reply": "Thanks! Here's figma-use: https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use\nIt gives your AI agent rules to follow before it writes to Figma.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

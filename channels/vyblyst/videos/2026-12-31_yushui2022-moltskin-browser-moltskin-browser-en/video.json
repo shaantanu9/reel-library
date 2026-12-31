@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-yushui2022-moltskin-browser-moltskin-browser-en",
+  "channel": "vyblyst",
+  "title": "moltskin-browser skill for AI agents: Let your AI agent test logged-in pages",
+  "language": "en",
+  "created": "2026-12-31T12:49:03+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-yushui2022-moltskin-browser-moltskin-browser",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "60bdce44ae86601b5aa88d2577a94ce5c48b05826b25cd58c7d340cfedf02e9b",
+    "bytes": 11618448,
+    "duration_s": 35.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nmoltskin-browser is an agent skill that teaches your AI coding agent to drive real Chromium browsers through the local Moltskin CLI. It's for developers who want to test web flows across separate signed-in profiles.\n\nWhat it does\n• A click opens a new tab? Your agent follows it\n• Downloads return path, name and size\n• Needs your 2FA code? It pings you, then continues\n\nSetup in short\n1. Install the skill: npx skills add yushui2022/Moltskin-Browser --skill moltskin-browser\n2. Make sure Moltskin and its local CLI are installed. Check the repo for setup instructions.\n3. Run: moltskin-browser status\n4. If the command isn't found on macOS or Linux, use ~/.local/bin/moltskin-browser. On Windows, use \"%USERPROFILE%\\.local\\bin\\moltskin-browser.cmd\".\n\nComment MOLTSKINBROW and I'll DM you the link and the full steps.\n\nhttps://github.com/yushui2022/Moltskin-Browser/tree/main/skills/moltskin-browser\nMore: vyblyst.com\n\n#AIAgents #BrowserAutomation #ClaudeCode #WebTesting #DevTools"
+    },
+    "youtube": {
+      "title": "moltskin-browser skill for AI agents: Let your AI agent test logged-in pages",
+      "description": "moltskin-browser is an agent skill that teaches your AI coding agent to drive real Chromium browsers through the local Moltskin CLI. It's for developers who want to test web flows across separate signed-in profiles.\n\nGet it: https://github.com/yushui2022/Moltskin-Browser/tree/main/skills/moltskin-browser\nOn VybLyst: https://vyblyst.com/saas/moltskin-browser\n\nWhat it does\n• A click opens a new tab? Your agent follows it\n• Downloads return path, name and size\n• Needs your 2FA code? It pings you, then continues\n\nHow to set it up\n1. Install the skill: npx skills add yushui2022/Moltskin-Browser --skill moltskin-browser\n2. Make sure Moltskin and its local CLI are installed. Check the repo for setup instructions.\n3. Run: moltskin-browser status\n4. If the command isn't found on macOS or Linux, use ~/.local/bin/moltskin-browser. On Windows, use \"%USERPROFILE%\\.local\\bin\\moltskin-browser.cmd\".\n5. Run: moltskin-browser skill to load the guide that matches your version.\n6. Open a test page: moltskin-browser open https://example.com\n7. For a separate test account, pass --profile with a profile name in your run commands. Without it, your personal Default Main Browser is used.\n\nYou know it worked when: It works when moltskin-browser status responds and https://example.com opens in your test profile.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the moltskin-browser agent skill from https://github.com/yushui2022/Moltskin-Browser/tree/main/skills/moltskin-browser. First, check my operating system and whether the Moltskin CLI is already installed. Install the skill with: npx skills add yushui2022/Moltskin-Browser --skill moltskin-browser. If the CLI is missing, read the repo's instructions and ask me before installing anything else. Then run moltskin-browser status and moltskin-browser skill. Verify it works by opening https://example.com in a separate test profile, not my personal Default Main Browser, following the version-matched guide. Explain each step briefly and tell me if anything fails.\n\nGood to know\n• 2,948 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #BrowserAutomation #ClaudeCode",
+      "tags": "moltskin browser skill, moltskin-browser github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#BrowserAutomation",
+    "#ClaudeCode",
+    "#WebTesting",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about moltskin-browser. It gives each test account its own browser profile.",
+  "links": {
+    "source": "https://github.com/yushui2022/Moltskin-Browser/tree/main/skills/moltskin-browser",
+    "listing": "https://vyblyst.com/saas/moltskin-browser"
+  },
+  "engagement": {
+    "keyword": "MOLTSKINBROW",
+    "pinned_comment": "Comment MOLTSKINBROW for the link. And tell me: which coding agent do you use?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/yushui2022/Moltskin-Browser/tree/main/skills/moltskin-browser\nIt helps your agent test web flows across separate signed-in profiles.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

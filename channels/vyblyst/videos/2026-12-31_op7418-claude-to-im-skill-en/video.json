@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-op7418-claude-to-im-skill-en",
+  "channel": "vyblyst",
+  "title": "Claude-to-IM Skill for Claude Code: Approve Claude Code from your chat app",
+  "language": "en",
+  "created": "2026-12-31T12:49:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-op7418-claude-to-im-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9e40c796e8abd70d1003101612597e1a87fd789d47c98c2311787df854a1b2fb",
+    "bytes": 11876118,
+    "duration_s": 37.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which app: Telegram, Discord or WeChat?\n\nClaude-to-IM Skill connects Claude Code or Codex to Telegram, Discord, Feishu/Lark, QQ or WeChat. It is for developers who want to chat with their coding agent from a messaging app.\n\nWhat it does\n• A guided setup shows where to get each token\n• Pick Telegram, Discord, Feishu, QQ or WeChat\n• Telegram or Discord: tap Allow or Deny before tools run\n\nSetup in short\n1. Check that you have Node.js 20 or newer, and that Claude Code is installed and authenticated.\n2. In your terminal, run: npx skills add op7418/Claude-to-IM-skill (Codex users: follow the Codex install script in the README).\n3. In Claude Code, run /claude-to-im setup (in Codex, say claude-to-im setup).\n4. Choose your chat apps, enter the bot credentials the wizard asks for, and set the working directory, model and mode.\n\nComment CLAUDETOIMSK and I'll DM you the link and the full steps.\n\nhttps://github.com/op7418/Claude-to-IM-skill\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AIcoding #OpenSource #Telegram"
+    },
+    "youtube": {
+      "title": "Claude-to-IM Skill for Claude Code: Approve Claude Code from your chat app",
+      "description": "Claude-to-IM Skill connects Claude Code or Codex to Telegram, Discord, Feishu/Lark, QQ or WeChat. It is for developers who want to chat with their coding agent from a messaging app.\n\nGet it: https://github.com/op7418/Claude-to-IM-skill\nOn VybLyst: https://vyblyst.com/saas/claude-to-im-skill\n\nWhat it does\n• A guided setup shows where to get each token\n• Pick Telegram, Discord, Feishu, QQ or WeChat\n• Telegram or Discord: tap Allow or Deny before tools run\n\nHow to set it up\n1. Check that you have Node.js 20 or newer, and that Claude Code is installed and authenticated.\n2. In your terminal, run: npx skills add op7418/Claude-to-IM-skill (Codex users: follow the Codex install script in the README).\n3. In Claude Code, run /claude-to-im setup (in Codex, say claude-to-im setup).\n4. Choose your chat apps, enter the bot credentials the wizard asks for, and set the working directory, model and mode.\n5. Run /claude-to-im start (in Codex, say start bridge).\n6. Open your chat app and send your bot a message.\n7. If something fails, run /claude-to-im doctor.\n\nYou know it worked when: You send your bot a message in your chat app and Claude Code replies there.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Claude-to-IM Skill from https://github.com/op7418/Claude-to-IM-skill so I can chat with Claude Code from my messaging app. First check my OS, confirm Node.js is version 20 or newer, and confirm the claude command works and is authenticated. Read the README before running anything. Install with: npx skills add op7418/Claude-to-IM-skill. Then guide me through /claude-to-im setup, asking which chat app I want and telling me where to get each credential. Restrict access to my own user ID, and never print my tokens. Start the bridge with /claude-to-im start. Verify it works by checking /claude-to-im status and having me send my bot a test message. Explain each step briefly.\n\nGood to know\n• 2,906 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AIcoding",
+      "tags": "claude to im skill, claude-to-im-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AIcoding",
+    "#OpenSource",
+    "#Telegram"
+  ],
+  "alt_text": "Vertical video with captions about Claude-to-IM Skill. It turns your chat app into a Claude Code remote.",
+  "links": {
+    "source": "https://github.com/op7418/Claude-to-IM-skill",
+    "listing": "https://vyblyst.com/saas/claude-to-im-skill"
+  },
+  "engagement": {
+    "keyword": "CLAUDETOIMSK",
+    "pinned_comment": "Comment CLAUDETOIMSK for the link. Which app would you use: Telegram, Discord or WeChat?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/op7418/Claude-to-IM-skill\nIt lets you chat with Claude Code or Codex from your IM app.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

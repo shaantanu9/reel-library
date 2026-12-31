@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,776
+Your AI agent can review cloud architecture
+
+2
+00:00:02,900 --> 00:00:05,728
+Sketching a system, wondering what breaks first?
+
+3
+00:00:06,320 --> 00:00:10,159
+cloud-solution-architect: Azure's architecture playbook in your coding agent
+
+4
+00:00:10,740 --> 00:00:14,666
+Few know it yet. Repo: 3,000+ stars, open source
+
+5
+00:00:15,160 --> 00:00:18,770
+Help choosing between 6 architecture styles
+
+6
+00:00:19,250 --> 00:00:23,500
+44 design patterns, like Circuit Breaker for failing services
+
+7
+00:00:23,670 --> 00:00:27,149
+Your agent reviews your design and flags performance traps
+
+8
+00:00:27,760 --> 00:00:30,625
+Comment CLOUDSOLUTIO for the page · vyblyst.com
+

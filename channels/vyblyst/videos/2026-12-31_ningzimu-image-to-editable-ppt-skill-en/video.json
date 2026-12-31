@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ningzimu-image-to-editable-ppt-skill-en",
+  "channel": "vyblyst",
+  "title": "Image to Editable PPT Skill for AI agents: Turn slide screenshots into editable PowerPoint",
+  "language": "en",
+  "created": "2026-12-31T12:50:41+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ningzimu-image-to-editable-ppt-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3f99a5e99a2efc0eaab3afce3d45bcebd6918aff20a5e499fcfa7fcce695a9a2",
+    "bytes": 12504173,
+    "duration_s": 34.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you convert most: screenshot, PDF or PPTX?\n\nIt is a Codex skill that turns slide images, PDFs and image-based PPTX files into editable PowerPoint decks. It's for anyone who has a slide they can see but can't edit.\n\nWhat it does\n• PPTX speaker notes carry over untouched\n• Simple tables and arrows become editable objects\n• One infographic became 152 separate objects\n\nSetup in short\n1. Use an agent that can load skills, read and write local files and run command-line tools; multi-page jobs also need subagents.\n2. Send your agent: 'Install the image-to-editable-ppt skill from https://github.com/ningzimu/image-to-editable-ppt-skill'. It installs the skill and the editppt CLI.\n3. In Codex, turn on full access. The authors don't guarantee results with models below gpt-5.5.\n4. Select the skill (in Codex, type $image-to-editable-ppt).\n\nComment IMAGETOEDITA and I'll DM you the link and the full steps.\n\nhttps://github.com/ningzimu/image-to-editable-ppt-skill\nMore: vyblyst.com\n\n#PowerPoint #Codex #OpenSource #GitHub #AITools"
+    },
+    "youtube": {
+      "title": "Image to Editable PPT Skill for AI agents: Turn slide screenshots into editable PowerPoint",
+      "description": "It is a Codex skill that turns slide images, PDFs and image-based PPTX files into editable PowerPoint decks. It's for anyone who has a slide they can see but can't edit.\n\nGet it: https://github.com/ningzimu/image-to-editable-ppt-skill\nWebsite: https://ppt-skill.ningzimu.vip\nOn VybLyst: https://vyblyst.com/saas/image-to-editable-ppt-skill\n\nWhat it does\n• PPTX speaker notes carry over untouched\n• Simple tables and arrows become editable objects\n• One infographic became 152 separate objects\n\nHow to set it up\n1. Use an agent that can load skills, read and write local files and run command-line tools; multi-page jobs also need subagents.\n2. Send your agent: 'Install the image-to-editable-ppt skill from https://github.com/ningzimu/image-to-editable-ppt-skill'. It installs the skill and the editppt CLI.\n3. In Codex, turn on full access. The authors don't guarantee results with models below gpt-5.5.\n4. Select the skill (in Codex, type $image-to-editable-ppt).\n5. Attach your image, PDF or PPTX, or give its local path, and ask for an editable PPT.\n6. If you have no built-in image tool or Codex login, add your API key yourself in ~/.editppt/config.yaml, then run 'editppt doctor --check-api'. Never paste the key into chat.\n7. Open the .pptx from output/image-to-editable-ppt/{job-id}/final/ and check small text and numbers.\n\nYou know it worked when: Open the final .pptx and click on the text: you should be able to select and retype it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Image to Editable PPT skill from https://github.com/ningzimu/image-to-editable-ppt-skill so I can turn a slide image into an editable PowerPoint. First check my OS and whether you can load skills, read and write files, run command-line tools and start subagents. Then install the image-to-editable-ppt skill and its editppt CLI by following the repository's instructions. Do not invent commands or flags. Never ask me to paste an API key into this chat; if one is needed, tell me how to add it to my local config myself. Verify it works by converting one test slide and checking that its text is editable. Explain each step briefly.\n\nGood to know\n• 3,814 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.5.0 (2026-12-12)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PowerPoint #Codex #OpenSource",
+      "tags": "image to editable ppt skill, image-to-editable-ppt-skill github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PowerPoint",
+    "#Codex",
+    "#OpenSource",
+    "#GitHub",
+    "#AITools"
+  ],
+  "alt_text": "Vertical video with captions about Image to Editable PPT Skill. It turns a picture of a slide into real PowerPoint objects.",
+  "links": {
+    "source": "https://github.com/ningzimu/image-to-editable-ppt-skill",
+    "homepage": "https://ppt-skill.ningzimu.vip",
+    "listing": "https://vyblyst.com/saas/image-to-editable-ppt-skill"
+  },
+  "engagement": {
+    "keyword": "IMAGETOEDITA",
+    "pinned_comment": "Comment IMAGETOEDITA for the link, and tell me in one word: screenshot, PDF or PPTX?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/ningzimu/image-to-editable-ppt-skill\nIt rebuilds slide images as editable PowerPoint objects.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

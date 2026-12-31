@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-figma-mcp-server-guide-figma-generate-library-en",
+  "channel": "vyblyst",
+  "title": "figma-generate-library skill for AI agents: Code to Figma design system, with an AI agent skill",
+  "language": "en",
+  "created": "2026-12-31T12:48:47+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-figma-mcp-server-guide-figma-generate-library",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "33639cadd7e5d849c4094442c0634806bde2bd156976923f08f8989a99c35d99",
+    "bytes": 11911539,
+    "duration_s": 36.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you build Figma components by hand? Yes or no?\n\nfigma-generate-library is an agent skill that guides an AI coding agent to build or update a Figma design system from a codebase. It is for developers and designers who want Figma to match their code.\n\nWhat it does\n• Ask for one component. It stays that small.\n• It updates only what drifted\n• Variables match your code, with light and dark modes\n\nSetup in short\n1. Open your project's codebase in your AI coding agent.\n2. Install the skill: npx skills add figma/mcp-server-guide --skill figma-generate-library\n3. Make sure the companion figma-use skill is loaded too, because it is required for every use_figma call.\n4. Check that your agent can call use_figma on your target Figma file.\n\nComment FIGMAGENERAT and I'll DM you the link and the full steps.\n\nhttps://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library\nMore: vyblyst.com\n\n#figma #designsystems #aiagents #webdev #frontend"
+    },
+    "youtube": {
+      "title": "figma-generate-library skill for AI agents: Code to Figma design system, with an AI agent skill",
+      "description": "figma-generate-library is an agent skill that guides an AI coding agent to build or update a Figma design system from a codebase. It is for developers and designers who want Figma to match their code.\n\nGet it: https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library\nOn VybLyst: https://vyblyst.com/saas/mcp-server-guide\n\nWhat it does\n• Ask for one component. It stays that small.\n• It updates only what drifted\n• Variables match your code, with light and dark modes\n\nHow to set it up\n1. Open your project's codebase in your AI coding agent.\n2. Install the skill: npx skills add figma/mcp-server-guide --skill figma-generate-library\n3. Make sure the companion figma-use skill is loaded too, because it is required for every use_figma call.\n4. Check that your agent can call use_figma on your target Figma file.\n5. Ask for one clear scope: tokens, a single component, a full library, or a reconciliation.\n6. Read the scope and acceptance checklist the agent posts before it changes anything.\n7. Review the final summary of changes, validation evidence and limitations.\n\nYou know it worked when: Your agent loads both skills, reads your Figma file and shows a scope checklist before changing anything.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the figma-generate-library agent skill from https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library. First check my OS and which AI coding agent I am using. Then install it with: npx skills add figma/mcp-server-guide --skill figma-generate-library. Make sure the companion figma-use skill is also loaded and that you can call use_figma on my Figma file. Verify it works by inspecting my codebase and Figma file without changing anything, then show me a scope and acceptance checklist for one component. Wait for my approval before editing. Explain each step briefly.\n\nGood to know\n• 2,684 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#figma #designsystems #aiagents",
+      "tags": "figma generate library skill, mcp-server-guide github, claude code figma, claude code figma design, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#figma",
+    "#designsystems",
+    "#aiagents",
+    "#webdev",
+    "#frontend"
+  ],
+  "alt_text": "Vertical video with captions about figma-generate-library. It teaches your AI agent what to build in Figma, and in what order.",
+  "links": {
+    "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library",
+    "listing": "https://vyblyst.com/saas/mcp-server-guide"
+  },
+  "engagement": {
+    "keyword": "FIGMAGENERAT",
+    "pinned_comment": "Comment FIGMAGENERAT for the link. And tell me: do you build components by hand, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library\nIt guides your AI agent from code to a Figma library, in order.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

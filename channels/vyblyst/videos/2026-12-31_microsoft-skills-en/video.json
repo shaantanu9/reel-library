@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-microsoft-skills-en",
+  "channel": "vyblyst",
+  "title": "microsoft skills for AI agents: Skills that ground your coding agent in Azure SDKs",
+  "language": "en",
+  "created": "2026-12-31T12:48:58+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-microsoft-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "12ce49b3de52ffbe950dbba08cc041be1772c38d0372b132d9dade23be96b74f",
+    "bytes": 12079318,
+    "duration_s": 38.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which language do you build in?\n\nMicrosoft Skills is a collection of skills, custom agents, AGENTS.md templates and MCP configurations for AI coding agents. It is for developers working with Azure SDKs and Microsoft AI Foundry.\n\nWhat it does\n• Give your AI a role, like planner\n• Ready-made MCP setups for docs and GitHub\n• Pick only what you need from 174 skills\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add microsoft/skills\n3. In the wizard, select only the skills your project needs.\n4. Choose your coding agent. For GitHub Copilot, skills go to .github/skills/.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/microsoft/skills\nMore: vyblyst.com\n\n#AIcoding #Azure #GitHubCopilot #MCP #AgentSkills"
+    },
+    "youtube": {
+      "title": "microsoft skills for AI agents: Skills that ground your coding agent in Azure SDKs",
+      "description": "Microsoft Skills is a collection of skills, custom agents, AGENTS.md templates and MCP configurations for AI coding agents. It is for developers working with Azure SDKs and Microsoft AI Foundry.\n\nGet it: https://github.com/microsoft/skills\nWebsite: https://microsoft.github.io/skills/\nOn VybLyst: https://vyblyst.com/saas/microsoft-skills\n\nWhat it does\n• Give your AI a role, like planner\n• Ready-made MCP setups for docs and GitHub\n• Pick only what you need from 174 skills\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add microsoft/skills\n3. In the wizard, select only the skills your project needs.\n4. Choose your coding agent. For GitHub Copilot, skills go to .github/skills/.\n5. If you use multiple agents, the installed skills are symlinked.\n6. Browse the Skill Explorer at https://microsoft.github.io/skills/ to find more.\n\nYou know it worked when: The skills you picked appear in your agent's skills directory, such as .github/skills/ for GitHub Copilot.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Microsoft Skills in my current project. The repo is https://github.com/microsoft/skills. First, check my OS, confirm that npx is available, and ask which coding agent and programming language I use. Look at my project and suggest only the skills that are essential for it, because loading all of them dilutes attention and wastes tokens. Then guide me through this command: npx skills add microsoft/skills. It opens a wizard where I select skills. Ask before changing or overwriting any existing files. Verify it works by listing the installed skill folders in my agent's directory, such as .github/skills/ for GitHub Copilot. Explain each step briefly.\n\nGood to know\n• 3,398 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIcoding #Azure #GitHubCopilot",
+      "tags": "skills, microsoft skills, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIcoding",
+    "#Azure",
+    "#GitHubCopilot",
+    "#MCP",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about skills. Your AI knows the patterns. Skills wake them up.",
+  "links": {
+    "source": "https://github.com/microsoft/skills",
+    "homepage": "https://microsoft.github.io/skills/",
+    "listing": "https://vyblyst.com/saas/microsoft-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me: Python, .NET, TypeScript, Java or Rust?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/microsoft/skills\nIt gives your coding agent context for Azure SDKs and Foundry. Pick only what you need.\nMore: vyblyst.com\nClaim your open-source project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

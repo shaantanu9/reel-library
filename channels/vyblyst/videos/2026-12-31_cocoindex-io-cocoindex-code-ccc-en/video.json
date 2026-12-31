@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-cocoindex-io-cocoindex-code-ccc-en",
+  "channel": "vyblyst",
+  "title": "ccc skill for AI agents: Let your coding agent search code by meaning",
+  "language": "en",
+  "created": "2026-12-31T12:49:09+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-cocoindex-io-cocoindex-code-ccc",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "17571328e53af8035352f3c8f81053e0b9664c789df26f4b90032589d683d28e",
+    "bytes": 11639582,
+    "duration_s": 33.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Grep or AI: how do you find code?\n\nccc is an agent skill that helps an AI coding agent search and index your codebase by meaning. It's for developers who use coding agents and want to find code without knowing its exact wording.\n\nWhat it does\n• Filter by language or folder\n• Results show the exact file and lines\n• Your agent handles the index itself\n\nSetup in short\n1. Install the skill: npx skills add cocoindex-io/cocoindex-code --skill ccc\n2. Open your project in your coding agent, not your home directory.\n3. If the ccc command is not found, follow the installation instructions in management.md inside the skill folder.\n4. From the project root, run: ccc init\n\nComment CCC and I'll DM you the link and the full steps.\n\nhttps://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc\nMore: vyblyst.com\n\n#codingagents #claudecode #codesearch #opensource #developertools"
+    },
+    "youtube": {
+      "title": "ccc skill for AI agents: Let your coding agent search code by meaning",
+      "description": "ccc is an agent skill that helps an AI coding agent search and index your codebase by meaning. It's for developers who use coding agents and want to find code without knowing its exact wording.\n\nGet it: https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc\nOn VybLyst: https://vyblyst.com/saas/cocoindex-code\n\nWhat it does\n• Filter by language or folder\n• Results show the exact file and lines\n• Your agent handles the index itself\n\nHow to set it up\n1. Install the skill: npx skills add cocoindex-io/cocoindex-code --skill ccc\n2. Open your project in your coding agent, not your home directory.\n3. If the ccc command is not found, follow the installation instructions in management.md inside the skill folder.\n4. From the project root, run: ccc init\n5. Build the index: ccc index\n6. Try a search: ccc search user authentication flow\n7. After big code changes, run ccc index again, or use ccc search --refresh.\n\nYou know it worked when: A ccc search returns file paths and line ranges that match what you described.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the ccc semantic code search skill in my project. The skill is here: https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc. First check my operating system and confirm we are in my project root, not my home directory. Install the skill with: npx skills add cocoindex-io/cocoindex-code --skill ccc. Then check whether the ccc command exists. If it doesn't, read management.md in the skill folder and follow its installation instructions; don't guess commands. Next, run ccc init if the project isn't initialized, then ccc index. Verify it works by running ccc search with a description of something in my code, then open one returned file at the given line range. Explain each step briefly and ask me before anything destructive.\n\nGood to know\n• 3,029 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codingagents #claudecode #codesearch",
+      "tags": "ccc skill, cocoindex-code github, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codingagents",
+    "#claudecode",
+    "#codesearch",
+    "#opensource",
+    "#developertools"
+  ],
+  "alt_text": "Vertical video with captions about ccc. Your AI searches code by meaning, not exact words.",
+  "links": {
+    "source": "https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc",
+    "listing": "https://vyblyst.com/saas/cocoindex-code"
+  },
+  "engagement": {
+    "keyword": "CCC",
+    "pinned_comment": "Comment CCC for the link, and tell me: grep or AI?",
+    "dm_reply": "Thanks! Here's the ccc skill: https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc\nIt lets your coding agent search code by meaning.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

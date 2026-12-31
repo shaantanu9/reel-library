@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-agentchengfeng-chengfeng-videocut-skills-en",
+  "channel": "vyblyst",
+  "title": "chengfeng-videocut-skills for AI agents: Teach your coding agent to cut talking videos",
+  "language": "en",
+  "created": "2026-12-31T12:49:46+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-agentchengfeng-chengfeng-videocut-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c7a77de8c0a45002342c7455e204f7ed142d7233d28257c1e6e1e814f2bf4bad",
+    "bytes": 11029034,
+    "duration_s": 30.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you edit talking videos: yes or no?\n\nIt is the public install entry for the chengfeng-videocut Codex plugin, which gives an AI agent video editing methods and confirmation tools. It is for people who edit videos and already use, or want to use, Codex CLI.\n\nWhat it does\n• Installer won't overwrite your existing setup\n• Skills for subtitles, visuals and export\n• A skill made for cutting talking-head videos\n\nSetup in short\n1. Install Node.js 18+, Git and a Codex CLI that supports `codex plugin`, then sign in to Codex.\n2. Open the repo's Releases, find the v0.10.11 pre-release receipt, get the source at its full commit, and review it. Check that HEAD matches.\n3. In that folder, preview the install: `node bin/install.cjs install --dry-run`\n4. Install the plugin: `node bin/install.cjs install`\n\nComment CHENGFENGVID and I'll DM you the link and the full steps.\n\nhttps://github.com/Agentchengfeng/chengfeng-videocut-skills\nMore: vyblyst.com\n\n#videoediting #opensource #codex #aiagents #github"
+    },
+    "youtube": {
+      "title": "chengfeng-videocut-skills for AI agents: Teach your coding agent to cut talking videos",
+      "description": "It is the public install entry for the chengfeng-videocut Codex plugin, which gives an AI agent video editing methods and confirmation tools. It is for people who edit videos and already use, or want to use, Codex CLI.\n\nGet it: https://github.com/Agentchengfeng/chengfeng-videocut-skills\nOn VybLyst: https://vyblyst.com/saas/chengfeng-videocut-skills\n\nWhat it does\n• Installer won't overwrite your existing setup\n• Skills for subtitles, visuals and export\n• A skill made for cutting talking-head videos\n\nHow to set it up\n1. Install Node.js 18+, Git and a Codex CLI that supports `codex plugin`, then sign in to Codex.\n2. Open the repo's Releases, find the v0.10.11 pre-release receipt, get the source at its full commit, and review it. Check that HEAD matches.\n3. In that folder, preview the install: `node bin/install.cjs install --dry-run`\n4. Install the plugin: `node bin/install.cjs install`\n5. Check the result: `node bin/install.cjs doctor`\n6. Open a new Codex task and confirm the skills and MCP are discovered.\n7. When you need the workbench, prepare the Runtime using `references/runtime-and-product-contract.md` and `scripts/ensure-runtime.cjs` in the package. The newer workbench operations skill needs Runtime 0.5.9 or later, while the public download is 0.4.11.\n\nYou know it worked when: The doctor command reports the plugin as installed, and a new Codex task can find the chengfeng-videocut skills.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the chengfeng-videocut Codex plugin from https://github.com/Agentchengfeng/chengfeng-videocut-skills. First check my OS, and that I have Node.js 18+, Git, and a signed-in Codex CLI that supports `codex plugin`. Read the README, which is in Chinese. Get the source at the full commit listed in the v0.10.11 pre-release receipt, verify HEAD, and let me review it. Then run `node bin/install.cjs install --dry-run`, `node bin/install.cjs install`, and `node bin/install.cjs doctor`. Do not delete or overwrite existing installs. The Runtime is separate, so ask me before preparing it. Verify it works by confirming that a new Codex task discovers the skills. Explain each step briefly.\n\nGood to know\n• 3,349 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#videoediting #opensource #codex",
+      "tags": "chengfeng videocut skills, chengfeng-videocut-skills github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#videoediting",
+    "#opensource",
+    "#codex",
+    "#aiagents",
+    "#github"
+  ],
+  "alt_text": "Vertical video with captions about chengfeng-videocut-skills. It teaches your coding agent to cut talking videos.",
+  "links": {
+    "source": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+    "listing": "https://vyblyst.com/saas/chengfeng-videocut-skills"
+  },
+  "engagement": {
+    "keyword": "CHENGFENGVID",
+    "pinned_comment": "Comment CHENGFENGVID for the link. Do you edit talking videos: yes or no?",
+    "dm_reply": "Thanks for commenting! Repo: https://github.com/Agentchengfeng/chengfeng-videocut-skills\nWhy: it gives your Codex agent video editing skills. Heads up: the Runtime is set up separately.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

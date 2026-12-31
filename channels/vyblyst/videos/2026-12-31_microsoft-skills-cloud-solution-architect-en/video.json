@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-microsoft-skills-cloud-solution-architect-en",
+  "channel": "vyblyst",
+  "title": "cloud-solution-architect skill for AI agents: Your AI agent can review cloud architecture",
+  "language": "en",
+  "created": "2026-12-31T12:48:54+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-microsoft-skills-cloud-solution-architect",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "28010fac9776b291b4aff5c030b632c3c928862cb5321061053a1e2a871c28f2",
+    "bytes": 9983087,
+    "duration_s": 31.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which cloud do you build on?\n\ncloud-solution-architect is an agent skill that guides an AI coding agent to design and review Azure systems using Azure Architecture Center best practices. It's for developers and makers who are planning or checking a cloud architecture.\n\nWhat it does\n• Help choosing between 6 architecture styles\n• 44 design patterns, like Circuit Breaker for failing services\n• Your agent reviews your design and flags performance traps\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add microsoft/skills --skill cloud-solution-architect\n3. Open your AI coding agent in the same project.\n4. Ask it to use the cloud-solution-architect skill.\n\nComment CLOUDSOLUTIO and I'll DM you the link and the full steps.\n\nhttps://github.com/microsoft/skills/tree/main/.github/skills/cloud-solution-architect\nMore: vyblyst.com\n\n#Azure #CloudArchitecture #AIAgents #AgentSkills #SystemDesign"
+    },
+    "youtube": {
+      "title": "cloud-solution-architect skill for AI agents: Your AI agent can review cloud architecture",
+      "description": "cloud-solution-architect is an agent skill that guides an AI coding agent to design and review Azure systems using Azure Architecture Center best practices. It's for developers and makers who are planning or checking a cloud architecture.\n\nGet it: https://github.com/microsoft/skills/tree/main/.github/skills/cloud-solution-architect\nOn VybLyst: https://vyblyst.com/saas/microsoft-skills\n\nWhat it does\n• Help choosing between 6 architecture styles\n• 44 design patterns, like Circuit Breaker for failing services\n• Your agent reviews your design and flags performance traps\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add microsoft/skills --skill cloud-solution-architect\n3. Open your AI coding agent in the same project.\n4. Ask it to use the cloud-solution-architect skill.\n5. Describe your system, its requirements and its constraints.\n6. Ask it to recommend an architecture style and design patterns.\n7. Ask it to review the design and check for performance antipatterns.\n\nYou know it worked when: Your agent can load cloud-solution-architect and uses its architecture styles and design patterns when you describe a system.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the cloud-solution-architect agent skill from https://github.com/microsoft/skills/tree/main/.github/skills/cloud-solution-architect in this project. First check my OS and whether npx is available. Then run: npx skills add microsoft/skills --skill cloud-solution-architect. Explain each step briefly and ask me before changing anything else. Verify it works by confirming the skill files are installed and that you can load the skill. Then ask me about my system's requirements and constraints, recommend an architecture style and design patterns with tradeoffs, and review the design for performance antipatterns.\n\nGood to know\n• 3,398 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Azure #CloudArchitecture #AIAgents",
+      "tags": "cloud solution architect skill, microsoft skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Azure",
+    "#CloudArchitecture",
+    "#AIAgents",
+    "#AgentSkills",
+    "#SystemDesign"
+  ],
+  "alt_text": "Vertical video with captions about cloud-solution-architect. It's Azure's architecture playbook, loaded into your coding agent.",
+  "links": {
+    "source": "https://github.com/microsoft/skills/tree/main/.github/skills/cloud-solution-architect",
+    "listing": "https://vyblyst.com/saas/microsoft-skills"
+  },
+  "engagement": {
+    "keyword": "CLOUDSOLUTIO",
+    "pinned_comment": "Comment CLOUDSOLUTIO for the link, and tell me: which cloud do you use?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/microsoft/skills/tree/main/.github/skills/cloud-solution-architect\nIt helps your coding agent design and review Azure systems.\nMore: vyblyst.com\nHave an open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

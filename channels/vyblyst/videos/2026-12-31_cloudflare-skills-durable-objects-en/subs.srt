@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:03,033
+Your AI agent's Cloudflare knowledge may be outdated
+
+2
+00:00:03,240 --> 00:00:06,586
+You ask for a chat room. Is that code current?
+
+3
+00:00:08,660 --> 00:00:12,903
+durable-objects: your agent checks the docs first
+
+4
+00:00:13,080 --> 00:00:16,892
+Still early: source repo has 3,800+ stars
+
+5
+00:00:17,500 --> 00:00:21,654
+Help building classes that keep state and coordinate users
+
+6
+00:00:22,250 --> 00:00:26,493
+Guidance for WebSockets, alarms and RPC methods
+
+7
+00:00:26,670 --> 00:00:31,111
+Code review that catches bottleneck traps
+
+8
+00:00:31,420 --> 00:00:34,275
+Comment DURABLEOBJEC for the page (vyblyst.com)
+

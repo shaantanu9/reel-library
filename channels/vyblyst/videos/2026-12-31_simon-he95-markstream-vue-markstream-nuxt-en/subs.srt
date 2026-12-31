@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,752
+Still hand-wiring AI chat Markdown in Nuxt?
+
+2
+00:00:02,900 --> 00:00:06,898
+You stream an AI reply, then hydration mismatches show up
+
+3
+00:00:07,320 --> 00:00:11,945
+markstream-nuxt: a text file that teaches your AI agent
+
+4
+00:00:12,080 --> 00:00:15,774
+Few know this yet. Its repo has 3,000+ stars
+
+5
+00:00:16,500 --> 00:00:20,994
+1. Browser-only extras stay on the client
+
+6
+00:00:21,250 --> 00:00:25,410
+2. Chat mode paces your AI replies
+
+7
+00:00:26,000 --> 00:00:30,069
+3. Auto streaming waits for mount: no mismatch from pacing
+
+8
+00:00:31,090 --> 00:00:33,895
+Comment MARKSTREAMNU for the page. vyblyst.com
+

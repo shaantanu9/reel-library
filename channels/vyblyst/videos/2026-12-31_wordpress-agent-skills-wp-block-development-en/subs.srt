@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,077
+Invalid block again in WordPress?
+
+2
+00:00:02,240 --> 00:00:06,167
+You tweak markup, reload, and your block breaks
+
+3
+00:00:06,660 --> 00:00:11,072
+wp-block-development: a block playbook for your AI agent
+
+4
+00:00:11,740 --> 00:00:15,787
+The repo it comes from: 2,400+ stars
+
+5
+00:00:16,830 --> 00:00:21,105
+New blocks get proper scaffolding, not hand-built structure
+
+6
+00:00:21,250 --> 00:00:25,029
+Careful settings edits: your block name stays stable
+
+7
+00:00:25,670 --> 00:00:30,885
+Markup changes? It handles old versions to avoid Invalid block
+
+8
+00:00:31,090 --> 00:00:33,960
+Comment WPBLOCKDEVEL and I'll DM you the page
+

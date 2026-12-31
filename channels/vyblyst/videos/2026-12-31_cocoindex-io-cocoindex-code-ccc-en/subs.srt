@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,650
+Still guessing function names to find code?
+
+2
+00:00:03,240 --> 00:00:06,552
+You know it retries requests. But where?
+
+3
+00:00:07,660 --> 00:00:12,846
+Meet ccc: your AI searches code by meaning
+
+4
+00:00:13,410 --> 00:00:17,746
+You're early: its open-source repo has 3,000+ stars
+
+5
+00:00:18,160 --> 00:00:21,188
+First: filter by language or folder
+
+6
+00:00:22,250 --> 00:00:24,832
+Then: results show the exact file and lines
+
+7
+00:00:25,670 --> 00:00:29,103
+And your agent handles the index itself
+
+8
+00:00:30,420 --> 00:00:33,168
+Comment CCC and I'll DM you the page
+

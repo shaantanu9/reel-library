@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-microsoft-skills-azure-identity-ts-en",
+  "channel": "vyblyst",
+  "title": "azure-identity-ts skill for AI agents: A cheat sheet your AI reads for Azure logins",
+  "language": "en",
+  "created": "2026-12-31T12:48:57+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-microsoft-skills-azure-identity-ts",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "43c86e00ce9f547b3cf6d5e78b2af74bb95f2753e515b3940ccd53c102f4962d",
+    "bytes": 10188758,
+    "duration_s": 33.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Azure login in your project: local or production?\n\nazure-identity-ts is an agent skill: a text file of instructions your AI coding agent loads about Microsoft Entra ID sign-in. It is for TypeScript developers who connect apps to Azure services.\n\nWhat it does\n• Browser and device code login examples\n• A backup plan, managed identity, then Azure CLI\n• Best: managed identity means no secrets to manage in production\n\nSetup in short\n1. In your project, run: npx skills add microsoft/skills --skill azure-identity-ts\n2. Install the library: npm install @azure/identity\n3. For local development with the Azure CLI, sign in with: az login\n4. Ask your AI agent to set up AzureCliCredential for local testing, using the skill.\n\nComment AZUREIDENTIT and I'll DM you the link and the full steps.\n\nhttps://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts\nMore: vyblyst.com\n\n#azure #typescript #aiagents #agentskills #opensource"
+    },
+    "youtube": {
+      "title": "azure-identity-ts skill for AI agents: A cheat sheet your AI reads for Azure logins",
+      "description": "azure-identity-ts is an agent skill: a text file of instructions your AI coding agent loads about Microsoft Entra ID sign-in. It is for TypeScript developers who connect apps to Azure services.\n\nGet it: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts\nOn VybLyst: https://vyblyst.com/saas/microsoft-skills\n\nWhat it does\n• Browser and device code login examples\n• A backup plan, managed identity, then Azure CLI\n• Best: managed identity means no secrets to manage in production\n\nHow to set it up\n1. In your project, run: npx skills add microsoft/skills --skill azure-identity-ts\n2. Install the library: npm install @azure/identity\n3. For local development with the Azure CLI, sign in with: az login\n4. Ask your AI agent to set up AzureCliCredential for local testing, using the skill.\n5. For production, ask it to use ManagedIdentityCredential or WorkloadIdentityCredential.\n6. Keep credentials out of your code. Use environment variables or managed identity.\n\nYou know it worked when: It worked if a token request succeeds after az login, with no secrets written in your code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Azure sign-in in my TypeScript project using the azure-identity-ts agent skill: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts\nFirst check my OS, Node.js setup and whether the Azure CLI is available. Then install the skill with: npx skills add microsoft/skills --skill azure-identity-ts\nInstall the library with: npm install @azure/identity\nUse AzureCliCredential for local development, and ManagedIdentityCredential or WorkloadIdentityCredential for production. Never hardcode credentials. Verify it works by requesting a token for the Azure service I use, without printing the token. Explain each step briefly and ask me before changing existing files.\n\nGood to know\n• 3,398 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#azure #typescript #aiagents",
+      "tags": "azure identity ts skill, microsoft skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#azure",
+    "#typescript",
+    "#aiagents",
+    "#agentskills",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about azure-identity-ts. It's a cheat sheet your AI reads for Azure logins.",
+  "links": {
+    "source": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts",
+    "listing": "https://vyblyst.com/saas/microsoft-skills"
+  },
+  "engagement": {
+    "keyword": "AZUREIDENTIT",
+    "pinned_comment": "Comment AZUREIDENTIT for the link. And tell me: local or production?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts\nIt gives your AI agent Azure sign-in examples in TypeScript.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

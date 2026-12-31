@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-supabase-agent-skills-supabase-postgres-best-practices-en",
+  "channel": "vyblyst",
+  "title": "supabase-postgres-best-practices skill for AI agents: A Postgres rulebook for your AI agent",
+  "language": "en",
+  "created": "2026-12-31T12:48:25+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-supabase-agent-skills-supabase-postgres-best-practices",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f8ba4f5d433448883d45e1889c2e29c82d149c1b17d48edfb2dedd8fc3adb87d",
+    "bytes": 10581389,
+    "duration_s": 34.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which hurts more: queries or RLS?\n\nIt's an agent skill, a set of instructions your AI coding agent loads, with Postgres best practices maintained by Supabase. It's for anyone who writes SQL, designs schemas or debugs a Postgres database with an AI agent.\n\nWhat it does\n• Rules for schemas and column types\n• Query crawling? Rules for indexes and EXPLAIN plans\n• Users seeing rows that aren't theirs? RLS is covered\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add supabase/agent-skills --skill supabase-postgres-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to load the supabase-postgres-best-practices skill before any database work.\n\nComment SUPABASEPOST and I'll DM you the link and the full steps.\n\nhttps://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices\nMore: vyblyst.com\n\n#postgres #supabase #aiagents #sql #database"
+    },
+    "youtube": {
+      "title": "supabase-postgres-best-practices skill for AI agents: A Postgres rulebook for your AI agent",
+      "description": "It's an agent skill, a set of instructions your AI coding agent loads, with Postgres best practices maintained by Supabase. It's for anyone who writes SQL, designs schemas or debugs a Postgres database with an AI agent.\n\nGet it: https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices\nOn VybLyst: https://vyblyst.com/saas/supabase-agent-skills\n\nWhat it does\n• Rules for schemas and column types\n• Query crawling? Rules for indexes and EXPLAIN plans\n• Users seeing rows that aren't theirs? RLS is covered\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add supabase/agent-skills --skill supabase-postgres-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to load the supabase-postgres-best-practices skill before any database work.\n5. Ask it to review one query, table or RLS policy using the skill's rules.\n6. Open the rule files in the skill's references folder, such as query-missing-indexes.md, to see the SQL examples.\n\nYou know it worked when: Your agent can load the skill and name the rule file behind its database advice.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the supabase-postgres-best-practices agent skill in my project. Source: https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices. First, check my operating system and whether I can run npx. Then install it with: npx skills add supabase/agent-skills --skill supabase-postgres-best-practices. Verify it works by confirming the skill files are present, loading the skill, and reviewing one SQL query or table from my project against its rules. Name the rule files you used. Do not change my database or code without asking. Explain each step briefly.\n\nGood to know\n• 3,320 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#postgres #supabase #aiagents",
+      "tags": "supabase postgres best practices skill, supabase agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#postgres",
+    "#supabase",
+    "#aiagents",
+    "#sql",
+    "#database"
+  ],
+  "alt_text": "Vertical video with captions about supabase-postgres-best-practices. It's Supabase's Postgres rulebook for your AI agent.",
+  "links": {
+    "source": "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices",
+    "listing": "https://vyblyst.com/saas/supabase-agent-skills"
+  },
+  "engagement": {
+    "keyword": "SUPABASEPOST",
+    "pinned_comment": "Comment SUPABASEPOST for the link. And tell me: queries or RLS?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices\nIt gives your AI agent Supabase's Postgres rules before it touches your database.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

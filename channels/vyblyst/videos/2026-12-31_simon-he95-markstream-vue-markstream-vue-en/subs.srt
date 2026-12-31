@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,291
+AI chat yanking your scroll back down?
+
+2
+00:00:02,900 --> 00:00:06,563
+You scroll up. The streaming reply drags you back.
+
+3
+00:00:07,660 --> 00:00:12,218
+markstream-vue: a skill teaching your AI agent streaming Markdown
+
+4
+00:00:12,410 --> 00:00:17,038
+Still early: repo has 3,000+ stars, MIT licensed
+
+5
+00:00:17,160 --> 00:00:21,723
+First: styles get imported explicitly, not by magic
+
+6
+00:00:21,920 --> 00:00:25,743
+Then: chat mode paces AI replies as they stream
+
+7
+00:00:26,670 --> 00:00:30,176
+And: follows new text, you can still scroll up
+
+8
+00:00:31,760 --> 00:00:34,565
+Comment MARKSTREAMVU for the page · vyblyst.com
+

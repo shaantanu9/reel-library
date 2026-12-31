@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-white0dew-xiaohongshuskills-en",
+  "channel": "vyblyst",
+  "title": "XiaohongshuSkills for AI agents: Your terminal can post to Xiaohongshu",
+  "language": "en",
+  "created": "2026-12-31T12:49:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-white0dew-xiaohongshuskills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9cf9d5a2a403806e85f3e3fb216f237d3e47f814ab5ce3b40a4dc4f50cb509c5",
+    "bytes": 12800612,
+    "duration_s": 36.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which would you automate first: posting, search or replies?\n\nXiaohongshuSkills is a command-line tool that publishes, searches and comments on Xiaohongshu through Chrome. It is for creators and developers who are comfortable running Python scripts and accept the risk of account limits or bans.\n\nWhat it does\n• Several accounts, separate logins\n• Export views and likes to CSV\n• Search, read comments, and reply\n\nSetup in short\n1. Install Python 3.10+ and Google Chrome. The project is currently tested only on Windows.\n2. Download the code from https://github.com/white0dew/XiaohongshuSkills and open a terminal in that folder.\n3. Install dependencies: pip install -r requirements.txt\n4. Run python scripts/cdp_publish.py login and scan the QR code in the Chrome window, ideally with a test account.\n\nComment XIAOHONGSHUS and I'll DM you the link and the full steps.\n\nhttps://github.com/white0dew/XiaohongshuSkills\nMore: vyblyst.com\n\n#opensource #xiaohongshu #rednote #python #automation"
+    },
+    "youtube": {
+      "title": "XiaohongshuSkills for AI agents: Your terminal can post to Xiaohongshu",
+      "description": "XiaohongshuSkills is a command-line tool that publishes, searches and comments on Xiaohongshu through Chrome. It is for creators and developers who are comfortable running Python scripts and accept the risk of account limits or bans.\n\nGet it: https://github.com/white0dew/XiaohongshuSkills\nWebsite: https://blog.aistar.cool\nOn VybLyst: https://vyblyst.com/saas/xiaohongshuskills\n\nWhat it does\n• Several accounts, separate logins\n• Export views and likes to CSV\n• Search, read comments, and reply\n\nHow to set it up\n1. Install Python 3.10+ and Google Chrome. The project is currently tested only on Windows.\n2. Download the code from https://github.com/white0dew/XiaohongshuSkills and open a terminal in that folder.\n3. Install dependencies: pip install -r requirements.txt\n4. Run python scripts/cdp_publish.py login and scan the QR code in the Chrome window, ideally with a test account.\n5. Confirm the login: python scripts/cdp_publish.py check-login\n6. Try a post with python scripts/publish_pipeline.py --preview plus --title, --content and --images. Preview fills the form without publishing.\n7. Optional: to use it as a Skill, copy the project to .claude/skills/post-to-xhs/ and add a SKILL.md file.\n\nYou know it worked when: check-login reports you are logged in, and a --preview run fills the post form in Chrome without publishing it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up XiaohongshuSkills from https://github.com/white0dew/XiaohongshuSkills. First check my OS, Python version (3.10+ needed) and that Google Chrome is installed. The project is only tested on Windows, so warn me if I'm on something else. Read the README, download the code, then run pip install -r requirements.txt. Guide me through python scripts/cdp_publish.py login, where I scan a QR code with a test account. Verify it works by running python scripts/cdp_publish.py check-login. Then try publish_pipeline.py with --preview so nothing gets published. Never publish or comment without my approval. Explain each step briefly.\n\nGood to know\n• 3,722 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #xiaohongshu #rednote",
+      "tags": "xiaohongshuskills, xiaohongshuskills github, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#xiaohongshu",
+    "#rednote",
+    "#python",
+    "#automation"
+  ],
+  "alt_text": "Vertical video with captions about XiaohongshuSkills. It lets your terminal, or your AI agent, run Xiaohongshu.",
+  "links": {
+    "source": "https://github.com/white0dew/XiaohongshuSkills",
+    "homepage": "https://blog.aistar.cool",
+    "listing": "https://vyblyst.com/saas/xiaohongshuskills"
+  },
+  "engagement": {
+    "keyword": "XIAOHONGSHUS",
+    "pinned_comment": "Comment XIAOHONGSHUS for the link. And in one word: posting, search or replies?",
+    "dm_reply": "Thanks! Repo: https://github.com/white0dew/XiaohongshuSkills\nIt publishes, searches and comments on Xiaohongshu from your terminal. Use a test account first, since bans are possible.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

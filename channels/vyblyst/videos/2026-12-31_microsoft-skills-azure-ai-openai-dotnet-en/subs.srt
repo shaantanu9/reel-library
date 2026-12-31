@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,338
+Still pasting Azure docs into your AI?
+
+2
+00:00:02,900 --> 00:00:07,091
+You ask for Azure OpenAI code, then double-check every line.
+
+3
+00:00:07,320 --> 00:00:12,596
+Meet azure-ai-openai-dotnet. A skill is just a text file your agent loads.
+
+4
+00:00:13,080 --> 00:00:16,841
+Few know it yet. Its repo has 3,000+ stars.
+
+5
+00:00:18,160 --> 00:00:22,072
+First: code to stream chat replies as they're written.
+
+6
+00:00:22,920 --> 00:00:26,917
+Then: answers from your own data, with citations.
+
+7
+00:00:27,340 --> 00:00:32,174
+Best: Entra ID sign-in, so production skips API keys.
+
+8
+00:00:32,420 --> 00:00:35,161
+Comment AZUREAIOPENA and I'll DM you the page.
+

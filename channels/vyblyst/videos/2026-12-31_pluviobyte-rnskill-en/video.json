@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-pluviobyte-rnskill-en",
+  "channel": "vyblyst",
+  "title": "rnskill for Claude Code: Your coding agent can now edit videos",
+  "language": "en",
+  "created": "2026-12-31T12:49:45+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-pluviobyte-rnskill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2d5373b479af4ff28a2696815d07149a61a2c1a60482fc7a3df90a8226981e6e",
+    "bytes": 11710898,
+    "duration_s": 37.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What eats your time most: editing or captions?\n\nrnskill is a collection of AI agent skills for Codex, Claude Code and other agents that support SKILL.md, covering content creation and coding. It suits creators and developers who are comfortable with mostly Chinese documentation.\n\nWhat it does\n• Do your sources actually back up your report?\n• Strips the AI-sounding tone from Chinese writing\n• Rough-cuts your talking-head video after you confirm\n\nSetup in short\n1. Install Codex, Claude Code or another agent that supports project-level skills.\n2. To install everything globally, run: npx -y skills add Pluviobyte/rnskill -g --all\n3. Or install one skill only: npx -y skills add Pluviobyte/rnskill --skill ra-人话\n4. Claude Code users can instead run: claude plugin marketplace add Pluviobyte/rnskill\n\nComment RNSKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/Pluviobyte/rnskill\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AIAgents #AgentSkills #ContentCreator"
+    },
+    "youtube": {
+      "title": "rnskill for Claude Code: Your coding agent can now edit videos",
+      "description": "rnskill is a collection of AI agent skills for Codex, Claude Code and other agents that support SKILL.md, covering content creation and coding. It suits creators and developers who are comfortable with mostly Chinese documentation.\n\nGet it: https://github.com/Pluviobyte/rnskill\nOn VybLyst: https://vyblyst.com/saas/rnskill\n\nWhat it does\n• Do your sources actually back up your report?\n• Strips the AI-sounding tone from Chinese writing\n• Rough-cuts your talking-head video after you confirm\n\nHow to set it up\n1. Install Codex, Claude Code or another agent that supports project-level skills.\n2. To install everything globally, run: npx -y skills add Pluviobyte/rnskill -g --all\n3. Or install one skill only: npx -y skills add Pluviobyte/rnskill --skill ra-人话\n4. Claude Code users can instead run: claude plugin marketplace add Pluviobyte/rnskill\n5. Then run: claude plugin install ra-人话@rnskill\n6. Ask your agent to use the installed skill on a short piece of your own writing.\n7. Before using other skills, check their tool, account and license requirements in the repo.\n\nYou know it worked when: Your agent finds the ra-人话 skill and uses it to rewrite a short Chinese paragraph.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up rnskill, a collection of AI agent skills, from https://github.com/Pluviobyte/rnskill. First check my operating system, which agent I use (Claude Code, Codex or another that supports SKILL.md), and whether npx is available. Read the README, which is mainly Chinese, and summarise the relevant parts in English. Start with one skill only, using: npx -y skills add Pluviobyte/rnskill --skill ra-人话. Ask before installing anything else. Verify it works by confirming the skill's SKILL.md is where my agent reads skills, then run it on a short Chinese paragraph. Explain each step briefly, and tell me about any license limits or required accounts.\n\nGood to know\n• 1,822 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v1.1.0 (2026-07-14)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AIAgents",
+      "tags": "rnskill, rnskill github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AIAgents",
+    "#AgentSkills",
+    "#ContentCreator"
+  ],
+  "alt_text": "Vertical video with captions about rnskill. It turns your coding agent into a content studio.",
+  "links": {
+    "source": "https://github.com/Pluviobyte/rnskill",
+    "listing": "https://vyblyst.com/saas/rnskill"
+  },
+  "engagement": {
+    "keyword": "RNSKILL",
+    "pinned_comment": "Comment RNSKILL for the link. And tell me in one word: what eats your time, editing or captions?",
+    "dm_reply": "Thanks! Here's rnskill: https://github.com/Pluviobyte/rnskill\nWorth a look for content workflows inside Codex or Claude Code (docs mainly Chinese).\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

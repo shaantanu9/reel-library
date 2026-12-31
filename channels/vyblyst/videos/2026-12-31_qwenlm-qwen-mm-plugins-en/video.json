@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-qwenlm-qwen-mm-plugins-en",
+  "channel": "vyblyst",
+  "title": "Qwen-MM-Plugins skill for Claude Code: Give your coding agent eyes for video",
+  "language": "en",
+  "created": "2026-12-31T12:49:42+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-qwenlm-qwen-mm-plugins",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "deb10ac09f75a10d253eaf1182e2bbae45d2dded945484b70c253080ebf16ddf",
+    "bytes": 11846304,
+    "duration_s": 37.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you show your agent first: video, PDF or 3D?\n\nQwen-MM-Plugins is a set of skills and optional MCP servers that help AI agents work with images, video, documents and more. It is for developers and makers who use agent tools such as Claude Code, Codex or Gemini CLI.\n\nWhat it does\n• Tutorial videos become illustrated PDF notes\n• With adapters, it runs real cameras and arms\n• A demo video becomes a reusable agent skill\n• Just tag a file and ask\n\nSetup in short\n1. Make sure you have uv, which provides uvx. Video and document workflows may need extra system apps.\n2. Run: curl -fsSL https://raw.githubusercontent.com/QwenLM/Qwen-MM-Plugins/main/install.sh | bash\n3. In the guided installer, choose your agent tool and the plugins you need. Start with core if your main model is multimodal.\n4. Run the installer's Configure action to add any credentials. Local core tools need no API key in default native mode.\n\nComment QWENMMPLUGIN and I'll DM you the link and the full steps.\n\nhttps://github.com/QwenLM/Qwen-MM-Plugins\nMore: vyblyst.com\n\n#opensource #aiagents #qwen #claudecode #codex"
+    },
+    "youtube": {
+      "title": "Qwen-MM-Plugins skill for Claude Code: Give your coding agent eyes for video",
+      "description": "Qwen-MM-Plugins is a set of skills and optional MCP servers that help AI agents work with images, video, documents and more. It is for developers and makers who use agent tools such as Claude Code, Codex or Gemini CLI.\n\nGet it: https://github.com/QwenLM/Qwen-MM-Plugins\nOn VybLyst: https://vyblyst.com/saas/qwen-mm-plugins\n\nWhat it does\n• Tutorial videos become illustrated PDF notes\n• With adapters, it runs real cameras and arms\n• A demo video becomes a reusable agent skill\n• Just tag a file and ask\n\nHow to set it up\n1. Make sure you have uv, which provides uvx. Video and document workflows may need extra system apps.\n2. Run: curl -fsSL https://raw.githubusercontent.com/QwenLM/Qwen-MM-Plugins/main/install.sh | bash\n3. In the guided installer, choose your agent tool and the plugins you need. Start with core if your main model is multimodal.\n4. Run the installer's Configure action to add any credentials. Local core tools need no API key in default native mode.\n5. Run the installer's Verify action to check dependencies.\n6. In your agent, reference a file and ask, for example: @report.pdf Summarize page 3 and extract its table.\n\nYou know it worked when: Reference a local PDF or image in your agent, ask about it, and get an answer that matches the file.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Qwen-MM-Plugins from https://github.com/QwenLM/Qwen-MM-Plugins in my agent tool. First check my OS, which agent harness I use, whether my main model is multimodal, and whether uv is installed. Read the guide at https://raw.githubusercontent.com/QwenLM/Qwen-MM-Plugins/main/docs/en/installation.md. Show me what the installer does before running it: curl -fsSL https://raw.githubusercontent.com/QwenLM/Qwen-MM-Plugins/main/install.sh | bash. Install only the plugins I need, starting with core if it suits my model. Tell me which features need API keys or system apps. Verify it works by running the installer's Verify action and reading a sample file. Explain each step briefly.\n\nGood to know\n• 3,262 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #qwen",
+      "tags": "qwen mm plugins skill, qwen-mm-plugins github, claude code mcp server, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#qwen",
+    "#claudecode",
+    "#codex"
+  ],
+  "alt_text": "Vertical video with captions about Qwen-MM-Plugins. It gives your agent eyes for video and documents.",
+  "links": {
+    "source": "https://github.com/QwenLM/Qwen-MM-Plugins",
+    "listing": "https://vyblyst.com/saas/qwen-mm-plugins"
+  },
+  "engagement": {
+    "keyword": "QWENMMPLUGIN",
+    "pinned_comment": "Comment QWENMMPLUGIN for the link. And tell me in one word: video, PDF or 3D?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/QwenLM/Qwen-MM-Plugins\nIt adds image, video and document skills to your agent.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

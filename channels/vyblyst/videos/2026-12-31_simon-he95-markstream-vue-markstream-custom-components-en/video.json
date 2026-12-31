@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-custom-components-en",
+  "channel": "vyblyst",
+  "title": "markstream-custom-components skill for AI agents: Teach your coding agent to restyle AI chat replies",
+  "language": "en",
+  "created": "2026-12-31T12:48:28+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-custom-components",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "152c0e5dde0f8344bf9b59d91dab84dbb5b8e62746f7b93a2eb8b9d1391e2c69",
+    "bytes": 13351363,
+    "duration_s": 38.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which framework is your AI chat built with?\n\nIt is an agent skill, a text file of instructions that helps your AI coding agent change how Markstream renders nodes and custom tags. It is for developers using Markstream with Vue, React, Solid, Svelte or Angular.\n\nWhat it does\n• Works across Vue, React, Solid, Svelte, Angular\n• Restyle images, links, code blocks and Mermaid diagrams\n• Thinking tags can still show formatted Markdown inside\n\nSetup in short\n1. Open your project that uses Markstream in a terminal.\n2. Run: npx skills add Simon-He95/markstream-vue --skill markstream-custom-components\n3. Ask your coding agent for one change, such as a new renderer for links or a trusted thinking tag.\n4. Have the agent read the skill's references/patterns.md before it picks an override strategy.\n\nComment MARKSTREAMCU and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-custom-components\nMore: vyblyst.com\n\n#opensource #aiagents #vuejs #reactjs #sveltejs"
+    },
+    "youtube": {
+      "title": "markstream-custom-components skill for AI agents: Teach your coding agent to restyle AI chat replies",
+      "description": "It is an agent skill, a text file of instructions that helps your AI coding agent change how Markstream renders nodes and custom tags. It is for developers using Markstream with Vue, React, Solid, Svelte or Angular.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-custom-components\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• Works across Vue, React, Solid, Svelte, Angular\n• Restyle images, links, code blocks and Mermaid diagrams\n• Thinking tags can still show formatted Markdown inside\n\nHow to set it up\n1. Open your project that uses Markstream in a terminal.\n2. Run: npx skills add Simon-He95/markstream-vue --skill markstream-custom-components\n3. Ask your coding agent for one change, such as a new renderer for links or a trusted thinking tag.\n4. Have the agent read the skill's references/patterns.md before it picks an override strategy.\n5. Prefer a scoped override, and start with a leaf node such as image or link.\n6. Check the result with a local demo, targeted test or docs build.\n\nYou know it worked when: Your chosen node or tag shows with the new renderer in a local demo, and your targeted test or build passes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the markstream-custom-components agent skill from https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-custom-components in my project. First check my OS and which framework my project uses. Then install it with: npx skills add Simon-He95/markstream-vue --skill markstream-custom-components. Read the skill and its references/patterns.md before changing code. Ask me which node or trusted custom tag I want to customize. Use a scoped override where practical, make the smallest safe change, and preserve the existing renderer props. Verify it works with a local demo, a targeted test or a docs build. Tell me whether it is safe for repeated and nested tags. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #vuejs",
+      "tags": "markstream custom components skill, markstream-vue github, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#vuejs",
+    "#reactjs",
+    "#sveltejs"
+  ],
+  "alt_text": "Vertical video with captions about markstream-custom-components. It teaches your coding agent to restyle chat replies.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-custom-components",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMCU",
+    "pinned_comment": "Comment MARKSTREAMCU for the link. And tell me: Vue, React, Solid, Svelte or Angular?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-custom-components\nIt helps your coding agent customize how Markstream renders replies.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

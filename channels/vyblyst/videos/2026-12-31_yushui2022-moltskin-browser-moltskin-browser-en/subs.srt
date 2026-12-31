@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,600
+Your AI agent can test logged-in pages
+
+2
+00:00:02,900 --> 00:00:06,682
+You log out just to try another account
+
+3
+00:00:07,660 --> 00:00:12,202
+moltskin-browser: each test account gets its own browser profile
+
+4
+00:00:12,410 --> 00:00:17,211
+Source repo: 2,900+ stars, MIT license
+
+5
+00:00:17,500 --> 00:00:20,794
+A click opens a new tab? Your agent follows it
+
+6
+00:00:22,250 --> 00:00:25,779
+Downloads return path, name and size
+
+7
+00:00:27,000 --> 00:00:30,319
+Needs your 2FA code? It pings you, then continues
+
+8
+00:00:31,760 --> 00:00:34,546
+Comment MOLTSKINBROW and I'll DM you the page
+

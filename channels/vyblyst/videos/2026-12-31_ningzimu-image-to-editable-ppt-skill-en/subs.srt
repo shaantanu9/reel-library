@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,145
+Stuck retyping a slide from a screenshot?
+
+2
+00:00:02,900 --> 00:00:05,565
+A great slide, but nothing's editable
+
+3
+00:00:06,660 --> 00:00:10,464
+Slide pictures become real PowerPoint objects
+
+4
+00:00:11,080 --> 00:00:15,005
+You're early: 3,000+ stars, MIT, December release
+
+5
+00:00:15,160 --> 00:00:18,488
+PPTX speaker notes carry over untouched
+
+6
+00:00:18,920 --> 00:00:22,201
+Simple tables and arrows become editable objects
+
+7
+00:00:22,670 --> 00:00:26,041
+One infographic became 152 separate objects
+
+8
+00:00:26,420 --> 00:00:29,751
+Ask your agent to install it. Save this.
+
+9
+00:00:30,840 --> 00:00:33,601
+Comment IMAGETOEDITA for the page · vyblyst.com
+

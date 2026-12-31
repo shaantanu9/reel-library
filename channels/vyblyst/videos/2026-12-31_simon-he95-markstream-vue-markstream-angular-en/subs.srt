@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,440
+Still wiring streaming Markdown into Angular?
+
+2
+00:00:02,570 --> 00:00:06,421
+Your AI chat replies need to stream as Markdown
+
+3
+00:00:07,660 --> 00:00:13,562
+markstream-angular: one text file that teaches your AI agent
+
+4
+00:00:13,740 --> 00:00:17,746
+MIT open source · repo has 3K+ stars
+
+5
+00:00:18,160 --> 00:00:21,782
+1. Adds only the extras you ask for
+
+6
+00:00:22,250 --> 00:00:25,713
+2. Old chats load with no typing delay
+
+7
+00:00:26,670 --> 00:00:30,573
+3. Live AI replies get built-in smooth streaming
+
+8
+00:00:31,090 --> 00:00:33,735
+Comment MARKSTREAMAN for the page · vyblyst.com
+

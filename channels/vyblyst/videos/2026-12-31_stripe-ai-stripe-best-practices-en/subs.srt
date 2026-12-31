@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,315
+Stripe Tax on. Zero tax collected.
+
+2
+00:00:02,570 --> 00:00:05,695
+You switch on automatic tax and assume you're covered
+
+3
+00:00:06,660 --> 00:00:10,887
+stripe-best-practices: Stripe's own rulebook for your AI coding agent
+
+4
+00:00:11,080 --> 00:00:15,303
+Few know it yet. Its open-source repo has 2,000+ stars
+
+5
+00:00:15,830 --> 00:00:19,856
+First: a map to the right API for your agent
+
+6
+00:00:20,250 --> 00:00:23,845
+Then: limited keys, never full-access ones
+
+7
+00:00:24,000 --> 00:00:28,623
+And it verifies tax setup. No registration, no tax.
+
+8
+00:00:28,760 --> 00:00:31,423
+Comment STRIPEBESTPR and I'll DM you the page
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-microsoft-skills-copilot-sdk-en",
+  "channel": "vyblyst",
+  "title": "copilot-sdk skill for AI agents: Put GitHub Copilot inside your own app",
+  "language": "en",
+  "created": "2026-12-31T12:48:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-microsoft-skills-copilot-sdk",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c2ff95c66feccfa2981a1e6e321addf8c248579b6b12afd5138862d6d0533463",
+    "bytes": 10009565,
+    "duration_s": 34.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Node or Python?\n\ncopilot-sdk is an agent skill, a text file of instructions that teaches your AI coding agent to build apps with the GitHub Copilot SDK. It's for developers who want Copilot inside their own Node.js, Python, Go or .NET app.\n\nWhat it does\n• 1. Replies stream live to your users\n• 2. Copilot can call your own functions\n• 3. Your code can allow or block every tool\n\nSetup in short\n1. Install and sign in to GitHub Copilot CLI, then check it with: copilot --version\n2. Make sure you have a GitHub Copilot subscription, or use your own model key (BYOK).\n3. Check your runtime: Node.js 18+, Python 3.8+, Go 1.21+ or .NET 8.0+.\n4. Add the skill: npx skills add microsoft/skills --skill copilot-sdk\n\nComment COPILOTSDK and I'll DM you the link and the full steps.\n\nhttps://github.com/microsoft/skills/tree/main/.github/skills/copilot-sdk\nMore: vyblyst.com\n\n#GitHubCopilot #CopilotSDK #AgentSkills #AICoding #OpenSource"
+    },
+    "youtube": {
+      "title": "copilot-sdk skill for AI agents: Put GitHub Copilot inside your own app",
+      "description": "copilot-sdk is an agent skill, a text file of instructions that teaches your AI coding agent to build apps with the GitHub Copilot SDK. It's for developers who want Copilot inside their own Node.js, Python, Go or .NET app.\n\nGet it: https://github.com/microsoft/skills/tree/main/.github/skills/copilot-sdk\nOn VybLyst: https://vyblyst.com/saas/microsoft-skills\n\nWhat it does\n• 1. Replies stream live to your users\n• 2. Copilot can call your own functions\n• 3. Your code can allow or block every tool\n\nHow to set it up\n1. Install and sign in to GitHub Copilot CLI, then check it with: copilot --version\n2. Make sure you have a GitHub Copilot subscription, or use your own model key (BYOK).\n3. Check your runtime: Node.js 18+, Python 3.8+, Go 1.21+ or .NET 8.0+.\n4. Add the skill: npx skills add microsoft/skills --skill copilot-sdk\n5. Install the SDK for your language, for example: npm install @github/copilot-sdk or pip install github-copilot-sdk\n6. Ask your AI coding agent to use the copilot-sdk skill and build a small script that creates a client, opens a session and sends one message.\n7. Run the script and read the reply.\n\nYou know it worked when: Your test script prints an answer to \"What is 2 + 2?\" from Copilot.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the copilot-sdk agent skill and build my first app with the GitHub Copilot SDK. Skill page: https://github.com/microsoft/skills/tree/main/.github/skills/copilot-sdk. First, check my operating system, my runtime version, and whether GitHub Copilot CLI is installed and signed in (copilot --version). Ask me whether I have a Copilot subscription or want to use my own model key, and whether I prefer Node.js, Python, Go or .NET. Then install the skill with: npx skills add microsoft/skills --skill copilot-sdk. Read the skill, install the matching SDK package, and write a tiny script that creates a client, opens a session and asks \"What is 2 + 2?\". Verify it works by running the script and showing me the reply. Explain each step briefly.\n\nGood to know\n• 3,398 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#GitHubCopilot #CopilotSDK #AgentSkills",
+      "tags": "copilot sdk skill, microsoft skills, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#GitHubCopilot",
+    "#CopilotSDK",
+    "#AgentSkills",
+    "#AICoding",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about copilot-sdk. It's a cheat sheet that teaches your coding agent the Copilot SDK.",
+  "links": {
+    "source": "https://github.com/microsoft/skills/tree/main/.github/skills/copilot-sdk",
+    "listing": "https://vyblyst.com/saas/microsoft-skills"
+  },
+  "engagement": {
+    "keyword": "COPILOTSDK",
+    "pinned_comment": "Comment COPILOTSDK for the link. And tell me: Node or Python?",
+    "dm_reply": "Thanks! Here's copilot-sdk: https://github.com/microsoft/skills/tree/main/.github/skills/copilot-sdk\nIt teaches your coding agent to build apps with GitHub Copilot.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-angular-en",
+  "channel": "vyblyst",
+  "title": "markstream-angular skill for AI agents: Streaming Markdown in Angular, taught to your AI agent",
+  "language": "en",
+  "created": "2026-12-31T12:48:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-angular",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4e71749785ff55fcf4b7554265240cc89edd5423d26426cae2c7329b2c53bde1",
+    "bytes": 11777238,
+    "duration_s": 34.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Are you building an AI chat? Yes or no?\n\nmarkstream-angular is an agent skill, a text file of instructions that helps an AI coding agent add the markstream-angular package to an app. It is for developers on Angular 20 or newer who want streaming Markdown and can accept an alpha renderer API.\n\nWhat it does\n• 1. Adds only the extras you ask for\n• 2. Old chats load with no typing delay\n• 3. Live AI replies get built-in smooth streaming\n\nSetup in short\n1. Check that your app uses Angular 20 or newer and that an alpha API is acceptable.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-angular\n3. Ask your AI agent to install markstream-angular, plus only the optional peers you need.\n4. Import markstream-angular/index.css from the app shell. If you enable math, also add katex/dist/katex.min.css.\n\nComment MARKSTREAMAN and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-angular\nMore: vyblyst.com\n\n#angular #webdev #aitools #opensource #markdown"
+    },
+    "youtube": {
+      "title": "markstream-angular skill for AI agents: Streaming Markdown in Angular, taught to your AI agent",
+      "description": "markstream-angular is an agent skill, a text file of instructions that helps an AI coding agent add the markstream-angular package to an app. It is for developers on Angular 20 or newer who want streaming Markdown and can accept an alpha renderer API.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-angular\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• 1. Adds only the extras you ask for\n• 2. Old chats load with no typing delay\n• 3. Live AI replies get built-in smooth streaming\n\nHow to set it up\n1. Check that your app uses Angular 20 or newer and that an alpha API is acceptable.\n2. Add the skill: npx skills add Simon-He95/markstream-vue --skill markstream-angular\n3. Ask your AI agent to install markstream-angular, plus only the optional peers you need.\n4. Import markstream-angular/index.css from the app shell. If you enable math, also add katex/dist/katex.min.css.\n5. Add MarkstreamAngularComponent to your standalone component's imports.\n6. Pass your Markdown through [content]. For chat, set [final] to true when the stream ends.\n7. Run the smallest useful Angular dev or build command to check it.\n\nYou know it worked when: Your Angular build or dev server runs without errors and your Markdown appears formatted on the page.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add streaming Markdown to my Angular app using the markstream-angular agent skill from https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-angular. First check my OS and confirm my app runs Angular 20 or newer. Tell me the package is alpha and ask before continuing. Install the skill with: npx skills add Simon-He95/markstream-vue --skill markstream-angular. Then follow it: install markstream-angular with only the optional peers I ask for, import its index.css, use MarkstreamAngularComponent in a standalone component, and start with [content]. Keep the safe HTML policy and Mermaid strict mode. Verify it works by running the smallest useful Angular build or dev command. Explain each step briefly.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#angular #webdev #aitools",
+      "tags": "markstream angular skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#angular",
+    "#webdev",
+    "#aitools",
+    "#opensource",
+    "#markdown"
+  ],
+  "alt_text": "Vertical video with captions about markstream-angular. One text file teaches your AI coding agent this setup.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-angular",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMAN",
+    "pinned_comment": "Comment MARKSTREAMAN for the link, and tell us: building an AI chat, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-angular\nIt guides your AI agent through streaming Markdown in Angular 20+ (alpha package).\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

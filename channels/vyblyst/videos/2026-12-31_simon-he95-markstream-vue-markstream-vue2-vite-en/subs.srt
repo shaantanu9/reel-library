@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,405
+Still on Vue 2? Teach your AI this.
+
+2
+00:00:03,240 --> 00:00:07,173
+You add Markdown, then fight worker imports and CSS order.
+
+3
+00:00:07,660 --> 00:00:11,716
+markstream-vue2-vite: a cheat sheet for your AI agent
+
+4
+00:00:12,740 --> 00:00:16,759
+Source repo: 3K+ stars, MIT licensed
+
+5
+00:00:17,160 --> 00:00:21,385
+Tailwind or UnoCSS reset goes before Markstream CSS
+
+6
+00:00:21,580 --> 00:00:25,731
+Mermaid and KaTeX: bundled Vite workers over CDN
+
+7
+00:00:26,340 --> 00:00:30,701
+Live replies stream smoothly. Old history skips pacing.
+
+8
+00:00:31,090 --> 00:00:33,895
+Comment MARKSTREAMVU for the page | vyblyst.com
+

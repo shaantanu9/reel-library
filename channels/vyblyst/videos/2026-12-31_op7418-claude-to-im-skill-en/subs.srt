@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,411
+Approve Claude Code's edits from Telegram
+
+2
+00:00:02,570 --> 00:00:05,759
+You walk away. It's stuck waiting for your yes.
+
+3
+00:00:07,320 --> 00:00:11,233
+Claude-to-IM Skill: your chat app becomes a Claude Code remote
+
+4
+00:00:12,740 --> 00:00:16,641
+Still early: open source, 2,900+ stars
+
+5
+00:00:17,160 --> 00:00:20,659
+A guided setup shows where to get each token
+
+6
+00:00:21,580 --> 00:00:24,941
+Pick Telegram, Discord, Feishu, QQ or WeChat
+
+7
+00:00:25,340 --> 00:00:29,066
+Telegram or Discord: tap Allow or Deny before tools run
+
+8
+00:00:29,760 --> 00:00:33,459
+Claude Code: one command to install. Save this.
+
+9
+00:00:34,180 --> 00:00:36,845
+Comment CLAUDETOIMSK for the page · vyblyst.com
+

@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,166
+Your coding agent reads too much code
+
+2
+00:00:02,900 --> 00:00:05,807
+One fix, and it opens file after file
+
+3
+00:00:06,990 --> 00:00:10,443
+ripwire: a map before your agent reads code
+
+4
+00:00:11,740 --> 00:00:14,993
+Open source · 2,600+ GitHub stars
+
+5
+00:00:15,160 --> 00:00:17,257
+First: one program, no server
+
+6
+00:00:17,920 --> 00:00:21,128
+Before editing: what could break, which tests to run
+
+7
+00:00:23,000 --> 00:00:26,554
+After editing: flags only what got worse
+
+8
+00:00:27,760 --> 00:00:28,909
+Here's what it looks like
+
+9
+00:00:29,840 --> 00:00:32,745
+One-line install. Save this for your next session
+
+10
+00:00:33,600 --> 00:00:38,031
+Free setup steps + AI prompt: vyblyst.com
+
+11
+00:00:38,680 --> 00:00:41,048
+Comment RIPWIRE for the page · vyblyst.com
+

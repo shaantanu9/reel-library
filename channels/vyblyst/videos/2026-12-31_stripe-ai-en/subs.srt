@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,067
+Your coding agent can now learn Stripe
+
+2
+00:00:02,900 --> 00:00:06,343
+You ask AI for payments, then double-check every line
+
+3
+00:00:06,990 --> 00:00:10,598
+Meet Stripe AI: Stripe's own instructions for your agent
+
+4
+00:00:11,080 --> 00:00:15,046
+Few know it yet: 2,000+ stars, MIT licensed
+
+5
+00:00:15,830 --> 00:00:19,797
+1. Skills for Stripe's latest best practices
+
+6
+00:00:19,920 --> 00:00:24,493
+2. Connect to Stripe's hosted MCP server
+
+7
+00:00:25,000 --> 00:00:28,921
+3. Official plugins for Claude Code, Codex, Cursor
+
+8
+00:00:29,420 --> 00:00:32,929
+One command each. Save this for your build
+
+9
+00:00:33,840 --> 00:00:35,953
+Comment LINK for the page · vyblyst.com
+

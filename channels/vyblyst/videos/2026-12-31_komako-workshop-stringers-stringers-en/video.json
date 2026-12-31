@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-komako-workshop-stringers-stringers-en",
+  "channel": "vyblyst",
+  "title": "stringers skill for AI agents: Check your app for rejection causes before Apple does",
+  "language": "en",
+  "created": "2026-12-31T12:48:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-komako-workshop-stringers-stringers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "023f834ebc6d4da94c7666f6c7cab7a7ef525d45af17f4a099336803a81ff1ef",
+    "bytes": 11968767,
+    "duration_s": 32.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever had an app rejected? Yes or no?\n\nstringers is an agent skill, a set of instructions your AI coding agent loads, from the komako-workshop/stringers repo. It is for indie mobile app builders who want help with design, paywalls, store listings and App Store review.\n\nWhat it does\n• 100 ready animations for SwiftUI and Expo\n• Real iPhone paywalls with monthly revenue\n• Find rejection causes before you submit\n\nSetup in short\n1. Open your app project in a terminal.\n2. Run: npx skills add komako-workshop/stringers --skill stringers\n3. Open your AI coding agent in the same project.\n4. Ask it: 'Use stringers to run an App Store preflight check on this project.'\n\nComment STRINGERS and I'll DM you the link and the full steps.\n\nhttps://github.com/komako-workshop/stringers/tree/main/skills/stringers\nMore: vyblyst.com\n\n#indiehacker #iosdev #appstore #swiftui #reactnative"
+    },
+    "youtube": {
+      "title": "stringers skill for AI agents: Check your app for rejection causes before Apple does",
+      "description": "stringers is an agent skill, a set of instructions your AI coding agent loads, from the komako-workshop/stringers repo. It is for indie mobile app builders who want help with design, paywalls, store listings and App Store review.\n\nGet it: https://github.com/komako-workshop/stringers/tree/main/skills/stringers\nOn VybLyst: https://vyblyst.com/saas/stringers\n\nWhat it does\n• 100 ready animations for SwiftUI and Expo\n• Real iPhone paywalls with monthly revenue\n• Find rejection causes before you submit\n\nHow to set it up\n1. Open your app project in a terminal.\n2. Run: npx skills add komako-workshop/stringers --skill stringers\n3. Open your AI coding agent in the same project.\n4. Ask it: 'Use stringers to run an App Store preflight check on this project.'\n5. Read the findings and approve only the fixes you want.\n6. For design ideas, ask about onboarding flows, paywalls or 60fps animations.\n7. If a live lookup asks for an API key, get it at https://stringers.io/en/start.html#key and save it locally. Never paste it into chat.\n\nYou know it worked when: Your agent loads the stringers skill and returns preflight findings without changing any files.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the stringers agent skill for my mobile app project. Source: https://github.com/komako-workshop/stringers/tree/main/skills/stringers\nFirst, check my operating system and whether the tools needed to run npx are installed. Then run this from my project folder:\nnpx skills add komako-workshop/stringers --skill stringers\nVerify it works by confirming the skill files were installed and that you can read its instructions. Then run its App Store preflight track using the read-only scanner. Show me the findings and change nothing until I approve. Explain each step briefly. Never ask me to paste an API key into chat.\n\nGood to know\n• 2,662 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#indiehacker #iosdev #appstore",
+      "tags": "stringers skill, stringers github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#indiehacker",
+    "#iosdev",
+    "#appstore",
+    "#swiftui",
+    "#reactnative"
+  ],
+  "alt_text": "Vertical video with captions about stringers. Your AI agent studies real app paywalls, then helps you ship.",
+  "links": {
+    "source": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers",
+    "listing": "https://vyblyst.com/saas/stringers"
+  },
+  "engagement": {
+    "keyword": "STRINGERS",
+    "pinned_comment": "Comment STRINGERS for the link. Ever had an app rejected: yes or no?",
+    "dm_reply": "Thanks! Here's stringers: https://github.com/komako-workshop/stringers/tree/main/skills/stringers\nIt can scan your project for rejection causes before you submit.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
