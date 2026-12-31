@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fill in videos the owner uploaded by hand in YouTube Studio (file name = the record's id, saved as Private).
 
+  fill_youtube.py --channel vyblyst --batch ~/Movies/vyblyst-upload     put the next 10 files there and reserve them
   fill_youtube.py --channel vyblyst            show the matches; nothing is changed
   fill_youtube.py --channel vyblyst --go       title, description, tags, language, AI label, public; then subtitles
   fill_youtube.py --channel vyblyst --go --no-subs     50 units a video instead of 450 (10,000 a day for all channels)
@@ -13,13 +14,23 @@ from __future__ import annotations
 
 import argparse
 import re
+import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import post_youtube as py  # noqa: E402
 import reel_lib as rl  # noqa: E402
+
+HAND = "hand-upload"      # claimed_by of a reserved video: the daily job leaves it alone
+
+
+def reserved(v: dict) -> bool:
+    y = v["platforms"].get("youtube") or {}
+    return y.get("status") == "scheduled" and y.get("claimed_by") == HAND
+
 
 key = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\.mp4$", "", s.lower()))  # noqa: E731  Studio may change - and _ to spaces
 
@@ -38,7 +49,7 @@ def match(videos: list[dict], records: list[tuple[Path, dict]]) -> tuple[list, l
             continue
         d, v = hit
         long, st = seconds(y["contentDetails"].get("duration")), v["platforms"]["youtube"]["status"]
-        why = ("uploaded twice" if v["id"] in used else f"the record is already {st}" if st != "ready" else
+        why = ("uploaded twice" if v["id"] in used else f"the record is already {st}" if st != "ready" and not reserved(v) else
                "YouTube is still processing it" if y["status"].get("uploadStatus") != "processed" or not long else
                f"{long}s on YouTube, {v['media']['duration_s']}s here" if abs(long - v["media"]["duration_s"]) > 2 else "")
         if why:
@@ -57,10 +68,38 @@ def body(y: dict, v: dict) -> dict:
                        "embeddable": True, "license": "youtube", "publicStatsViewable": True}}
 
 
+def next_batch(records: list[tuple[Path, dict]], on_channel: set[str], size: int) -> list[dict]:
+    """reserved and not uploaded yet first, then the queue in its own order; never one that is on the channel already"""
+    fresh = lambda v: not {key(v["id"]), key(v["captions"]["youtube"]["title"])} & on_channel  # noqa: E731
+    old = [v for _, v in records if reserved(v) and fresh(v)]
+    new = [v for _, v in records if v["platforms"]["youtube"]["status"] == "ready" and fresh(v)
+           and v["media"].get("height", 0) > v["media"].get("width", 0)]
+    new.sort(key=lambda v: (-(v.get("priority") or 0), v["created"]))
+    return (old + new)[:max(size, len(old))]
+
+
+def make_batch(folder: Path, records: list, on_channel: set[str], size: int) -> None:
+    todo = next_batch(records, on_channel, size)
+    folder.mkdir(parents=True, exist_ok=True)
+    names = {f"{v['id']}.mp4" for v in todo}
+    for f in folder.glob("*.mp4"):       # only files this command put there, and only when they are done
+        if f.name not in names and f.stem in {v["id"] for _, v in records}:
+            f.unlink()
+    for v in todo:
+        dst = folder / f"{v['id']}.mp4"
+        if not (dst.is_file() and rl.sha256(dst) == v["media"]["sha256"]):
+            shutil.copyfile(py.lib("fetch", v["id"]).splitlines()[-1], dst)
+        if not reserved(v):
+            py.lib("claim", v["id"], "youtube", "--agent", HAND, "--commit", "--push")
+        print(f"{dst.name}: {v['captions']['youtube']['title']}", flush=True)
+    print(f"{len(todo)} files in {folder}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--channel", required=True); ap.add_argument("--go", action="store_true")
     ap.add_argument("--no-subs", action="store_true"); ap.add_argument("--max", type=int)
+    ap.add_argument("--batch", type=Path, help="folder for the next files to upload by hand"); ap.add_argument("--size", type=int, default=10)
     a = ap.parse_args()
     sys.path.insert(0, str(py.UPLOAD.parent))
     import upload as u
@@ -74,15 +113,23 @@ def main() -> None:
         ids += [i["contentDetails"]["videoId"] for i in r["items"]]; page = r.get("nextPageToken")
         if not page or len(ids) >= 200: break
     get = lambda some, part: [v for n in range(0, len(some), 50) for v in yt.videos().list(part=part, id=",".join(some[n:n + 50])).execute()["items"]]  # noqa: E731
-    todo, notes = match(get(ids, "snippet,status,contentDetails"), rl.videos(a.channel))
+    videos = get(ids, "snippet,status,contentDetails")
+    if a.batch:
+        return make_batch(a.batch.expanduser(), rl.videos(a.channel), {key(y["snippet"]["title"]) for y in videos}, a.size)
+    todo, notes = match(videos, rl.videos(a.channel))
     print(*notes, sep="\n")
     for y, d, v in todo[:a.max]:
         if not a.go:
             print(f"would fill {y['id']}: {v['captions']['youtube']['title']}"); continue
         want = body(y, v)
-        py.lib("claim", v["id"], "youtube", "--agent", "fill-youtube", "--commit", "--push")   # so the daily job can't upload it too
+        if not reserved(v):     # so the daily job can't upload it too
+            py.lib("claim", v["id"], "youtube", "--agent", "fill-youtube", "--commit", "--push")
         yt.videos().update(part="snippet,status", body=want).execute(); u._ledger("videos.update", a.channel)
-        now = get([y["id"]], "snippet,status")[0]
+        for _ in range(4):      # YouTube shows new tags a few seconds late
+            now = get([y["id"]], "snippet,status")[0]
+            if len(now["snippet"].get("tags") or []) == len(want["snippet"]["tags"]):
+                break
+            time.sleep(4)
         bad = [k for part in ("snippet", "status") for k in want[part] if k not in ("tags", "containsSyntheticMedia")
                and now[part].get(k) != want[part][k]]     # YouTube does not send the AI label back
         if bad or len(now["snippet"].get("tags") or []) != len(want["snippet"]["tags"]):

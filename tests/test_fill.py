@@ -29,3 +29,13 @@ def test_the_details_come_from_the_record():
     assert b["snippet"]["title"] == "T" and b["snippet"]["tags"] == ["a", "b c"]
     assert b["status"]["privacyStatus"] == "public" and b["status"]["containsSyntheticMedia"] and not b["status"]["selfDeclaredMadeForKids"]
     assert f.seconds("PT1M2S") == 62 and f.seconds("P0D") == 0
+
+
+def test_a_batch_is_ten_reserved_first_and_never_one_already_uploaded():
+    def r(i, st, pr, by=None):
+        d, v = rec(i, st); v.update(priority=pr, created="x"); v["media"].update(width=1080, height=1920)
+        v["captions"]["youtube"]["title"] = "Title " + i; v["platforms"]["youtube"]["claimed_by"] = by; return d, v
+    recs = [r(f"n{i}", "ready", i) for i in range(15)] + [r("mine", "scheduled", 0, f.HAND), r("daily", "scheduled", 99, "post-youtube"), r("held", "hold", 99)]
+    got = [v["id"] for v in f.next_batch(recs, {f.key("n14"), f.key("Title n13")}, 10)]
+    assert got == ["mine"] + [f"n{i}" for i in range(12, 3, -1)]
+    y = vid("1", "mine"); assert [v["id"] for _, _, v in f.match([y], recs)[0]] == ["mine"]

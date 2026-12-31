@@ -15,6 +15,7 @@ What it is for: every owner request and everything planned but not built. Proble
 
 | date | request (owner's words, short) | status | where / proof |
 |---|---|---|---|
+| 2026-12-31 | "I upload in bulk by hand, you add title and all details by API" and "always make a batch of 10" | ✅ first 10 filled and public 2026-12-31 | `lib/fill_youtube.py --batch` / `--go`, `tests/test_fill.py` |
 | 2026-12-31 | VybLyst on YouTube: "no daily, I want to have all the usages as we have many videos" | 🔧 | first run 2026-12-31 12:01: 10 public (all checked on YouTube), then YouTube's own daily limit. Phone verified and the daily 18:00 job on for vyblyst 2026-12-31; a second run at 12:15 still got the daily limit, so the new limit shows on the next day's run |
 | 2026-12-31 | "make 50 videos for each app (Kaabil, Unmute, Drishan, Relog, Myind file manager, WorkPulse, VybLyst): real pains people search for, result first, then the story, SEO keywords" and "push all to reel-library" | 🟡 | 350 films filed and in the video store (sha256 checked), 50 per app, every one on hold. Left: the owner watches them and takes them off hold, a few a day |
 | 2026-12-31 | VybLyst skill videos: "with detailed descriptions, proper SEO, add all in the reel library and the other repo" | 🔧 | being filed under `channels/vyblyst/` as they are finished; none posted: @vyblyst still needs its one sign-in |
