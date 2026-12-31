@@ -71,8 +71,9 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     waiting = sum((v["platforms"].get("youtube") or {}).get("status") == "scheduled" for _, v in vids)
     free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - max(used, waiting))
     ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready"]
-    # vertical first (Shorts), then oldest first; the wide twin of a vertical video has the same title and is left out
-    ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0), dv[1]["created"]))
+    # vertical first (Shorts), then the highest `priority` in video.json (none = 0), then oldest first; the wide twin of a vertical video has the same title and is left out
+    ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0),
+                              -(dv[1].get("priority") or 0), dv[1]["created"]))
     stopped = [(v["id"], w) for d, v in ready if (w := off_air(d, v, ch))]
     for vid, w in stopped:
         print(f"left out {vid}: it talks about \"{w}\", which is not running")

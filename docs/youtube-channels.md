@@ -1,6 +1,6 @@
 # YouTube channels: what is connected and how to add one
 
-Updated: 2026-12-28
+Updated: 2026-12-31
 What it is for: the owner's steps for a new channel, and which channels can post through the API today.
 Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 
@@ -9,7 +9,7 @@ Related: [README](../README.md) · [AGENTS](../AGENTS.md)
 | myind | @myindai | yes, signed in; nothing posts it daily yet (see below) |
 | drishan | @drishanai | yes, its daily job does |
 | shodkk | @shodkkorg | yes; up to 10 a day at 18:00 since 2026-12-28 (`lib/post_daily.sh`) |
-| vyblyst | @vyblyst (made 2026-12-27) | after its one sign-in, step 3 |
+| vyblyst | @vyblyst (made 2026-12-27) | yes, signed in 2026-12-31; as many a day as YouTube takes (owner, 2026-12-31; cap 100 = the API's daily total for all channels), highest `priority` first (stars, one repo at a time) |
 | remyind | to make: ReMyind, @remyind | 118 finished videos, all on hold for the owner to watch |
 | unmute | to make: Unmute, @unmuteapp | after the steps below |
 | droppe | to make: Droppe, @droppeapp | after the steps below |

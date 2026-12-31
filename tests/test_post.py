@@ -99,3 +99,12 @@ def test_a_video_about_something_not_running_is_left_out(lib, tmp_path):  # noqa
     assert post(lib, tmp_path, "--go", "--synthetic", "true").returncode == 0
     r = {k: v["platforms"]["youtube"]["status"] for k, v in records(lib).items()}
     assert r["Clip 1"] == "ready" and r["Clip 2"] == "posted"
+
+
+def test_the_highest_priority_goes_first(lib, tmp_path):  # noqa: F811
+    ready(lib, tmp_path, cap=1)
+    f = next(p for p in (lib / "channels/kaabil/videos").glob("*/video.json") if json.loads(p.read_text())["title"] == "Clip 3")
+    v = json.loads(f.read_text())
+    v["priority"] = 50
+    f.write_text(json.dumps(v))
+    assert "Clip 3" in post(lib, tmp_path).stdout

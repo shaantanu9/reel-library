@@ -16,7 +16,7 @@
     },
     "youtube": {
       "handle": "@vyblyst",
-      "daily_cap": 1,
+      "daily_cap": 100,
       "times": [
         "18:00"
       ],

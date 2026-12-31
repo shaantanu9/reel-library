@@ -30,6 +30,7 @@
     "poster": {"type": ["string", "null"]},
     "subtitles": {"type": ["string", "null"]},
     "captions": {"type": "object"},
+    "priority": {"type": "integer", "minimum": 0},
     "hashtags": {"type": "array", "items": {"type": "string"}},
     "alt_text": {"type": "string"},
     "links": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^https?://"}},
