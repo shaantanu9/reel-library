@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-superpowers-explained-en",
+  "channel": "vyblyst",
+  "title": "Superpowers for Claude Code explained: all 7 steps, from idea to finished code",
+  "language": "en",
+  "created": "2026-12-31T13:59:20+05:30",
+  "source": {
+    "tool": "diagram-reel",
+    "run": "superpowers-explainer",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d1c9249c4c3e491eac75803d15024113fc1498a740f103a0356b5e8f0d9650d6",
+    "bytes": 60893146,
+    "duration_s": 125.75,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Your coding agent is fast. But is it building the right thing?\n\nSuperpowers is a free, open source set of 15 skills that gives your coding agent a way of working. One example, all 7 steps:\n\n1. Brainstorm: it asks what you want, and you approve a design\n2. Plan: small tasks with exact file paths and checks\n3. Workspace: its own branch, your main code untouched\n4. Build: a new agent per task, or one session\n5. Test first: a failing test, then the code\n6. Review: against your plan, critical problems stop the work\n7. Finish: merge, pull request, or keep the branch\n\nInstall in Claude Code:\n/plugin install superpowers@claude-plugins-official\n\ngithub.com/obra/superpowers\nMore: vyblyst.com\n\n#claudecode #superpowers #aicoding"
+    },
+    "youtube": {
+      "title": "Superpowers for Claude Code explained: all 7 steps, from idea to finished code",
+      "description": "Install in Claude Code: /plugin install superpowers@claude-plugins-official\nGet it (free, MIT): https://github.com/obra/superpowers\nOn VybLyst: https://vyblyst.com/saas/superpowers\n\nSuperpowers is a free, open source set of skills that gives your coding agent a way of working: ask first, plan, test, review, prove. This video follows one example, \"add a dark mode button\", through all 7 steps.\n\nHow to install\n1. Open Claude Code.\n2. Paste the command above.\n3. Start a new session. No account with Superpowers is needed.\n\nCheck it works: say \"Let's make a react todo list\". It should ask you questions before it writes code.\n\nThe 7 steps\n1. Brainstorm: it asks what you want, and you approve a design\n2. Plan: small tasks with exact file paths and checks\n3. Workspace: its own branch, your main code untouched\n4. Build: a new agent per task, or one session\n5. Test first: a failing test, then the code\n6. Review: against your plan, critical problems stop the work\n7. Finish: merge, pull request, or keep the branch\n\nAlso works in Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more. The install steps for each are in the project's README.\n\nGood to know\nMade by Jesse Vincent and Prime Radiant, not by VybLyst. 346,000+ GitHub stars on 31 December 2026. The dark mode example is ours. The voice is computer-generated. Read what a skill does before you install it.\n\n#claudecode #superpowers #aicoding",
+      "tags": "superpowers claude code, superpowers skill, obra superpowers, claude code skills, claude code plugins, claude code tutorial, agent skills, ai coding agent, test driven development ai, subagents, codex skills, cursor skills, how to use superpowers"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#superpowers",
+    "#aicoding"
+  ],
+  "alt_text": "Vertical hand-drawn explainer with captions about the Superpowers skills for coding agents.",
+  "links": {
+    "source": "https://github.com/obra/superpowers",
+    "listing": "https://vyblyst.com/saas/superpowers"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not said yes to posting it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not said yes to posting it yet."
+    }
+  },
+  "priority": 346300
+}
