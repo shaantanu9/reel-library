@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:04,993
+What is System Data on iPhone? It's the phone's own stuff, not the files shown here.
+
+2
+00:00:05,333 --> 00:00:09,413
+System Data. Very serious. For a small fee I whisper at it.
+
+3
+00:00:09,653 --> 00:00:10,713
+What is it, exactly?
+
+4
+00:00:10,967 --> 00:00:13,927
+Nobody knows. It is like the back of my drawer.
+
+5
+00:00:14,167 --> 00:00:18,887
+Temporary files, logs, voices. The phone tidies them when it needs room.
+
+6
+00:00:19,133 --> 00:00:21,713
+You have been reading. That is bad for business.
+
+7
+00:00:21,967 --> 00:00:26,787
+Restart the phone and update it. You can also clear Safari history and website data.
+
+8
+00:00:27,033 --> 00:00:28,833
+There goes my whispering business.
+
+9
+00:00:29,100 --> 00:00:30,460
+Try the drawer service instead.
+
+10
+00:00:30,700 --> 00:00:35,100
+And if it stays huge, ask Apple support before trusting any magic cleaner.
+
+11
+00:00:35,467 --> 00:00:39,407
+Myind cannot clear System Data, and it says nothing magic about it.
+
+12
+00:00:39,647 --> 00:00:44,487
+What it can do is free your own backed-up videos, photos and documents from the phone.
+
+13
+00:00:44,733 --> 00:00:52,973
+Give your files one good search. Search Myind file manager on the App Store, and tap Get. It's free, with no account and no ads.

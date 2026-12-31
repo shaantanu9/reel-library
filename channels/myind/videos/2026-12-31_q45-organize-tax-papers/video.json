@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q45-organize-tax-papers",
+  "channel": "myind",
+  "title": "How do I organize papers for tax time?",
+  "language": "en",
+  "created": "2026-12-31T10:31:42+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0a37f697e60516934ff601ae3ccd3df9d981195d84f2540785b48f55d1f775e7",
+    "bytes": 13486805,
+    "duration_s": 54.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I organize papers for tax time?",
+      "description": "Keep one folder per financial year with sections for income, deductions and receipts, and add papers as they arrive. Ask an accountant what you must keep. Myind can find words inside the ones you add.\n\nThis video answers: how to organize tax documents, tax documents folder, tax paperwork checklist.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

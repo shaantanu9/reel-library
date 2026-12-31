@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,633
+Deleted everything and storage is still full? See what is still sitting on this phone.
+
+2
+00:00:05,000 --> 00:00:08,800
+Nine hundred photos. Gone. I said goodbye to every sunset.
+
+3
+00:00:09,067 --> 00:00:11,087
+Same number. How is it the same number?
+
+4
+00:00:11,333 --> 00:00:12,993
+What more do you want, my childhood?
+
+5
+00:00:13,233 --> 00:00:16,153
+Calm down. Your sunsets haven't left the building yet.
+
+6
+00:00:16,400 --> 00:00:22,080
+In Photos, open Recently Deleted and delete there too. Files and Messages keep their own.
+
+7
+00:00:22,333 --> 00:00:24,553
+So the sunsets were hiding in the waiting room.
+
+8
+00:00:24,800 --> 00:00:29,820
+Still full after that? Restart, wait a little, then check iPhone Storage app by app.
+
+9
+00:00:30,167 --> 00:00:34,827
+Myind shows where the files you gave it sit, on the phone or only in your backup.
+
+10
+00:00:35,067 --> 00:00:40,947
+When Myind itself frees space, those files wait thirty days, so a change of heart is fine.
+
+11
+00:00:41,200 --> 00:00:49,640
+Stop scrolling for files. Get Myind. It's free, for iPhone and Mac. Search Myind file manager on the App Store, and tap Get.

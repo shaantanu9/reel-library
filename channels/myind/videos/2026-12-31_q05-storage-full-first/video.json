@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q05-storage-full-first",
+  "channel": "myind",
+  "title": "My iPhone storage is full. What do I delete first?",
+  "language": "en",
+  "created": "2026-12-31T10:31:01+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b4cb5e75608ba32b04cf9e5ecef0d5e68b75399d2f673a8aa7f1ce9d37ecc4d7",
+    "bytes": 13279960,
+    "duration_s": 53.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "My iPhone storage is full. What do I delete first?",
+      "description": "Open Settings, General, iPhone Storage and start with the biggest items, usually videos, photos and apps you don't use. Then empty Recently Deleted. Myind shows big files, duplicates and blurry shots.\n\nThis video answers: iphone storage full, what to delete on iphone, free up space iphone, iphone storage almost full.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

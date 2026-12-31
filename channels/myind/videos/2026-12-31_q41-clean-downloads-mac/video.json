@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q41-clean-downloads-mac",
+  "channel": "myind",
+  "title": "How do I clean the Downloads folder on a Mac?",
+  "language": "en",
+  "created": "2026-12-31T10:31:38+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e7154a1333dd69cd5ae31d31e83e9cf88307206119d6dd6aabe1a9bc3ee3f5ac",
+    "bytes": 14122509,
+    "duration_s": 56.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I clean the Downloads folder on a Mac?",
+      "description": "Open Downloads in Finder, switch to list view and sort by size or date added. Delete old installers and repeats, then empty the Trash. Myind, on Apple silicon Macs, can search what's inside files you add.\n\nThis video answers: how to clean up downloads folder on mac, clean downloads folder mac, how to delete old downloads on mac, how to organize downloads on mac, how to clean Downloads folder on Mac.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+1
+00:00:00,133 --> 00:00:04,593
+Medical reports in order. Type the test name and the matching papers come up.
+
+2
+00:00:04,933 --> 00:00:06,873
+May I see last year's blood report?
+
+3
+00:00:07,133 --> 00:00:08,653
+Of course. It is very safe.
+
+4
+00:00:08,893 --> 00:00:09,593
+Good. Where?
+
+5
+00:00:09,833 --> 00:00:12,953
+Folded inside a sari. Which sari, I am working on.
+
+6
+00:00:13,200 --> 00:00:14,920
+I have eight more patients waiting.
+
+7
+00:00:15,167 --> 00:00:17,567
+It might be the green sari. Or the other green.
+
+8
+00:00:17,833 --> 00:00:19,193
+How many saris do you have?
+
+9
+00:00:19,433 --> 00:00:21,153
+That is private medical information.
+
+10
+00:00:21,400 --> 00:00:26,260
+Scan each report the day you get it. Name it date first, then person, then test.
+
+11
+00:00:26,500 --> 00:00:29,780
+Keep originals, and ask your doctor what any number means.
+
+12
+00:00:30,033 --> 00:00:31,933
+No more hunting through wedding clothes.
+
+13
+00:00:32,200 --> 00:00:35,980
+Carry the newest ones to every visit, saved where you can open them.
+
+14
+00:00:36,233 --> 00:00:37,633
+My waiting room thanks you.
+
+15
+00:00:38,000 --> 00:00:42,560
+Myind reads the reports you add, so typing sugar test brings up the pages.
+
+16
+00:00:42,800 --> 00:00:46,360
+It reads them on your phone. It is a filing helper, not a doctor.
+
+17
+00:00:46,600 --> 00:00:53,440
+Try it on your messiest folder. Get Myind. Search Myind file manager on the App Store, and tap Get. It's free.

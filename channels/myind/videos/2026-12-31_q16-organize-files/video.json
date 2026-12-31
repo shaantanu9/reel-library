@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q16-organize-files",
+  "channel": "myind",
+  "title": "How do I organize files on iPhone?",
+  "language": "en",
+  "created": "2026-12-31T10:31:18+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48616a01f6025a1e3ca9a2339b110e7f2d93238713e0136b795ce5bba705d152",
+    "bytes": 14201537,
+    "duration_s": 56.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I organize files on iPhone?",
+      "description": "In the Files app, make a few broad folders such as Home, Money, Work and IDs, then move things in. Don't build fifty. Myind lets you find files by the words inside when filing fails.\n\nThis video answers: how to organize files on iPhone, organize files on iphone, files app folders, best way to organize iphone.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

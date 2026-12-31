@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,413
+Photos saved without iCloud? This screen shows your own private copy, still filling up.
+
+2
+00:00:05,767 --> 00:00:07,487
+Selfie by the river. Lean back!
+
+3
+00:00:07,733 --> 00:00:09,893
+Don't drop it. That phone has everything.
+
+4
+00:00:10,133 --> 00:00:11,793
+Everything? No copy anywhere?
+
+5
+00:00:12,033 --> 00:00:15,213
+Three years. Every trip. The first photo of our dog.
+
+6
+00:00:15,467 --> 00:00:17,167
+I am now holding this like a newborn.
+
+7
+00:00:17,433 --> 00:00:19,533
+Walk. Slowly. Away from the water.
+
+8
+00:00:19,800 --> 00:00:25,580
+Plug into a Mac, open Image Capture, and copy the photos to a drive. Then copy once more.
+
+9
+00:00:25,833 --> 00:00:29,413
+A sync is not a second copy, so check you can open the files.
+
+10
+00:00:29,667 --> 00:00:32,047
+Tonight. Before anyone takes another selfie.
+
+11
+00:00:32,300 --> 00:00:33,360
+The dog thanks you.
+
+12
+00:00:33,700 --> 00:00:39,220
+Myind can back up photos too, into your own private GitHub, which you can open yourself.
+
+13
+00:00:39,460 --> 00:00:44,040
+And what Myind later clears from the phone can be brought back within thirty days.
+
+14
+00:00:44,300 --> 00:00:51,540
+Find that file with Myind. It's free on iPhone and Mac. Search Myind file manager on the App Store, and tap Get.

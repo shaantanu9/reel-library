@@ -1,0 +1,63 @@
+1
+00:00:00,133 --> 00:00:04,753
+Make a quiz from your PDF. Add it first, then it's one plain search away.
+
+2
+00:00:05,100 --> 00:00:07,580
+Tell me one thing from chapter three.
+
+3
+00:00:07,833 --> 00:00:09,473
+I have read it four times, sir.
+
+4
+00:00:09,733 --> 00:00:11,413
+Marvellous. One thing.
+
+5
+00:00:11,653 --> 00:00:12,633
+The cover is blue.
+
+6
+00:00:12,873 --> 00:00:14,013
+It is green.
+
+7
+00:00:14,267 --> 00:00:16,127
+Then I have read somebody else's book.
+
+8
+00:00:16,367 --> 00:00:19,047
+Then we shall try a different way of studying.
+
+9
+00:00:19,300 --> 00:00:23,760
+Rereading feels like learning. Answering from memory shows what actually stayed.
+
+10
+00:00:24,000 --> 00:00:28,340
+Write five questions per chapter, hide the page, and answer them out loud.
+
+11
+00:00:28,600 --> 00:00:30,080
+Out loud? In the hostel?
+
+12
+00:00:30,333 --> 00:00:33,193
+Any answer you miss shows you which page to open again.
+
+13
+00:00:33,433 --> 00:00:36,013
+Your roommate could use chapter three too.
+
+14
+00:00:36,367 --> 00:00:41,767
+Myind can turn the PDF you add into a quiz, so you're not writing questions all night.
+
+15
+00:00:42,007 --> 00:00:46,407
+The file is read on your own phone, with no account to create before the exam.
+
+16
+00:00:46,667 --> 00:00:54,907
+Give your files one good search. Search Myind file manager on the App Store, and tap Get. It's free, with no account and no ads.

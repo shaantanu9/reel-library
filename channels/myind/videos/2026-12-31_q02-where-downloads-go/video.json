@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q02-where-downloads-go",
+  "channel": "myind",
+  "title": "Where do downloaded files go on iPhone?",
+  "language": "en",
+  "created": "2026-12-31T10:30:57+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e1304691dd056a96fcf08718574227129878a47c7650214ab22f03d24b831918",
+    "bytes": 12775532,
+    "duration_s": 51.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Where do downloaded files go on iPhone?",
+      "description": "Most downloads land in the Downloads folder inside the Files app, on your iPhone or in iCloud Drive. Pictures you save usually go to Photos instead. Myind can then search inside the files you add to it.\n\nThis video answers: where do downloads go on iPhone, find downloaded file iphone, where are downloads on iphone, iphone downloads folder.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

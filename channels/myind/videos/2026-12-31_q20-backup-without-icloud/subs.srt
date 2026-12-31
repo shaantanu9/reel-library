@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,793
+Your iPhone files can be backed up without iCloud, here into your own private repository.
+
+2
+00:00:06,133 --> 00:00:08,673
+The phone has taken a bath in the dal!
+
+3
+00:00:08,933 --> 00:00:09,733
+Did you back it up?
+
+4
+00:00:10,000 --> 00:00:12,600
+I backed it up against the wall. It fell.
+
+5
+00:00:12,867 --> 00:00:14,187
+That is not what that means.
+
+6
+00:00:14,433 --> 00:00:17,533
+Fifty years of contacts, one bowl of dal.
+
+7
+00:00:17,800 --> 00:00:22,060
+Plug into a Mac, open Finder, pick the iPhone, and press Back Up Now.
+
+8
+00:00:22,300 --> 00:00:26,200
+Tick encrypt to keep saved passwords too, and remember that password.
+
+9
+00:00:26,467 --> 00:00:28,527
+Once a month, Grandpa. Before the dal.
+
+10
+00:00:28,767 --> 00:00:30,787
+Every full moon, I promise.
+
+11
+00:00:31,133 --> 00:00:37,553
+For your documents, Myind can copy files into your own private GitHub, no Myind server involved.
+
+12
+00:00:37,793 --> 00:00:42,553
+It is for files you add, not the whole phone, so keep the cable habit as well.
+
+13
+00:00:42,800 --> 00:00:50,100
+Get Myind today. It's free, with no account and no ads. Search Myind file manager on the App Store, and tap Get.

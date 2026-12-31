@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,553
+Storage full although you have iCloud? Look here. The phone has its own limit, shown clearly.
+
+2
+00:00:05,900 --> 00:00:07,940
+Send me that site photo, please.
+
+3
+00:00:08,200 --> 00:00:10,320
+I can't take new ones. My phone is full.
+
+4
+00:00:10,567 --> 00:00:12,727
+Didn't you buy cloud storage last month?
+
+5
+00:00:12,967 --> 00:00:16,047
+I did! I assumed it swallowed everything and burped politely.
+
+6
+00:00:16,300 --> 00:00:16,940
+Did it burp?
+
+7
+00:00:17,200 --> 00:00:22,640
+The cloud is one cupboard, your phone is another. Syncing doesn't empty the phone by itself.
+
+8
+00:00:22,900 --> 00:00:29,480
+In your iCloud Photos settings, choose Optimize iPhone Storage. Full originals stay in the cloud.
+
+9
+00:00:29,733 --> 00:00:31,553
+And messages and apps still sit here.
+
+10
+00:00:31,800 --> 00:00:34,460
+So check what is large in iPhone Storage too.
+
+11
+00:00:34,800 --> 00:00:40,100
+Myind shows the phone side, including what's only here and what's also in your own backup.
+
+12
+00:00:40,340 --> 00:00:45,620
+Its backup is optional and goes to your own private GitHub, which is separate from iCloud.
+
+13
+00:00:45,867 --> 00:00:53,107
+Find that file with Myind. It's free on iPhone and Mac. Search Myind file manager on the App Store, and tap Get.

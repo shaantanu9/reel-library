@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,113
+Scan documents on iPhone once, then find the page by any word printed on it.
+
+2
+00:00:05,467 --> 00:00:08,107
+I need a clean copy of this form. Not a photo.
+
+3
+00:00:08,367 --> 00:00:09,927
+I took a lovely picture of it.
+
+4
+00:00:10,167 --> 00:00:12,247
+It has your thumb, your slipper and half a biscuit.
+
+5
+00:00:12,500 --> 00:00:14,020
+The biscuit was holding it down.
+
+6
+00:00:14,267 --> 00:00:16,267
+The biscuit is not a government requirement.
+
+7
+00:00:16,533 --> 00:00:22,693
+In Notes, tap the attachment button and choose Scan Documents. It trims the edges and straightens the page.
+
+8
+00:00:22,933 --> 00:00:25,933
+Flat table, window light, no shadow from your own head.
+
+9
+00:00:26,200 --> 00:00:27,660
+So my head is the problem.
+
+10
+00:00:27,900 --> 00:00:30,180
+Only its shadow. Your head is welcome.
+
+11
+00:00:30,533 --> 00:00:36,393
+Myind can also scan a page into a searchable PDF, so the words inside can be found.
+
+12
+00:00:36,633 --> 00:00:40,993
+Your form is read on your phone. No account is needed and nothing is collected.
+
+13
+00:00:41,233 --> 00:00:49,473
+Give your files one good search. Search Myind file manager on the App Store, and tap Get. It's free, with no account and no ads.

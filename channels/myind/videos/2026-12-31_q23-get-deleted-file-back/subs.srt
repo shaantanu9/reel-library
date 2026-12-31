@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,273
+Get back a file you deleted. These removed ones are waiting with a button to return them.
+
+2
+00:00:05,633 --> 00:00:07,993
+I deleted my thesis. The whole thing.
+
+3
+00:00:08,233 --> 00:00:09,253
+Why would you do that?
+
+4
+00:00:09,500 --> 00:00:12,540
+It said delete draft. It did not say which draft.
+
+5
+00:00:12,800 --> 00:00:14,400
+Breathe. When did you delete it?
+
+6
+00:00:14,667 --> 00:00:17,167
+Four minutes ago. Four very long minutes.
+
+7
+00:00:17,433 --> 00:00:19,913
+Then it is probably just sitting and sulking somewhere.
+
+8
+00:00:20,167 --> 00:00:25,347
+In Files, tap Browse, then Recently Deleted. For pictures, look in Photos instead.
+
+9
+00:00:25,600 --> 00:00:29,260
+Gone from there? Check a computer backup, or the email you once sent.
+
+10
+00:00:29,500 --> 00:00:32,280
+It's here! Chapter four and all my bad jokes.
+
+11
+00:00:32,633 --> 00:00:37,333
+If Myind took a file off the phone to save space, bring it back for thirty days.
+
+12
+00:00:37,573 --> 00:00:41,873
+And with your own GitHub backup on, a second copy waits outside the phone.
+
+13
+00:00:42,133 --> 00:00:50,373
+Give your files one good search. Search Myind file manager on the App Store, and tap Get. It's free, with no account and no ads.

@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,173
+Duplicate files on your Mac hide in folders. Start by searching them all at once.
+
+2
+00:00:05,533 --> 00:00:07,213
+Which marksheet is the right one?
+
+3
+00:00:07,467 --> 00:00:09,847
+All of them, madam. I made copies for safety.
+
+4
+00:00:10,100 --> 00:00:14,060
+One says copy, one says copy two, one says copy of copy.
+
+5
+00:00:14,300 --> 00:00:14,920
+Very safe.
+
+6
+00:00:15,167 --> 00:00:16,887
+In one of them, a child has failed.
+
+7
+00:00:17,133 --> 00:00:18,733
+That must be an old copy. I hope.
+
+8
+00:00:19,000 --> 00:00:24,320
+In Finder, list view sorted by size puts twins side by side. Press Space to compare.
+
+9
+00:00:24,567 --> 00:00:28,187
+Same name is not always same file, so look before you delete.
+
+10
+00:00:28,433 --> 00:00:30,753
+Keep one. The one where nobody cries.
+
+11
+00:00:31,000 --> 00:00:32,320
+Found her marks. She passed!
+
+12
+00:00:32,667 --> 00:00:37,527
+Myind finds duplicate files among those you add to it, so twins stop hiding.
+
+13
+00:00:37,767 --> 00:00:42,507
+Children's marks are read on your own computer, with no account and nothing collected.
+
+14
+00:00:42,767 --> 00:00:51,207
+Stop scrolling for files. Get Myind. It's free, for iPhone and Mac. Search Myind file manager on the App Store, and tap Get.

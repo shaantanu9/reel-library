@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,013
+Looking for your rent agreement? A word like deposit is enough to surface the papers.
+
+2
+00:00:05,367 --> 00:00:07,127
+I'm keeping the deposit for painting.
+
+3
+00:00:07,367 --> 00:00:08,687
+The agreement says you can't!
+
+4
+00:00:08,933 --> 00:00:09,773
+Does it? Show me.
+
+5
+00:00:10,033 --> 00:00:12,233
+One moment. It's here. It's very here.
+
+6
+00:00:12,500 --> 00:00:14,520
+I can wait. I have nowhere to paint today.
+
+7
+00:00:14,767 --> 00:00:17,127
+It was called scan twelve. Or thirteen.
+
+8
+00:00:17,367 --> 00:00:21,947
+Search words inside it, like deposit or your street. Check email and chats too.
+
+9
+00:00:22,200 --> 00:00:25,980
+Read the clause yourself, and if money is disputed, ask a lawyer.
+
+10
+00:00:26,233 --> 00:00:28,393
+Page three, painting. Read it with me.
+
+11
+00:00:28,633 --> 00:00:29,353
+Ah. So it does.
+
+12
+00:00:29,700 --> 00:00:34,780
+Myind reads inside the agreement you add, so deposit finds it, whatever it's named.
+
+13
+00:00:35,020 --> 00:00:40,140
+Keep a copy in your own private GitHub backup, so a lost phone isn't a lost agreement.
+
+14
+00:00:40,400 --> 00:00:47,640
+Find that file with Myind. It's free on iPhone and Mac. Search Myind file manager on the App Store, and tap Get.

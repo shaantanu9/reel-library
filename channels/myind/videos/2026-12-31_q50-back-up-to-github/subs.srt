@@ -1,0 +1,63 @@
+1
+00:00:00,133 --> 00:00:05,453
+Your own GitHub can hold your files. Here they sit, backed up in a private repository.
+
+2
+00:00:05,800 --> 00:00:07,820
+My old phone died with all my sketches.
+
+3
+00:00:08,067 --> 00:00:09,707
+You should have put them on GitHub.
+
+4
+00:00:09,967 --> 00:00:11,667
+Isn't that where you people keep code?
+
+5
+00:00:11,933 --> 00:00:13,053
+It keeps files too.
+
+6
+00:00:13,300 --> 00:00:15,200
+Will strangers see my sketches of feet?
+
+7
+00:00:15,467 --> 00:00:16,927
+Why are there sketches of feet?
+
+8
+00:00:17,167 --> 00:00:19,447
+Only if you make it public. Please don't.
+
+9
+00:00:19,700 --> 00:00:25,200
+Choose a private repository. Big videos may not fit, and passwords never belong there.
+
+10
+00:00:25,467 --> 00:00:29,067
+After uploading, open a file there to be sure it arrived whole.
+
+11
+00:00:29,333 --> 00:00:30,133
+The feet are safe!
+
+12
+00:00:30,400 --> 00:00:31,540
+The world is relieved.
+
+13
+00:00:31,800 --> 00:00:35,320
+Add new sketches now and then, not only after a disaster.
+
+14
+00:00:35,667 --> 00:00:41,527
+Myind backs up your chosen files into your own private repository, with no Myind server.
+
+15
+00:00:41,767 --> 00:00:46,627
+And space it later frees can be undone, since those files return for thirty days.
+
+16
+00:00:46,867 --> 00:00:54,147
+Get Myind today. It's free, with no account and no ads. Search Myind file manager on the App Store, and tap Get.

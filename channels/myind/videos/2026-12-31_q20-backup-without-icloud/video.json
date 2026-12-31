@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "myind-2026-12-31-q20-backup-without-icloud",
+  "channel": "myind",
+  "title": "How do I back up an iPhone without iCloud?",
+  "language": "en",
+  "created": "2026-12-31T10:31:22+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6e92ec5cee6710ef7fc97c3d798460d66661ba4ddc3a4382a8976e22a8cf34e4",
+    "bytes": 12724658,
+    "duration_s": 51.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I back up an iPhone without iCloud?",
+      "description": "Connect the iPhone to a Mac with a cable, select it in Finder and choose Back Up Now. On Windows, use Apple's own app. Myind can back up your files to your own GitHub, but that is not a whole phone backup.\n\nThis video answers: back up iPhone without iCloud, back up iphone without icloud storage, backup iphone to mac, iphone backup to computer, backup iphone no icloud.\n\nGet Myind: https://apps.apple.com/app/id6829611989\n1. Search “Myind file manager” on the App Store\n2. Tap Get\n3. Add a folder and search in plain words\nCost: Free. No account, no ads. iPhone and Mac. Needs: iPhone with iOS 15 or later, or a Mac with Apple silicon and macOS 14 or later.\n\nMade by the makers of Myind. Cartoon, computer voice.\n\nWebsite: https://www.myind.ai/app\n\n#shorts #iphonetips #iphonestorage #filemanager #declutter #productivity"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#iphonetips",
+    "#iphonestorage",
+    "#filemanager",
+    "#declutter",
+    "#productivity"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://www.myind.ai/app"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

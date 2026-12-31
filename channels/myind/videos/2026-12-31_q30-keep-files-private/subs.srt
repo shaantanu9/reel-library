@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,333
+Keep private files private on iPhone, starting with knowing exactly what an app can see.
+
+2
+00:00:05,700 --> 00:00:07,400
+Here, see my holiday photo.
+
+3
+00:00:07,640 --> 00:00:08,880
+Lovely. Let me just swipe.
+
+4
+00:00:09,133 --> 00:00:11,013
+Do not swipe! Why are you swiping?
+
+5
+00:00:11,267 --> 00:00:13,127
+Why is there a photo of your salary slip?
+
+6
+00:00:13,367 --> 00:00:15,307
+Give it back before you learn my blood group.
+
+7
+00:00:15,567 --> 00:00:16,887
+Too late. Very positive.
+
+8
+00:00:17,133 --> 00:00:22,753
+Move private pictures to Hidden, and lock notes. You can require Face ID for some apps.
+
+9
+00:00:23,000 --> 00:00:26,640
+And hand your phone over on one photo, not on the whole library.
+
+10
+00:00:26,900 --> 00:00:28,820
+From now, I hold it. You only look.
+
+11
+00:00:29,167 --> 00:00:33,987
+Myind shows what it can see. No account, nothing collected, and it reads on your phone.
+
+12
+00:00:34,227 --> 00:00:39,507
+You can lock Myind with Face ID too, and vault files stay out of search until you open it.
+
+13
+00:00:39,767 --> 00:00:47,047
+Get Myind today. It's free, with no account and no ads. Search Myind file manager on the App Store, and tap Get.
