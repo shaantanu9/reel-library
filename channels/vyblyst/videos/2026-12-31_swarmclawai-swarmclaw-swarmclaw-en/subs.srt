@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,524
+Your AI agent needs a user manual
+
+2
+00:00:02,900 --> 00:00:06,275
+You keep explaining the tools to your agent
+
+3
+00:00:07,320 --> 00:00:11,893
+swarmclaw skill: a manual for agents on SwarmClaw
+
+4
+00:00:12,080 --> 00:00:15,980
+Still early: repo has 700+ stars, MIT licensed
+
+5
+00:00:16,160 --> 00:00:19,145
+First: it learns to hand off work
+
+6
+00:00:19,920 --> 00:00:22,757
+Then: save your preferences for future sessions
+
+7
+00:00:23,670 --> 00:00:27,424
+With dreaming on, it tidies memories while idle
+
+8
+00:00:28,090 --> 00:00:30,526
+Comment SWARMCLAW for the page · vyblyst.com
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,251
+Your AI's Russian sounds like a machine
+
+2
+00:00:02,900 --> 00:00:05,661
+You ask for a draft. It starts: “Great question!”
+
+3
+00:00:06,990 --> 00:00:11,089
+ru-text proofreads Russian and names the rule behind every fix
+
+4
+00:00:11,410 --> 00:00:16,003
+Still little known · MIT · v3.1.0 just landed
+
+5
+00:00:16,160 --> 00:00:18,551
+First: fixes your Russian quotes and dashes
+
+6
+00:00:19,250 --> 00:00:22,982
+Ask for a 0–10 score, with quotes backing each remark
+
+7
+00:00:23,340 --> 00:00:27,063
+Catches 17 signs of machine writing, like announced honesty
+
+8
+00:00:27,420 --> 00:00:31,117
+Install by pasting one sentence into your agent. Save this.
+
+9
+00:00:32,180 --> 00:00:34,593
+Comment RUTEXT for the page · vyblyst.com
+

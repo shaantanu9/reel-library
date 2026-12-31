@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,884
+AI quota ran out mid-task?
+
+2
+00:00:02,240 --> 00:00:05,919
+Deep in a fix, then your AI hits its limit
+
+3
+00:00:06,990 --> 00:00:10,963
+Herdr-Jev: a traffic controller for AI coding agents
+
+4
+00:00:11,410 --> 00:00:15,399
+Open source, MIT, and still under the radar
+
+5
+00:00:15,830 --> 00:00:19,780
+1. Claude Code tables with PASS / WARN labels
+
+6
+00:00:20,250 --> 00:00:23,999
+2. Watch your subagents with live timers
+
+7
+00:00:24,340 --> 00:00:28,218
+3. Quota low? It switches models automatically
+
+8
+00:00:28,760 --> 00:00:29,789
+Here's how it looks 👀
+
+9
+00:00:30,510 --> 00:00:33,099
+Get it on GitHub. Save this for your next limit
+
+10
+00:00:34,260 --> 00:00:36,855
+Comment HERDRJEV for the page · vyblyst.com
+

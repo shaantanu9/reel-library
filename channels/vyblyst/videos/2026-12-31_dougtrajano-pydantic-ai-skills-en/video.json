@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-dougtrajano-pydantic-ai-skills-en",
+  "channel": "vyblyst",
+  "title": "pydantic-ai-skills for AI agents: Agent skills that load only when needed",
+  "language": "en",
+  "created": "2026-12-31T15:02:31+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-dougtrajano-pydantic-ai-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9cfab8cc713fbff9e7ee1471d5b21c386cfa0564d54c91fd8ce16224477194a7",
+    "bytes": 13253198,
+    "duration_s": 36.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What's filling your agent's prompt: tools, docs, or rules?\n\npydantic-ai-skills adds Agent Skills with progressive disclosure to Pydantic AI, including remote registries and tools for bundled files. It's for Python developers building agents that need many specialized abilities.\n\nWhat it does\n• Your Python skills join the same catalog\n• Load skills straight from Git or S3\n• Runs skill scripts without a general-purpose shell\n\nSetup in short\n1. Install it: uv add pydantic-ai-skills (or pip install pydantic-ai-skills).\n2. Create a folder such as skills/my-skill/ with a SKILL.md file inside.\n3. Add YAML frontmatter with name (matching the folder) and description, then write Markdown instructions.\n4. In Python, import SkillsCapability and add SkillsCapability('./skills') to your Agent's capabilities.\n\nComment PYDANTICAISK and I'll DM you the link and the full steps.\n\nhttps://github.com/DougTrajano/pydantic-ai-skills\nMore: vyblyst.com\n\n#PydanticAI #AgentSkills #AIAgents #Python #OpenSource"
+    },
+    "youtube": {
+      "title": "pydantic-ai-skills for AI agents: Agent skills that load only when needed",
+      "description": "pydantic-ai-skills adds Agent Skills with progressive disclosure to Pydantic AI, including remote registries and tools for bundled files. It's for Python developers building agents that need many specialized abilities.\n\nGet it: https://github.com/DougTrajano/pydantic-ai-skills\nWebsite: https://dougtrajano.github.io/pydantic-ai-skills/\nOn VybLyst: https://vyblyst.com/saas/pydantic-ai-skills\n\nWhat it does\n• Your Python skills join the same catalog\n• Load skills straight from Git or S3\n• Runs skill scripts without a general-purpose shell\n\nHow to set it up\n1. Install it: uv add pydantic-ai-skills (or pip install pydantic-ai-skills).\n2. Create a folder such as skills/my-skill/ with a SKILL.md file inside.\n3. Add YAML frontmatter with name (matching the folder) and description, then write Markdown instructions.\n4. In Python, import SkillsCapability and add SkillsCapability('./skills') to your Agent's capabilities.\n5. Set up access to your chosen model, then run the agent with a task that matches your skill.\n6. Optional: load skills from a repository with GitSkillsRegistry.\n7. Audit any skill from an unknown source before using it.\n\nYou know it worked when: Your agent loads the example skill and its answer follows the instructions in SKILL.md.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up pydantic-ai-skills from https://github.com/DougTrajano/pydantic-ai-skills in my Python project. First check my OS, Python setup and whether I use uv or pip. Read the README, then install with `uv add pydantic-ai-skills` or `pip install pydantic-ai-skills`. Create a small example skill in ./skills with a SKILL.md whose name matches its folder. Write a script that adds SkillsCapability('./skills') to a Pydantic AI Agent, using a model I have access to. Ask me which one. Verify it works by running a task that makes the agent load the skill. Explain each step briefly, and do not add third-party skills without asking me.\n\nGood to know\n• 386 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: 2.1.3 (2026-11-28)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PydanticAI #AgentSkills #AIAgents",
+      "tags": "pydantic ai skills, pydantic-ai-skills github, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PydanticAI",
+    "#AgentSkills",
+    "#AIAgents",
+    "#Python",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about pydantic-ai-skills. Your agent sees the menu, then opens only what it needs.",
+  "links": {
+    "source": "https://github.com/DougTrajano/pydantic-ai-skills",
+    "homepage": "https://dougtrajano.github.io/pydantic-ai-skills/",
+    "listing": "https://vyblyst.com/saas/pydantic-ai-skills"
+  },
+  "engagement": {
+    "keyword": "PYDANTICAISK",
+    "pinned_comment": "Comment PYDANTICAISK for the link. What fills your prompt most: tools, docs, or rules?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/DougTrajano/pydantic-ai-skills\nWhy it's handy: your Pydantic AI agent loads skills only when needed.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

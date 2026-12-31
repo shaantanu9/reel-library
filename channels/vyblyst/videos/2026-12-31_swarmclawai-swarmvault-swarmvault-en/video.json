@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-swarmclawai-swarmvault-swarmvault-en",
+  "channel": "vyblyst",
+  "title": "swarmvault skill for AI agents: Give your AI agent a wiki it keeps",
+  "language": "en",
+  "created": "2026-12-31T15:01:33+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-swarmclawai-swarmvault-swarmvault",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "71e3b3c6e6b7b6db3f5ba7eb9eb180da41cb0678f0a6701f827442edb3fcb68f",
+    "bytes": 15327112,
+    "duration_s": 40.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI forget your project? Yes or no?\n\nswarmvault is an agent skill for building a local-first knowledge vault, where the LLM maintains a wiki from your raw sources. It is for developers and makers who want their AI agent to work from durable notes, code and research.\n\nWhat it does\n• Feed it notes, files, links, code. Saved on your disk\n• Log decisions so the next agent picks up\n• Ask what calls a function with far fewer tokens\n\nSetup in short\n1. Install the skill: npx skills add swarmclawai/swarmvault --skill swarmvault\n2. Open your AI coding agent and ask it to use the swarmvault skill. If the swarmvault command is missing, follow the skill's bundled README.md and TROUBLESHOOTING.md.\n3. Try the zero-config walkthrough: swarmvault demo --no-serve\n4. From your vault root, create a vault: swarmvault init\n\nComment SWARMVAULT and I'll DM you the link and the full steps.\n\nhttps://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault\nMore: vyblyst.com\n\n#AIagents #ClaudeCode #Codex #OpenSource #LocalFirst"
+    },
+    "youtube": {
+      "title": "swarmvault skill for AI agents: Give your AI agent a wiki it keeps",
+      "description": "swarmvault is an agent skill for building a local-first knowledge vault, where the LLM maintains a wiki from your raw sources. It is for developers and makers who want their AI agent to work from durable notes, code and research.\n\nGet it: https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault\nOn VybLyst: https://vyblyst.com/saas/swarmvault\n\nWhat it does\n• Feed it notes, files, links, code. Saved on your disk\n• Log decisions so the next agent picks up\n• Ask what calls a function with far fewer tokens\n\nHow to set it up\n1. Install the skill: npx skills add swarmclawai/swarmvault --skill swarmvault\n2. Open your AI coding agent and ask it to use the swarmvault skill. If the swarmvault command is missing, follow the skill's bundled README.md and TROUBLESHOOTING.md.\n3. Try the zero-config walkthrough: swarmvault demo --no-serve\n4. From your vault root, create a vault: swarmvault init\n5. Edit swarmvault.schema.md to set naming rules, categories and exclusions.\n6. Add a source: swarmvault ingest [your file or folder]\n7. Build the wiki: swarmvault compile\n8. Ask a question: swarmvault query \"your question\"\n\nYou know it worked when: It worked if swarmvault query gives an answer from your source and saves it under wiki/outputs/.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the SwarmVault agent skill for me from https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault. First, check my OS and whether Node and npx are available. Then install the skill with: npx skills add swarmclawai/swarmvault --skill swarmvault. Read its bundled README.md and TROUBLESHOOTING.md before running anything else, and do not guess commands or flags. If the swarmvault command is missing, follow those docs to get it. Run swarmvault demo --no-serve, then help me run swarmvault init in a folder I choose, ingest one source and compile it. Verify it works by running swarmvault doctor and one swarmvault query. Explain each step briefly and ask before changing existing files.\n\nGood to know\n• 752 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #ClaudeCode #Codex",
+      "tags": "swarmvault skill, swarmvault github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#ClaudeCode",
+    "#Codex",
+    "#OpenSource",
+    "#LocalFirst"
+  ],
+  "alt_text": "Vertical video with captions about swarmvault. It makes your AI agent keep a wiki for you.",
+  "links": {
+    "source": "https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault",
+    "listing": "https://vyblyst.com/saas/swarmvault"
+  },
+  "engagement": {
+    "keyword": "SWARMVAULT",
+    "pinned_comment": "Comment SWARMVAULT for the link. Does your AI forget your project: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault\nIt helps your AI agent keep a local wiki from your sources.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

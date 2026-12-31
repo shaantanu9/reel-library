@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,329
+Still re-explaining your project to AI?
+
+2
+00:00:02,570 --> 00:00:05,479
+New chat. You explain your whole codebase again.
+
+3
+00:00:06,660 --> 00:00:10,415
+framework: your AI learns your project once, then remembers it
+
+4
+00:00:10,740 --> 00:00:14,568
+Still early: 600+ stars · MIT · released last month
+
+5
+00:00:14,830 --> 00:00:18,411
+Works in Claude Code, Cursor, Copilot or Codex
+
+6
+00:00:18,580 --> 00:00:22,486
+Lost? One skill reads your project and suggests what's next
+
+7
+00:00:23,340 --> 00:00:27,668
+One slash command: rough idea to reviewed pull request
+
+8
+00:00:28,420 --> 00:00:29,449
+Here's how it looks 👇
+
+9
+00:00:30,180 --> 00:00:33,073
+One command to set up. Save this for later.
+
+10
+00:00:34,260 --> 00:00:36,755
+Comment FRAMEWORK for the page · vyblyst.com
+

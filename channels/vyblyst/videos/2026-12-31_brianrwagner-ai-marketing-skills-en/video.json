@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-brianrwagner-ai-marketing-skills-en",
+  "channel": "vyblyst",
+  "title": "ai-marketing-skills for Claude Code: Paid marketing skills are now free",
+  "language": "en",
+  "created": "2026-12-31T15:00:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-brianrwagner-ai-marketing-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "816e58b469126951be8b47c16d786dac87a4a9307bb5369c7e5efef4c7bfcaa5",
+    "bytes": 12065314,
+    "duration_s": 37.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you fix first: homepage or positioning?\n\nA set of 20 marketing skills, written as plain markdown instructions that AI agents can follow. It's for founders, marketers and makers who use Claude Code, Cursor, Codex, ChatGPT and similar assistants.\n\nWhat it does\n• A quick homepage conversion audit\n• Find where competitors are weak\n• See how ChatGPT describes your brand, then fix it\n\nSetup in short\n1. Clone the repo with the README command: git clone https://github.com/BrianRWagner/ai-marketing-claude-code-skills.git (the README uses this name, while the repo page is BrianRWagner/ai-marketing-skills).\n2. Enter the folder: cd ai-marketing-claude-code-skills\n3. Preview what will be written: bash scripts/install.sh --dry-run\n4. Run the installer: bash scripts/install.sh. It auto-detects Claude Code, Cursor and Windsurf.\n\nComment AIMARKETINGS and I'll DM you the link and the full steps.\n\nhttps://github.com/BrianRWagner/ai-marketing-skills\nMore: vyblyst.com\n\n#ClaudeCode #AIMarketing #AIAgents #OpenSource #Marketing"
+    },
+    "youtube": {
+      "title": "ai-marketing-skills for Claude Code: Paid marketing skills are now free",
+      "description": "A set of 20 marketing skills, written as plain markdown instructions that AI agents can follow. It's for founders, marketers and makers who use Claude Code, Cursor, Codex, ChatGPT and similar assistants.\n\nGet it: https://github.com/BrianRWagner/ai-marketing-skills\nWebsite: https://www.brianrwagner.com/\nOn VybLyst: https://vyblyst.com/saas/ai-marketing-skills\n\nWhat it does\n• A quick homepage conversion audit\n• Find where competitors are weak\n• See how ChatGPT describes your brand, then fix it\n\nHow to set it up\n1. Clone the repo with the README command: git clone https://github.com/BrianRWagner/ai-marketing-claude-code-skills.git (the README uses this name, while the repo page is BrianRWagner/ai-marketing-skills).\n2. Enter the folder: cd ai-marketing-claude-code-skills\n3. Preview what will be written: bash scripts/install.sh --dry-run\n4. Run the installer: bash scripts/install.sh. It auto-detects Claude Code, Cursor and Windsurf.\n5. List the skills: bash scripts/list-skills.sh\n6. In your agent, ask something like \"Review my homepage\".\n7. On ChatGPT, Claude.ai or Grok, upload or paste the SKILL.md for the skill you want.\n\nYou know it worked when: Ask \"Review my homepage\" and your agent should follow the Homepage Audit skill and give actionable feedback.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the marketing skills from https://github.com/BrianRWagner/ai-marketing-skills. Check my OS and which AI tools I have first. The README's install commands are: git clone https://github.com/BrianRWagner/ai-marketing-claude-code-skills.git, then cd ai-marketing-claude-code-skills, then bash scripts/install.sh. If that clone address fails or points somewhere unexpected, stop and tell me. Read the install script before running it, then run bash scripts/install.sh --dry-run and show me what it will write. Ask before installing. Verify it works by running bash scripts/list-skills.sh, checking that the skill files are in the right folder, and suggesting one test request such as \"Review my homepage\". Explain each step briefly.\n\nGood to know\n• 490 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIMarketing #AIAgents",
+      "tags": "ai marketing skills, ai-marketing-skills github, claude code marketing, claude code marketing skills, claude code copywriting, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIMarketing",
+    "#AIAgents",
+    "#OpenSource",
+    "#Marketing"
+  ],
+  "alt_text": "Vertical video with captions about ai-marketing-skills. It's a marketing playbook your AI actually follows.",
+  "links": {
+    "source": "https://github.com/BrianRWagner/ai-marketing-skills",
+    "homepage": "https://www.brianrwagner.com/",
+    "listing": "https://vyblyst.com/saas/ai-marketing-skills"
+  },
+  "engagement": {
+    "keyword": "AIMARKETINGS",
+    "pinned_comment": "Comment AIMARKETINGS for the link, and tell me: fix homepage or positioning first?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/BrianRWagner/ai-marketing-skills\nIt gives your AI agent 20 marketing playbooks to follow.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

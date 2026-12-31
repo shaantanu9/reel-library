@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,991
+Still writing SQL by hand?
+
+2
+00:00:02,240 --> 00:00:05,265
+You want a table. You're stuck on syntax.
+
+3
+00:00:06,320 --> 00:00:10,852
+Neon MCP server: talk to your database in plain words
+
+4
+00:00:11,080 --> 00:00:14,886
+Open source, 600+ stars. Few people know it yet.
+
+5
+00:00:15,830 --> 00:00:19,074
+Ask for a summary of all your projects and data
+
+6
+00:00:20,250 --> 00:00:24,606
+Ask for a new column. It runs the migration.
+
+7
+00:00:25,000 --> 00:00:29,049
+Read-only mode: your AI looks, write tools stay off
+
+8
+00:00:29,760 --> 00:00:33,406
+One command setup. Save this for your next build.
+
+9
+00:00:34,510 --> 00:00:37,290
+Comment MCPSERVERNEO for the page. vyblyst.com
+

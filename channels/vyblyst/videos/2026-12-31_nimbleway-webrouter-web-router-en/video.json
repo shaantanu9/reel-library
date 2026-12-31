@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-nimbleway-webrouter-web-router-en",
+  "channel": "vyblyst",
+  "title": "web-router skill for Claude Code: Teach your AI agent to try cheap web tools first",
+  "language": "en",
+  "created": "2026-12-31T15:02:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-nimbleway-webrouter-web-router",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3213643f0f818ca3775592adfb5f1995e2249f733768775ea1e4081f7728deba",
+    "bytes": 11698057,
+    "duration_s": 36.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your agent search the web: yes or no?\n\nweb-router is an agent skill that helps an AI coding agent search, read and research the web using the cheapest method that answers. It is for developers and makers whose agents need live web data.\n\nWhat it does\n• Latest version? Read the official page\n• Checks for login walls and bot blocks\n• Research still running? Don't pay twice\n\nSetup in short\n1. Add the skill: npx skills add Nimbleway/webrouter --skill web-router\n2. Connect the MCP server in Claude Code: claude mcp add --scope user web-router -- uvx --python \">=3.11\" --from \"webrouter[mcp]\" web-router-mcp\n3. Start a new session so the server loads.\n4. Ask your agent to read the web-router://capabilities resource to see what is configured.\n\nComment WEBROUTER and I'll DM you the link and the full steps.\n\nhttps://github.com/Nimbleway/webrouter/tree/main/skills/web-router\nMore: vyblyst.com\n\n#AIAgents #MCP #ClaudeCode #OpenSource #Python"
+    },
+    "youtube": {
+      "title": "web-router skill for Claude Code: Teach your AI agent to try cheap web tools first",
+      "description": "web-router is an agent skill that helps an AI coding agent search, read and research the web using the cheapest method that answers. It is for developers and makers whose agents need live web data.\n\nGet it: https://github.com/Nimbleway/webrouter/tree/main/skills/web-router\nOn VybLyst: https://vyblyst.com/saas/webrouter\n\nWhat it does\n• Latest version? Read the official page\n• Checks for login walls and bot blocks\n• Research still running? Don't pay twice\n\nHow to set it up\n1. Add the skill: npx skills add Nimbleway/webrouter --skill web-router\n2. Connect the MCP server in Claude Code: claude mcp add --scope user web-router -- uvx --python \"›=3.11\" --from \"webrouter[mcp]\" web-router-mcp\n3. Start a new session so the server loads.\n4. Ask your agent to read the web-router://capabilities resource to see what is configured.\n5. Try a keyless search, then have the agent read one result with extract.\n6. Optional: for paid backends, add keys to your .env yourself and give the agent the file path. Never paste keys into the chat.\n7. Before billed tasks, ask the agent to start a budget if budget tools are offered.\n\nYou know it worked when: In a new session, your agent reads web-router://capabilities and returns search results without an API key.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the web-router agent skill from https://github.com/Nimbleway/webrouter/tree/main/skills/web-router. First check my OS, and whether npx and uvx are available. Install the skill with: npx skills add Nimbleway/webrouter --skill web-router. If you are Claude Code, connect the MCP server with: claude mcp add --scope user web-router -- uvx --python \"›=3.11\" --from \"webrouter[mcp]\" web-router-mcp. For other clients, follow the repo's MCP server guide. Tell me to start a new session. Then verify it works by reading web-router://capabilities and running one keyless search and extract. Do not use billed tools or ask me for API keys. Explain each step briefly.\n\nGood to know\n• 385 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #MCP #ClaudeCode",
+      "tags": "web router skill, webrouter github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#MCP",
+    "#ClaudeCode",
+    "#OpenSource",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about web-router. It tells your agent to try cheap web tools first.",
+  "links": {
+    "source": "https://github.com/Nimbleway/webrouter/tree/main/skills/web-router",
+    "listing": "https://vyblyst.com/saas/webrouter"
+  },
+  "engagement": {
+    "keyword": "WEBROUTER",
+    "pinned_comment": "Comment WEBROUTER for the link. And tell me in one word: does your agent search the web?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/Nimbleway/webrouter/tree/main/skills/web-router\nWhy: it tells your agent to try the cheapest web method that answers.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

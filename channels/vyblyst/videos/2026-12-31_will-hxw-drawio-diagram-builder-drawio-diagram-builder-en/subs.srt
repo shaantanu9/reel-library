@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,280
+Still dragging boxes for paper figures?
+
+2
+00:00:02,570 --> 00:00:06,267
+Research done. Now you're nudging crooked arrows at night.
+
+3
+00:00:07,320 --> 00:00:12,242
+Your AI agent draws paper figures you can still edit
+
+4
+00:00:12,410 --> 00:00:16,370
+Open source, MIT licensed, and still little known
+
+5
+00:00:16,830 --> 00:00:21,405
+3x PNG, LaTeX PDF and SVG, rendered offline
+
+6
+00:00:21,920 --> 00:00:25,684
+It plans the figure with you before drawing
+
+7
+00:00:26,670 --> 00:00:29,497
+Give it a reference. It can rebuild it 1:1
+
+8
+00:00:31,420 --> 00:00:34,301
+Comment DRAWIODIAGRA for the page · vyblyst.com
+

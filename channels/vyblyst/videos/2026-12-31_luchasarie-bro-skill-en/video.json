@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-luchasarie-bro-skill-en",
+  "channel": "vyblyst",
+  "title": "bro-skill for Claude Code: Type /bro when your AI makes no sense",
+  "language": "en",
+  "created": "2026-12-31T15:00:30+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-luchasarie-bro-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a870f0b6df9afe27018dda440cb9eca7632bbad097c853d95c62444d1c006612",
+    "bytes": 12168227,
+    "duration_s": 35.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AI coding tool do you use?\n\nbro-skill is a one-file skill that re-explains your AI assistant's last reply, or any text you paste, in plain language. It's for people using Hermes, Claude Code, Cursor, Codex or opencode who get dense answers.\n\nWhat it does\n• It replies in your language: Portuguese in, Portuguese out\n• Commands, paths and numbers stay exactly the same\n• Paste any confusing email or error. It explains that too\n\nSetup in short\n1. Make sure you have one of these: Hermes, Claude Code, Cursor, Codex or opencode.\n2. Clone the repo: git clone https://github.com/luchasarie/bro-skill\n3. Run the installer: cd bro-skill && ./install.sh\n4. Open your agent and get any reply you find hard to follow.\n\nComment BROSKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/luchasarie/bro-skill\nMore: vyblyst.com\n\n#ClaudeCode #Codex #Cursor #AIagents #OpenSource"
+    },
+    "youtube": {
+      "title": "bro-skill for Claude Code: Type /bro when your AI makes no sense",
+      "description": "bro-skill is a one-file skill that re-explains your AI assistant's last reply, or any text you paste, in plain language. It's for people using Hermes, Claude Code, Cursor, Codex or opencode who get dense answers.\n\nGet it: https://github.com/luchasarie/bro-skill\nOn VybLyst: https://vyblyst.com/saas/bro-skill\n\nWhat it does\n• It replies in your language: Portuguese in, Portuguese out\n• Commands, paths and numbers stay exactly the same\n• Paste any confusing email or error. It explains that too\n\nHow to set it up\n1. Make sure you have one of these: Hermes, Claude Code, Cursor, Codex or opencode.\n2. Clone the repo: git clone https://github.com/luchasarie/bro-skill\n3. Run the installer: cd bro-skill && ./install.sh\n4. Open your agent and get any reply you find hard to follow.\n5. Type /bro. In Codex, mention $bro or pick it from /skills.\n6. For outside text, type /bro followed by the text.\n7. To update later: cd bro-skill && git pull && ./install.sh\n\nYou know it worked when: Typing /bro (or $bro in Codex) gives you a plain-language version of the last reply.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up bro-skill, a skill that re-explains dense AI replies in plain language. The repo is https://github.com/luchasarie/bro-skill. First, check my operating system, whether git and bash are available, and which of these I use: Hermes, Claude Code, Cursor, Codex or opencode. Read the README and install.sh and tell me what the script will change. After I approve, clone the repo and run ./install.sh from inside the bro-skill folder. Verify it works by checking that SKILL.md exists in my tool's skills folder, then have me try /bro (or $bro in Codex) on a dense paragraph. Explain each step briefly.\n\nGood to know\n• 514 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #Cursor",
+      "tags": "bro skill, bro-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#AIagents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about bro-skill. Type /bro and your AI re-explains itself like a friend.",
+  "links": {
+    "source": "https://github.com/luchasarie/bro-skill",
+    "listing": "https://vyblyst.com/saas/bro-skill"
+  },
+  "engagement": {
+    "keyword": "BROSKILL",
+    "pinned_comment": "Comment BROSKILL for the link, and tell me: which AI coding tool do you use?",
+    "dm_reply": "Thanks! Here's bro-skill: https://github.com/luchasarie/bro-skill\nIt re-explains dense AI replies in plain language.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

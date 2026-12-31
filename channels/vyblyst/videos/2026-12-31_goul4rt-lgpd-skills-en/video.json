@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-goul4rt-lgpd-skills-en",
+  "channel": "vyblyst",
+  "title": "lgpd-skills for Claude Code: Turn your coding agent into an LGPD privacy engineer",
+  "language": "en",
+  "created": "2026-12-31T15:02:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-goul4rt-lgpd-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "28c6335047913ee8cc7cd699eda19d7bcdc794a2e63b08822481694833e53faf",
+    "bytes": 11694599,
+    "duration_s": 36.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you have users in Brazil?\n\nlgpd-skills is an open-source set of 19 Agent Skills for privacy audits, controls and documents under Brazil's LGPD and ECA Digital. It is for developers using Claude Code, Codex, Gemini CLI, Cursor or OpenCode, and it does not replace legal review.\n\nWhat it does\n• It maps personal data from your schemas and cookies\n• It builds real controls: consent history, encryption\n• Data leaking now? It starts with containment, not paperwork\n\nSetup in short\n1. Open your project in a supported agent: Claude Code, Codex, Gemini CLI, Cursor or OpenCode.\n2. Install with: npx skills add goul4rt/lgpd-skills\n3. Claude Code alternative: run /plugin marketplace add goul4rt/lgpd-skills, then /plugin install lgpd-skills@lgpd-skills\n4. Ask your agent: faça um diagnóstico de privacidade e LGPD deste projeto\n\nComment LGPDSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/goul4rt/lgpd-skills\nMore: vyblyst.com\n\n#LGPD #Privacy #OpenSource #ClaudeCode #Cursor"
+    },
+    "youtube": {
+      "title": "lgpd-skills for Claude Code: Turn your coding agent into an LGPD privacy engineer",
+      "description": "lgpd-skills is an open-source set of 19 Agent Skills for privacy audits, controls and documents under Brazil's LGPD and ECA Digital. It is for developers using Claude Code, Codex, Gemini CLI, Cursor or OpenCode, and it does not replace legal review.\n\nGet it: https://github.com/goul4rt/lgpd-skills\nOn VybLyst: https://vyblyst.com/saas/lgpd-skills\n\nWhat it does\n• It maps personal data from your schemas and cookies\n• It builds real controls: consent history, encryption\n• Data leaking now? It starts with containment, not paperwork\n\nHow to set it up\n1. Open your project in a supported agent: Claude Code, Codex, Gemini CLI, Cursor or OpenCode.\n2. Install with: npx skills add goul4rt/lgpd-skills\n3. Claude Code alternative: run /plugin marketplace add goul4rt/lgpd-skills, then /plugin install lgpd-skills@lgpd-skills\n4. Ask your agent: faça um diagnóstico de privacidade e LGPD deste projeto\n5. Answer its questions about your project scenario and company size category (ATPP).\n6. Review .lgpd/discovery.md and .lgpd/gaps.md at the checkpoint before continuing.\n7. Have your privacy officer or lawyer validate legal choices and public texts.\n\nYou know it worked when: It worked if your agent activates lgpd-audit and produces .lgpd/discovery.md and .lgpd/gaps.md.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up lgpd-skills from https://github.com/goul4rt/lgpd-skills in this project. First check my operating system and which coding agent I am using, and read the repository's installation instructions. Then install it with: npx skills add goul4rt/lgpd-skills (or use the method the README gives for my agent). Verify it works by confirming that the lgpd-audit skill is available. Then use lgpd-audit to run a privacy and LGPD diagnosis of this project. Stop at each checkpoint and wait for my approval before changing any code. Explain each step briefly, in English, and tell me which points need review by a lawyer or privacy officer.\n\nGood to know\n• 421 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.4.0 (2026-12-20)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#LGPD #Privacy #OpenSource",
+      "tags": "lgpd skills, lgpd-skills github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#LGPD",
+    "#Privacy",
+    "#OpenSource",
+    "#ClaudeCode",
+    "#Cursor"
+  ],
+  "alt_text": "Vertical video with captions about lgpd-skills. It turns your coding agent into a privacy engineer.",
+  "links": {
+    "source": "https://github.com/goul4rt/lgpd-skills",
+    "listing": "https://vyblyst.com/saas/lgpd-skills"
+  },
+  "engagement": {
+    "keyword": "LGPDSKILLS",
+    "pinned_comment": "Comment LGPDSKILLS for the link. Do you have users in Brazil: yes or no?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/goul4rt/lgpd-skills\nIt helps your coding agent find privacy gaps before launch.\nMore: vyblyst.com\nGot your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

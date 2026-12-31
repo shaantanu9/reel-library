@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,033
+That ad idea might already exist
+
+2
+00:00:02,570 --> 00:00:05,529
+You ask AI for ideas and can't tell which are good
+
+3
+00:00:06,660 --> 00:00:10,631
+Creative Director Skill checks ideas against 571 real campaigns
+
+4
+00:00:11,410 --> 00:00:14,308
+Few people know it yet. v2.0 arrived in May. Open source.
+
+5
+00:00:15,160 --> 00:00:18,129
+First: 8-12 ideas from proven creative methods
+
+6
+00:00:18,920 --> 00:00:21,219
+Then it attacks its own favorites to test them
+
+7
+00:00:22,340 --> 00:00:26,185
+And if 3 classic campaigns used your trick, originality gets capped
+
+8
+00:00:26,420 --> 00:00:27,512
+Here's what's inside
+
+9
+00:00:27,840 --> 00:00:30,848
+One command installs it. Save this for your next brief.
+
+10
+00:00:31,600 --> 00:00:34,436
+Comment CREATIVEDIRE and I'll DM you the page
+

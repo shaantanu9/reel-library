@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,406
+Still checking AI citations by hand?
+
+2
+00:00:02,570 --> 00:00:06,093
+You ask AI for sources. One paper doesn't exist.
+
+3
+00:00:06,660 --> 00:00:10,945
+autonomous-research: one topic in, drafted paper out, every DOI checked
+
+4
+00:00:11,410 --> 00:00:15,928
+Open source agent skill. Home repo: 500+ stars, MIT
+
+5
+00:00:16,500 --> 00:00:20,194
+First: your word limit and reference minimum get checked
+
+6
+00:00:20,920 --> 00:00:23,851
+Then it attacks its own draft for weak claims
+
+7
+00:00:24,670 --> 00:00:27,905
+No source for a claim? The script refuses to pass it
+
+8
+00:00:29,420 --> 00:00:32,193
+Comment AUTONOMOUSRE for the page. vyblyst.com
+

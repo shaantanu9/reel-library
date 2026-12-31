@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mblode-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "mblode Agent Skills for Claude Code: A slop check for your coding agent",
+  "language": "en",
+  "created": "2026-12-31T15:00:49+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mblode-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7c2c2beccd1bc8775d7c6ad40b7b80ccd18b173e1a874e69e75dbdaf140a0817",
+    "bytes": 12310972,
+    "duration_s": 37.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What slips through most: UI, docs or code?\n\nAgent Skills is a set of on-demand skills for coding agents, covering UI audits, typography, docs, PR review and releases. It's for developers and makers who build with agents and want to catch AI slop before shipping.\n\nWhat it does\n• Review findings with the exact file and line\n• Catches your repeat PR mistakes and suggests checks\n• Tries your feature like a real user\n\nSetup in short\n1. Open the repo at https://github.com/mblode/agent-skills and read the skill list.\n2. Open a terminal and check that the npx command works on your computer.\n3. Run: npx skills add mblode/agent-skills -g --agent codex claude-code -y\n4. Open Claude Code or Codex in your project.\n\nComment AGENTSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/mblode/agent-skills\nMore: vyblyst.com\n\n#aiagents #claudecode #codex #developertools #opensource"
+    },
+    "youtube": {
+      "title": "mblode Agent Skills for Claude Code: A slop check for your coding agent",
+      "description": "Agent Skills is a set of on-demand skills for coding agents, covering UI audits, typography, docs, PR review and releases. It's for developers and makers who build with agents and want to catch AI slop before shipping.\n\nGet it: https://github.com/mblode/agent-skills\nWebsite: https://blode.co/agent-skills\nOn VybLyst: https://vyblyst.com/saas/mblode-agent-skills\n\nWhat it does\n• Review findings with the exact file and line\n• Catches your repeat PR mistakes and suggests checks\n• Tries your feature like a real user\n\nHow to set it up\n1. Open the repo at https://github.com/mblode/agent-skills and read the skill list.\n2. Open a terminal and check that the npx command works on your computer.\n3. Run: npx skills add mblode/agent-skills -g --agent codex claude-code -y\n4. Open Claude Code or Codex in your project.\n5. Ask your agent to use the tidy skill to review your current diff.\n6. Read the file and line findings. tidy only reports by default, so ask for apply mode if you want fixes made.\n\nYou know it worked when: Your agent can use the tidy skill and returns review findings with file and line references.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Agent Skills from https://github.com/mblode/agent-skills so my coding agent can catch AI slop in my project. Check my OS first and confirm that npx works. Then tell me what this install command will do, and run it after I agree:\n\nnpx skills add mblode/agent-skills -g --agent codex claude-code -y\n\nIf I use a different agent, check the repo before changing anything. Verify it works by confirming the tidy skill is available, then use it to review my current diff in report-only mode. Do not edit my code without asking. Explain each step briefly.\n\nGood to know\n• 281 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #claudecode #codex",
+      "tags": "agent skills, mblode agent-skills, claude code design, claude code skills for web design, claude code skills, claude skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#claudecode",
+    "#codex",
+    "#developertools",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about Agent Skills. It's a slop check for your coding agent.",
+  "links": {
+    "source": "https://github.com/mblode/agent-skills",
+    "homepage": "https://blode.co/agent-skills",
+    "listing": "https://vyblyst.com/saas/mblode-agent-skills"
+  },
+  "engagement": {
+    "keyword": "AGENTSKILLS",
+    "pinned_comment": "Comment AGENTSKILLS for the link, and tell me what slips through most: UI, docs or code?",
+    "dm_reply": "Thanks! Here's Agent Skills: https://github.com/mblode/agent-skills\nIt gives your coding agent on-demand skills to catch AI slop.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

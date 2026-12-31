@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,779
+No API key? Your agent still searches
+
+2
+00:00:02,900 --> 00:00:05,913
+Your agent skims a snippet, then sounds completely sure
+
+3
+00:00:06,320 --> 00:00:10,564
+Argo: a free MCP that picks the right sources
+
+4
+00:00:11,080 --> 00:00:13,998
+Open source · v2.31.0 · Dec 30, 2026
+
+5
+00:00:14,830 --> 00:00:18,325
+Searches your local files and code too
+
+6
+00:00:19,250 --> 00:00:22,626
+Compact output: 40%+ fewer tokens
+
+7
+00:00:23,000 --> 00:00:26,680
+Verify mode reads the full page and scores it
+
+8
+00:00:27,090 --> 00:00:27,872
+Here's a look
+
+9
+00:00:28,510 --> 00:00:31,164
+One command install. Save this for later
+
+10
+00:00:31,930 --> 00:00:36,687
+Comment ARGO · Claim your project free on vyblyst.com
+

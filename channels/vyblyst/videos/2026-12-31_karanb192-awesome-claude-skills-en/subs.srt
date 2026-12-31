@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,424
+Same test keeps failing? Give Claude this.
+
+2
+00:00:02,900 --> 00:00:06,223
+You ask for a fix, it guesses, the test fails again
+
+3
+00:00:07,660 --> 00:00:12,362
+awesome-claude-skills: a menu of Claude skills, sorted by job
+
+4
+00:00:13,410 --> 00:00:17,363
+Still early: 600+ stars, free, MIT open source
+
+5
+00:00:18,160 --> 00:00:21,055
+First: match your next task to a skill
+
+6
+00:00:22,250 --> 00:00:26,851
+Then: pull PDF tables and edit Word files
+
+7
+00:00:27,000 --> 00:00:31,021
+And that failing test? Find the cause before fixing
+
+8
+00:00:32,090 --> 00:00:34,782
+Comment AWESOMECLAUD and I'll DM you the page
+

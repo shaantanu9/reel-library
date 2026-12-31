@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-akseolabs-seo-seo-coach-en",
+  "channel": "vyblyst",
+  "title": "seo-coach skill for AI agents: An SEO audit won't teach you SEO",
+  "language": "en",
+  "created": "2026-12-31T15:00:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-akseolabs-seo-seo-coach",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "07837d71576b9517a885dc47a7fe698d687078f9b5f9c597eeb5f608f9c570f1",
+    "bytes": 13043096,
+    "duration_s": 37.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "SEO: learning or guessing? Answer in one word.\n\nseo-coach is an open-source AI coaching skill that teaches SEO through practice on a real website. It's for beginners, site owners and writers who want to make SEO decisions themselves.\n\nWhat it does\n• Explore your Search Console data in a local panel.\n• Make one small change and recheck it live.\n• It shows you, helps you, then you do it alone.\n\nSetup in short\n1. Open an AI agent that has GitHub and local-file access.\n2. Ask it to install the repo's seo-coach folder from https://github.com/akseolabs-seo/seo-coach into the correct skills directory.\n3. Tell it not to enable the optional hooks yet.\n4. Ask it to verify that $seo-coach loads and to report the installation path.\n\nComment SEOCOACH and I'll DM you the link and the full steps.\n\nhttps://github.com/akseolabs-seo/seo-coach\nMore: vyblyst.com\n\n#seo #learnseo #opensource #claudecode #codex"
+    },
+    "youtube": {
+      "title": "seo-coach skill for AI agents: An SEO audit won't teach you SEO",
+      "description": "seo-coach is an open-source AI coaching skill that teaches SEO through practice on a real website. It's for beginners, site owners and writers who want to make SEO decisions themselves.\n\nGet it: https://github.com/akseolabs-seo/seo-coach\nWebsite: https://seocoachskill.com/\nOn VybLyst: https://vyblyst.com/saas/seo-coach\n\nWhat it does\n• Explore your Search Console data in a local panel.\n• Make one small change and recheck it live.\n• It shows you, helps you, then you do it alone.\n\nHow to set it up\n1. Open an AI agent that has GitHub and local-file access.\n2. Ask it to install the repo's seo-coach folder from https://github.com/akseolabs-seo/seo-coach into the correct skills directory.\n3. Tell it not to enable the optional hooks yet.\n4. Ask it to verify that $seo-coach loads and to report the installation path.\n5. Start a new conversation.\n6. Say: Use SEO Coach to teach me SEO on my own website.\n\nYou know it worked when: Your agent confirms that $seo-coach loads and shows you the installation path.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the SEO Coach skill for me from https://github.com/akseolabs-seo/seo-coach. First check my operating system and which AI agent and skills directory I use. Read the README, then put the repository's seo-coach folder in the correct skills directory. The README gives no one-line install command, so do not invent one. Do not enable the optional hooks yet. Verify it works by confirming that $seo-coach can be loaded, and tell me the actual installation path. Explain each step briefly. Then tell me to start a new conversation and say: Use SEO Coach to teach me SEO on my own website.\n\nGood to know\n• 338 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.0.0 (2026-10-18)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#seo #learnseo #opensource",
+      "tags": "seo coach skill, seo-coach github, claude code seo, claude code seo skill, claude code seo audit, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#seo",
+    "#learnseo",
+    "#opensource",
+    "#claudecode",
+    "#codex"
+  ],
+  "alt_text": "Vertical video with captions about seo-coach. It's not an audit. It's an SEO apprenticeship.",
+  "links": {
+    "source": "https://github.com/akseolabs-seo/seo-coach",
+    "homepage": "https://seocoachskill.com/",
+    "listing": "https://vyblyst.com/saas/seo-coach"
+  },
+  "engagement": {
+    "keyword": "SEOCOACH",
+    "pinned_comment": "Comment SEOCOACH for the link. And in one word: what confuses you most about SEO?",
+    "dm_reply": "Thanks! Here it is: https://github.com/akseolabs-seo/seo-coach\nIt coaches you on your own site until you can do SEO checks yourself.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

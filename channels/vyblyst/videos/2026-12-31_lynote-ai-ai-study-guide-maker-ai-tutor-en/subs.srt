@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,170
+This AI tutor has to show receipts
+
+2
+00:00:02,900 --> 00:00:06,025
+You ask AI, then wonder: did it make that up?
+
+3
+00:00:07,660 --> 00:00:11,454
+Meet ai-tutor: teaches your notes and quotes them
+
+4
+00:00:12,740 --> 00:00:17,072
+Its repo: 500+ stars, open source, MIT
+
+5
+00:00:17,500 --> 00:00:21,128
+A confirm card before your exam plans change
+
+6
+00:00:21,580 --> 00:00:25,437
+Quizzes you and tracks what you've actually mastered
+
+7
+00:00:26,340 --> 00:00:30,399
+Quote not in your files? Point removed.
+
+8
+00:00:31,420 --> 00:00:33,816
+Comment AITUTOR and I'll DM you the page
+

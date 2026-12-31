@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ai-driven-dev-framework-en",
+  "channel": "vyblyst",
+  "title": "framework skill for Claude Code: Stop re-explaining your project to AI",
+  "language": "en",
+  "created": "2026-12-31T15:02:41+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ai-driven-dev-framework",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a97bc0004f97002ad2ce27624785ed4367a9fab1c666ab897039c4168625ef16",
+    "bytes": 10719539,
+    "duration_s": 37.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AI coding tool do you use?\n\nframework is a free, MIT-licensed set of plugins, skills and agents that gives your AI coding tool a structured development workflow. It's for developers and teams who want to go from a rough idea to a reviewed pull request.\n\nWhat it does\n• Works in Claude Code, Cursor, Copilot or Codex\n• Lost? One skill reads your project and suggests what's next\n• One slash command: rough idea to reviewed pull request\n\nSetup in short\n1. Make sure you have Node 22.12 or later.\n2. Open a terminal in your project folder.\n3. Run: npx @ai-driven-dev/cli@latest setup\n4. Open your AI coding tool, such as Claude Code, Cursor or Codex.\n\nComment FRAMEWORK and I'll DM you the link and the full steps.\n\nhttps://github.com/ai-driven-dev/framework\nMore: vyblyst.com\n\n#opensource #aicoding #claudecode #cursor #githubcopilot"
+    },
+    "youtube": {
+      "title": "framework skill for Claude Code: Stop re-explaining your project to AI",
+      "description": "framework is a free, MIT-licensed set of plugins, skills and agents that gives your AI coding tool a structured development workflow. It's for developers and teams who want to go from a rough idea to a reviewed pull request.\n\nGet it: https://github.com/ai-driven-dev/framework\nWebsite: https://www.ai-driven-development.org\nOn VybLyst: https://vyblyst.com/saas/framework\n\nWhat it does\n• Works in Claude Code, Cursor, Copilot or Codex\n• Lost? One skill reads your project and suggests what's next\n• One slash command: rough idea to reviewed pull request\n\nHow to set it up\n1. Make sure you have Node 22.12 or later.\n2. Open a terminal in your project folder.\n3. Run: npx @ai-driven-dev/cli@latest setup\n4. Open your AI coding tool, such as Claude Code, Cursor or Codex.\n5. Run /aidd-context:00-onboard. It reads your project and tells you what to do next.\n6. Run /aidd-context:02-project-memory once so the AI learns your project.\n7. When you want a feature delivered end to end, run /aidd-orchestrator:01-sdlc.\n\nYou know it worked when: It worked if /aidd-context:00-onboard reads your project and tells you what to do next.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the AI-Driven Dev Framework in my current project. The repo is https://github.com/ai-driven-dev/framework. First, check my operating system and confirm I have Node 22.12 or later; if not, tell me how to upgrade before continuing. Read the repo's README and install guide, and check how my AI coding tool is supported. Then install it with: npx @ai-driven-dev/cli@latest setup. Ask me before changing or overwriting any existing files. After installing, guide me to run /aidd-context:00-onboard, then /aidd-context:02-project-memory. Verify it works by confirming the onboard skill reads my project and suggests a next step. Explain each step briefly in plain language.\n\nGood to know\n• 615 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v5.15.0 (2026-11-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aicoding #claudecode",
+      "tags": "framework skill, framework github, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aicoding",
+    "#claudecode",
+    "#cursor",
+    "#githubcopilot"
+  ],
+  "alt_text": "Vertical video with captions about framework. Your AI learns the project once, then remembers it.",
+  "links": {
+    "source": "https://github.com/ai-driven-dev/framework",
+    "homepage": "https://www.ai-driven-development.org",
+    "listing": "https://vyblyst.com/saas/framework"
+  },
+  "engagement": {
+    "keyword": "FRAMEWORK",
+    "pinned_comment": "Comment FRAMEWORK for the link. And tell me: which AI coding tool do you use?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/ai-driven-dev/framework\nIt helps your AI learn your project once and remember it.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

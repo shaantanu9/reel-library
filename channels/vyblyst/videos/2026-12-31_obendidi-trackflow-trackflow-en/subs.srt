@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,140
+Your AI agent can now count people
+
+2
+00:00:02,900 --> 00:00:05,685
+Got door footage? You want to know who walked in
+
+3
+00:00:07,320 --> 00:00:11,142
+The trackflow skill: your agent turns video into data
+
+4
+00:00:12,080 --> 00:00:15,701
+Its repo: 500+ stars, Apache-2.0, open source
+
+5
+00:00:16,500 --> 00:00:19,640
+First: blur detected people before you share
+
+6
+00:00:20,920 --> 00:00:23,789
+Then: set a door line, count in and out
+
+7
+00:00:26,000 --> 00:00:29,488
+And: search footage by typing "person carrying a suitcase"
+
+8
+00:00:30,420 --> 00:00:32,858
+Comment TRACKFLOW and I'll DM you the page
+

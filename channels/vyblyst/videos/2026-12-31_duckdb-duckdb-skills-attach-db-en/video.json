@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-duckdb-duckdb-skills-attach-db-en",
+  "channel": "vyblyst",
+  "title": "attach-db skill for AI agents: Your coding agent can map DuckDB files",
+  "language": "en",
+  "created": "2026-12-31T14:59:41+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-duckdb-duckdb-skills-attach-db",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e69eb1462ef7e6465bcf93eea95c287d76e511728e63bffcd80ddddbf5300aa7",
+    "bytes": 10370628,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you query more: CSV or database?\n\nattach-db is an agent skill that attaches a DuckDB database file, explores its schema and saves a state file for later queries. It is for developers who work with DuckDB through an AI coding agent.\n\nWhat it does\n• Broken file? You get a clear error\n• See columns and row counts for up to 20 tables\n• Later queries restore your session from one file\n\nSetup in short\n1. Run: npx skills add duckdb/duckdb-skills --skill attach-db\n2. Open your project in your AI coding agent.\n3. Ask the agent to use attach-db with the path to your DuckDB file.\n4. If DuckDB is missing, the skill hands off to /duckdb-skills:install-duckdb.\n\nComment ATTACHDB and I'll DM you the link and the full steps.\n\nhttps://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db\nMore: vyblyst.com\n\n#duckdb #aiagents #agentskills #opensource #sql"
+    },
+    "youtube": {
+      "title": "attach-db skill for AI agents: Your coding agent can map DuckDB files",
+      "description": "attach-db is an agent skill that attaches a DuckDB database file, explores its schema and saves a state file for later queries. It is for developers who work with DuckDB through an AI coding agent.\n\nGet it: https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db\nOn VybLyst: https://vyblyst.com/saas/duckdb-skills\n\nWhat it does\n• Broken file? You get a clear error\n• See columns and row counts for up to 20 tables\n• Later queries restore your session from one file\n\nHow to set it up\n1. Run: npx skills add duckdb/duckdb-skills --skill attach-db\n2. Open your project in your AI coding agent.\n3. Ask the agent to use attach-db with the path to your DuckDB file.\n4. If DuckDB is missing, the skill hands off to /duckdb-skills:install-duckdb.\n5. Choose where to store the state file: your project or your home directory.\n6. Read the summary of tables, columns and row counts.\n\nYou know it worked when: SHOW TABLES runs through the state file without errors, and you get a summary showing your database path, alias and tables.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the attach-db agent skill from https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db. First, check my operating system and whether DuckDB is installed. Then install the skill with: npx skills add duckdb/duckdb-skills --skill attach-db. Ask me for the path to my DuckDB database file, and follow the skill's instructions to attach it and explore its tables, columns and row counts. Ask me where to store the state file before creating it, and never overwrite an existing state.sql. Verify it works by running duckdb with that state file as init and executing SHOW TABLES. Explain each step briefly as you go.\n\nGood to know\n• 637 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#duckdb #aiagents #agentskills",
+      "tags": "attach db skill, duckdb-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#duckdb",
+    "#aiagents",
+    "#agentskills",
+    "#opensource",
+    "#sql"
+  ],
+  "alt_text": "Vertical video with captions about attach-db. It's a text file that teaches your agent to open DuckDB databases.",
+  "links": {
+    "source": "https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db",
+    "listing": "https://vyblyst.com/saas/duckdb-skills"
+  },
+  "engagement": {
+    "keyword": "ATTACHDB",
+    "pinned_comment": "Comment ATTACHDB for the link. Also, one word: CSV or database?",
+    "dm_reply": "Thanks! Here's attach-db: https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db\nIt helps your agent explore a DuckDB file and save the session setup.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

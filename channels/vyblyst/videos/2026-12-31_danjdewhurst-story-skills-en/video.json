@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-danjdewhurst-story-skills-en",
+  "channel": "vyblyst",
+  "title": "story-skills for Claude Code: A linter for your novel",
+  "language": "en",
+  "created": "2026-12-31T15:02:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-danjdewhurst-story-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8cf9ea8aff5ae4581f21c1d1d7eb18c66a41c7af4a59615c39dbf363f44dd6e8",
+    "bytes": 13867276,
+    "duration_s": 42.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Fiction or code: which do you write more?\n\nStory Skills is a set of agent skills for planning, drafting and revising fiction in Markdown, with an optional CLI that checks recorded facts for continuity errors. It is for writers who work with Claude Code, Codex or another agent that reads SKILL.md.\n\nWhat it does\n• Import a Word draft, split into chapters\n• Ask: what does Jonas know by chapter 3?\n• Dead character back in the cast? File flagged.\n\nSetup in short\n1. Claude Code: inside a session, run /plugin marketplace add danjdewhurst/story-skills, then /plugin install story-skills@story-skills.\n2. Codex: run codex plugin marketplace add danjdewhurst/story-skills, then codex plugin add story-skills@story-skills.\n3. Other agents that read SKILL.md: run npx skills add danjdewhurst/story-skills.\n4. Optional CLI (Node 18 or later): run npm install -g story-skills, then story --help.\n\nComment STORYSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/danjdewhurst/story-skills\nMore: vyblyst.com\n\n#writingtools #novelwriting #claudecode #codex #aiagents"
+    },
+    "youtube": {
+      "title": "story-skills for Claude Code: A linter for your novel",
+      "description": "Story Skills is a set of agent skills for planning, drafting and revising fiction in Markdown, with an optional CLI that checks recorded facts for continuity errors. It is for writers who work with Claude Code, Codex or another agent that reads SKILL.md.\n\nGet it: https://github.com/danjdewhurst/story-skills\nWebsite: https://www.npmjs.com/package/story-skills\nOn VybLyst: https://vyblyst.com/saas/story-skills\n\nWhat it does\n• Import a Word draft, split into chapters\n• Ask: what does Jonas know by chapter 3?\n• Dead character back in the cast? File flagged.\n\nHow to set it up\n1. Claude Code: inside a session, run /plugin marketplace add danjdewhurst/story-skills, then /plugin install story-skills@story-skills.\n2. Codex: run codex plugin marketplace add danjdewhurst/story-skills, then codex plugin add story-skills@story-skills.\n3. Other agents that read SKILL.md: run npx skills add danjdewhurst/story-skills.\n4. Optional CLI (Node 18 or later): run npm install -g story-skills, then story --help.\n5. Ask your agent: \"Start a new story\" and describe your idea.\n6. Already have a draft? Run story import draft.md --title \"The Lost Coast\" --genre mystery, using your own file, title and genre.\n7. Check your project with story check --strict.\n\nYou know it worked when: story --help lists the commands, and asking your agent to start a new story creates a story bible, folders and indexes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Story Skills from https://github.com/danjdewhurst/story-skills so I can write fiction in Markdown. Check my OS first, then check which agent I use and whether Node 18 or later is installed. For Claude Code, the commands are /plugin marketplace add danjdewhurst/story-skills and /plugin install story-skills@story-skills. For Codex or other agents, follow the README. Install the optional CLI with npm install -g story-skills. Verify it works by running story --help, then help me start a new story or import my existing draft. Explain each step briefly and ask me before changing any of my manuscript files.\n\nGood to know\n• 605 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.29.0 (2026-12-20)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#writingtools #novelwriting #claudecode",
+      "tags": "story skills, story-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#writingtools",
+    "#novelwriting",
+    "#claudecode",
+    "#codex",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about story-skills. It's basically a linter for your novel.",
+  "links": {
+    "source": "https://github.com/danjdewhurst/story-skills",
+    "homepage": "https://www.npmjs.com/package/story-skills",
+    "listing": "https://vyblyst.com/saas/story-skills"
+  },
+  "engagement": {
+    "keyword": "STORYSKILLS",
+    "pinned_comment": "Comment STORYSKILLS for the link. And tell me in one word: fiction or code?",
+    "dm_reply": "Thanks! Here's Story Skills: https://github.com/danjdewhurst/story-skills\nIt flags continuity clashes in the story facts you record.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

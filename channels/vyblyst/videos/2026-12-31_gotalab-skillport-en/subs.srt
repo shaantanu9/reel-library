@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,514
+50+ skills can clog your agent's context
+
+2
+00:00:02,900 --> 00:00:05,913
+You add more skills, your agent gets less accurate
+
+3
+00:00:06,660 --> 00:00:10,405
+SkillPort: manage skills once, serve them anywhere
+
+4
+00:00:10,740 --> 00:00:14,609
+Few know it yet · MIT · v1.1.2, June 2026
+
+5
+00:00:14,830 --> 00:00:18,394
+First: it catches broken skills early
+
+6
+00:00:18,580 --> 00:00:21,650
+Then: add from GitHub, update all at once
+
+7
+00:00:22,670 --> 00:00:27,272
+Over MCP, your agent searches first, loads later
+
+8
+00:00:27,420 --> 00:00:30,725
+One command to install. Save this for later
+
+9
+00:00:32,510 --> 00:00:34,900
+Comment SKILLPORT and I'll DM you the page
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,264
+An SEO audit won't teach you SEO.
+
+2
+00:00:02,900 --> 00:00:05,899
+You get a report and still don't know what to fix.
+
+3
+00:00:07,320 --> 00:00:11,753
+Meet seo-coach: not an audit, an SEO apprenticeship on your site.
+
+4
+00:00:12,410 --> 00:00:16,372
+You're early: v3.0.0 arrived in October. Open source, MIT.
+
+5
+00:00:16,500 --> 00:00:19,671
+First, explore your Search Console data in a local panel.
+
+6
+00:00:20,250 --> 00:00:23,927
+Then make one small change and recheck it live.
+
+7
+00:00:25,000 --> 00:00:27,837
+And it shows you, helps you, then you do it alone.
+
+8
+00:00:29,760 --> 00:00:33,512
+Give your AI agent the repo link. Save this for later.
+
+9
+00:00:34,510 --> 00:00:36,836
+Comment SEOCOACH and I'll DM you the page. vyblyst.com
+

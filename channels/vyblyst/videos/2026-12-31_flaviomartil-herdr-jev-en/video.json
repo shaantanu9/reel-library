@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-flaviomartil-herdr-jev-en",
+  "channel": "vyblyst",
+  "title": "Herdr-Jev (open source): AI quota ran out mid-task? Meet Herdr-Jev",
+  "language": "en",
+  "created": "2026-12-31T15:01:25+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-flaviomartil-herdr-jev",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "758e52b63f5e57e0c864418284391700a07f126e1c53e257d10205ff8f1d8410",
+    "bytes": 13731218,
+    "duration_s": 37.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AI coding tool hits its limit first for you?\n\nHerdr-Jev is an open-source TypeScript plugin that triages tasks and delegates them across AI coding tools. It is for developers who work with Claude Code, Codex, Antigravity, Kimi or OpenCode.\n\nWhat it does\n• 1. Claude Code tables with PASS / WARN labels\n• 2. Watch your subagents with live timers\n• 3. Quota low? It switches models automatically\n\nSetup in short\n1. Open https://github.com/flaviomartil/herdr-jev and follow the README's install instructions.\n2. Before delegating, note that non-reviewer workers skip approval prompts by default. Set HERDR_JEV_BYPASS=0 to require approval.\n3. Preview the setup with: herdr-jev setup --dry-run\n4. Run: herdr-jev setup (it detects your AI coding tools).\n\nComment HERDRJEV and I'll DM you the link and the full steps.\n\nhttps://github.com/flaviomartil/herdr-jev\nMore: vyblyst.com\n\n#ClaudeCode #AIAgents #Codex #OpenSource #DevTools"
+    },
+    "youtube": {
+      "title": "Herdr-Jev (open source): AI quota ran out mid-task? Meet Herdr-Jev",
+      "description": "Herdr-Jev is an open-source TypeScript plugin that triages tasks and delegates them across AI coding tools. It is for developers who work with Claude Code, Codex, Antigravity, Kimi or OpenCode.\n\nGet it: https://github.com/flaviomartil/herdr-jev\nOn VybLyst: https://vyblyst.com/saas/herdr-jev\n\nWhat it does\n• 1. Claude Code tables with PASS / WARN labels\n• 2. Watch your subagents with live timers\n• 3. Quota low? It switches models automatically\n\nHow to set it up\n1. Open https://github.com/flaviomartil/herdr-jev and follow the README's install instructions.\n2. Before delegating, note that non-reviewer workers skip approval prompts by default. Set HERDR_JEV_BYPASS=0 to require approval.\n3. Preview the setup with: herdr-jev setup --dry-run\n4. Run: herdr-jev setup (it detects your AI coding tools).\n5. Check your preset and available clients with: herdr-jev delegation show\n6. Preview a plan with: herdr-jev delegation plan \"add retry to the sync worker\"\n7. No TYPESAFE_API_KEY? You can still try it, because routing uses a local heuristic.\n\nYou know it worked when: It worked if herdr-jev delegation show prints your active preset and the available clients.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Herdr-Jev from https://github.com/flaviomartil/herdr-jev. First, check my OS and which AI coding CLIs I have installed. Read the repository README and use only the install command it gives; do not guess one. Before running anything that delegates work, set HERDR_JEV_BYPASS=0 so workers ask for my approval. Then run herdr-jev setup --dry-run, show me what it would change, and run herdr-jev setup after I agree. Verify it works by running herdr-jev delegation show and herdr-jev delegation plan \"add retry to the sync worker\". Explain each step briefly.\n\nGood to know\n• 284 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIAgents #Codex",
+      "tags": "herdr jev, herdr-jev github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIAgents",
+    "#Codex",
+    "#OpenSource",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about Herdr-Jev. It's a traffic controller for your AI coding agents.",
+  "links": {
+    "source": "https://github.com/flaviomartil/herdr-jev",
+    "listing": "https://vyblyst.com/saas/herdr-jev"
+  },
+  "engagement": {
+    "keyword": "HERDRJEV",
+    "pinned_comment": "Comment HERDRJEV for the link, and tell me in one word: which AI tool hits its limit first?",
+    "dm_reply": "Thanks! Here's Herdr-Jev: https://github.com/flaviomartil/herdr-jev\nIt routes work across AI coding agents and handles tight quotas.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

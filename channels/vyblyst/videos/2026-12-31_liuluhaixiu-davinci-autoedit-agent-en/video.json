@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-liuluhaixiu-davinci-autoedit-agent-en",
+  "channel": "vyblyst",
+  "title": "DaVinci AutoEdit Agent skill for AI agents: Raw footage to a DaVinci Resolve timeline with Codex",
+  "language": "en",
+  "created": "2026-12-31T15:02:44+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-liuluhaixiu-davinci-autoedit-agent",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f9cb52256aa8181f0e74daf23ac057837d4b68fac23b57befe2c47968cbc9d98",
+    "bytes": 10896894,
+    "duration_s": 33.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Editing: love it or dread it?\n\nIt is a set of Codex skills that takes your video, audio and images through analysis, script, edit plan and a DaVinci Resolve timeline. It is for creators and editors who use Codex and want to approve each creative stage.\n\nWhat it does\n• It scans and tags your video, audio and photos\n• You approve the script and edit plan\n• After the cut: which shots to film next\n\nSetup in short\n1. Get Codex with local skill support, Python 3.10+, and FFmpeg and FFprobe on your PATH.\n2. Run: git clone https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent.git, then cd DaVinci-AutoEdit-Agent\n3. Run: python -m pip install -r requirements.txt, then python scripts/install_skills.py\n4. For Resolve timelines, use DaVinci Resolve Studio 18.5+ and run: npx davinci-resolve-mcp setup. The free edition may not allow external scripting.\n\nComment DAVINCIAUTOE and I'll DM you the link and the full steps.\n\nhttps://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent\nMore: vyblyst.com\n\n#DaVinciResolve #VideoEditing #Codex #AIAgents #OpenSource"
+    },
+    "youtube": {
+      "title": "DaVinci AutoEdit Agent skill for AI agents: Raw footage to a DaVinci Resolve timeline with Codex",
+      "description": "It is a set of Codex skills that takes your video, audio and images through analysis, script, edit plan and a DaVinci Resolve timeline. It is for creators and editors who use Codex and want to approve each creative stage.\n\nGet it: https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent\nOn VybLyst: https://vyblyst.com/saas/davinci-autoedit-agent\n\nWhat it does\n• It scans and tags your video, audio and photos\n• You approve the script and edit plan\n• After the cut: which shots to film next\n\nHow to set it up\n1. Get Codex with local skill support, Python 3.10+, and FFmpeg and FFprobe on your PATH.\n2. Run: git clone https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent.git, then cd DaVinci-AutoEdit-Agent\n3. Run: python -m pip install -r requirements.txt, then python scripts/install_skills.py\n4. For Resolve timelines, use DaVinci Resolve Studio 18.5+ and run: npx davinci-resolve-mcp setup. The free edition may not allow external scripting.\n5. Only if you need API features, copy .env.example to .env and add your own settings.\n6. Run: python skills/davinci-autoedit-agent/scripts/check_setup.py\n7. In Codex, call $davinci-autoedit-agent with your media folder and your creative goal.\n\nYou know it worked when: The check_setup.py script reports your setup as ready, and Codex responds when you call $davinci-autoedit-agent.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up DaVinci AutoEdit Agent, a set of Codex skills for video editing: https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent\nRead the README first. Check my OS before anything else, then confirm I have Codex with local skill support, Python 3.10+, FFmpeg and FFprobe. Install with:\ngit clone https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent.git\ncd DaVinci-AutoEdit-Agent\npython -m pip install -r requirements.txt\npython scripts/install_skills.py\nAsk whether I have DaVinci Resolve Studio 18.5+. If I do, run npx davinci-resolve-mcp setup. Do not modify my source media. Verify it works by running python skills/davinci-autoedit-agent/scripts/check_setup.py. Explain each step briefly and ask before changing anything else.\n\nGood to know\n• 557 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#DaVinciResolve #VideoEditing #Codex",
+      "tags": "davinci autoedit agent skill, davinci-autoedit-agent github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#DaVinciResolve",
+    "#VideoEditing",
+    "#Codex",
+    "#AIAgents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about DaVinci AutoEdit Agent. It turns raw footage into a DaVinci Resolve timeline.",
+  "links": {
+    "source": "https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent",
+    "listing": "https://vyblyst.com/saas/davinci-autoedit-agent"
+  },
+  "engagement": {
+    "keyword": "DAVINCIAUTOE",
+    "pinned_comment": "Comment DAVINCIAUTOE for the link. And tell me in one word: editing, love or dread?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent\nIt takes your footage from script to Resolve timeline, with your approval along the way.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

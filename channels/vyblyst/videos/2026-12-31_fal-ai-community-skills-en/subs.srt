@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,942
+Your coding agent can make films
+
+2
+00:00:02,570 --> 00:00:05,452
+You want a video. Which AI model do you pick?
+
+3
+00:00:06,990 --> 00:00:10,566
+fal.ai Skills teach your agent which model to use
+
+4
+00:00:11,740 --> 00:00:15,674
+You're early: v0.1.0 landed November 2026. MIT licence
+
+5
+00:00:15,830 --> 00:00:19,618
+Your agent finds a model, runs it, downloads the result
+
+6
+00:00:20,250 --> 00:00:23,357
+It makes pixel-art characters and sprite sheets
+
+7
+00:00:24,000 --> 00:00:26,862
+Your storyboard becomes a rendered short film
+
+8
+00:00:28,090 --> 00:00:32,038
+Save this: one-command install guide for Claude Code, Cursor
+
+9
+00:00:32,510 --> 00:00:34,737
+Comment SKILLS and I'll DM you the page
+

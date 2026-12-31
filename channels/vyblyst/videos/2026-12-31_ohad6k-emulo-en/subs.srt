@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,512
+Your chat logs already contain your rules
+
+2
+00:00:02,900 --> 00:00:04,793
+You keep telling your agent the same thing
+
+3
+00:00:05,990 --> 00:00:10,161
+Emulo mines old agent chats for rules you never wrote down
+
+4
+00:00:11,080 --> 00:00:12,988
+Still early, and open source (MIT)
+
+5
+00:00:13,830 --> 00:00:17,059
+First: work, design and writing get separate files
+
+6
+00:00:17,250 --> 00:00:20,268
+Then: a free report shows where you repeat yourself
+
+7
+00:00:21,000 --> 00:00:23,907
+And every rule has dated quotes from you
+
+8
+00:00:24,760 --> 00:00:25,800
+Here's the project
+
+9
+00:00:26,180 --> 00:00:28,751
+Install with pip. Save this for your next session
+
+10
+00:00:29,930 --> 00:00:32,296
+Comment EMULO and I'll DM you the page
+

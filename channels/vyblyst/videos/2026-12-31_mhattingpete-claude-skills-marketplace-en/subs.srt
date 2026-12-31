@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,315
+Still writing commit messages by hand?
+
+2
+00:00:02,570 --> 00:00:06,102
+Fix done. Then stage, commit, push. Every single time.
+
+3
+00:00:06,990 --> 00:00:12,245
+Slash commands wait. These skills kick in from context.
+
+4
+00:00:12,410 --> 00:00:16,412
+Still early: 700+ GitHub stars, open source
+
+5
+00:00:16,830 --> 00:00:21,292
+Ask for an architecture diagram, get an HTML page
+
+6
+00:00:21,580 --> 00:00:25,087
+"Fix the failing tests": it groups errors and tackles them
+
+7
+00:00:26,340 --> 00:00:30,591
+"Push these changes": staged, committed, pushed
+
+8
+00:00:31,090 --> 00:00:32,576
+Here's what's inside
+
+9
+00:00:33,180 --> 00:00:38,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:38,930 --> 00:00:41,545
+Comment CLAUDESKILLS for the vyblyst.com page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,600
+Your AI agent can reverse-engineer viral videos
+
+2
+00:00:02,900 --> 00:00:06,532
+You replay a viral short 5 times and still wonder why
+
+3
+00:00:07,990 --> 00:00:12,463
+Meet ViralForge. It breaks a video into its DNA
+
+4
+00:00:12,740 --> 00:00:16,810
+Open-source repo, 600+ stars. Video generation needs cloud models
+
+5
+00:00:17,500 --> 00:00:20,108
+1. A report card your team can act on
+
+6
+00:00:21,580 --> 00:00:24,672
+2. 10 variants with different hooks, each with a cost
+
+7
+00:00:26,000 --> 00:00:29,128
+3. Keep the structure, swap in your product and script
+
+8
+00:00:30,760 --> 00:00:33,425
+Comment VIRALFORGE and I'll DM you the page
+

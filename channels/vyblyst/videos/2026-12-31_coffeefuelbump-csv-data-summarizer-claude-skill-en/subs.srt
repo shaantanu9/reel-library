@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,377
+Still exploring CSV files by hand?
+
+2
+00:00:02,570 --> 00:00:05,972
+Endless rows, and where do you start?
+
+3
+00:00:06,990 --> 00:00:11,952
+A Claude Skill that analyzes your CSV before you ask
+
+4
+00:00:12,080 --> 00:00:15,260
+Few people know it yet. Runs on Python + pandas
+
+5
+00:00:16,160 --> 00:00:19,031
+1. Find your missing values
+
+6
+00:00:19,920 --> 00:00:24,099
+2. Sales, finance or survey? It adapts the analysis
+
+7
+00:00:24,340 --> 00:00:27,585
+3. Automatic charts: trends, heatmaps and more
+
+8
+00:00:28,760 --> 00:00:32,258
+Upload the zip in Claude's Skills settings. Save this.
+
+9
+00:00:33,510 --> 00:00:36,423
+Comment CSVDATASUMMA for the page · vyblyst.com
+

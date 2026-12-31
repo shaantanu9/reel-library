@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,449
+Your coding agent can query databases
+
+2
+00:00:02,570 --> 00:00:06,007
+Copy query. Run it. Paste results back.
+
+3
+00:00:07,320 --> 00:00:11,479
+ai-skills: add-on skills for Claude Code, Cursor, Codex, Gemini CLI
+
+4
+00:00:12,080 --> 00:00:15,819
+Still early: v1.2.0 arrived in July
+
+5
+00:00:16,830 --> 00:00:20,391
+First: ask for an app icon
+
+6
+00:00:20,920 --> 00:00:24,304
+Then: multi-step research on your big question
+
+7
+00:00:25,340 --> 00:00:29,353
+"How many signups last week?" Read-only answers
+
+8
+00:00:29,760 --> 00:00:32,822
+One command installs them. Save this.
+
+9
+00:00:33,840 --> 00:00:36,217
+Comment AISKILLS for the page · vyblyst.com
+

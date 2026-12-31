@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ilyautov-humanizer-ru-humanizer-ru-en",
+  "channel": "vyblyst",
+  "title": "humanizer-ru skill for AI agents: Stop AI edits from turning plans into promises",
+  "language": "en",
+  "created": "2026-12-31T15:02:15+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ilyautov-humanizer-ru-humanizer-ru",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c35aab9ec6c43deb5e87e1e3db7bd692146a96aee3ecf3e79f0be85657222b11",
+    "bytes": 11827308,
+    "duration_s": 33.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write in Russian: yes or no?\n\nhumanizer-ru is an agent skill, a text file of instructions that an AI coding agent loads, for editing Russian text while keeping facts and the author's voice. It is for people who write in Russian and want less cliché and bureaucratic phrasing.\n\nWhat it does\n• Exceptions, negations and certainty survive the edit\n• Side-by-side facts don't become cause and effect\n• Wrote \"we plan to\"? It checks you still only plan.\n\nSetup in short\n1. In your terminal, run: npx skills add ilyautov/humanizer-ru --skill humanizer-ru\n2. Open the AI coding agent you installed the skill for.\n3. Paste a Russian draft and ask: очеловечь\n4. To get a review with no rewriting, ask: проверь\n\nComment HUMANIZERRU and I'll DM you the link and the full steps.\n\nhttps://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru\nMore: vyblyst.com\n\n#opensource #github #claudecode #agentskills #russian"
+    },
+    "youtube": {
+      "title": "humanizer-ru skill for AI agents: Stop AI edits from turning plans into promises",
+      "description": "humanizer-ru is an agent skill, a text file of instructions that an AI coding agent loads, for editing Russian text while keeping facts and the author's voice. It is for people who write in Russian and want less cliché and bureaucratic phrasing.\n\nGet it: https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru\nOn VybLyst: https://vyblyst.com/saas/humanizer-ru-myb8djqz\n\nWhat it does\n• Exceptions, negations and certainty survive the edit\n• Side-by-side facts don't become cause and effect\n• Wrote \"we plan to\"? It checks you still only plan.\n\nHow to set it up\n1. In your terminal, run: npx skills add ilyautov/humanizer-ru --skill humanizer-ru\n2. Open the AI coding agent you installed the skill for.\n3. Paste a Russian draft and ask: очеловечь\n4. To get a review with no rewriting, ask: проверь\n5. Compare the result with your original, especially dates, numbers, names and plans.\n6. Optional: ask запомни мой стиль with writing samples to create an author profile.\n\nYou know it worked when: The test sentence comes back shorter and still says «планируем» and «в мае».\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the humanizer-ru agent skill for me. It edits Russian text while keeping facts and the author's voice. Source: https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru\nFirst check my OS, which AI agent I use, and whether npx works. Then install it with: npx skills add ilyautov/humanizer-ru --skill humanizer-ru\nVerify it works by asking the skill to очеловечь this sentence: «Стоит отметить, что мы планируем открыть офис в мае». The result must still say the office is only planned, for May. Explain each step briefly and ask me before changing anything else.\n\nGood to know\n• 737 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #claudecode",
+      "tags": "humanizer ru skill, humanizer-ru github, ai humanizer, ai humanizer free, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#claudecode",
+    "#agentskills",
+    "#russian"
+  ],
+  "alt_text": "Vertical video with captions about humanizer-ru. It checks that your plan didn't quietly become a promise.",
+  "links": {
+    "source": "https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru",
+    "listing": "https://vyblyst.com/saas/humanizer-ru-myb8djqz"
+  },
+  "engagement": {
+    "keyword": "HUMANIZERRU",
+    "pinned_comment": "Comment HUMANIZERRU for the link, and tell us: do you write in Russian, yes or no?",
+    "dm_reply": "Thanks! Here's humanizer-ru: https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru\nIt edits Russian drafts while guarding your facts.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,479
+Still re-explaining your project to your AI?
+
+2
+00:00:02,900 --> 00:00:06,292
+New chat. Yesterday's decisions are gone.
+
+3
+00:00:07,660 --> 00:00:11,289
+swarmvault: your AI agent keeps a wiki for you
+
+4
+00:00:12,740 --> 00:00:16,577
+Source repo: open source, 700+ stars, MIT
+
+5
+00:00:17,500 --> 00:00:21,437
+Feed it notes, files, links, code. Saved on your disk
+
+6
+00:00:22,580 --> 00:00:26,420
+Log decisions so the next agent picks up
+
+7
+00:00:27,340 --> 00:00:31,574
+Ask what calls a function with far fewer tokens
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,251
+Comment SWARMVAULT for the page
+

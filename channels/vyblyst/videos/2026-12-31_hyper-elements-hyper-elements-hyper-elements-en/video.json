@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hyper-elements-hyper-elements-hyper-elements-en",
+  "channel": "vyblyst",
+  "title": "hyper-elements skill for AI agents: Teach your AI agent to build emails in React",
+  "language": "en",
+  "created": "2026-12-31T15:01:06+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hyper-elements-hyper-elements-hyper-elements",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "058925ba5a3e776b4a3cb4c2355ac11b1111b582f5f5f53bbdb8dc26e93af733",
+    "bytes": 15887580,
+    "duration_s": 38.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Gmail or Outlook: which breaks your emails more?\n\nhyper-elements is an agent skill that teaches your AI coding agent to write emails, web pages, PDFs and images as React components. It is for developers and makers who want to build these designs in code.\n\nWhat it does\n• 1. Make images like a launch banner from React code\n• 2. On React Email? It converts and checks your templates\n• 3. Preview your email as Outlook or Gmail shows it\n\nSetup in short\n1. Open your project folder and run: npx skills add hyper-elements/hyper-elements --skill hyper-elements\n2. If your package.json doesn't list the library, run: npm install @hyper-elements/react react react-dom\n3. Ask your AI coding agent to build an email with Elements, for example in emails/welcome.tsx.\n4. Preview it by running: npx @hyper-elements/cli preview emails/welcome.tsx\n\nComment HYPERELEMENT and I'll DM you the link and the full steps.\n\nhttps://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements\nMore: vyblyst.com\n\n#reactjs #typescript #htmlemail #opensource #aiagents"
+    },
+    "youtube": {
+      "title": "hyper-elements skill for AI agents: Teach your AI agent to build emails in React",
+      "description": "hyper-elements is an agent skill that teaches your AI coding agent to write emails, web pages, PDFs and images as React components. It is for developers and makers who want to build these designs in code.\n\nGet it: https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements\nOn VybLyst: https://vyblyst.com/saas/hyper-elements\n\nWhat it does\n• 1. Make images like a launch banner from React code\n• 2. On React Email? It converts and checks your templates\n• 3. Preview your email as Outlook or Gmail shows it\n\nHow to set it up\n1. Open your project folder and run: npx skills add hyper-elements/hyper-elements --skill hyper-elements\n2. If your package.json doesn't list the library, run: npm install @hyper-elements/react react react-dom\n3. Ask your AI coding agent to build an email with Elements, for example in emails/welcome.tsx.\n4. Preview it by running: npx @hyper-elements/cli preview emails/welcome.tsx\n5. With @hyper-elements/cli installed, run: npx hyper-elements check emails/welcome.tsx\n6. Replace any placeholder images with your own public https image URLs.\n\nYou know it worked when: The preview command runs on emails/welcome.tsx without errors and you can see your email.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the hyper-elements agent skill in my project: https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements. First check my OS, Node setup and package manager. Install the skill with: npx skills add hyper-elements/hyper-elements --skill hyper-elements. If package.json doesn't list @hyper-elements/react, install it with: npm install @hyper-elements/react react react-dom (or the same with my package manager). Read the skill and follow it. Then create a simple welcome email in emails/welcome.tsx, using placeholder images that load. Verify it works by running npx @hyper-elements/cli preview emails/welcome.tsx and fixing any errors reported. Explain each step briefly, and tell me which images to replace.\n\nGood to know\n• 724 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #typescript #htmlemail",
+      "tags": "hyper elements skill, hyper-elements github, claude code react, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactjs",
+    "#typescript",
+    "#htmlemail",
+    "#opensource",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about hyper-elements. It teaches your AI agent to build emails in React.",
+  "links": {
+    "source": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements",
+    "listing": "https://vyblyst.com/saas/hyper-elements"
+  },
+  "engagement": {
+    "keyword": "HYPERELEMENT",
+    "pinned_comment": "Comment HYPERELEMENT for the link. And which breaks your emails more: Gmail or Outlook?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements\nIt teaches your AI agent to build emails, pages and PDFs in React.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

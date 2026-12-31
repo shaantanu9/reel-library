@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,871
+Shipping AI slop by accident?
+
+2
+00:00:02,240 --> 00:00:05,523
+Agent says done. You ship. Then: messy spacing.
+
+3
+00:00:06,990 --> 00:00:10,306
+Meet Agent Skills: a slop check for your coding agent
+
+4
+00:00:11,080 --> 00:00:14,978
+Few know it yet. Open source, MIT licence.
+
+5
+00:00:15,500 --> 00:00:19,197
+First: review findings with the exact file and line
+
+6
+00:00:20,250 --> 00:00:24,422
+Then: catches your repeat PR mistakes and suggests checks
+
+7
+00:00:25,000 --> 00:00:28,301
+And: tries your feature like a real user
+
+8
+00:00:29,760 --> 00:00:33,090
+One command to install. Save this for your next build.
+
+9
+00:00:34,510 --> 00:00:37,244
+Comment AGENTSKILLS and I'll DM you the page
+

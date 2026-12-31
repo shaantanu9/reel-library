@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,418
+Still auditing Brazil's privacy law manually?
+
+2
+00:00:02,570 --> 00:00:06,143
+About to ship, and someone asks: LGPD compliant?
+
+3
+00:00:06,660 --> 00:00:10,922
+lgpd-skills turns your coding agent into a privacy engineer
+
+4
+00:00:11,080 --> 00:00:14,385
+Few know it yet. Open source, v1.4.0, December release
+
+5
+00:00:15,160 --> 00:00:18,099
+First, it maps personal data from your schemas and cookies
+
+6
+00:00:18,920 --> 00:00:22,339
+Then it builds real controls: consent history, encryption
+
+7
+00:00:22,670 --> 00:00:26,399
+Data leaking now? It starts with containment, not paperwork
+
+8
+00:00:27,090 --> 00:00:28,239
+Here's what it looks like
+
+9
+00:00:29,180 --> 00:00:32,598
+One command to install. Save this for before launch
+
+10
+00:00:33,260 --> 00:00:36,200
+Comment LGPDSKILLS and I'll DM you the page
+

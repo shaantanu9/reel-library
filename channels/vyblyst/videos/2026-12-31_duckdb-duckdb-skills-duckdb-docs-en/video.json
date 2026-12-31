@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-duckdb-duckdb-skills-duckdb-docs-en",
+  "channel": "vyblyst",
+  "title": "duckdb-docs skill for AI agents: Let your coding agent search the DuckDB docs",
+  "language": "en",
+  "created": "2026-12-31T14:59:57+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-duckdb-duckdb-skills-duckdb-docs",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "03d0ebf12bd50f1633bff1f93fa502e1094f6f9e442a00e376b3a3dc1467b24b",
+    "bytes": 8900668,
+    "duration_s": 32.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "DuckDB or DuckLake: which do you use?\n\nduckdb-docs is an agent skill that searches DuckDB and DuckLake documentation and DuckDB blog posts. It is for developers who use an AI coding agent and want answers backed by the docs.\n\nWhat it does\n• Want the why? It can search blog posts\n• Searches a local copy, refreshed when stale\n• A short answer, backed by source links\n\nSetup in short\n1. Check that DuckDB is installed: run `command -v duckdb`.\n2. Install the skill: `npx skills add duckdb/duckdb-skills --skill duckdb-docs`.\n3. Open your AI coding agent and ask it to use duckdb-docs with a question, such as how to find the most frequent value.\n4. Allow it to install the DuckDB `httpfs` and `fts` extensions.\n\nComment DUCKDBDOCS and I'll DM you the link and the full steps.\n\nhttps://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs\nMore: vyblyst.com\n\n#duckdb #ducklake #aiagents #claudecode #opensource"
+    },
+    "youtube": {
+      "title": "duckdb-docs skill for AI agents: Let your coding agent search the DuckDB docs",
+      "description": "duckdb-docs is an agent skill that searches DuckDB and DuckLake documentation and DuckDB blog posts. It is for developers who use an AI coding agent and want answers backed by the docs.\n\nGet it: https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs\nOn VybLyst: https://vyblyst.com/saas/duckdb-skills\n\nWhat it does\n• Want the why? It can search blog posts\n• Searches a local copy, refreshed when stale\n• A short answer, backed by source links\n\nHow to set it up\n1. Check that DuckDB is installed: run `command -v duckdb`.\n2. Install the skill: `npx skills add duckdb/duckdb-skills --skill duckdb-docs`.\n3. Open your AI coding agent and ask it to use duckdb-docs with a question, such as how to find the most frequent value.\n4. Allow it to install the DuckDB `httpfs` and `fts` extensions.\n5. Stay online so it can download the docs index into `$HOME/.duckdb/docs/`.\n6. Read the answer and open the source links to check it.\n\nYou know it worked when: It worked if you get an answer with documentation links and see duckdb-docs.duckdb in $HOME/.duckdb/docs/.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the duckdb-docs agent skill from https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs. First, check my OS and whether DuckDB is installed with `command -v duckdb`. If it is missing, help me install it and ask before changing anything. Then install the skill with `npx skills add duckdb/duckdb-skills --skill duckdb-docs`. Read the skill file before running its steps. Verify it works by using the skill to answer: how do I find the most frequent value in DuckDB? Confirm that a docs index appears in $HOME/.duckdb/docs/ and that the answer includes source links. Explain each step briefly.\n\nGood to know\n• 637 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#duckdb #ducklake #aiagents",
+      "tags": "duckdb docs skill, duckdb-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#duckdb",
+    "#ducklake",
+    "#aiagents",
+    "#claudecode",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about duckdb-docs. Your agent can check the real docs before answering.",
+  "links": {
+    "source": "https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs",
+    "listing": "https://vyblyst.com/saas/duckdb-skills"
+  },
+  "engagement": {
+    "keyword": "DUCKDBDOCS",
+    "pinned_comment": "Comment DUCKDBDOCS for the link. And tell me: DuckDB or DuckLake?",
+    "dm_reply": "Thanks! Here's duckdb-docs: https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs\nIt lets your agent search DuckDB and DuckLake docs before answering.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

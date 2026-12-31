@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,467
+Still scrolling marathon chats with your AI?
+
+2
+00:00:02,900 --> 00:00:06,049
+One feature, then endless messages
+
+3
+00:00:06,660 --> 00:00:10,030
+Nightshift makes your AI agents hand you receipts
+
+4
+00:00:10,410 --> 00:00:13,637
+Open source, MIT. Fresh release: v0.73.0
+
+5
+00:00:14,830 --> 00:00:18,671
+Plan first: your code stays read-only
+
+6
+00:00:19,250 --> 00:00:22,852
+Allow builders and agents work side by side
+
+7
+00:00:23,340 --> 00:00:26,051
+Receipts show what was tried, checked and spent
+
+8
+00:00:27,420 --> 00:00:28,449
+Here's how it looks
+
+9
+00:00:29,180 --> 00:00:32,122
+One command to install. Save this.
+
+10
+00:00:32,930 --> 00:00:35,342
+Comment NIGHTSHIFT for the page · vyblyst.com
+

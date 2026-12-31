@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-qualixar-superlocalmemory-en",
+  "channel": "vyblyst",
+  "title": "superlocalmemory (open source): Agent memory that can say \"I don't know\"",
+  "language": "en",
+  "created": "2026-12-31T15:01:35+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-qualixar-superlocalmemory",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f89abcce8357659c86e485c844c02ae85d51eee56ce604d7670504463f2aff47",
+    "bytes": 13973005,
+    "duration_s": 37.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI agent forget things? Yes or no?\n\nSuperLocalMemory is long-term memory for AI agents and an MCP memory server that runs on your own computer. It is for developers and teams who want agents to remember decisions across sessions.\n\nWhat it does\n• Bring your ChatGPT or Claude history\n• Turn on media and find screenshots by describing them\n• Correct Claude Code once, and Codex gets reminded too\n\nSetup in short\n1. Check that you have Node 18 or newer for the npm route.\n2. Install it: npm install -g superlocalmemory\n3. Run slm setup and pick Mode A to keep everything on your machine.\n4. Connect your agent, for example: slm connect claude-code (Codex users: slm connect codex, then slm codex install).\n\nComment SUPERLOCALME and I'll DM you the link and the full steps.\n\nhttps://github.com/qualixar/superlocalmemory\nMore: vyblyst.com\n\n#aiagents #claudecode #codex #mcp #opensource"
+    },
+    "youtube": {
+      "title": "superlocalmemory (open source): Agent memory that can say \"I don't know\"",
+      "description": "SuperLocalMemory is long-term memory for AI agents and an MCP memory server that runs on your own computer. It is for developers and teams who want agents to remember decisions across sessions.\n\nGet it: https://github.com/qualixar/superlocalmemory\nWebsite: https://www.superlocalmemory.com\nOn VybLyst: https://vyblyst.com/saas/superlocalmemory\n\nWhat it does\n• Bring your ChatGPT or Claude history\n• Turn on media and find screenshots by describing them\n• Correct Claude Code once, and Codex gets reminded too\n\nHow to set it up\n1. Check that you have Node 18 or newer for the npm route.\n2. Install it: npm install -g superlocalmemory\n3. Run slm setup and pick Mode A to keep everything on your machine.\n4. Connect your agent, for example: slm connect claude-code (Codex users: slm connect codex, then slm codex install).\n5. Run slm doctor to see what works.\n6. Save a test fact: slm remember \"Staging DB is Postgres 16 on port 5433.\"\n7. Ask for it back: slm recall \"which port does staging postgres use\"\n\nYou know it worked when: slm recall returns the test fact you saved, and slm doctor shows what is working.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up SuperLocalMemory on this computer for me so my AI agent remembers across sessions. Repo: https://github.com/qualixar/superlocalmemory. First check my operating system and Node version (18 or newer is needed for npm). Read SETUP_FOR_AGENTS.md in the repo and follow it. The main install command is: npm install -g superlocalmemory. Then run slm setup, choose Mode A so everything stays on this machine, and connect the agent I am using. Ask me before turning on anything optional, such as picture and PDF search. Verify it works by running slm doctor, saving one test fact with slm remember, and finding it with slm recall. Explain each step briefly and show me what it printed.\n\nGood to know\n• 300 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n• Latest release: v4.2.46 (2026-12-22)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #claudecode #codex",
+      "tags": "superlocalmemory, superlocalmemory github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#claudecode",
+    "#codex",
+    "#mcp",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about superlocalmemory. It's agent memory that can say \"I don't know.\"",
+  "links": {
+    "source": "https://github.com/qualixar/superlocalmemory",
+    "homepage": "https://www.superlocalmemory.com",
+    "listing": "https://vyblyst.com/saas/superlocalmemory"
+  },
+  "engagement": {
+    "keyword": "SUPERLOCALME",
+    "pinned_comment": "Comment SUPERLOCALME for the link. Does your agent forget things: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/qualixar/superlocalmemory\nIt gives your AI agents memory across sessions, on your machine.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

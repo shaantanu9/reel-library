@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,673
+Still cramming every instruction into one prompt?
+
+2
+00:00:02,900 --> 00:00:06,510
+One more instruction, and the prompt keeps growing
+
+3
+00:00:07,320 --> 00:00:12,608
+Your agent sees the menu, then opens only what it needs
+
+4
+00:00:12,740 --> 00:00:16,420
+You're early: v2.1.3, November 2026, MIT
+
+5
+00:00:16,830 --> 00:00:19,495
+Your Python skills join the same catalog
+
+6
+00:00:19,920 --> 00:00:22,244
+Load skills straight from Git or S3
+
+7
+00:00:23,340 --> 00:00:26,459
+Runs skill scripts without a general-purpose shell
+
+8
+00:00:27,090 --> 00:00:31,224
+Install with uv or pip. Save this for your next agent
+
+9
+00:00:32,840 --> 00:00:35,741
+Comment PYDANTICAISK and I'll DM you the page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,986
+Ask your CSV file a question
+
+2
+00:00:02,570 --> 00:00:05,833
+You need one number, and you're writing a script
+
+3
+00:00:07,320 --> 00:00:12,537
+Meet query: your AI agent can question files and databases
+
+4
+00:00:12,740 --> 00:00:16,734
+Open source (MIT). Its repo has 600+ stars
+
+5
+00:00:17,830 --> 00:00:22,402
+Ask in plain words: it writes and runs the SQL
+
+6
+00:00:23,250 --> 00:00:27,347
+File queries are sandboxed to only the files you named
+
+7
+00:00:28,340 --> 00:00:31,955
+1M+ rows, no limit? It asks first
+
+8
+00:00:33,420 --> 00:00:35,789
+Comment QUERY for the page · vyblyst.com
+

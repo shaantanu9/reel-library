@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,627
+Your AI agent forgets everything between sessions
+
+2
+00:00:02,900 --> 00:00:05,391
+You re-explain your project, and it still guesses
+
+3
+00:00:05,990 --> 00:00:09,883
+SuperLocalMemory: memory on your machine that can say "I don't know"
+
+4
+00:00:10,410 --> 00:00:14,285
+Few know it yet. Open source, v4.2.46, Dec 22
+
+5
+00:00:14,500 --> 00:00:17,404
+First, bring your ChatGPT or Claude history
+
+6
+00:00:17,580 --> 00:00:21,425
+Then turn on media and find screenshots by describing them
+
+7
+00:00:22,000 --> 00:00:26,278
+Correct Claude Code once, and Codex gets reminded too
+
+8
+00:00:26,420 --> 00:00:28,376
+Watch it admit when the answer isn't there
+
+9
+00:00:29,510 --> 00:00:33,480
+One npm command installs it. Save this for later
+
+10
+00:00:33,930 --> 00:00:36,710
+Comment SUPERLOCALME for the page · vyblyst.com
+

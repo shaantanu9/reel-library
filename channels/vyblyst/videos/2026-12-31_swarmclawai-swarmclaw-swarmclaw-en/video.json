@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-swarmclawai-swarmclaw-swarmclaw-en",
+  "channel": "vyblyst",
+  "title": "swarmclaw skill for AI agents: A user manual for your AI agent",
+  "language": "en",
+  "created": "2026-12-31T15:00:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-swarmclawai-swarmclaw-swarmclaw",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a749c65d769ddac9e0d47d281518b7f9370d6fa51d00269e6be979c0dc31c772",
+    "bytes": 10350162,
+    "duration_s": 31.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI agent remember your preferences? Yes or no?\n\nswarmclaw is an agent skill, a text file of instructions that teaches an AI agent how to use SwarmClaw's tools, memory, delegation and connectors. It is for developers running agents on SwarmClaw.\n\nWhat it does\n• It learns to hand off work\n• Save your preferences for future sessions\n• With dreaming on, it tidies memories while idle\n\nSetup in short\n1. Install SwarmClaw: npm install -g swarmclaw\n2. Add the skill: npx skills add swarmclawai/swarmclaw --skill swarmclaw\n3. Check the docs at https://swarmclaw.ai/docs for how to start SwarmClaw.\n4. In the SwarmClaw UI, configure the credentials each agent needs.\n\nComment SWARMCLAW and I'll DM you the link and the full steps.\n\nhttps://github.com/swarmclawai/swarmclaw/tree/main/skills/swarmclaw\nMore: vyblyst.com\n\n#aiagents #agentskills #opensource #selfhosted #multiagent"
+    },
+    "youtube": {
+      "title": "swarmclaw skill for AI agents: A user manual for your AI agent",
+      "description": "swarmclaw is an agent skill, a text file of instructions that teaches an AI agent how to use SwarmClaw's tools, memory, delegation and connectors. It is for developers running agents on SwarmClaw.\n\nGet it: https://github.com/swarmclawai/swarmclaw/tree/main/skills/swarmclaw\nOn VybLyst: https://vyblyst.com/saas/swarmclaw\n\nWhat it does\n• It learns to hand off work\n• Save your preferences for future sessions\n• With dreaming on, it tidies memories while idle\n\nHow to set it up\n1. Install SwarmClaw: npm install -g swarmclaw\n2. Add the skill: npx skills add swarmclawai/swarmclaw --skill swarmclaw\n3. Check the docs at https://swarmclaw.ai/docs for how to start SwarmClaw.\n4. In the SwarmClaw UI, configure the credentials each agent needs.\n5. Optional: register external tools under MCP Servers in the UI.\n6. Ask your agent to list its skills and explain its six primitive tools.\n\nYou know it worked when: Your agent can name the six tools: files, execute, memory, platform, browser and skills.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the swarmclaw agent skill from https://github.com/swarmclawai/swarmclaw/tree/main/skills/swarmclaw. First, check my OS and whether npm and npx are available. Install SwarmClaw with `npm install -g swarmclaw`, then add the skill with `npx skills add swarmclawai/swarmclaw --skill swarmclaw`. Read the docs at https://swarmclaw.ai/docs before telling me how to start it, and do not guess commands or flags. Show me where to add agent credentials in the SwarmClaw UI, and never ask me to paste secret keys into this chat. Verify it works by confirming the skill is installed and having the agent describe the six primitive tools. Explain each step briefly.\n\nGood to know\n• 734 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #agentskills #opensource",
+      "tags": "swarmclaw skill, swarmclaw github, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#agentskills",
+    "#opensource",
+    "#selfhosted",
+    "#multiagent"
+  ],
+  "alt_text": "Vertical video with captions about swarmclaw. It's a user manual written for the AI agent, not for you.",
+  "links": {
+    "source": "https://github.com/swarmclawai/swarmclaw/tree/main/skills/swarmclaw",
+    "listing": "https://vyblyst.com/saas/swarmclaw"
+  },
+  "engagement": {
+    "keyword": "SWARMCLAW",
+    "pinned_comment": "Comment SWARMCLAW for the link. Does your agent remember your preferences: yes or no?",
+    "dm_reply": "Thanks! Here's the swarmclaw skill: https://github.com/swarmclawai/swarmclaw/tree/main/skills/swarmclaw\nIt teaches agents on SwarmClaw to use tools, memory and delegation.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

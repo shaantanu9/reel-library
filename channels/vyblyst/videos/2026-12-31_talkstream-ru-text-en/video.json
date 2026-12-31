@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-talkstream-ru-text-en",
+  "channel": "vyblyst",
+  "title": "ru-text skill for Claude Code: Does your AI's Russian sound like a machine?",
+  "language": "en",
+  "created": "2026-12-31T15:00:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-talkstream-ru-text",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f429d850828e5993b7fa3f6a229bc20f0d009ea1b58cbcb00e9a202516566dfd",
+    "bytes": 12559749,
+    "duration_s": 35.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which language does your AI mangle most?\n\nru-text is a Russian proofreading skill for AI agents that checks typography, bureaucratic phrasing and signs of machine-written text. It is for authors, editors, UX writers and anyone who writes Russian business messages with an AI agent.\n\nWhat it does\n• Fixes your Russian quotes and dashes\n• Ask for a 0–10 score, with quotes backing each remark\n• Catches 17 signs of machine writing, like announced honesty\n\nSetup in short\n1. In Claude Code, Codex or Cursor, ask your agent to install the skill globally from https://github.com/talkstream/ru-text.\n2. Or run `npx skills add talkstream/ru-text` to add all three skills to your project.\n3. In ChatGPT, open the ru-text card in the plugin directory and press plus.\n4. For Gemini CLI or OpenClaw, use the command listed in INSTALL.md.\n\nComment RUTEXT and I'll DM you the link and the full steps.\n\nhttps://github.com/talkstream/ru-text\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #cursor #russianlanguage"
+    },
+    "youtube": {
+      "title": "ru-text skill for Claude Code: Does your AI's Russian sound like a machine?",
+      "description": "ru-text is a Russian proofreading skill for AI agents that checks typography, bureaucratic phrasing and signs of machine-written text. It is for authors, editors, UX writers and anyone who writes Russian business messages with an AI agent.\n\nGet it: https://github.com/talkstream/ru-text\nWebsite: https://ru-text.org\nOn VybLyst: https://vyblyst.com/saas/ru-text\n\nWhat it does\n• Fixes your Russian quotes and dashes\n• Ask for a 0–10 score, with quotes backing each remark\n• Catches 17 signs of machine writing, like announced honesty\n\nHow to set it up\n1. In Claude Code, Codex or Cursor, ask your agent to install the skill globally from https://github.com/talkstream/ru-text.\n2. Or run `npx skills add talkstream/ru-text` to add all three skills to your project.\n3. In ChatGPT, open the ru-text card in the plugin directory and press plus.\n4. For Gemini CLI or OpenClaw, use the command listed in INSTALL.md.\n5. Start a new session so the agent picks up the skill.\n6. Paste a Russian paragraph and ask «вычитай» (in Codex CLI, include the skill name).\n7. For a rating, ask «Оцени этот текст от 0 до 10».\n\nYou know it worked when: You get a corrected version of your paragraph plus a list of edits; no list means the skill didn't load.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ru-text, a Russian proofreading skill for AI agents: https://github.com/talkstream/ru-text. First check my OS and which AI tool I'm using. Read the repo's README and INSTALL.md and follow the method for my tool. Where it applies, you can use `npx skills add talkstream/ru-text`, which adds all three skills to the current project. If I want it installed globally, follow the repo's instructions for that. Ask before changing my files or settings. Then tell me to start a new session. Verify it works by proofreading a short Russian paragraph: I should get a corrected version and a list of edits with rules. Explain each step briefly.\n\nGood to know\n• 331 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.1.0 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+      "tags": "ru text skill, ru-text github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#cursor",
+    "#russianlanguage"
+  ],
+  "alt_text": "Vertical video with captions about ru-text. It proofreads Russian and names the rule behind every fix.",
+  "links": {
+    "source": "https://github.com/talkstream/ru-text",
+    "homepage": "https://ru-text.org",
+    "listing": "https://vyblyst.com/saas/ru-text"
+  },
+  "engagement": {
+    "keyword": "RUTEXT",
+    "pinned_comment": "Comment RUTEXT for the link, and tell me: which language does your AI mangle most?",
+    "dm_reply": "Thanks for commenting! Here's ru-text: https://github.com/talkstream/ru-text\nIt proofreads Russian in your AI agent and names the rule behind each fix.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

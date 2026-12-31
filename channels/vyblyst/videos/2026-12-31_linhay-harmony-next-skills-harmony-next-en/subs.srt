@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,433
+Still letting AI guess ArkTS APIs?
+
+2
+00:00:02,570 --> 00:00:06,436
+You ask about HarmonyOS, then double-check every answer yourself.
+
+3
+00:00:06,660 --> 00:00:11,261
+harmony-next: HarmonyOS docs your AI agent reads offline.
+
+4
+00:00:11,410 --> 00:00:15,113
+Still early. Installs into Claude Code or Codex.
+
+5
+00:00:16,160 --> 00:00:19,917
+1. Your agent finds ArkTS and ArkUI APIs in bundled references.
+
+6
+00:00:20,250 --> 00:00:23,983
+2. A starter test app, without opening DevEco Studio.
+
+7
+00:00:24,670 --> 00:00:28,135
+3. It taps your running app and saves before/after screenshots.
+
+8
+00:00:29,090 --> 00:00:31,855
+Comment HARMONYNEXT and I'll DM you the page.
+

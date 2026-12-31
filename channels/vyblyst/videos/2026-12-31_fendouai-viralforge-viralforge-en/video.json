@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-fendouai-viralforge-viralforge-en",
+  "channel": "vyblyst",
+  "title": "viralforge skill for AI agents: Your AI agent can reverse-engineer viral videos",
+  "language": "en",
+  "created": "2026-12-31T15:02:01+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-fendouai-viralforge-viralforge",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b802f62b3cafca481cfd1d7d56e115da83c56867dcae5464b2551d62630f0cab",
+    "bytes": 11920454,
+    "duration_s": 34.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "TikTok or Shorts: where do you post?\n\nViralForge is an agent skill that breaks a short video into its hook, shot rhythm and structure so you can remake it with your own content. It is for creators, marketers and developers; generation models and product consistency are cloud capabilities (WearAI).\n\nWhat it does\n• 1. A report card your team can act on\n• 2. 10 variants with different hooks, each with a cost\n• 3. Keep the structure, swap in your product and script\n\nSetup in short\n1. Install the skill: npx skills add fendouai/ViralForge --skill viralforge\n2. Open your AI coding agent and ask it to load the viralforge skill.\n3. Pick a local video file that you own or have permission to analyze.\n4. Check that the viralforge CLI is available. If not, use the MCP tool analyze_video.\n\nComment VIRALFORGE and I'll DM you the link and the full steps.\n\nhttps://github.com/fendouai/ViralForge/tree/main/skills/viralforge\nMore: vyblyst.com\n\n#AIAgents #ShortVideo #VideoEditing #OpenSource #GitHub"
+    },
+    "youtube": {
+      "title": "viralforge skill for AI agents: Your AI agent can reverse-engineer viral videos",
+      "description": "ViralForge is an agent skill that breaks a short video into its hook, shot rhythm and structure so you can remake it with your own content. It is for creators, marketers and developers; generation models and product consistency are cloud capabilities (WearAI).\n\nGet it: https://github.com/fendouai/ViralForge/tree/main/skills/viralforge\nOn VybLyst: https://vyblyst.com/saas/viralforge\n\nWhat it does\n• 1. A report card your team can act on\n• 2. 10 variants with different hooks, each with a cost\n• 3. Keep the structure, swap in your product and script\n\nHow to set it up\n1. Install the skill: npx skills add fendouai/ViralForge --skill viralforge\n2. Open your AI coding agent and ask it to load the viralforge skill.\n3. Pick a local video file that you own or have permission to analyze.\n4. Check that the viralforge CLI is available. If not, use the MCP tool analyze_video.\n5. Run: viralforge analyze ./reference.mp4 --out dna.json\n6. Run viralforge report to get the Markdown report card.\n7. Ask the agent to keep the structure and swap in your product and script.\n\nYou know it worked when: You have a dna.json file and your agent can explain the video's hook and shot rhythm from it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the viralforge agent skill from https://github.com/fendouai/ViralForge/tree/main/skills/viralforge. Check my OS first. Install it with: npx skills add fendouai/ViralForge --skill viralforge. Read the skill and repo to see whether the viralforge CLI or the MCP tool analyze_video is available, and do not invent commands. Then analyze a local video that I own, saving the result to dna.json. Tell me the hook, shot rhythm, BPM and average shot length. Verify it works by checking that dna.json was created and contains real results. Tell me which features need a cloud model or API key. Do not publish anything. Explain each step briefly.\n\nGood to know\n• 613 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ShortVideo #VideoEditing",
+      "tags": "viralforge skill, viralforge github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ShortVideo",
+    "#VideoEditing",
+    "#OpenSource",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about viralforge. It breaks a viral video into its DNA.",
+  "links": {
+    "source": "https://github.com/fendouai/ViralForge/tree/main/skills/viralforge",
+    "listing": "https://vyblyst.com/saas/viralforge"
+  },
+  "engagement": {
+    "keyword": "VIRALFORGE",
+    "pinned_comment": "Comment VIRALFORGE for the link, and tell me: TikTok or Shorts?",
+    "dm_reply": "Thanks for commenting! Here's ViralForge: https://github.com/fendouai/ViralForge/tree/main/skills/viralforge\nIt helps you see why a short video works.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

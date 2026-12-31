@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-duckdb-duckdb-skills-query-en",
+  "channel": "vyblyst",
+  "title": "query skill for AI agents: Ask your CSV a question",
+  "language": "en",
+  "created": "2026-12-31T14:59:50+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-duckdb-duckdb-skills-query",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "cd18a1d7637e70d2b922e17a04e4e84a640944363bebdbc61a9ac920706f40fb",
+    "bytes": 10951880,
+    "duration_s": 36.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you ask your data first? One word.\n\nquery is an agent skill that runs SQL or plain-language questions against files or attached DuckDB databases. It's for developers and makers who use an AI coding agent and want answers from their data.\n\nWhat it does\n• Ask in plain words: it writes and runs the SQL\n• File queries are sandboxed to only the files you named\n• 1M+ rows, no limit? It asks first\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add duckdb/duckdb-skills --skill query\n3. Check that DuckDB is installed with: command -v duckdb\n4. If nothing shows up, install DuckDB before continuing.\n\nComment QUERY and I'll DM you the link and the full steps.\n\nhttps://github.com/duckdb/duckdb-skills/tree/main/skills/query\nMore: vyblyst.com\n\n#duckdb #sql #aiagents #opensource #developers"
+    },
+    "youtube": {
+      "title": "query skill for AI agents: Ask your CSV a question",
+      "description": "query is an agent skill that runs SQL or plain-language questions against files or attached DuckDB databases. It's for developers and makers who use an AI coding agent and want answers from their data.\n\nGet it: https://github.com/duckdb/duckdb-skills/tree/main/skills/query\nOn VybLyst: https://vyblyst.com/saas/duckdb-skills\n\nWhat it does\n• Ask in plain words: it writes and runs the SQL\n• File queries are sandboxed to only the files you named\n• 1M+ rows, no limit? It asks first\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add duckdb/duckdb-skills --skill query\n3. Check that DuckDB is installed with: command -v duckdb\n4. If nothing shows up, install DuckDB before continuing.\n5. Open your AI coding agent and load the query skill.\n6. Ask a question that names your file, such as how many rows are in 'data.csv'.\n7. For very large results, add a LIMIT or ask for a summary.\n\nYou know it worked when: You ask how many rows your test CSV has, and the agent returns the correct number.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the query agent skill from https://github.com/duckdb/duckdb-skills/tree/main/skills/query. It runs SQL or plain-language questions against files and attached DuckDB databases. Check my OS first. Then check whether DuckDB is installed with 'command -v duckdb', and help me install it if it is missing. Install the skill with: npx skills add duckdb/duckdb-skills --skill query. Verify it works by creating a small test CSV and using the skill to count its rows. Explain each step briefly, and ask me before changing anything outside this project.\n\nGood to know\n• 637 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#duckdb #sql #aiagents",
+      "tags": "query skill, duckdb-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#duckdb",
+    "#sql",
+    "#aiagents",
+    "#opensource",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about query. Your AI agent can question a CSV file without you writing an import script.",
+  "links": {
+    "source": "https://github.com/duckdb/duckdb-skills/tree/main/skills/query",
+    "listing": "https://vyblyst.com/saas/duckdb-skills"
+  },
+  "engagement": {
+    "keyword": "QUERY",
+    "pinned_comment": "Comment QUERY for the link. And in one word: what data would you question first?",
+    "dm_reply": "Thanks! Here's query: https://github.com/duckdb/duckdb-skills/tree/main/skills/query\nAsk your files and databases questions in plain words.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

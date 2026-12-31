@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-zxkane-aws-skills-en",
+  "channel": "vyblyst",
+  "title": "aws-skills for Claude Code: Ask Claude Code about your AWS bill",
+  "language": "en",
+  "created": "2026-12-31T15:00:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-zxkane-aws-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4c3d722272cafe78449bdb0512f0234a51893b810df906e709670f23b7fd7a1e",
+    "bytes": 11514839,
+    "duration_s": 34.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AWS task annoys you most? One word 👇\n\naws-skills is a set of Claude Code plugins and agent skills for AWS work, including CDK, SST, serverless, cost operations and Bedrock AgentCore. It is for developers who build or run things on AWS with a coding agent.\n\nWhat it does\n• Ask for a Lambda stack, get CDK best practices\n• Turn your REST API into an agent tool\n• Last 30 days of costs, service by service\n\nSetup in short\n1. Open Claude Code.\n2. Add the marketplace: /plugin marketplace add zxkane/aws-skills\n3. Install the shared dependency first: /plugin install aws-common@aws-skills\n4. Install what you need: /plugin install aws-iac@aws-skills or /plugin install aws-cost-ops@aws-skills\n\nComment AWSSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/zxkane/aws-skills\nMore: vyblyst.com\n\n#aws #claudecode #awscdk #serverless #devtools"
+    },
+    "youtube": {
+      "title": "aws-skills for Claude Code: Ask Claude Code about your AWS bill",
+      "description": "aws-skills is a set of Claude Code plugins and agent skills for AWS work, including CDK, SST, serverless, cost operations and Bedrock AgentCore. It is for developers who build or run things on AWS with a coding agent.\n\nGet it: https://github.com/zxkane/aws-skills\nWebsite: https://skills.sh/zxkane/aws-skills\nOn VybLyst: https://vyblyst.com/saas/aws-skills\n\nWhat it does\n• Ask for a Lambda stack, get CDK best practices\n• Turn your REST API into an agent tool\n• Last 30 days of costs, service by service\n\nHow to set it up\n1. Open Claude Code.\n2. Add the marketplace: /plugin marketplace add zxkane/aws-skills\n3. Install the shared dependency first: /plugin install aws-common@aws-skills\n4. Install what you need: /plugin install aws-iac@aws-skills or /plugin install aws-cost-ops@aws-skills\n5. Optional plugins: /plugin install serverless-eda@aws-skills and /plugin install aws-agentic-ai@aws-skills\n6. To add only one skill instead, run: npx skills add https://github.com/zxkane/aws-skills --skill aws-cost-operations\n7. First run, ask Claude: Show me my AWS costs for the last 30 days broken down by service\n\nYou know it worked when: It worked if Claude returns your last 30 days of AWS costs broken down by service.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up aws-skills from https://github.com/zxkane/aws-skills so I can use it for AWS work. First, check my operating system, whether Claude Code is installed, and whether my AWS credentials are configured. Ask me before changing anything. In Claude Code, the commands are: /plugin marketplace add zxkane/aws-skills, then /plugin install aws-common@aws-skills, then /plugin install aws-cost-ops@aws-skills. Tell me which of these I need to type myself. If I am not using Claude Code, use: npx skills add https://github.com/zxkane/aws-skills --skill aws-cost-operations. Verify it works by listing the installed skills and running one read-only request: show my AWS costs for the last 30 days by service. Explain each step briefly.\n\nGood to know\n• 381 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aws #claudecode #awscdk",
+      "tags": "aws skills, aws-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aws",
+    "#claudecode",
+    "#awscdk",
+    "#serverless",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about aws-skills. It teaches Claude Code how to build on AWS.",
+  "links": {
+    "source": "https://github.com/zxkane/aws-skills",
+    "homepage": "https://skills.sh/zxkane/aws-skills",
+    "listing": "https://vyblyst.com/saas/aws-skills"
+  },
+  "engagement": {
+    "keyword": "AWSSKILLS",
+    "pinned_comment": "Comment AWSSKILLS for the link, and tell me: which AWS task annoys you most? (one word)",
+    "dm_reply": "Thanks! Here it is: https://github.com/zxkane/aws-skills\nIt gives Claude Code AWS know-how for CDK, serverless and costs.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

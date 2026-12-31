@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-helloo1568-slidemuse-en",
+  "channel": "vyblyst",
+  "title": "SlideMuse skill for AI agents: Turn slide pictures into editable PowerPoint",
+  "language": "en",
+  "created": "2026-12-31T15:00:34+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-helloo1568-slidemuse",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f5463764992fb73bb1f52eee49acd402670595b5ff6c171f5d0c464c0f930726",
+    "bytes": 13757657,
+    "duration_s": 35.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which deck is next for you: work, class or competition?\n\nSlideMuse is an open-source agent skill that turns PDFs, papers, reports and notes into image-based slides, and can restore them into editable PPTX. It's for people preparing work reports, classes, academic talks, competition defenses or pitches.\n\nWhat it does\n• Browse 14 showcase decks for style ideas\n• Competition decks built around problem, solution, proof\n• Restored slides: rewrite text, swap pictures\n\nSetup in short\n1. Install Python 3.10 or newer, plus Git for cloning.\n2. Run: git clone https://github.com/helloo1568/slidemuse.git slidemuse\n3. Run: python slidemuse/install.py\n4. If several AI clients are detected, choose yours with --client, for example --client codex.\n\nComment SLIDEMUSE and I'll DM you the link and the full steps.\n\nhttps://github.com/helloo1568/slidemuse\nMore: vyblyst.com\n\n#PowerPoint #AItools #OpenSource #ClaudeCode #Codex"
+    },
+    "youtube": {
+      "title": "SlideMuse skill for AI agents: Turn slide pictures into editable PowerPoint",
+      "description": "SlideMuse is an open-source agent skill that turns PDFs, papers, reports and notes into image-based slides, and can restore them into editable PPTX. It's for people preparing work reports, classes, academic talks, competition defenses or pitches.\n\nGet it: https://github.com/helloo1568/slidemuse\nOn VybLyst: https://vyblyst.com/saas/slidemuse\n\nWhat it does\n• Browse 14 showcase decks for style ideas\n• Competition decks built around problem, solution, proof\n• Restored slides: rewrite text, swap pictures\n\nHow to set it up\n1. Install Python 3.10 or newer, plus Git for cloning.\n2. Run: git clone https://github.com/helloo1568/slidemuse.git slidemuse\n3. Run: python slidemuse/install.py\n4. If several AI clients are detected, choose yours with --client, for example --client codex.\n5. To generate new pages, set up image generation using your existing tool or the sponsor's service, which may cost money. Restoring existing pages does not need this.\n6. Attach your material and ask your agent to use the slidemuse skill. Ask for a page-by-page plan first.\n7. Pick one of the four style overviews, then let it make the image deck.\n8. Ask it to continue restoring the deck to editable PPTX.\n\nYou know it worked when: The installer's self-check passes and your agent can use the slidemuse skill.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up SlideMuse from https://github.com/helloo1568/slidemuse. First check my OS, and confirm that Python 3.10+ and Git are available. Read the README, then run: git clone https://github.com/helloo1568/slidemuse.git slidemuse, followed by: python slidemuse/install.py. The installer registers the skill, installs isolated dependencies and runs a self-check. If it detects several clients, use --client for the one I'm using. Verify it works by checking that the self-check passes and the slidemuse skill is available. Explain each step briefly. Ask me before configuring any paid image generation service.\n\nGood to know\n• 347 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.33.0 (2026-12-04)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PowerPoint #AItools #OpenSource",
+      "tags": "slidemuse skill, slidemuse github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PowerPoint",
+    "#AItools",
+    "#OpenSource",
+    "#ClaudeCode",
+    "#Codex"
+  ],
+  "alt_text": "Vertical video with captions about SlideMuse. Documents become slides, and slide pictures become editable.",
+  "links": {
+    "source": "https://github.com/helloo1568/slidemuse",
+    "listing": "https://vyblyst.com/saas/slidemuse"
+  },
+  "engagement": {
+    "keyword": "SLIDEMUSE",
+    "pinned_comment": "Comment SLIDEMUSE for the link. And tell me in one word: work, class or competition?",
+    "dm_reply": "Thanks for commenting! Here's SlideMuse: https://github.com/helloo1568/slidemuse\nIt turns documents into slides and restores slide pictures into editable PPTX.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,104
+Your AI agent can't watch video
+
+2
+00:00:02,570 --> 00:00:05,830
+You ask for a video. How does it check its work?
+
+3
+00:00:07,660 --> 00:00:12,075
+The kinetograph skill: agent videos without a browser
+
+4
+00:00:13,080 --> 00:00:16,896
+Its repo: open source, 500+ stars
+
+5
+00:00:17,830 --> 00:00:21,763
+Outdated? Your agent asks before updating
+
+6
+00:00:21,920 --> 00:00:24,388
+It picks the right skill for each step
+
+7
+00:00:26,340 --> 00:00:30,584
+It checks single frames, fixes, then renders
+
+8
+00:00:30,760 --> 00:00:33,343
+Comment KINETOGRAPH and I'll DM you the page
+

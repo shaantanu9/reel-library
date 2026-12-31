@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-karanb192-awesome-claude-skills-en",
+  "channel": "vyblyst",
+  "title": "awesome-claude-skills for Claude Code: Same test failing again? A skill menu for Claude",
+  "language": "en",
+  "created": "2026-12-31T15:02:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-karanb192-awesome-claude-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6ef5423c94d969577b1e90d6a382f29b4cb662aff971d2f098ff82847944c190",
+    "bytes": 11761591,
+    "duration_s": 35.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What's your next task: debug, test or docs?\n\nawesome-claude-skills is a community directory of skills for Claude Code, Claude.ai and the API. It is for developers and makers who want to find a skill for the task at hand.\n\nWhat it does\n• Match your next task to a skill\n• Pull PDF tables and edit Word files\n• That failing test? Find the cause before fixing\n\nSetup in short\n1. Open https://github.com/karanb192/awesome-claude-skills.\n2. Check 'Pick a starting point', or press Cmd+F or Ctrl+F to search for your task.\n3. Click the skill name to open its source.\n4. Read the source and check what it needs, such as an account, API key or payment. Listing is not a security audit.\n\nComment AWESOMECLAUD and I'll DM you the link and the full steps.\n\nhttps://github.com/karanb192/awesome-claude-skills\nMore: vyblyst.com\n\n#ClaudeCode #ClaudeAI #ClaudeSkills #OpenSource #DevTools"
+    },
+    "youtube": {
+      "title": "awesome-claude-skills for Claude Code: Same test failing again? A skill menu for Claude",
+      "description": "awesome-claude-skills is a community directory of skills for Claude Code, Claude.ai and the API. It is for developers and makers who want to find a skill for the task at hand.\n\nGet it: https://github.com/karanb192/awesome-claude-skills\nOn VybLyst: https://vyblyst.com/saas/awesome-claude-skills\n\nWhat it does\n• Match your next task to a skill\n• Pull PDF tables and edit Word files\n• That failing test? Find the cause before fixing\n\nHow to set it up\n1. Open https://github.com/karanb192/awesome-claude-skills.\n2. Check 'Pick a starting point', or press Cmd+F or Ctrl+F to search for your task.\n3. Click the skill name to open its source.\n4. Read the source and check what it needs, such as an account, API key or payment. Listing is not a security audit.\n5. Follow the install guide at the skill's source.\n6. Try the skill on a small, low-risk task first.\n\nYou know it worked when: Ask Claude to do a small matching task and confirm that it shows the chosen skill being used.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up one Claude skill from this community directory: https://github.com/karanb192/awesome-claude-skills. First, check my OS and whether I use Claude Code, Claude.ai or the API. Then ask what task I need help with, and suggest a matching skill from the README. Open that skill's source and read its install guide. Before installing, tell me what it runs, what data it sends, and whether it needs an account, API key or payment. Use only the install steps documented there, and ask before running anything. Verify it works by running a small, safe test task and showing me that the skill was used. Explain each step briefly.\n\nGood to know\n• 651 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #ClaudeAI #ClaudeSkills",
+      "tags": "awesome claude skills, awesome-claude-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#ClaudeAI",
+    "#ClaudeSkills",
+    "#OpenSource",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about awesome-claude-skills. It's a menu of Claude skills, sorted by job.",
+  "links": {
+    "source": "https://github.com/karanb192/awesome-claude-skills",
+    "listing": "https://vyblyst.com/saas/awesome-claude-skills"
+  },
+  "engagement": {
+    "keyword": "AWESOMECLAUD",
+    "pinned_comment": "Comment AWESOMECLAUD for the link. Also, one word: debug, test or docs?",
+    "dm_reply": "Thanks! Here it is: https://github.com/karanb192/awesome-claude-skills It helps you find a Claude skill for the task at hand. More: vyblyst.com Compare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

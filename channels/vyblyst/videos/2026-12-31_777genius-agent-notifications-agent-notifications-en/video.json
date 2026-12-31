@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-777genius-agent-notifications-agent-notifications-en",
+  "channel": "vyblyst",
+  "title": "agent-notifications skill for AI agents: Still babysitting your coding agent?",
+  "language": "en",
+  "created": "2026-12-31T15:02:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-777genius-agent-notifications-agent-notifications",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "aa5054dfac3be6ca9ab4b34c6c6e0a4f505fd5006b58c812d74695dbab343142",
+    "bytes": 15137473,
+    "duration_s": 40.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you use?\n\nagent-notifications is an agent skill, a text file of instructions that tells your AI coding agent when and how to send desktop alerts. It is for developers who use coding agents and have the Agent Notifications plugin set up.\n\nWhat it does\n• 1. It looks for its tools before calling them missing\n• 2. No ping for every tiny step\n• 3. Where supported, click the alert, return to the chat\n\nSetup in short\n1. Open the repo page and make sure the Agent Notifications plugin is installed.\n2. Confirm that notification permissions are configured on your computer.\n3. Run: npx skills add 777genius/agent-notifications --skill agent-notifications\n4. Start a new agent session if the notification tools don't appear.\n\nComment AGENTNOTIFIC and I'll DM you the link and the full steps.\n\nhttps://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications\nMore: vyblyst.com\n\n#ClaudeCode #Codex #Cursor #AIAgents #DevTools"
+    },
+    "youtube": {
+      "title": "agent-notifications skill for AI agents: Still babysitting your coding agent?",
+      "description": "agent-notifications is an agent skill, a text file of instructions that tells your AI coding agent when and how to send desktop alerts. It is for developers who use coding agents and have the Agent Notifications plugin set up.\n\nGet it: https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications\nOn VybLyst: https://vyblyst.com/saas/agent-notifications\n\nWhat it does\n• 1. It looks for its tools before calling them missing\n• 2. No ping for every tiny step\n• 3. Where supported, click the alert, return to the chat\n\nHow to set it up\n1. Open the repo page and make sure the Agent Notifications plugin is installed.\n2. Confirm that notification permissions are configured on your computer.\n3. Run: npx skills add 777genius/agent-notifications --skill agent-notifications\n4. Start a new agent session if the notification tools don't appear.\n5. Ask your agent to find notification_status and call it for this chat.\n6. Ask for one separate test alert using the notify tool.\n\nYou know it worked when: The notify receipt says submitted and you actually see the test alert on your desktop.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the agent-notifications skill from https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications. First check my OS and which coding agent I use. The skill needs the Agent Notifications plugin installed and notification permissions configured, so read the repository's own instructions and check both. Do not invent commands or flags, and ask me before changing permissions or settings. Install the skill with: npx skills add 777genius/agent-notifications --skill agent-notifications. Then verify it works by finding the notification_status and notify tools, calling notification_status, and sending one test alert that I am explicitly requesting as a separate notification. Report the receipt honestly, and ask me whether I saw the banner. Explain each step briefly.\n\nGood to know\n• 848 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #Cursor",
+      "tags": "agent notifications skill, agent-notifications github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#AIAgents",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about agent-notifications. It teaches your agent when to interrupt you.",
+  "links": {
+    "source": "https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications",
+    "listing": "https://vyblyst.com/saas/agent-notifications"
+  },
+  "engagement": {
+    "keyword": "AGENTNOTIFIC",
+    "pinned_comment": "Comment AGENTNOTIFIC for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications\nIt teaches your agent when to alert you. Needs the Agent Notifications plugin.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

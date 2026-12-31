@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,402
+Your coding agent can map databases
+
+2
+00:00:02,570 --> 00:00:06,495
+A database file, and no idea what's inside
+
+3
+00:00:06,990 --> 00:00:12,261
+attach-db: a text file that teaches your agent DuckDB
+
+4
+00:00:12,410 --> 00:00:16,548
+Open source. Repo has 600+ stars. Still early.
+
+5
+00:00:17,160 --> 00:00:20,466
+Broken file? You get a clear error
+
+6
+00:00:22,250 --> 00:00:25,482
+See columns and row counts for up to 20 tables
+
+7
+00:00:26,670 --> 00:00:30,653
+Later queries restore your session from one file
+
+8
+00:00:31,760 --> 00:00:34,416
+Comment ATTACHDB for the page
+

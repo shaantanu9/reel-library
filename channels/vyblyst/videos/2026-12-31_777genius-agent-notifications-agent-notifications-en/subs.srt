@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,005
+Still babysitting your coding agent?
+
+2
+00:00:02,240 --> 00:00:06,231
+You come back and it was waiting on you the whole time
+
+3
+00:00:07,990 --> 00:00:12,835
+agent-notifications teaches your agent when to interrupt you (plugin required)
+
+4
+00:00:13,080 --> 00:00:16,469
+You're early: its repo has 800+ stars on GitHub
+
+5
+00:00:17,500 --> 00:00:21,720
+1. It looks for its tools before calling them missing
+
+6
+00:00:21,920 --> 00:00:24,710
+2. No ping for every tiny step
+
+7
+00:00:26,000 --> 00:00:29,067
+3. Where supported, click the alert, return to the chat
+
+8
+00:00:30,760 --> 00:00:35,573
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,614
+Comment AGENTNOTIFIC for the page · vyblyst.com
+

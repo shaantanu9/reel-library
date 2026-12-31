@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,780
+Still dragging flowchart boxes by hand?
+
+2
+00:00:02,900 --> 00:00:06,790
+You lose 20 minutes just lining up arrows
+
+3
+00:00:07,990 --> 00:00:13,864
+excalidraw-cli: your AI draws diagrams you can still edit
+
+4
+00:00:14,080 --> 00:00:17,978
+Few people know it yet. Open source, MIT
+
+5
+00:00:18,500 --> 00:00:22,654
+First: export to PNG or SVG
+
+6
+00:00:23,250 --> 00:00:27,096
+Describe a process. Boxes arrange themselves
+
+7
+00:00:27,340 --> 00:00:30,186
+Point it at your code, get a diagram
+
+8
+00:00:32,090 --> 00:00:34,897
+Comment EXCALIDRAWCL for the page · vyblyst.com
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,499
+Your coding agent can boss other agents
+
+2
+00:00:02,900 --> 00:00:06,049
+Waiting on one agent while other tasks just sit there?
+
+3
+00:00:07,320 --> 00:00:11,611
+reevesagents: one coding agent can manage the others
+
+4
+00:00:11,740 --> 00:00:15,457
+Open source, Apache-2.0. Few people know it yet.
+
+5
+00:00:16,500 --> 00:00:19,892
+Hand Codex a task and keep working
+
+6
+00:00:20,580 --> 00:00:24,830
+Several tasks side by side, each CLI's own login
+
+7
+00:00:25,670 --> 00:00:29,465
+Build a team: one lead, Codex and Kimi as workers
+
+8
+00:00:30,420 --> 00:00:33,221
+Comment REEVESAGENTS for the page · vyblyst.com
+

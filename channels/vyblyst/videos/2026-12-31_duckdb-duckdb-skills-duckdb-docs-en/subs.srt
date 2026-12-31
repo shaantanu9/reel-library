@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,690
+Your coding agent can search DuckDB docs
+
+2
+00:00:02,900 --> 00:00:06,041
+You ask AI about DuckDB... is it guessing?
+
+3
+00:00:06,660 --> 00:00:10,780
+duckdb-docs: check the real docs before answering
+
+4
+00:00:11,080 --> 00:00:15,300
+Open source, MIT. The repo has 600+ stars
+
+5
+00:00:15,830 --> 00:00:19,578
+Want the why? It can search blog posts
+
+6
+00:00:20,580 --> 00:00:23,963
+Searches a local copy, refreshed when stale
+
+7
+00:00:25,000 --> 00:00:28,300
+A short answer, backed by source links
+
+8
+00:00:29,760 --> 00:00:32,196
+Comment DUCKDBDOCS for the page · vyblyst.com
+

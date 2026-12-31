@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-iart-ai-motion-design-skills-en",
+  "channel": "vyblyst",
+  "title": "Motion Design Skills for Claude Code: Stiff animation? Teach your AI agent motion design",
+  "language": "en",
+  "created": "2026-12-31T15:01:57+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-iart-ai-motion-design-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0ad0f116ba0d1c34a17cee5900cf9df4de6fb1ab627677afc99052ad4f36ff41",
+    "bytes": 12199395,
+    "duration_s": 38.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you animate most: logos, text or video?\n\nMotion Design Skills is an open-source set of installable skills covering timing, typography, color, composition, After Effects, Remotion, logos and backgrounds. It is for people who use AI coding agents such as Claude Code, Cursor or Codex to make things move.\n\nWhat it does\n• Animate logos, text and backgrounds\n• A Remotion video for every CSV row\n• Say it looks robotic. It gets timing and easing rules.\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add iart-ai/motion-design-skills\n3. Claude Code alternative: run /plugin marketplace add iart-ai/motion-design-skills\n4. If you used the marketplace, then run /plugin install motion-design-skills\n\nComment MOTIONDESIGN and I'll DM you the link and the full steps.\n\nhttps://github.com/iart-ai/motion-design-skills\nMore: vyblyst.com\n\n#motiondesign #claudecode #remotion #aftereffects #opensource"
+    },
+    "youtube": {
+      "title": "Motion Design Skills for Claude Code: Stiff animation? Teach your AI agent motion design",
+      "description": "Motion Design Skills is an open-source set of installable skills covering timing, typography, color, composition, After Effects, Remotion, logos and backgrounds. It is for people who use AI coding agents such as Claude Code, Cursor or Codex to make things move.\n\nGet it: https://github.com/iart-ai/motion-design-skills\nWebsite: https://www.iart.ai/skills#motion-design-skills\nOn VybLyst: https://vyblyst.com/saas/motion-design-skills\n\nWhat it does\n• Animate logos, text and backgrounds\n• A Remotion video for every CSV row\n• Say it looks robotic. It gets timing and easing rules.\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add iart-ai/motion-design-skills\n3. Claude Code alternative: run /plugin marketplace add iart-ai/motion-design-skills\n4. If you used the marketplace, then run /plugin install motion-design-skills\n5. Ask your agent: \"Make this animation feel natural, it looks robotic and stiff.\"\n\nYou know it worked when: Your agent can see skills such as animation-principles and uses them when you ask it to fix stiff motion.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Motion Design Skills from https://github.com/iart-ai/motion-design-skills for my AI coding agent. First, check my OS, which agent I use, and whether I can run npx. Then install it with: npx skills add iart-ai/motion-design-skills. If I use Claude Code and prefer plugins, guide me through /plugin marketplace add iart-ai/motion-design-skills and then /plugin install motion-design-skills. Explain each step briefly and ask before changing anything else. Verify it works by confirming the skills, such as animation-principles and logo-animation, are available. Then help me try one on an animation in my project.\n\nGood to know\n• 481 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#motiondesign #claudecode #remotion",
+      "tags": "motion design skills, motion-design-skills github, claude code animation, claude code animation skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#motiondesign",
+    "#claudecode",
+    "#remotion",
+    "#aftereffects",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about Motion Design Skills. It teaches your coding agent how things should move.",
+  "links": {
+    "source": "https://github.com/iart-ai/motion-design-skills",
+    "homepage": "https://www.iart.ai/skills#motion-design-skills",
+    "listing": "https://vyblyst.com/saas/motion-design-skills"
+  },
+  "engagement": {
+    "keyword": "MOTIONDESIGN",
+    "pinned_comment": "Comment MOTIONDESIGN for the link. And tell me in one word: logos, text or video?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/iart-ai/motion-design-skills\nIt gives your coding agent motion design know-how, from timing to logo reveals.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

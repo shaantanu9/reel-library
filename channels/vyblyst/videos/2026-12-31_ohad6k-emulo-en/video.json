@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ohad6k-emulo-en",
+  "channel": "vyblyst",
+  "title": "emulo (open source): Your chat logs already contain your coding rules",
+  "language": "en",
+  "created": "2026-12-31T15:01:32+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ohad6k-emulo",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "dce6f7612f61987dd128ea847ee36a96b8ce085190b29cec380b71e48512f7d6",
+    "bytes": 13078115,
+    "duration_s": 32.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you keep repeating to your agent? One word.\n\nEmulo is an open-source tool that mines the messages you typed to coding agents into a you.md profile, with dated quotes behind each rule. It's for developers who use tools like Claude Code, Codex or OpenCode.\n\nWhat it does\n• Work, design and writing get separate files\n• A free report shows where you repeat yourself\n• Every rule has dated quotes from you\n\nSetup in short\n1. Install the CLI: pip install emulo\n2. Preview without writing anything: emulo --dry-run\n3. Run emulo to create the corpus, chunks and RUN_ME.md in emulo-out/.\n4. Tell your agent: read emulo-out/RUN_ME.md and follow it. A hosted model receives the selected evidence.\n\nComment EMULO and I'll DM you the link and the full steps.\n\nhttps://github.com/ohad6k/emulo\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AIcoding #AIagents #DeveloperTools"
+    },
+    "youtube": {
+      "title": "emulo (open source): Your chat logs already contain your coding rules",
+      "description": "Emulo is an open-source tool that mines the messages you typed to coding agents into a you.md profile, with dated quotes behind each rule. It's for developers who use tools like Claude Code, Codex or OpenCode.\n\nGet it: https://github.com/ohad6k/emulo\nWebsite: https://emulo.vercel.app\nOn VybLyst: https://vyblyst.com/saas/emulo\n\nWhat it does\n• Work, design and writing get separate files\n• A free report shows where you repeat yourself\n• Every rule has dated quotes from you\n\nHow to set it up\n1. Install the CLI: pip install emulo\n2. Preview without writing anything: emulo --dry-run\n3. Run emulo to create the corpus, chunks and RUN_ME.md in emulo-out/.\n4. Tell your agent: read emulo-out/RUN_ME.md and follow it. A hosted model receives the selected evidence.\n5. For Codex or OpenCode, run in your project: emulo --install you.md --target agents --repo .\n6. Keep that AGENTS.md out of version control, because it contains verbatim quotes from your sessions.\n7. For Claude Code, run emulo --install you.md --target claude, then type /you to load it.\n\nYou know it worked when: you.md exists with dated quotes under its rules, and your agent can load it (in Claude Code, type /you).\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Emulo from https://github.com/ohad6k/emulo to build a you.md profile from my coding-agent sessions. Check my OS first and read the README. Install it with: pip install emulo. Run emulo --dry-run and show me what it found. Before any model work, tell me what data would be sent to the model and the likely cost, then wait for my approval. After that, run emulo and follow emulo-out/RUN_ME.md. Ask which agent I use before installing the profile, and keep my private quotes out of version control. Verify it works by confirming that you.md exists and that my agent can load it. Explain each step briefly.\n\nGood to know\n• 310 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.6.7 (2026-09-25)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AIcoding",
+      "tags": "emulo, emulo github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AIcoding",
+    "#AIagents",
+    "#DeveloperTools"
+  ],
+  "alt_text": "Vertical video with captions about emulo. It mines your old agent chats for rules you never wrote down.",
+  "links": {
+    "source": "https://github.com/ohad6k/emulo",
+    "homepage": "https://emulo.vercel.app",
+    "listing": "https://vyblyst.com/saas/emulo"
+  },
+  "engagement": {
+    "keyword": "EMULO",
+    "pinned_comment": "Comment EMULO for the link, and tell me in one word: what do you keep repeating to your agent?",
+    "dm_reply": "Thanks! Here's Emulo: https://github.com/ohad6k/emulo\nIt turns your agent sessions into a profile with dated quotes as receipts.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

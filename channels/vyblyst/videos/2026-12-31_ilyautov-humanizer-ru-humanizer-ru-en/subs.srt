@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,552
+AI edits can turn plans into promises
+
+2
+00:00:02,900 --> 00:00:06,830
+You ask AI to tidy it. The meaning quietly shifts.
+
+3
+00:00:07,660 --> 00:00:11,859
+humanizer-ru cuts robotic Russian and keeps your facts locked
+
+4
+00:00:12,080 --> 00:00:16,016
+Open source (MIT). Its repo has 700+ stars.
+
+5
+00:00:16,500 --> 00:00:20,807
+Exceptions, negations and certainty survive the edit
+
+6
+00:00:21,250 --> 00:00:24,627
+Side-by-side facts don't become cause and effect
+
+7
+00:00:25,340 --> 00:00:28,342
+Wrote "we plan to"? It checks you still only plan.
+
+8
+00:00:30,090 --> 00:00:32,796
+Comment HUMANIZERRU and I'll DM you the page
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,071
+Still cutting every video by hand?
+
+2
+00:00:02,570 --> 00:00:05,505
+Hours of clips. And now you dread the timeline.
+
+3
+00:00:06,660 --> 00:00:10,914
+DaVinci AutoEdit Agent: raw footage to Resolve timeline
+
+4
+00:00:11,410 --> 00:00:15,035
+Still early: free, open source, 500+ stars
+
+5
+00:00:15,160 --> 00:00:18,047
+It scans and tags your video, audio and photos
+
+6
+00:00:18,920 --> 00:00:20,769
+You approve the script and edit plan
+
+7
+00:00:22,000 --> 00:00:24,506
+After the cut: which shots to film next
+
+8
+00:00:26,090 --> 00:00:29,380
+Save this. Paste the repo link into Codex to install
+
+9
+00:00:30,510 --> 00:00:33,205
+Comment DAVINCIAUTOE for the page (vyblyst.com)
+

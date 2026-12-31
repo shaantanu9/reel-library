@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,075
+AI writing brittle Playwright tests?
+
+2
+00:00:02,240 --> 00:00:05,167
+You ask AI for a test. It adds random waits.
+
+3
+00:00:06,320 --> 00:00:09,882
+Meet playwright-skill: a 79-guide playbook your AI opens on demand
+
+4
+00:00:10,410 --> 00:00:14,609
+Open source, covers Playwright 1.66, still under-the-radar
+
+5
+00:00:14,830 --> 00:00:18,231
+First, grab only the pack you need, like CI or migration
+
+6
+00:00:18,920 --> 00:00:22,206
+Then, golden rules tell your AI to skip fixed waits
+
+7
+00:00:23,000 --> 00:00:26,036
+And when a test fails, your AI can debug the trace
+
+8
+00:00:27,090 --> 00:00:28,700
+Here's the guide list on GitHub
+
+9
+00:00:29,510 --> 00:00:32,669
+One command installs it. Save this for next time.
+
+10
+00:00:33,600 --> 00:00:36,037
+Comment PLAYWRIGHTSK and I'll DM you the page. vyblyst.com
+

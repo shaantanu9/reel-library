@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,428
+Turn slide screenshots into editable PowerPoint
+
+2
+00:00:02,900 --> 00:00:05,856
+One word to fix, but the slide is just a picture
+
+3
+00:00:07,660 --> 00:00:11,043
+SlideMuse: documents become slides, slide pictures become editable
+
+4
+00:00:11,410 --> 00:00:14,862
+Still under the radar: open source, v2.33.0, December 2026
+
+5
+00:00:15,500 --> 00:00:18,355
+Browse 14 showcase decks for style ideas
+
+6
+00:00:18,580 --> 00:00:22,215
+Competition decks built around problem, solution, proof
+
+7
+00:00:22,340 --> 00:00:25,576
+Restored slides: rewrite text, swap pictures
+
+8
+00:00:26,090 --> 00:00:28,652
+Each selection box marks something editable
+
+9
+00:00:28,840 --> 00:00:32,189
+Save this, then paste the install request into Claude Code
+
+10
+00:00:32,600 --> 00:00:35,161
+Comment SLIDEMUSE for the page · vyblyst.com
+

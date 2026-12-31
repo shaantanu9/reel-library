@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-qiuner-birdview-en",
+  "channel": "vyblyst",
+  "title": "birdview skill for Claude Code: Make your AI show its plan before it codes",
+  "language": "en",
+  "created": "2026-12-31T15:01:39+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-qiuner-birdview",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b25074b70d7005b346d29708c8910febd94b8f2e136161e5b78c121c00949e77",
+    "bytes": 11849620,
+    "duration_s": 38.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has AI ever changed a file you didn't expect? Yes or no?\n\nBirdview is a skill for AI coding agents that draws your project's architecture, its rules and the scope of a change on one map. It's for developers who want to check the AI's plan before it edits code.\n\nWhat it does\n• Stop guessing from the diff what AI missed or broke\n• See the planned files. Confirm before it edits.\n• New in v0.5.0: health grades with linked reasons\n\nSetup in short\n1. Install it: npx skills add Qiuner/birdview --skill birdview\n2. Start a new agent task.\n3. In Codex, type /skills and select Birdview, or use $birdview. In Claude Code, use /birdview.\n4. First ask: Show this project's architecture and constraints; do not edit code.\n\nComment BIRDVIEW and I'll DM you the link and the full steps.\n\nhttps://github.com/Qiuner/birdview\nMore: vyblyst.com\n\n#AICoding #ClaudeCode #Codex #DeveloperTools #SoftwareArchitecture"
+    },
+    "youtube": {
+      "title": "birdview skill for Claude Code: Make your AI show its plan before it codes",
+      "description": "Birdview is a skill for AI coding agents that draws your project's architecture, its rules and the scope of a change on one map. It's for developers who want to check the AI's plan before it edits code.\n\nGet it: https://github.com/Qiuner/birdview\nWebsite: https://qiuner.github.io/birdview/\nOn VybLyst: https://vyblyst.com/saas/birdview\n\nWhat it does\n• Stop guessing from the diff what AI missed or broke\n• See the planned files. Confirm before it edits.\n• New in v0.5.0: health grades with linked reasons\n\nHow to set it up\n1. Install it: npx skills add Qiuner/birdview --skill birdview\n2. Start a new agent task.\n3. In Codex, type /skills and select Birdview, or use $birdview. In Claude Code, use /birdview.\n4. First ask: Show this project's architecture and constraints; do not edit code.\n5. Open the HTML page it delivers in your browser.\n6. Check the modules, source evidence and review gaps.\n7. For a coding request, read the displayed plan and confirm only when the scope looks right.\n\nYou know it worked when: A page opens in your browser showing your architecture, reviewed constraints, source evidence and any review gaps.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Birdview, a skill for AI coding agents: https://github.com/Qiuner/birdview. First check my OS, which coding agent I use, and whether npx is available. Then install it with: npx skills add Qiuner/birdview --skill birdview. Tell me to start a new agent task and invoke it ($birdview in Codex, /birdview in Claude Code) with: \"Show this project's architecture and constraints; do not edit code.\" Verify it works by confirming that a browser-readable HTML page shows the architecture, source evidence and any review gaps. Explain each step briefly, and do not change my project code.\n\nGood to know\n• 628 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.5.0 (2026-11-14)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AICoding #ClaudeCode #Codex",
+      "tags": "birdview skill, birdview github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AICoding",
+    "#ClaudeCode",
+    "#Codex",
+    "#DeveloperTools",
+    "#SoftwareArchitecture"
+  ],
+  "alt_text": "Vertical video with captions about birdview. It makes your AI draw its plan before touching your code.",
+  "links": {
+    "source": "https://github.com/Qiuner/birdview",
+    "homepage": "https://qiuner.github.io/birdview/",
+    "listing": "https://vyblyst.com/saas/birdview"
+  },
+  "engagement": {
+    "keyword": "BIRDVIEW",
+    "pinned_comment": "Comment BIRDVIEW for the link. Has AI ever changed the wrong file: yes or no?",
+    "dm_reply": "Thanks! Here's Birdview: https://github.com/Qiuner/birdview\nIt shows your AI's plan on a map before you approve code changes.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

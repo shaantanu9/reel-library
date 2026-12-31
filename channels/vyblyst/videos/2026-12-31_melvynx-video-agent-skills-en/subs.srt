@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,994
+Still cutting every pause by hand?
+
+2
+00:00:02,570 --> 00:00:05,609
+One good take. Then your whole evening editing.
+
+3
+00:00:06,660 --> 00:00:10,696
+video-agent-skills: Claude Code edits your take on your computer
+
+4
+00:00:11,410 --> 00:00:15,092
+Free, open source (MIT), and still under the radar
+
+5
+00:00:15,830 --> 00:00:18,686
+1. One long video → finished shorts
+
+6
+00:00:19,580 --> 00:00:23,052
+2. Long pauses cut, captions added
+
+7
+00:00:23,340 --> 00:00:26,680
+3. Copy a creator's editing style from one reel
+
+8
+00:00:27,420 --> 00:00:28,569
+Here's what it looks like 👀
+
+9
+00:00:29,510 --> 00:00:32,893
+One command to install. Save this for later.
+
+10
+00:00:34,260 --> 00:00:37,099
+Comment VIDEOAGENTSK for the page · vyblyst.com
+

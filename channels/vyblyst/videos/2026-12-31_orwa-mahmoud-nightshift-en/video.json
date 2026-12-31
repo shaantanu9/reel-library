@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-orwa-mahmoud-nightshift-en",
+  "channel": "vyblyst",
+  "title": "nightshift (open source): Make your AI agents hand you receipts",
+  "language": "en",
+  "created": "2026-12-31T15:01:04+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-orwa-mahmoud-nightshift",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "26a0c23eba7e72c4c03eb1edc2675751ff1e2350b6306495dd0398642f88d778",
+    "bytes": 12710943,
+    "duration_s": 35.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use most?\n\nNightshift is an app that keeps your AI agents' plans, shifts, decisions, receipts and token use in one place. It's for people who work with Claude Code, Codex, Cursor (Grok Build) or Antigravity.\n\nWhat it does\n• Plan first: your code stays read-only\n• Allow builders and agents work side by side\n• Receipts show what was tried, checked and spent\n\nSetup in short\n1. Make sure you have Node 22.22 or later.\n2. Run: npx nightshift-agents@latest (Nightshift opens in your browser).\n3. On the Agents page, press Install Nightshift for Claude Code, Codex or Antigravity. For Cursor, follow the steps the app shows.\n4. If you use Codex, review and trust the plugin's hooks where the app shows.\n\nComment NIGHTSHIFT and I'll DM you the link and the full steps.\n\nhttps://github.com/orwa-mahmoud/nightshift\nMore: vyblyst.com\n\n#aiagents #claudecode #codex #cursor #developertools"
+    },
+    "youtube": {
+      "title": "nightshift (open source): Make your AI agents hand you receipts",
+      "description": "Nightshift is an app that keeps your AI agents' plans, shifts, decisions, receipts and token use in one place. It's for people who work with Claude Code, Codex, Cursor (Grok Build) or Antigravity.\n\nGet it: https://github.com/orwa-mahmoud/nightshift\nWebsite: https://nightshift.orwamahmoud.com\nOn VybLyst: https://vyblyst.com/saas/nightshift\n\nWhat it does\n• Plan first: your code stays read-only\n• Allow builders and agents work side by side\n• Receipts show what was tried, checked and spent\n\nHow to set it up\n1. Make sure you have Node 22.22 or later.\n2. Run: npx nightshift-agents@latest (Nightshift opens in your browser).\n3. On the Agents page, press Install Nightshift for Claude Code, Codex or Antigravity. For Cursor, follow the steps the app shows.\n4. If you use Codex, review and trust the plugin's hooks where the app shows.\n5. Choose a project: add its folder and set it up (a Git repository or a plain folder).\n6. Write your first plan, by hand or with an agent (in Claude Code: /nightshift:plan).\n7. When you're ready, start the shift with /nightshift:start.\n\nYou know it worked when: Nightshift opens in your browser and shows your project with its first plan.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Nightshift from https://github.com/orwa-mahmoud/nightshift. First, check my OS and confirm I have Node 22.22 or later; tell me if I need to update. Read the README before acting. Then run: npx nightshift-agents@latest. It should open in my browser. Guide me to the Agents page to add Nightshift to the agent I use, including reviewing and trusting hooks if I use Codex. Help me add my project folder and set it up, then write a first small plan. Verify it works by confirming the app shows my project and plan. Explain each step briefly, and ask before changing anything in my project.\n\nGood to know\n• 367 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.73.0 (2026-12-31)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #claudecode #codex",
+      "tags": "nightshift, nightshift github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#claudecode",
+    "#codex",
+    "#cursor",
+    "#developertools"
+  ],
+  "alt_text": "Vertical video with captions about nightshift. It makes your AI agents hand you receipts.",
+  "links": {
+    "source": "https://github.com/orwa-mahmoud/nightshift",
+    "homepage": "https://nightshift.orwamahmoud.com",
+    "listing": "https://vyblyst.com/saas/nightshift"
+  },
+  "engagement": {
+    "keyword": "NIGHTSHIFT",
+    "pinned_comment": "Comment NIGHTSHIFT for the link. And which agent do you use most?",
+    "dm_reply": "Thanks! Here's Nightshift: https://github.com/orwa-mahmoud/nightshift\nIt keeps your agents' plans, decisions and receipts easy to check.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

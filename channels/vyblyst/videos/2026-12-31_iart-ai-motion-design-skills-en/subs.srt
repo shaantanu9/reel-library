@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,512
+Stiff animation? Your AI can fix that
+
+2
+00:00:02,900 --> 00:00:06,412
+You ask for smooth motion. You get stiff and floaty.
+
+3
+00:00:07,320 --> 00:00:11,588
+It teaches your coding agent how things should move
+
+4
+00:00:12,080 --> 00:00:15,332
+Open source · MIT · Claude Code, Cursor and more
+
+5
+00:00:16,500 --> 00:00:19,790
+Animate logos, text and backgrounds
+
+6
+00:00:19,920 --> 00:00:22,916
+A Remotion video for every CSV row
+
+7
+00:00:23,670 --> 00:00:27,319
+Say it looks robotic. It gets timing and easing rules.
+
+8
+00:00:28,090 --> 00:00:29,542
+Here's what you're actually getting
+
+9
+00:00:30,180 --> 00:00:33,364
+One command to install. Save this for later.
+
+10
+00:00:34,600 --> 00:00:37,446
+Comment MOTIONDESIGN and I'll DM you the page
+

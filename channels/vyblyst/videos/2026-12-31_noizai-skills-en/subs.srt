@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:01,752
+Your coding bot can now talk
+
+2
+00:00:02,570 --> 00:00:06,179
+Reading long AI replies all day? Let it speak
+
+3
+00:00:07,660 --> 00:00:12,157
+skills by NoizAI: your AI agent gets a voice, emotions included
+
+4
+00:00:12,410 --> 00:00:15,880
+Still early: 500+ GitHub stars, built in Python
+
+5
+00:00:16,160 --> 00:00:19,717
+First: voice messages to Telegram, Discord or Feishu
+
+6
+00:00:19,920 --> 00:00:22,792
+Then: describe a sound, get a sound effect
+
+7
+00:00:24,000 --> 00:00:26,293
+And it dubs your videos into another language
+
+8
+00:00:27,090 --> 00:00:28,688
+Here's the project on GitHub
+
+9
+00:00:29,180 --> 00:00:32,628
+One command to install. Save this for later
+
+10
+00:00:33,930 --> 00:00:38,708
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,350 --> 00:00:41,577
+Comment SKILLS for the page · vyblyst.com
+

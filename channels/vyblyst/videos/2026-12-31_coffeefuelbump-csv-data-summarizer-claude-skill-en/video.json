@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-coffeefuelbump-csv-data-summarizer-claude-skill-en",
+  "channel": "vyblyst",
+  "title": "csv-data-summarizer-claude-skill for AI agents: Still exploring CSV files by hand?",
+  "language": "en",
+  "created": "2026-12-31T15:00:10+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-coffeefuelbump-csv-data-summarizer-claude-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ced13caa97baa83700adea659335081bdcc275e9cea02f49296b781ba8df04bb",
+    "bytes": 11936363,
+    "duration_s": 37.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What's in your CSV: sales, finance, or survey?\n\nIt is a Claude Skill that analyzes uploaded CSV files with Python and pandas, giving summary statistics, missing-data checks and charts. It is for anyone who wants a quick first look at sales, customer, financial, operational or survey data.\n\nWhat it does\n• 1. Find your missing values\n• 2. Sales, finance or survey? It adapts the analysis\n• 3. Automatic charts: trends, heatmaps and more\n\nSetup in short\n1. Open https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill and download csv-data-summarizer.zip.\n2. If you find no release zip, download the repository code as a zip instead.\n3. In Claude.ai, go to Settings, then Capabilities, then Skills.\n4. Upload the zip file and enable the skill.\n\nComment CSVDATASUMMA and I'll DM you the link and the full steps.\n\nhttps://github.com/coffeefuelbump/csv-data-summarizer-claude-skill\nMore: vyblyst.com\n\n#ClaudeSkills #ClaudeAI #DataAnalysis #CSV #Python"
+    },
+    "youtube": {
+      "title": "csv-data-summarizer-claude-skill for AI agents: Still exploring CSV files by hand?",
+      "description": "It is a Claude Skill that analyzes uploaded CSV files with Python and pandas, giving summary statistics, missing-data checks and charts. It is for anyone who wants a quick first look at sales, customer, financial, operational or survey data.\n\nGet it: https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill\nWebsite: https://youtu.be/kHg1TfSNSFI\nOn VybLyst: https://vyblyst.com/saas/csv-data-summarizer-claude-skill\n\nWhat it does\n• 1. Find your missing values\n• 2. Sales, finance or survey? It adapts the analysis\n• 3. Automatic charts: trends, heatmaps and more\n\nHow to set it up\n1. Open https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill and download csv-data-summarizer.zip.\n2. If you find no release zip, download the repository code as a zip instead.\n3. In Claude.ai, go to Settings, then Capabilities, then Skills.\n4. Upload the zip file and enable the skill.\n5. Upload a CSV, such as examples/showcase_financial_pl_data.csv, and let the analysis run.\n6. Developers: clone the repo, enter the folder and run pip install -r requirements.txt (Python 3.8+).\n\nYou know it worked when: Uploading the demo CSV gives you a data overview, a data quality report and charts.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Claude Skill from https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill. Check my OS and Python version first (it needs Python 3.8 or newer). Read the README and the code before running anything. For local setup, the README commands are: git clone git@github.com:coffeefuelbump/csv-data-summarizer-claude-skill.git, then cd csv-data-summarizer-claude-skill, then pip install -r requirements.txt. If SSH fails, use the HTTPS repo link. Then guide me to upload the skill zip in Claude.ai under Settings, Capabilities, Skills, and enable it. Verify it works by having me upload examples/showcase_financial_pl_data.csv and confirming I get statistics and charts. Explain each step briefly.\n\nGood to know\n• 495 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeSkills #ClaudeAI #DataAnalysis",
+      "tags": "csv data summarizer claude skill, csv-data-summarizer-claude-skill github, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeSkills",
+    "#ClaudeAI",
+    "#DataAnalysis",
+    "#CSV",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about csv-data-summarizer-claude-skill. It analyzes your CSV before you ask.",
+  "links": {
+    "source": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+    "homepage": "https://youtu.be/kHg1TfSNSFI",
+    "listing": "https://vyblyst.com/saas/csv-data-summarizer-claude-skill"
+  },
+  "engagement": {
+    "keyword": "CSVDATASUMMA",
+    "pinned_comment": "Comment CSVDATASUMMA for the link, and tell us your CSV type: sales, finance, or survey?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill\nIt analyzes uploaded CSVs and makes charts without extra prompting.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

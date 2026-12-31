@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-neondatabase-mcp-server-neon-en",
+  "channel": "vyblyst",
+  "title": "mcp-server-neon (open source): Talk to your Neon database in plain words",
+  "language": "en",
+  "created": "2026-12-31T14:59:30+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-neondatabase-mcp-server-neon",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fda4c81cedc200d84fe2fd322907b1bd651ffe415e9704e35b4ed0db69f80207",
+    "bytes": 8561516,
+    "duration_s": 37.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still write SQL by hand? Yes or no?\n\nNeon MCP Server is an open-source tool that lets you manage Neon Postgres databases with natural language through an MCP client. It's for developers working locally or in an IDE, not for production use.\n\nWhat it does\n• Ask for a summary of all your projects and data\n• Ask for a new column. It runs the migration.\n• Read-only mode: your AI looks, write tools stay off\n\nSetup in short\n1. Get a Neon account, an MCP client and Node.js 18 or newer.\n2. For Cursor, VS Code or Claude Code, run: npx neon@latest init\n3. Or, for the OAuth remote server, run: npx add-mcp https://mcp.neon.tech/mcp\n4. Restart or refresh your MCP client.\n\nComment MCPSERVERNEO and I'll DM you the link and the full steps.\n\nhttps://github.com/neondatabase/mcp-server-neon\nMore: vyblyst.com\n\n#MCP #Postgres #Neon #SQL #OpenSource"
+    },
+    "youtube": {
+      "title": "mcp-server-neon (open source): Talk to your Neon database in plain words",
+      "description": "Neon MCP Server is an open-source tool that lets you manage Neon Postgres databases with natural language through an MCP client. It's for developers working locally or in an IDE, not for production use.\n\nGet it: https://github.com/neondatabase/mcp-server-neon\nWebsite: https://mcp-server-neon-jet.vercel.app\nOn VybLyst: https://vyblyst.com/saas/mcp-server-neon\n\nWhat it does\n• Ask for a summary of all your projects and data\n• Ask for a new column. It runs the migration.\n• Read-only mode: your AI looks, write tools stay off\n\nHow to set it up\n1. Get a Neon account, an MCP client and Node.js 18 or newer.\n2. For Cursor, VS Code or Claude Code, run: npx neon@latest init\n3. Or, for the OAuth remote server, run: npx add-mcp https://mcp.neon.tech/mcp\n4. Restart or refresh your MCP client.\n5. If an OAuth window opens, authorize access. Uncheck Allow writes for read-only mode.\n6. Ask: Can you give me a summary of all of my Neon projects and what data is in each one?\n7. Review and approve every action before it runs.\n\nYou know it worked when: Your AI client lists your Neon projects when you ask for a summary.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Neon MCP Server from https://github.com/neondatabase/mcp-server-neon for local development. First check my OS, my editor or MCP client, and that Node.js is version 18 or newer. I have or will create a Neon account. Read the README, then use the OAuth remote server with this command: npx add-mcp https://mcp.neon.tech/mcp. Tell me to restart my client and to uncheck Allow writes on the authorization page so I start read-only. Do not connect it to production. Verify it works by listing my Neon projects. Explain each step briefly and ask before running anything.\n\nGood to know\n• 675 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#MCP #Postgres #Neon",
+      "tags": "mcp server neon, mcp-server-neon github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#MCP",
+    "#Postgres",
+    "#Neon",
+    "#SQL",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about mcp-server-neon. You can talk to your Neon database in plain words.",
+  "links": {
+    "source": "https://github.com/neondatabase/mcp-server-neon",
+    "homepage": "https://mcp-server-neon-jet.vercel.app",
+    "listing": "https://vyblyst.com/saas/mcp-server-neon"
+  },
+  "engagement": {
+    "keyword": "MCPSERVERNEO",
+    "pinned_comment": "Comment MCPSERVERNEO for the link. Do you still write SQL by hand: yes or no?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/neondatabase/mcp-server-neon\nIt's a free MCP server for working with Neon Postgres in plain words. Use it for development, not production.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

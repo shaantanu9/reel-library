@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,150
+Your AI's answer made zero sense?
+
+2
+00:00:02,570 --> 00:00:05,699
+You ask a simple question, get a wall of jargon
+
+3
+00:00:06,990 --> 00:00:11,801
+Type /bro and your AI re-explains itself like a friend
+
+4
+00:00:12,080 --> 00:00:15,578
+Few know it yet: open source, 500+ stars
+
+5
+00:00:16,160 --> 00:00:19,733
+It replies in your language: Portuguese in, Portuguese out
+
+6
+00:00:19,920 --> 00:00:23,422
+Commands, paths and numbers stay exactly the same
+
+7
+00:00:24,000 --> 00:00:27,968
+Paste any confusing email or error. It explains that too
+
+8
+00:00:28,760 --> 00:00:32,484
+One command installs it. Save this for later
+
+9
+00:00:32,840 --> 00:00:35,226
+Comment BROSKILL for the page · vyblyst.com
+

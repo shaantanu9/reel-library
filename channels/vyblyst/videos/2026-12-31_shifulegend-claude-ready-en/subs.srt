@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,292
+Keep Claude Code out of .env files
+
+2
+00:00:03,240 --> 00:00:06,042
+Your AI keeps asking to approve harmless checks
+
+3
+00:00:06,660 --> 00:00:10,544
+claude-ready: run it before Claude touches your code
+
+4
+00:00:11,080 --> 00:00:13,388
+Few people know it yet. Open source, MIT.
+
+5
+00:00:14,160 --> 00:00:17,452
+First, a read-only audit of your repo
+
+6
+00:00:17,580 --> 00:00:19,752
+Then Claude learns your exact test commands
+
+7
+00:00:20,340 --> 00:00:22,905
+And permission rules keep it out of secrets
+
+8
+00:00:24,090 --> 00:00:25,751
+One command: /claude-ready
+
+9
+00:00:26,510 --> 00:00:29,464
+Clone, run one script. Save this for later.
+
+10
+00:00:30,600 --> 00:00:33,131
+Comment CLAUDEREADY and I'll DM you
+

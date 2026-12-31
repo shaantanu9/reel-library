@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,774
+Your AWS bill? Just ask Claude Code.
+
+2
+00:00:02,900 --> 00:00:06,503
+Clicking through the AWS console, hunting what costs money?
+
+3
+00:00:06,660 --> 00:00:10,915
+aws-skills: it teaches Claude Code how to build on AWS
+
+4
+00:00:11,080 --> 00:00:13,538
+Open source (MIT), and few people know it yet
+
+5
+00:00:14,500 --> 00:00:18,131
+Ask for a Lambda stack, get CDK best practices
+
+6
+00:00:18,580 --> 00:00:21,803
+Turn your REST API into an agent tool
+
+7
+00:00:22,670 --> 00:00:25,773
+Last 30 days of costs, service by service
+
+8
+00:00:26,760 --> 00:00:30,262
+Add it from the plugin marketplace. Save this for later.
+
+9
+00:00:30,840 --> 00:00:34,071
+Comment AWSSKILLS and I'll DM you the page. vyblyst.com
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,979
+Your AI agent can search without API keys
+
+2
+00:00:03,240 --> 00:00:07,148
+Simple question, slow paid research run
+
+3
+00:00:08,320 --> 00:00:12,574
+web-router: agent tries cheap web tools first
+
+4
+00:00:13,740 --> 00:00:18,302
+Its repo is open source (Apache-2.0)
+
+5
+00:00:19,160 --> 00:00:23,676
+Latest version? Read the official page
+
+6
+00:00:24,250 --> 00:00:27,364
+Checks for login walls and bot blocks
+
+7
+00:00:28,340 --> 00:00:32,132
+Research still running? Don't pay twice
+
+8
+00:00:33,420 --> 00:00:35,787
+Comment WEBROUTER and I'll DM you
+

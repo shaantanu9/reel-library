@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-linhay-harmony-next-skills-harmony-next-en",
+  "channel": "vyblyst",
+  "title": "harmony-next skill for Claude Code: Give your AI agent offline HarmonyOS docs",
+  "language": "en",
+  "created": "2026-12-31T15:00:40+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-linhay-harmony-next-skills-harmony-next",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d8ad3ca263cfff92af19caf90bff7091025db004eba5a5bd8941d63cc31a6b6e",
+    "bytes": 11792583,
+    "duration_s": 32.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you use for HarmonyOS?\n\nharmony-next is an agent skill with offline HarmonyOS NEXT references and local DevEco automation workflows. It is for developers who use AI coding agents to build HarmonyOS apps.\n\nWhat it does\n• 1. Your agent finds ArkTS and ArkUI APIs in bundled references.\n• 2. A starter test app, without opening DevEco Studio.\n• 3. It taps your running app and saves before/after screenshots.\n\nSetup in short\n1. For Claude Code, run: npx skills add linhay/harmony-next.skills --skill harmony-next -a claude-code -g -y --copy\n2. For Codex, use the same command with -a codex instead of -a claude-code.\n3. For Gemini CLI, run: gemini skills install https://github.com/linhay/harmony-next.skills --path harmony-next --scope user\n4. Ask your agent to load harmony-next and set HARMONY_NEXT_SKILL_DIR to the folder containing its SKILL.md.\n\nComment HARMONYNEXT and I'll DM you the link and the full steps.\n\nhttps://github.com/linhay/harmony-next.skills/tree/master/harmony-next\nMore: vyblyst.com\n\n#HarmonyOS #HarmonyOSNEXT #ArkTS #ArkUI #ClaudeCode"
+    },
+    "youtube": {
+      "title": "harmony-next skill for Claude Code: Give your AI agent offline HarmonyOS docs",
+      "description": "harmony-next is an agent skill with offline HarmonyOS NEXT references and local DevEco automation workflows. It is for developers who use AI coding agents to build HarmonyOS apps.\n\nGet it: https://github.com/linhay/harmony-next.skills/tree/master/harmony-next\nOn VybLyst: https://vyblyst.com/saas/harmony-next-skills\n\nWhat it does\n• 1. Your agent finds ArkTS and ArkUI APIs in bundled references.\n• 2. A starter test app, without opening DevEco Studio.\n• 3. It taps your running app and saves before/after screenshots.\n\nHow to set it up\n1. For Claude Code, run: npx skills add linhay/harmony-next.skills --skill harmony-next -a claude-code -g -y --copy\n2. For Codex, use the same command with -a codex instead of -a claude-code.\n3. For Gemini CLI, run: gemini skills install https://github.com/linhay/harmony-next.skills --path harmony-next --scope user\n4. Ask your agent to load harmony-next and set HARMONY_NEXT_SKILL_DIR to the folder containing its SKILL.md.\n5. Ask an ArkTS or ArkUI API question and have the agent name the reference file it opened.\n6. For emulator tooling, run: python3 \"$HARMONY_NEXT_SKILL_DIR/scripts/hvd_manager.py\" doctor --json\n7. If it reports missing items, follow its recommendations before trying device actions.\n\nYou know it worked when: Your agent finds UIAbility in the skill's reference index and shows you the matching file paths.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the harmony-next agent skill from https://github.com/linhay/harmony-next.skills/tree/master/harmony-next. First check my OS, which coding agent I use, and whether npx and Python 3 are available. The install command is: npx skills add linhay/harmony-next.skills --skill harmony-next. For Claude Code, add -a claude-code -g -y --copy. For Codex, add -a codex -g -y --copy. Read the skill's SKILL.md and set HARMONY_NEXT_SKILL_DIR to its folder. Verify it works by looking up UIAbility in references/INDEX.md and showing me the matching file paths. If I have DevEco tools, also run scripts/hvd_manager.py doctor --json from the skill folder and explain any missing items. Explain each step briefly, and ask before changing anything else.\n\nGood to know\n• 383 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#HarmonyOS #HarmonyOSNEXT #ArkTS",
+      "tags": "harmony next skill, harmony-next.skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#HarmonyOS",
+    "#HarmonyOSNEXT",
+    "#ArkTS",
+    "#ArkUI",
+    "#ClaudeCode"
+  ],
+  "alt_text": "Vertical video with captions about harmony-next. It gives your AI agent HarmonyOS docs it reads offline.",
+  "links": {
+    "source": "https://github.com/linhay/harmony-next.skills/tree/master/harmony-next",
+    "listing": "https://vyblyst.com/saas/harmony-next-skills"
+  },
+  "engagement": {
+    "keyword": "HARMONYNEXT",
+    "pinned_comment": "Comment HARMONYNEXT for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks! Here's harmony-next: https://github.com/linhay/harmony-next.skills/tree/master/harmony-next\nIt gives your coding agent offline HarmonyOS references and DevEco workflows.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

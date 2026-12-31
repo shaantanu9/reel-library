@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,768
+Emails still breaking in Outlook?
+
+2
+00:00:02,240 --> 00:00:05,127
+Looks perfect. Then Outlook wrecks it.
+
+3
+00:00:06,320 --> 00:00:10,832
+hyper-elements teaches your AI agent to build emails in React
+
+4
+00:00:11,080 --> 00:00:15,643
+Few know it yet: repo has 700+ stars, MIT licensed
+
+5
+00:00:15,830 --> 00:00:20,061
+1. Make images like a launch banner from React code
+
+6
+00:00:20,580 --> 00:00:24,555
+2. On React Email? It converts and checks your templates
+
+7
+00:00:25,340 --> 00:00:28,644
+3. Preview your email as Outlook or Gmail shows it
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:38,283
+Comment HYPERELEMENT for the page, via vyblyst.com
+

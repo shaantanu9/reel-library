@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hyper-elements-hyper-elements-email-testing-en",
+  "channel": "vyblyst",
+  "title": "email-testing skill for AI agents: See how Outlook draws your email before you send it",
+  "language": "en",
+  "created": "2026-12-31T15:01:09+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hyper-elements-hyper-elements-email-testing",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2913ebc21eb5a63ccda3eeaa2dc8064fbf268bf941cea35e8d7b77f3c53ff7a5",
+    "bytes": 11257224,
+    "duration_s": 32.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which email app breaks your layout most?\n\nemail-testing is an agent skill that previews and checks HTML emails as Outlook, Gmail, Apple Mail, Yahoo and AOL show them. It is for developers and makers who want to catch broken layouts before sending.\n\nWhat it does\n• 1. Outlook, Gmail and Apple Mail in one gallery\n• 2. Previews made on your computer. Free, no account.\n• 3. See what each app removes, with a fix\n\nSetup in short\n1. Install the skill: npx skills add hyper-elements/hyper-elements --skill email-testing\n2. Save your email as a complete HTML file, for example email.html. Your network needs to reach npm.\n3. Preview it: npx @hyper-elements/cli preview email.html\n4. Open the files in out/clients/email/ with Chrome or Chromium.\n\nComment EMAILTESTING and I'll DM you the link and the full steps.\n\nhttps://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing\nMore: vyblyst.com\n\n#htmlemail #emaildevelopment #webdev #opensource #aiagents"
+    },
+    "youtube": {
+      "title": "email-testing skill for AI agents: See how Outlook draws your email before you send it",
+      "description": "email-testing is an agent skill that previews and checks HTML emails as Outlook, Gmail, Apple Mail, Yahoo and AOL show them. It is for developers and makers who want to catch broken layouts before sending.\n\nGet it: https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing\nOn VybLyst: https://vyblyst.com/saas/hyper-elements\n\nWhat it does\n• 1. Outlook, Gmail and Apple Mail in one gallery\n• 2. Previews made on your computer. Free, no account.\n• 3. See what each app removes, with a fix\n\nHow to set it up\n1. Install the skill: npx skills add hyper-elements/hyper-elements --skill email-testing\n2. Save your email as a complete HTML file, for example email.html. Your network needs to reach npm.\n3. Preview it: npx @hyper-elements/cli preview email.html\n4. Open the files in out/clients/email/ with Chrome or Chromium.\n5. For PNG images, run: npx -p @hyper-elements/cli -p playwright-core hyper-elements preview email.html --screenshots\n6. List problems and fixes: npx @hyper-elements/cli check email.html\n7. Apply the fixes, then run the preview again.\n\nYou know it worked when: You should see one HTML preview per email app in out/clients/, with removed or changed items listed above the email.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the email-testing agent skill from https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing and use it on my HTML email. First check my operating system, and that npx works and can reach npm. Install the skill with: npx skills add hyper-elements/hyper-elements --skill email-testing. Then ask me which email file to test. Read the skill's instructions and follow them to preview the email in Outlook, Gmail and Apple Mail, then run its check. Verify it works by confirming that the preview files exist in out/clients and showing them to me. Tell me what each email app removed or changed, and suggest fixes. Explain each step briefly, and ask me before editing my email.\n\nGood to know\n• 724 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#htmlemail #emaildevelopment #webdev",
+      "tags": "email testing skill, hyper-elements github, claude code gmail, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#htmlemail",
+    "#emaildevelopment",
+    "#webdev",
+    "#opensource",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about email-testing. It shows your AI agent how Outlook draws your email.",
+  "links": {
+    "source": "https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing",
+    "listing": "https://vyblyst.com/saas/hyper-elements"
+  },
+  "engagement": {
+    "keyword": "EMAILTESTING",
+    "pinned_comment": "Comment EMAILTESTING for the link. And in one word: which email app breaks your layout most?",
+    "dm_reply": "Thanks! Here's email-testing: https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing\nIt shows what email apps remove from your HTML, before you send.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,721
+Database instincts can mislead you on ClickHouse
+
+2
+00:00:02,900 --> 00:00:06,845
+Your AI's table design sounds right. But is it?
+
+3
+00:00:08,660 --> 00:00:12,473
+A ClickHouse rulebook your AI coding agent loads
+
+4
+00:00:13,080 --> 00:00:17,265
+Repo: 500+ stars, Apache-2.0 license
+
+5
+00:00:17,830 --> 00:00:21,745
+Careful queries with limits and timeouts
+
+6
+00:00:22,250 --> 00:00:25,523
+Reviews name the exact rule behind each finding
+
+7
+00:00:26,000 --> 00:00:29,211
+Check your sort key early. It can't change later.
+
+8
+00:00:30,760 --> 00:00:33,316
+Comment CLICKHOUSEBE for the page
+

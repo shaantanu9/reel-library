@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-testdino-hq-playwright-skill-en",
+  "channel": "vyblyst",
+  "title": "playwright-skill for AI agents: Give your AI a Playwright playbook",
+  "language": "en",
+  "created": "2026-12-31T15:01:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-testdino-hq-playwright-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d9c04b2ed1b116710e04d36368001b59a3e007e41fd3180979b467229462e72b",
+    "bytes": 13837350,
+    "duration_s": 36.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Are your Playwright tests flaky: yes or no?\n\nplaywright-skill is a set of Playwright guides that an AI coding agent loads on demand. It's for developers and QA engineers who write, debug or scale Playwright tests with AI.\n\nWhat it does\n• Grab only the pack you need, like CI or migration\n• Golden rules tell your AI to skip fixed waits\n• When a test fails, your AI can debug the trace\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add testdino-hq/playwright-skill\n3. Or install a single pack instead, such as: npx skills add testdino-hq/playwright-skill/core\n4. Use either the full skill or individual packs, not both.\n\nComment PLAYWRIGHTSK and I'll DM you the link and the full steps.\n\nhttps://github.com/testdino-hq/playwright-skill\nMore: vyblyst.com\n\n#playwright #testing #qa #aitools #opensource"
+    },
+    "youtube": {
+      "title": "playwright-skill for AI agents: Give your AI a Playwright playbook",
+      "description": "playwright-skill is a set of Playwright guides that an AI coding agent loads on demand. It's for developers and QA engineers who write, debug or scale Playwright tests with AI.\n\nGet it: https://github.com/testdino-hq/playwright-skill\nWebsite: https://www.testdino.com\nOn VybLyst: https://vyblyst.com/saas/playwright-skill-myb8ubsz\n\nWhat it does\n• Grab only the pack you need, like CI or migration\n• Golden rules tell your AI to skip fixed waits\n• When a test fails, your AI can debug the trace\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add testdino-hq/playwright-skill\n3. Or install a single pack instead, such as: npx skills add testdino-hq/playwright-skill/core\n4. Use either the full skill or individual packs, not both.\n5. Ask your AI agent to write or debug a Playwright test.\n6. Check the result against the Golden Rules, such as using getByRole() and avoiding page.waitForTimeout().\n\nYou know it worked when: SKILL.md is installed, and your agent writes a test that follows the Golden Rules.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the Playwright skill from https://github.com/testdino-hq/playwright-skill in my project. First, check my OS, my Node.js version and whether this project already uses Playwright. Then install it with: npx skills add testdino-hq/playwright-skill. Do not also install the individual packs, because they overlap. Verify it works by confirming the skill files and SKILL.md are present, then write one small test for my app using the guides. Check that it follows the Golden Rules, including getByRole() locators and no page.waitForTimeout(). Run the test and show me the result. Explain each step briefly, and ask me before changing existing tests or config.\n\nGood to know\n• 445 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#playwright #testing #qa",
+      "tags": "playwright skill, playwright-skill github, claude code playwright, claude code testing, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#playwright",
+    "#testing",
+    "#qa",
+    "#aitools",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about playwright-skill. It's a 79-guide Playwright playbook your AI opens on demand.",
+  "links": {
+    "source": "https://github.com/testdino-hq/playwright-skill",
+    "homepage": "https://www.testdino.com",
+    "listing": "https://vyblyst.com/saas/playwright-skill-myb8ubsz"
+  },
+  "engagement": {
+    "keyword": "PLAYWRIGHTSK",
+    "pinned_comment": "Comment PLAYWRIGHTSK for the link. Are your tests flaky: yes or no?",
+    "dm_reply": "Thanks! Here it is: https://github.com/testdino-hq/playwright-skill\nIt gives your AI agent Playwright guides to load on demand.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

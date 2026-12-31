@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,871
+Still letting AI code blind?
+
+2
+00:00:02,240 --> 00:00:06,103
+You ask for one small change. AI edits everywhere.
+
+3
+00:00:06,320 --> 00:00:10,160
+Birdview: your AI draws its plan before touching code
+
+4
+00:00:11,080 --> 00:00:14,527
+You're early: 600+ stars, open source, MIT
+
+5
+00:00:14,830 --> 00:00:18,710
+Stop guessing from the diff what AI missed or broke
+
+6
+00:00:19,580 --> 00:00:23,245
+See the planned files. Confirm before it edits.
+
+7
+00:00:24,340 --> 00:00:28,599
+New in v0.5.0: health grades with linked reasons
+
+8
+00:00:28,760 --> 00:00:30,479
+The map, right in your browser
+
+9
+00:00:31,510 --> 00:00:34,438
+One command to install. Save this.
+
+10
+00:00:35,260 --> 00:00:37,658
+Comment BIRDVIEW for the page · vyblyst.com
+

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,393
+Your README can become a vertical video
+
+2
+00:00:02,900 --> 00:00:06,039
+You shipped it. The promo video never happened.
+
+3
+00:00:06,990 --> 00:00:10,583
+HyperFrames Motion Director: your agent turns READMEs into videos
+
+4
+00:00:11,080 --> 00:00:15,296
+Open source · v2.8.0, July 2026 · Still under the radar
+
+5
+00:00:15,830 --> 00:00:20,100
+Chinese-first, vertical by default. Overrides for other platforms.
+
+6
+00:00:20,250 --> 00:00:23,753
+It checks the final MP4, including text fit
+
+7
+00:00:24,000 --> 00:00:26,405
+Your agent pitches the video before building it
+
+8
+00:00:27,760 --> 00:00:28,689
+Here's a quick look 👀
+
+9
+00:00:29,510 --> 00:00:32,521
+One command to install. Save for your next launch.
+
+10
+00:00:33,260 --> 00:00:36,056
+Comment HYPERFRAMESM for the page · vyblyst.com
+

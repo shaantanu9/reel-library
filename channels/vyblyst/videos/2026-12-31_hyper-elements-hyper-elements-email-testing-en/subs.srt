@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,578
+Outlook just broke your email?
+
+2
+00:00:02,240 --> 00:00:05,714
+You hit send. Then a screenshot shows your layout in pieces.
+
+3
+00:00:06,320 --> 00:00:11,110
+email-testing: shows your AI agent how Outlook draws emails
+
+4
+00:00:11,410 --> 00:00:14,945
+You're early: its open-source repo has 700+ stars (MIT)
+
+5
+00:00:15,830 --> 00:00:19,806
+1. Outlook, Gmail and Apple Mail in one gallery
+
+6
+00:00:20,250 --> 00:00:23,640
+2. Previews made on your computer. Free, no account.
+
+7
+00:00:24,340 --> 00:00:27,625
+3. See what each app removes, with a fix
+
+8
+00:00:29,090 --> 00:00:31,855
+Comment EMAILTESTING and I'll DM you the page
+

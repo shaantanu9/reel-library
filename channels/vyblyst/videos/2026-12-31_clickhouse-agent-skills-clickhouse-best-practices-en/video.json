@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-clickhouse-agent-skills-clickhouse-best-practices-en",
+  "channel": "vyblyst",
+  "title": "clickhouse-best-practices skill for AI agents: A ClickHouse rulebook for your AI agent",
+  "language": "en",
+  "created": "2026-12-31T14:59:33+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-clickhouse-agent-skills-clickhouse-best-practices",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "58e3f5d153749a4f21e972b696dd0570327b20b72fb5397b4ed045b9bbbd87ee",
+    "bytes": 10608445,
+    "duration_s": 33.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "ClickHouse in your stack: yes or no?\n\nIt is an agent skill with 36 ClickHouse rules covering schema design, queries, data ingestion and agent connectivity. It is for developers who use an AI coding agent on ClickHouse work.\n\nWhat it does\n• Careful queries with limits and timeouts\n• Reviews name the exact rule behind each finding\n• Check your sort key early. It can't change later.\n\nSetup in short\n1. Open your terminal in the project where you use your AI coding agent.\n2. Run: npx skills add ClickHouse/agent-skills --skill clickhouse-best-practices\n3. Ask your agent to review a ClickHouse schema or query using the clickhouse-best-practices skill.\n4. Ask it to list the rules it checked and cite each one by name.\n\nComment CLICKHOUSEBE and I'll DM you the link and the full steps.\n\nhttps://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices\nMore: vyblyst.com\n\n#ClickHouse #AIAgents #AgentSkills #Database #SQL"
+    },
+    "youtube": {
+      "title": "clickhouse-best-practices skill for AI agents: A ClickHouse rulebook for your AI agent",
+      "description": "It is an agent skill with 36 ClickHouse rules covering schema design, queries, data ingestion and agent connectivity. It is for developers who use an AI coding agent on ClickHouse work.\n\nGet it: https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices\nOn VybLyst: https://vyblyst.com/saas/clickhouse-agent-skills\n\nWhat it does\n• Careful queries with limits and timeouts\n• Reviews name the exact rule behind each finding\n• Check your sort key early. It can't change later.\n\nHow to set it up\n1. Open your terminal in the project where you use your AI coding agent.\n2. Run: npx skills add ClickHouse/agent-skills --skill clickhouse-best-practices\n3. Ask your agent to review a ClickHouse schema or query using the clickhouse-best-practices skill.\n4. Ask it to list the rules it checked and cite each one by name.\n5. Check recommendations against your deployed ClickHouse version before applying changes.\n\nYou know it worked when: Your agent's review lists the rules it checked and cites them by name.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the clickhouse-best-practices agent skill from https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices. First, check my OS and which AI coding agent I use. Then install it with: npx skills add ClickHouse/agent-skills --skill clickhouse-best-practices. Explain each step briefly and ask before changing anything important. Verify it works by reviewing one ClickHouse CREATE TABLE statement or query from my project. List the rules you checked, cite them by name, and confirm my deployed ClickHouse version before recommending changes. Do not change my database.\n\nGood to know\n• 590 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClickHouse #AIAgents #AgentSkills",
+      "tags": "clickhouse best practices skill, clickhouse agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClickHouse",
+    "#AIAgents",
+    "#AgentSkills",
+    "#Database",
+    "#SQL"
+  ],
+  "alt_text": "Vertical video with captions about clickhouse-best-practices. It's a ClickHouse rulebook your AI coding agent loads.",
+  "links": {
+    "source": "https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices",
+    "listing": "https://vyblyst.com/saas/clickhouse-agent-skills"
+  },
+  "engagement": {
+    "keyword": "CLICKHOUSEBE",
+    "pinned_comment": "Comment CLICKHOUSEBE for the link. And tell me: do you use ClickHouse, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices\nIt helps your agent check ClickHouse rules before recommending changes.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

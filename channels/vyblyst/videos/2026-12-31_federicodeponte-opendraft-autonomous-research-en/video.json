@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-federicodeponte-opendraft-autonomous-research-en",
+  "channel": "vyblyst",
+  "title": "autonomous-research skill for AI agents: Draft research papers with checked DOIs",
+  "language": "en",
+  "created": "2026-12-31T15:02:12+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-federicodeponte-opendraft-autonomous-research",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a346419a8b8a6970e97aee29206f3aa125b5a4627b99f92d68ef003086a2e164",
+    "bytes": 11251424,
+    "duration_s": 32.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What's your next paper: thesis, review or article?\n\nautonomous-research is an agent skill that turns one topic into a drafted research paper, literature review or thesis chapter. It is for people who use an AI coding agent and want sources and DOIs checked by scripts.\n\nWhat it does\n• Your word limit and reference minimum get checked\n• It attacks its own draft for weak claims\n• No source for a claim? The script refuses to pass it\n\nSetup in short\n1. Make sure your AI coding agent and Python are available, since the skill's scripts use the Python standard library.\n2. In your project folder, run: npx skills add federicodeponte/opendraft --skill autonomous-research\n3. Open your agent and type: Write a paper on [your topic].\n4. Answer the four questions: target venue, total word limit, citation style and document type.\n\nComment AUTONOMOUSRE and I'll DM you the link and the full steps.\n\nhttps://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research\nMore: vyblyst.com\n\n#research #academicwriting #aiagents #opensource #literaturereview"
+    },
+    "youtube": {
+      "title": "autonomous-research skill for AI agents: Draft research papers with checked DOIs",
+      "description": "autonomous-research is an agent skill that turns one topic into a drafted research paper, literature review or thesis chapter. It is for people who use an AI coding agent and want sources and DOIs checked by scripts.\n\nGet it: https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research\nOn VybLyst: https://vyblyst.com/saas/opendraft\n\nWhat it does\n• Your word limit and reference minimum get checked\n• It attacks its own draft for weak claims\n• No source for a claim? The script refuses to pass it\n\nHow to set it up\n1. Make sure your AI coding agent and Python are available, since the skill's scripts use the Python standard library.\n2. In your project folder, run: npx skills add federicodeponte/opendraft --skill autonomous-research\n3. Open your agent and type: Write a paper on [your topic].\n4. Answer the four questions: target venue, total word limit, citation style and document type.\n5. Let the agent run the pipeline stages. You don't need an API key or account for the skill.\n6. Open full_draft.md, then read it and check the claims yourself before using it.\n\nYou know it worked when: It worked if the integrity check exits with zero and full_draft.md has a bibliography with DOIs you can open.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the autonomous-research agent skill from https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research. First check my OS, and check that Node (for npx) and Python are available. Then install it with: npx skills add federicodeponte/opendraft --skill autonomous-research. Read its instructions, then ask me for my topic, target venue, word limit, citation style and document type. Run the pipeline stages in order without skipping any. Never invent a source or DOI. Verify it works by running the skill's integrity.py check, reading its exit code, and showing me the bibliography in full_draft.md. Explain each step briefly.\n\nGood to know\n• 569 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#research #academicwriting #aiagents",
+      "tags": "autonomous research skill, opendraft github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#research",
+    "#academicwriting",
+    "#aiagents",
+    "#opensource",
+    "#literaturereview"
+  ],
+  "alt_text": "Vertical video with captions about autonomous-research. Every DOI it prints was checked at Crossref or DataCite.",
+  "links": {
+    "source": "https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research",
+    "listing": "https://vyblyst.com/saas/opendraft"
+  },
+  "engagement": {
+    "keyword": "AUTONOMOUSRE",
+    "pinned_comment": "Comment AUTONOMOUSRE for the link. And tell us in one word: thesis, review or article?",
+    "dm_reply": "Thanks! Here's autonomous-research: https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research\nWhy try it: printed DOIs are checked at Crossref or DataCite.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-taxueseek-argo-en",
+  "channel": "vyblyst",
+  "title": "argo (open source): No API key? Your agent can still search",
+  "language": "en",
+  "created": "2026-12-31T15:02:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-taxueseek-argo",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3d071c5d9a8ac585e7ae066de1f2cebab9d4bd39c8864ce17775e779c0845d38",
+    "bytes": 12658134,
+    "duration_s": 37.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you use?\n\nArgo is an open-source search, web-fetch and evidence-checking tool for AI agents. It is for developers who use Claude Code, Cursor, Codex or any MCP or CLI agent.\n\nWhat it does\n• Searches your local files and code too\n• Compact output: 40%+ fewer tokens\n• Verify mode reads the full page and scores it\n\nSetup in short\n1. Check that you have Python 3.9+ and Node.js 18+.\n2. Install the Python requirement: pip install pyyaml\n3. For Claude Code, run: claude mcp add argo -- npx -y argo-search\n4. For Cursor, add an mcpServers entry named argo with command npx and args [\"-y\", \"argo-search\"].\n\nComment ARGO and I'll DM you the link and the full steps.\n\nhttps://github.com/taxueseek/argo\nMore: vyblyst.com\n\n#aiagents #opensource #mcp #claudecode #cursor"
+    },
+    "youtube": {
+      "title": "argo (open source): No API key? Your agent can still search",
+      "description": "Argo is an open-source search, web-fetch and evidence-checking tool for AI agents. It is for developers who use Claude Code, Cursor, Codex or any MCP or CLI agent.\n\nGet it: https://github.com/taxueseek/argo\nOn VybLyst: https://vyblyst.com/saas/argo\n\nWhat it does\n• Searches your local files and code too\n• Compact output: 40%+ fewer tokens\n• Verify mode reads the full page and scores it\n\nHow to set it up\n1. Check that you have Python 3.9+ and Node.js 18+.\n2. Install the Python requirement: pip install pyyaml\n3. For Claude Code, run: claude mcp add argo -- npx -y argo-search\n4. For Cursor, add an mcpServers entry named argo with command npx and args [\"-y\", \"argo-search\"].\n5. For a local CLI instead, run: npm install -g argo-search\n6. With the CLI, test it: argo search \"python asyncio error handling\" --verify 2 --json --fields agent\n7. Optional: add API keys to improve results. Argo skips any that are missing.\n\nYou know it worked when: The test search returns results, and argo appears in your agent's MCP server list.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Argo, a search and evidence-checking tool for AI agents, from https://github.com/taxueseek/argo. First check my OS and which agent I use, and confirm I have Python 3.9+ and Node.js 18+. Install pyyaml with pip install pyyaml. If I use Claude Code, run: claude mcp add argo -- npx -y argo-search. Otherwise follow the README for my client. Also install the CLI with npm install -g argo-search. Do not require any API keys. Verify it works by running: argo search \"python asyncio error handling\" --verify 2 --json --fields agent. Explain each step briefly and ask me before changing existing config files.\n\nGood to know\n• 315 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v2.31.0 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #opensource #mcp",
+      "tags": "argo, argo github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#opensource",
+    "#mcp",
+    "#claudecode",
+    "#cursor"
+  ],
+  "alt_text": "Vertical video with captions about argo. It's search for AI agents that can check the full page, not just the snippet.",
+  "links": {
+    "source": "https://github.com/taxueseek/argo",
+    "listing": "https://vyblyst.com/saas/argo"
+  },
+  "engagement": {
+    "keyword": "ARGO",
+    "pinned_comment": "Comment ARGO for the link, and tell me: which agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's Argo: https://github.com/taxueseek/argo\nWhy: agent search that works without API keys and can verify full pages.\nMore: vyblyst.com\nBuilt your own project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

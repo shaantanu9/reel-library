@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-fal-ai-community-skills-en",
+  "channel": "vyblyst",
+  "title": "fal-ai-community skills for Claude Code: Your coding agent can make films",
+  "language": "en",
+  "created": "2026-12-31T14:59:26+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-fal-ai-community-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5fdb623ac45f382c67a80c769cb9e41da149b2668b3c81573082bb89fcbb3ce7",
+    "bytes": 10737342,
+    "duration_s": 35.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you make first: video, game or ad?\n\nfal.ai Skills is a library of agent skills that tells your AI agent which fal.ai model to use, how to prompt it and how to chain calls. It's for developers and makers who create images, video, audio or 3D with coding agents.\n\nWhat it does\n• Your agent finds a model, runs it, downloads the result\n• It makes pixel-art characters and sprite sheets\n• Your storyboard becomes a rendered short film\n\nSetup in short\n1. Open https://github.com/fal-ai-community/skills and go to the Install section.\n2. For Codex, Claude Code or Cursor, follow the one-command installation guide linked there.\n3. For Gemini CLI, run: gemini extensions install https://github.com/fal-ai-community/fal-gemini-extension\n4. Set up the genmedia CLI, which the skills use to run models, by following the repo's guidance.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/fal-ai-community/skills\nMore: vyblyst.com\n\n#AIagents #ClaudeCode #Cursor #OpenSource #GenerativeAI"
+    },
+    "youtube": {
+      "title": "fal-ai-community skills for Claude Code: Your coding agent can make films",
+      "description": "fal.ai Skills is a library of agent skills that tells your AI agent which fal.ai model to use, how to prompt it and how to chain calls. It's for developers and makers who create images, video, audio or 3D with coding agents.\n\nGet it: https://github.com/fal-ai-community/skills\nOn VybLyst: https://vyblyst.com/saas/fal-ai-community-skills\n\nWhat it does\n• Your agent finds a model, runs it, downloads the result\n• It makes pixel-art characters and sprite sheets\n• Your storyboard becomes a rendered short film\n\nHow to set it up\n1. Open https://github.com/fal-ai-community/skills and go to the Install section.\n2. For Codex, Claude Code or Cursor, follow the one-command installation guide linked there.\n3. For Gemini CLI, run: gemini extensions install https://github.com/fal-ai-community/fal-gemini-extension\n4. Set up the genmedia CLI, which the skills use to run models, by following the repo's guidance.\n5. Ask your agent to find a model for your task and show its input schema.\n6. Ask it to check pricing before it runs anything.\n7. Run one small task and have the agent download the output.\n\nYou know it worked when: Your agent can find a fal.ai endpoint, show its schema and, after your approval, download a test output.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up fal.ai Skills from https://github.com/fal-ai-community/skills. First, check my OS and which agent I use (Claude Code, Codex, Cursor or Gemini CLI). Read the README and follow its installation guide for my agent. Only for Gemini CLI, the command is: gemini extensions install https://github.com/fal-ai-community/fal-gemini-extension. Do not invent commands or flags. Help me set up the genmedia CLI the skills rely on, using the official instructions. Ask me before any step that needs an account, a key or payment, and check pricing before running a model. Verify it works by finding a text-to-image endpoint and showing its schema, then run one small test only after I approve. Explain each step briefly.\n\nGood to know\n• 302 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.1.0 (2026-11-07)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #ClaudeCode #Cursor",
+      "tags": "skills, fal-ai-community skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#ClaudeCode",
+    "#Cursor",
+    "#OpenSource",
+    "#GenerativeAI"
+  ],
+  "alt_text": "Vertical video with captions about skills. It teaches your agent which model to use.",
+  "links": {
+    "source": "https://github.com/fal-ai-community/skills",
+    "listing": "https://vyblyst.com/saas/fal-ai-community-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link. What would you make first: video, game or ad?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/fal-ai-community/skills\nIt teaches your AI agent which fal.ai model to use and how to prompt it.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

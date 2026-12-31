@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-sanjay3290-ai-skills-en",
+  "channel": "vyblyst",
+  "title": "ai-skills for Claude Code: Your coding agent can query databases",
+  "language": "en",
+  "created": "2026-12-31T15:02:39+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-sanjay3290-ai-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1fb0554742757fbe53a6fd3499fe5185d85e7875389fb8d85c93631e9d15a9a8",
+    "bytes": 11947991,
+    "duration_s": 36.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which would you try first: database, images or research?\n\nai-skills is a collection of portable skills for AI coding assistants such as Claude Code, Cursor, Codex and Gemini CLI. It's for developers who want their agent to work with databases, research, images, messaging and more.\n\nWhat it does\n• Ask for an app icon\n• Multi-step research on your big question\n• \"How many signups last week?\" Read-only answers\n\nSetup in short\n1. Browse the skills: npx skills add sanjay3290/ai-skills --list\n2. Install one skill: npx skills add sanjay3290/ai-skills --skill postgres\n3. For Postgres, install the driver: pip install psycopg2-binary\n4. Create connections.json in the skill directory with your database credentials (see postgres/README.md).\n\nComment AISKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/sanjay3290/ai-skills\nMore: vyblyst.com\n\n#ClaudeCode #Cursor #GeminiCLI #Codex #AgentSkills"
+    },
+    "youtube": {
+      "title": "ai-skills for Claude Code: Your coding agent can query databases",
+      "description": "ai-skills is a collection of portable skills for AI coding assistants such as Claude Code, Cursor, Codex and Gemini CLI. It's for developers who want their agent to work with databases, research, images, messaging and more.\n\nGet it: https://github.com/sanjay3290/ai-skills\nWebsite: https://deepwiki.com/sanjay3290/ai-skills\nOn VybLyst: https://vyblyst.com/saas/sanjay3290-ai-skills\n\nWhat it does\n• Ask for an app icon\n• Multi-step research on your big question\n• \"How many signups last week?\" Read-only answers\n\nHow to set it up\n1. Browse the skills: npx skills add sanjay3290/ai-skills --list\n2. Install one skill: npx skills add sanjay3290/ai-skills --skill postgres\n3. For Postgres, install the driver: pip install psycopg2-binary\n4. Create connections.json in the skill directory with your database credentials (see postgres/README.md).\n5. Check the install: npx skills list\n6. Ask your agent: \"Show me the schema of the orders table\"\n\nYou know it worked when: The postgres skill appears in npx skills list and your agent can show a table's schema.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Postgres skill from https://github.com/sanjay3290/ai-skills. First check my OS, which AI coding agent I use, and whether npx and pip are available. Read the repo README and postgres/README.md. Then install the skill with: npx skills add sanjay3290/ai-skills --skill postgres. Install the driver with: pip install psycopg2-binary. Guide me through creating connections.json in the skill directory, and let me type the credentials into the file myself instead of pasting them into chat. Verify it works by running npx skills list and then listing the tables in my database. Explain each step briefly.\n\nGood to know\n• 471 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v1.2.0 (2026-07-09)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Cursor #GeminiCLI",
+      "tags": "ai skills, ai-skills github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Cursor",
+    "#GeminiCLI",
+    "#Codex",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about ai-skills. Your coding agent can query your database, read-only.",
+  "links": {
+    "source": "https://github.com/sanjay3290/ai-skills",
+    "homepage": "https://deepwiki.com/sanjay3290/ai-skills",
+    "listing": "https://vyblyst.com/saas/sanjay3290-ai-skills"
+  },
+  "engagement": {
+    "keyword": "AISKILLS",
+    "pinned_comment": "Comment AISKILLS for the link, and tell me in one word: database, images or research?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/sanjay3290/ai-skills\nIt adds database, research and image skills to your coding agent.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

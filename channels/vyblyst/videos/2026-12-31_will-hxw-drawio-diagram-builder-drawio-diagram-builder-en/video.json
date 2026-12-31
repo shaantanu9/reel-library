@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-will-hxw-drawio-diagram-builder-drawio-diagram-builder-en",
+  "channel": "vyblyst",
+  "title": "drawio-diagram-builder skill for AI agents: Paper figures your AI agent draws, and you can edit",
+  "language": "en",
+  "created": "2026-12-31T15:02:05+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-will-hxw-drawio-diagram-builder-drawio-diagram-builder",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e5152d7ed6bf99d475bd6a3e2ad9e3834ba66a418a344a054c2451eb1cb7270e",
+    "bytes": 12357702,
+    "duration_s": 34.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you draw your figures in?\n\ndrawio-diagram-builder is an agent skill for creating editable draw.io scientific figures with PNG, PDF and SVG export. It is for researchers, developers and makers who need method, architecture or pipeline figures.\n\nWhat it does\n• 3x PNG, LaTeX PDF and SVG, rendered offline\n• It plans the figure with you before drawing\n• Give it a reference. It can rebuild it 1:1\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add Will-hxw/drawio-diagram-builder --skill drawio-diagram-builder\n3. Open your agent and ask it to use drawio-diagram-builder.\n4. Paste your draft, section or idea, plus any reference image.\n\nComment DRAWIODIAGRA and I'll DM you the link and the full steps.\n\nhttps://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder\nMore: vyblyst.com\n\n#drawio #AIagents #ClaudeCode #AcademicTwitter #PhDLife"
+    },
+    "youtube": {
+      "title": "drawio-diagram-builder skill for AI agents: Paper figures your AI agent draws, and you can edit",
+      "description": "drawio-diagram-builder is an agent skill for creating editable draw.io scientific figures with PNG, PDF and SVG export. It is for researchers, developers and makers who need method, architecture or pipeline figures.\n\nGet it: https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder\nOn VybLyst: https://vyblyst.com/saas/drawio-diagram-builder\n\nWhat it does\n• 3x PNG, LaTeX PDF and SVG, rendered offline\n• It plans the figure with you before drawing\n• Give it a reference. It can rebuild it 1:1\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add Will-hxw/drawio-diagram-builder --skill drawio-diagram-builder\n3. Open your agent and ask it to use drawio-diagram-builder.\n4. Paste your draft, section or idea, plus any reference image.\n5. Confirm what the figure must say, then choose how it should look.\n6. Let the agent build the .drawio file and render it with the skill's render_drawio.py script at scale 3.\n7. Open the .drawio file in draw.io and adjust anything you like.\n\nYou know it worked when: You have a .drawio file that opens and edits in draw.io, plus a clean PNG of the same figure.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the drawio-diagram-builder agent skill from https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder. First check my OS and whether the tools needed to run npx and Python are available. Then install it with: npx skills add Will-hxw/drawio-diagram-builder --skill drawio-diagram-builder. Read the skill's instructions before doing anything else, and tell me about any other requirement it needs. Verify it works by making a small three-stage pipeline figure, saving it as an editable .drawio file and rendering a PNG at scale 3. Inspect the image for overlapping or clipped text. Explain each step briefly, and ask me before installing anything extra.\n\nGood to know\n• 436 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#drawio #AIagents #ClaudeCode",
+      "tags": "drawio diagram builder skill, drawio-diagram-builder github, claude code pdf skill, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#drawio",
+    "#AIagents",
+    "#ClaudeCode",
+    "#AcademicTwitter",
+    "#PhDLife"
+  ],
+  "alt_text": "Vertical video with captions about drawio-diagram-builder. Your AI agent draws paper figures you can still edit.",
+  "links": {
+    "source": "https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder",
+    "listing": "https://vyblyst.com/saas/drawio-diagram-builder"
+  },
+  "engagement": {
+    "keyword": "DRAWIODIAGRA",
+    "pinned_comment": "Comment DRAWIODIAGRA for the link, and tell me in one word: what do you draw figures in?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder\nIt helps your AI agent make editable draw.io figures.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

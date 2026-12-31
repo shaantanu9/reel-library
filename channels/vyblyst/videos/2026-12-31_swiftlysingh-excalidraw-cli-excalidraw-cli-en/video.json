@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-swiftlysingh-excalidraw-cli-excalidraw-cli-en",
+  "channel": "vyblyst",
+  "title": "excalidraw-cli skill for AI agents: Still drawing flowcharts by hand?",
+  "language": "en",
+  "created": "2026-12-31T15:00:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-swiftlysingh-excalidraw-cli-excalidraw-cli",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e80513604a6b917ee1a81d61172d2519b4d51aa937d9dd364f66154a5cf5b383",
+    "bytes": 11432669,
+    "duration_s": 35.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you draw diagrams by hand or AI?\n\nexcalidraw-cli is an agent skill that helps an AI coding agent create editable Excalidraw diagrams and export them as PNG or SVG. It's for developers and makers who want flowcharts or architecture diagrams from a description or from code.\n\nWhat it does\n• Export to PNG or SVG\n• Describe a process. Boxes arrange themselves\n• Point it at your code, get a diagram\n\nSetup in short\n1. Add the skill: npx skills add swiftlysingh/excalidraw-cli --skill excalidraw-cli\n2. Check that the CLI runs without installing it: npx --yes @swiftlysingh/excalidraw-cli --help\n3. Ask your agent for a diagram, such as a login flow with a decision step.\n4. Or create one yourself: npx --yes @swiftlysingh/excalidraw-cli create --inline \"(Start) -> [Process] -> (End)\" -o diagram.excalidraw\n\nComment EXCALIDRAWCL and I'll DM you the link and the full steps.\n\nhttps://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli\nMore: vyblyst.com\n\n#excalidraw #aiagents #claudecode #developertools #opensource"
+    },
+    "youtube": {
+      "title": "excalidraw-cli skill for AI agents: Still drawing flowcharts by hand?",
+      "description": "excalidraw-cli is an agent skill that helps an AI coding agent create editable Excalidraw diagrams and export them as PNG or SVG. It's for developers and makers who want flowcharts or architecture diagrams from a description or from code.\n\nGet it: https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli\nOn VybLyst: https://vyblyst.com/saas/excalidraw-cli\n\nWhat it does\n• Export to PNG or SVG\n• Describe a process. Boxes arrange themselves\n• Point it at your code, get a diagram\n\nHow to set it up\n1. Add the skill: npx skills add swiftlysingh/excalidraw-cli --skill excalidraw-cli\n2. Check that the CLI runs without installing it: npx --yes @swiftlysingh/excalidraw-cli --help\n3. Ask your agent for a diagram, such as a login flow with a decision step.\n4. Or create one yourself: npx --yes @swiftlysingh/excalidraw-cli create --inline \"(Start) -› [Process] -› (End)\" -o diagram.excalidraw\n5. Open https://excalidraw.com, choose File › Open, and pick diagram.excalidraw to edit it.\n6. For an image, run: npx --yes @swiftlysingh/excalidraw-cli convert diagram.excalidraw --format png\n\nYou know it worked when: diagram.excalidraw opens at excalidraw.com and shows Start, Process and End joined by arrows.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the excalidraw-cli agent skill from https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli. First, check my operating system and whether Node.js and npx are available. Then install the skill with: npx skills add swiftlysingh/excalidraw-cli --skill excalidraw-cli. Read the skill's instructions before using it. Verify it works by running: npx --yes @swiftlysingh/excalidraw-cli create --inline \"(Start) -› [Process] -› (End)\" -o diagram.excalidraw, then convert that file with: npx --yes @swiftlysingh/excalidraw-cli convert diagram.excalidraw --format png. Confirm both files exist. Explain each step briefly, and tell me how to open the .excalidraw file at https://excalidraw.com using File › Open.\n\nGood to know\n• 324 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#excalidraw #aiagents #claudecode",
+      "tags": "excalidraw cli skill, excalidraw-cli github, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#excalidraw",
+    "#aiagents",
+    "#claudecode",
+    "#developertools",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about excalidraw-cli. Your AI agent draws diagrams you can still edit.",
+  "links": {
+    "source": "https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli",
+    "listing": "https://vyblyst.com/saas/excalidraw-cli"
+  },
+  "engagement": {
+    "keyword": "EXCALIDRAWCL",
+    "pinned_comment": "Comment EXCALIDRAWCL for the link, and tell me: do you draw by hand or AI?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli\nIt lets your AI agent make editable diagrams.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-melvynx-video-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "video-agent-skills for Claude Code: Claude Code can edit your videos",
+  "language": "en",
+  "created": "2026-12-31T15:02:04+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-melvynx-video-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "91ce2fe8f868bf90d81b43063f5b300c1a776c07f515ca1cd6e4d78930bed4dd",
+    "bytes": 13706249,
+    "duration_s": 37.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you edit most: reels or YouTube?\n\nFree, MIT-licensed Claude Code skills to script, edit, translate and publish videos. It's for developers and creators who want Claude to help turn raw takes into finished videos.\n\nWhat it does\n• 1. One long video → finished shorts\n• 2. Long pauses cut, captions added\n• 3. Copy a creator's editing style from one reel\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add Melvynx/video-agent-skills -a claude-code\n3. Open Claude Code in the same folder.\n4. Run /studio-setup. It checks your tools, sets up the render engine and asks about your style (about 15 minutes, once).\n\nComment VIDEOAGENTSK and I'll DM you the link and the full steps.\n\nhttps://github.com/Melvynx/video-agent-skills\nMore: vyblyst.com\n\n#claudecode #opensource #videoediting #contentcreation #reels"
+    },
+    "youtube": {
+      "title": "video-agent-skills for Claude Code: Claude Code can edit your videos",
+      "description": "Free, MIT-licensed Claude Code skills to script, edit, translate and publish videos. It's for developers and creators who want Claude to help turn raw takes into finished videos.\n\nGet it: https://github.com/Melvynx/video-agent-skills\nWebsite: https://codelynx.dev/editing/skills\nOn VybLyst: https://vyblyst.com/saas/video-agent-skills\n\nWhat it does\n• 1. One long video → finished shorts\n• 2. Long pauses cut, captions added\n• 3. Copy a creator's editing style from one reel\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add Melvynx/video-agent-skills -a claude-code\n3. Open Claude Code in the same folder.\n4. Run /studio-setup. It checks your tools, sets up the render engine and asks about your style (about 15 minutes, once).\n5. Record a take and put it in video-agent/takes/.\n6. Run /short-editing.\n7. Not sure which skill to use next? Type /editing and say what you want.\n\nYou know it worked when: It worked if /short-editing gives you a finished MP4, captions (.srt) and post text under video-agent/edits/.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up video-agent-skills from https://github.com/Melvynx/video-agent-skills in my current project so I can edit short videos with Claude Code. Check my OS first and read the README. Then check the tools the render engine needs: Node, Chrome, ffmpeg and whisper.cpp. Install the skills with: npx skills add Melvynx/video-agent-skills -a claude-code. Ask me before installing anything else on my computer. Then guide me through /studio-setup, and explain that Treg, ElevenLabs and Codex are optional. Verify it works by having me put a short take in video-agent/takes/ and running /short-editing. Explain each step briefly.\n\nGood to know\n• 390 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#claudecode #opensource #videoediting",
+      "tags": "video agent skills, video-agent-skills github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#opensource",
+    "#videoediting",
+    "#contentcreation",
+    "#reels"
+  ],
+  "alt_text": "Vertical video with captions about video-agent-skills. Claude Code can edit your video take on your own computer.",
+  "links": {
+    "source": "https://github.com/Melvynx/video-agent-skills",
+    "homepage": "https://codelynx.dev/editing/skills",
+    "listing": "https://vyblyst.com/saas/video-agent-skills"
+  },
+  "engagement": {
+    "keyword": "VIDEOAGENTSK",
+    "pinned_comment": "Comment VIDEOAGENTSK for the link. And tell me: reels or YouTube?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/Melvynx/video-agent-skills\nFree Claude Code skills to edit your videos.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
