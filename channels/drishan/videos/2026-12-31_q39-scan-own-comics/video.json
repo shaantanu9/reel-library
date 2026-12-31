@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q39-scan-own-comics",
+  "channel": "drishan",
+  "title": "How do I scan my own comic books?",
+  "language": "en",
+  "created": "2026-12-31T10:39:53+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9a513eb029720f66859fc0e1ef2c9a4a817645bccb6e59f66ad9001a0b83ba32",
+    "bytes": 13383918,
+    "duration_s": 52.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I scan my own comic books?",
+      "description": "Lay the book flat in soft daylight, use the document scanner built into your phone's notes or files, keep pages in order and save one PDF. Keep the copy for yourself. Drishan reads the PDF but doesn't scan for you.\n\nThis video answers: how to scan a comic book, scan comic books, how do i scan a book with my phone, app to scan comic books.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

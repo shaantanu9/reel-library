@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q09-manhwa-in-hindi",
+  "channel": "drishan",
+  "title": "Can I read manhwa in Hindi?",
+  "language": "en",
+  "created": "2026-12-31T10:38:33+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bd11d2f40126c8baf429caa1646c366273502da6a7d00940b4a6def0856324c4",
+    "bytes": 13179860,
+    "duration_s": 51.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Can I read manhwa in Hindi?",
+      "description": "Yes, with your own pages. Drishan translates the words inside the bubbles into Hindi and can read them aloud. It does not give you a library of Hindi manhwa.\n\nThis video answers: manhwa in hindi, read manhwa in hindi, how to read manhwa in hindi.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

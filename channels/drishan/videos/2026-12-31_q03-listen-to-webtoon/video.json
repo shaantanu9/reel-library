@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q03-listen-to-webtoon",
+  "channel": "drishan",
+  "title": "Can I listen to a webtoon instead of reading it?",
+  "language": "en",
+  "created": "2026-12-31T10:38:24+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "af4c70533540484078283be7f219514abdeb94012f5ca172f7e0dfaec1a20f35",
+    "bytes": 11379177,
+    "duration_s": 44.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Can I listen to a webtoon instead of reading it?",
+      "description": "Yes, for pages you own or are allowed to open. Drishan reads the bubbles of your own pages, PDF or CBZ aloud while each word lights up. It does not supply any webtoons.\n\nThis video answers: webtoon read to me, webtoon text to speech, webtoon audio reader, how to listen webtoon, how to get webtoon to read to you.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

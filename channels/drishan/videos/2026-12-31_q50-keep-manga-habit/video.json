@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q50-keep-manga-habit",
+  "channel": "drishan",
+  "title": "How do I keep a manga reading habit?",
+  "language": "en",
+  "created": "2026-12-31T10:40:15+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "899f7ac408cea587824ece1857f49953a543de7fb5770aa796f1d51838abb2f7",
+    "bytes": 12505213,
+    "duration_s": 49.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I keep a manga reading habit?",
+      "description": "Pick one small fixed time, such as one chapter after dinner, keep the next one ready, and note where you stopped. Missing a day is fine. Drop a series that no longer interests you.\n\nThis video answers: reading habit, how many chapters of manga should i read a day, how to read on manga.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

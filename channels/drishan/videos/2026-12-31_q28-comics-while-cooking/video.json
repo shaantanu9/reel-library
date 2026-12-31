@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q28-comics-while-cooking",
+  "channel": "drishan",
+  "title": "Can I listen to comics while cooking?",
+  "language": "en",
+  "created": "2026-12-31T10:39:31+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3c83a9b2c4c4954d64c92ca8669369a1948908c30eb292dead2a5e0a3de796d3",
+    "bytes": 11174285,
+    "duration_s": 44.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "Can I listen to comics while cooking?",
+      "description": "Yes, with a reader that speaks the page. Drishan reads your own comics aloud. Prop the device away from water and heat, and keep your eyes on the knife and the pan.\n\nThis video answers: comic book read aloud, comic read aloud, comic books read aloud, listen to comics.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

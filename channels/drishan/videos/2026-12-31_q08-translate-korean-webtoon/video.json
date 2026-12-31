@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "drishan-2026-12-31-q08-translate-korean-webtoon",
+  "channel": "drishan",
+  "title": "How do I translate a Korean webtoon I'm allowed to read?",
+  "language": "en",
+  "created": "2026-12-31T10:38:32+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "adab645c92787ab2943444adabfe4a62035ccd48f2150dd120a68540a4c68416",
+    "bytes": 12777155,
+    "duration_s": 50.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I translate a Korean webtoon I'm allowed to read?",
+      "description": "First check an official English version. If you own or may read the Korean pages, open them in Drishan and translate inside the bubbles. Keep it for your own reading and don't repost the pages.\n\nThis video answers: translate korean webtoon to english, how to read webtoons in korean, translate korean webtoon, korean comic translator, webtoon translator, how to read korean webtoons in english.\n\nGet Drishan: https://apps.apple.com/app/id6831733702\n1. Search “Drishan” on the App Store\n2. Tap Get\n3. Open the sample chapter and press play\nCost: Free to download. iPhone and iPad. Needs: iPhone or iPad with iOS 16 or later.\n\nMade by the makers of Drishan. Cartoon, computer voice.\n\nWebsite: https://drishan.myind.ai\n\n#shorts #manga #manhwa #webtoon #comics #readaloud"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#manga",
+    "#manhwa",
+    "#webtoon",
+    "#comics",
+    "#readaloud"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://drishan.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}
