@@ -1,0 +1,35 @@
+1
+00:00:00,133 --> 00:00:02,573
+Your AI agent says it's done. But is it?
+
+2
+00:00:02,933 --> 00:00:04,393
+Done! I changed forty files.
+
+3
+00:00:04,633 --> 00:00:05,293
+Does it work?
+
+4
+00:00:05,533 --> 00:00:06,073
+It should.
+
+5
+00:00:06,433 --> 00:00:15,053
+Should is not proof. A free plugin called Superpowers has a skill for this. The agent must run the check, and read the result, before it's allowed to say done.
+
+6
+00:00:15,400 --> 00:00:16,260
+So, is it done?
+
+7
+00:00:16,500 --> 00:00:19,920
+I ran all the tests just now. Thirty four passed, none failed.
+
+8
+00:00:20,267 --> 00:00:24,647
+Get Superpowers. It's free. In Claude Code, type this command, and press Enter.
+
+9
+00:00:24,887 --> 00:00:27,707
+Then start a new session, and say, let's build something.

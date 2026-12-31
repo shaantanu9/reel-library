@@ -1,0 +1,163 @@
+1
+00:00:00,133 --> 00:00:04,413
+I asked first. I wrote a plan. I tested every step. And I can prove it works.
+
+2
+00:00:04,653 --> 00:00:08,713
+That's what a coding agent does with Superpowers. Here's everything inside it.
+
+3
+00:00:09,067 --> 00:00:12,187
+First, an agent without it. Add discount codes to my shop.
+
+4
+00:00:12,433 --> 00:00:13,893
+Done! I changed forty files.
+
+5
+00:00:14,133 --> 00:00:15,193
+Forty? Does it work?
+
+6
+00:00:15,433 --> 00:00:15,973
+It should.
+
+7
+00:00:16,333 --> 00:00:21,873
+Coding agents are fast. But they can guess what you meant, skip the tests, and say done without checking.
+
+8
+00:00:22,233 --> 00:00:32,493
+Superpowers is a free plugin that fixes those habits. Jesse Vincent and the team at Prime Radiant make it, and it has more than three hundred and forty thousand stars on GitHub.
+
+9
+00:00:32,733 --> 00:00:41,153
+Inside are fifteen skills. A skill is just a text file of instructions. When your task matches, the agent reads the file and follows it.
+
+10
+00:00:41,393 --> 00:00:49,753
+And you don't have to remember any commands. Say, let's build something, and it starts with brainstorming. Say, fix this bug, and it starts with debugging.
+
+11
+00:00:50,100 --> 00:00:58,640
+The main path has seven steps. Brainstorm, plan, separate workspace, build, test, review, and finish. Let's ask for those discount codes again.
+
+12
+00:00:59,000 --> 00:01:01,720
+Before I build anything. Who gets a discount, and why?
+
+13
+00:01:01,967 --> 00:01:04,227
+Returning customers. One code each.
+
+14
+00:01:04,467 --> 00:01:08,727
+So, one code for each customer, and it works only once. Did I get that right?
+
+15
+00:01:08,967 --> 00:01:10,267
+Yes. That's exactly it.
+
+16
+00:01:10,633 --> 00:01:18,393
+Step one, brainstorming. The agent asks what you want, says it back, and writes a short design. Nothing gets built until you approve it.
+
+17
+00:01:18,633 --> 00:01:23,613
+If the whole fix is tiny, it can show you the change in the chat, and you approve it right there.
+
+18
+00:01:23,967 --> 00:01:30,967
+Step two, the plan. I cut the work into small tasks. Every task names the exact files, and says how to check the result.
+
+19
+00:01:31,333 --> 00:01:39,833
+Step three, a git worktree. That's a second folder of the same project, on its own branch. The agent works there, so your main code stays as it is.
+
+20
+00:01:40,200 --> 00:01:41,220
+Task two is finished!
+
+21
+00:01:41,467 --> 00:01:45,227
+Not yet. The plan says a code works only once. Yours works forever.
+
+22
+00:01:45,467 --> 00:01:46,367
+Oh! Fixing it now.
+
+23
+00:01:46,733 --> 00:01:54,293
+Step four, the building. There are two ways. A fresh helper agent builds each task, and a reviewer checks every one. That's the most thorough.
+
+24
+00:01:54,533 --> 00:01:59,353
+Or I build all the tasks myself, with one fresh review at the end. That's the cheapest.
+
+25
+00:01:59,700 --> 00:02:09,900
+Step five happens while it builds. Test first. Red: write a test, and watch it fail. Green: write just enough code to make it pass. Refactor: tidy up, and keep it passing.
+
+26
+00:02:10,140 --> 00:02:15,900
+And the rule is strict. If code was written before its test, the agent has to delete it and start over.
+
+27
+00:02:16,267 --> 00:02:24,707
+Step six, code review. I compare all the work with the plan, and sort the problems by how serious they are. A critical problem stops everything until it's fixed.
+
+28
+00:02:25,067 --> 00:02:32,307
+Step seven, finishing. The tests run again. Then you choose: merge the work, open a pull request, or keep the branch for later.
+
+29
+00:02:32,667 --> 00:02:35,687
+The total is wrong at checkout. Can you just change something?
+
+30
+00:02:35,933 --> 00:02:37,533
+Not yet. First I find out why.
+
+31
+00:02:37,900 --> 00:02:48,280
+This skill is called systematic debugging. No fix before the real cause is found. I investigate, compare with code that works, test one idea at a time, and only then fix it.
+
+32
+00:02:48,520 --> 00:02:52,200
+And if three fixes fail, I stop, and we question the design itself.
+
+33
+00:02:52,567 --> 00:02:53,427
+So, is it done?
+
+34
+00:02:53,667 --> 00:02:58,087
+I ran all the tests just now. Thirty four passed, none failed. Here's the output.
+
+35
+00:02:58,433 --> 00:03:05,973
+That skill is called verification before completion. The agent has to run the check, and read the result, before it's allowed to say done.
+
+36
+00:03:06,333 --> 00:03:14,533
+Here are all fifteen. Nine for planning and working together. Four for testing and debugging. And two about skills themselves, so you can write your own.
+
+37
+00:03:14,900 --> 00:03:23,500
+Do you always need it? No. Questions, plans and reviews take extra time, and extra tokens. For a quick throwaway script, that may be too much.
+
+38
+00:03:23,740 --> 00:03:25,780
+It makes the most sense for code you have to keep.
+
+39
+00:03:26,133 --> 00:03:32,093
+Get Superpowers today. It's free. In Claude Code, type the install command you see here, and press Enter.
+
+40
+00:03:32,333 --> 00:03:38,953
+Then start a new session, and say, let's build something. It also works with Codex, Cursor, Gemini, Copilot and more.
+
+41
+00:03:39,193 --> 00:03:40,673
+And I'll ask you a question first.

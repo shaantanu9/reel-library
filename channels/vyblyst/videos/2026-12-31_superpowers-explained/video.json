@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-superpowers-explained",
+  "channel": "vyblyst",
+  "title": "Superpowers for Claude Code, Explained: All 15 Skills in 4 Minutes",
+  "language": "en",
+  "created": "2027-01-01T00:42:19+05:30",
+  "source": {
+    "tool": "toi-style explainer",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-explained.mp4",
+    "sha256": "8d756a371f2d553288228e2dd93a128063b17e10b023f7d9faee5cd0faa8ecab",
+    "bytes": 165783677,
+    "duration_s": 223.43,
+    "width": 1920,
+    "height": 1080
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Install (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nSuperpowers is a free, open source plugin (MIT licence) that gives AI coding agents a way of working: ask first, plan, build in a separate workspace, test first, review, and prove it before saying done.\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps for each are on the project page.\n\nCHAPTERS\n0:00 With and without Superpowers\n0:22 What it is\n0:50 The seven steps, and brainstorming\n1:23 The plan and the git worktree\n1:40 Building with helper agents\n1:59 Test first\n2:16 Code review and finishing\n2:32 When there is a bug\n2:52 Proof before \"done\"\n3:06 All 15 skills, and when not to use them\n3:26 How to install\n\nGood to know: the optional visual companion loads a logo from the makers' website, which tells them the version in use. Set SUPERPOWERS_DISABLE_TELEMETRY=1 to turn that off.\n\nSOURCES\nProject page and install steps: https://github.com/obra/superpowers\nPlugin page: https://claude.com/plugins/superpowers\nFirst announcement: https://blog.fsck.com/2025/10/09/superpowers/\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop, the files and the test results in it are made-up examples. Characters are animated and voices are computer generated.\n\n#claudecode #superpowers #aicoding"
+    },
+    "youtube": {
+      "title": "Superpowers for Claude Code, Explained: All 15 Skills in 4 Minutes",
+      "description": "Install (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nSuperpowers is a free, open source plugin (MIT licence) that gives AI coding agents a way of working: ask first, plan, build in a separate workspace, test first, review, and prove it before saying done.\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps for each are on the project page.\n\nCHAPTERS\n0:00 With and without Superpowers\n0:22 What it is\n0:50 The seven steps, and brainstorming\n1:23 The plan and the git worktree\n1:40 Building with helper agents\n1:59 Test first\n2:16 Code review and finishing\n2:32 When there is a bug\n2:52 Proof before \"done\"\n3:06 All 15 skills, and when not to use them\n3:26 How to install\n\nGood to know: the optional visual companion loads a logo from the makers' website, which tells them the version in use. Set SUPERPOWERS_DISABLE_TELEMETRY=1 to turn that off.\n\nSOURCES\nProject page and install steps: https://github.com/obra/superpowers\nPlugin page: https://claude.com/plugins/superpowers\nFirst announcement: https://blog.fsck.com/2025/10/09/superpowers/\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop, the files and the test results in it are made-up examples. Characters are animated and voices are computer generated.\n\n#claudecode #superpowers #aicoding"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#superpowers",
+    "#aicoding"
+  ],
+  "alt_text": "",
+  "links": {},
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

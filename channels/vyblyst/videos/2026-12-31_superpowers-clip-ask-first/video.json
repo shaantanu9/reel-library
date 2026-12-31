@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-superpowers-clip-ask-first",
+  "channel": "vyblyst",
+  "title": "AI agent builds the wrong thing? Make it ask you first",
+  "language": "en",
+  "created": "2027-01-01T00:42:20+05:30",
+  "source": {
+    "tool": "toi-style explainer",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": "https://github.com/shaantanu9/reel-videos/releases/download/vyblyst/vyblyst-2026-12-31-superpowers-clip-ask-first.mp4",
+    "sha256": "2840efede7e65fd441159de1184dc9ce001f693313c6e63a7052378703ca4972",
+    "bytes": 12276839,
+    "duration_s": 34.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "The brainstorming skill in the free Superpowers plugin asks what you want, says it back and writes a short design. Nothing gets built until you approve it.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\n#shorts #claudecode #aicoding #superpowers #vibecoding"
+    },
+    "youtube": {
+      "title": "AI agent builds the wrong thing? Make it ask you first",
+      "description": "The brainstorming skill in the free Superpowers plugin asks what you want, says it back and writes a short design. Nothing gets built until you approve it.\n\nInstall (free): in Claude Code type\n/plugin install superpowers@claude-plugins-official\n1. Open Claude Code\n2. Type the command above and press Enter\n3. Start a new session and say \"Let's build ...\"\n\nYou need a coding agent on a computer. The plugin is free; your agent's own price still applies. It also works with Codex, Cursor, Gemini CLI, GitHub Copilot CLI and more: the steps are on the project page.\n\nSuperpowers is made by Jesse Vincent and Prime Radiant. This video is independent and not made or paid for by them. The shop and the test results in it are made-up examples. Cartoon, computer voices.\n\nSource: https://github.com/obra/superpowers\nWebsite: https://claude.com/plugins/superpowers\n\n#shorts #claudecode #aicoding #superpowers #vibecoding"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#claudecode",
+    "#aicoding",
+    "#superpowers",
+    "#vibecoding"
+  ],
+  "alt_text": "",
+  "links": {
+    "source": "https://github.com/obra/superpowers",
+    "homepage": "https://claude.com/plugins/superpowers"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

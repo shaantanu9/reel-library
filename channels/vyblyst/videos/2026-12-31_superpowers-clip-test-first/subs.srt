@@ -1,0 +1,31 @@
+1
+00:00:00,133 --> 00:00:03,233
+Want AI code you can check? Make it write the test first.
+
+2
+00:00:03,600 --> 00:00:04,620
+Task two is finished!
+
+3
+00:00:04,867 --> 00:00:08,627
+Not yet. The plan says a code works only once. Yours works forever.
+
+4
+00:00:08,867 --> 00:00:09,767
+Oh! Fixing it now.
+
+5
+00:00:10,133 --> 00:00:20,393
+This is how the free Superpowers plugin works. Red: write a test, and watch it fail. Green: write just enough code to make it pass. Refactor: tidy up, and keep it passing.
+
+6
+00:00:20,633 --> 00:00:24,793
+Code written before its test? The agent has to delete it and start over.
+
+7
+00:00:25,133 --> 00:00:29,513
+Get Superpowers. It's free. In Claude Code, type this command, and press Enter.
+
+8
+00:00:29,753 --> 00:00:32,573
+Then start a new session, and say, let's build something.

@@ -1,0 +1,31 @@
+1
+00:00:00,133 --> 00:00:03,593
+Does your AI agent build the wrong thing? Make it ask you first.
+
+2
+00:00:03,933 --> 00:00:05,533
+Add discount codes to my shop.
+
+3
+00:00:05,800 --> 00:00:08,520
+Before I build anything. Who gets a discount, and why?
+
+4
+00:00:08,767 --> 00:00:11,027
+Returning customers. One code each.
+
+5
+00:00:11,267 --> 00:00:13,887
+So, each code works only once. Did I get that right?
+
+6
+00:00:14,233 --> 00:00:24,293
+That skill is called brainstorming, from the free Superpowers plugin. The agent asks what you want, says it back, and writes a short design. Nothing gets built until you approve it.
+
+7
+00:00:24,633 --> 00:00:29,013
+Get Superpowers. It's free. In Claude Code, type this command, and press Enter.
+
+8
+00:00:29,253 --> 00:00:32,073
+Then start a new session, and say, let's build something.

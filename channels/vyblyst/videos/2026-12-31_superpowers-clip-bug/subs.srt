@@ -1,0 +1,27 @@
+1
+00:00:00,133 --> 00:00:04,693
+Does your AI agent guess at bugs, and change random things? Stop it like this.
+
+2
+00:00:05,033 --> 00:00:08,053
+The total is wrong at checkout. Can you just change something?
+
+3
+00:00:08,300 --> 00:00:09,900
+Not yet. First I find out why.
+
+4
+00:00:10,267 --> 00:00:19,727
+This skill is systematic debugging, from the free Superpowers plugin. I investigate, compare with code that works, test one idea at a time, and only then fix it.
+
+5
+00:00:19,967 --> 00:00:23,647
+And if three fixes fail, I stop, and we question the design itself.
+
+6
+00:00:24,000 --> 00:00:28,380
+Get Superpowers. It's free. In Claude Code, type this command, and press Enter.
+
+7
+00:00:28,620 --> 00:00:31,440
+Then start a new session, and say, let's build something.
