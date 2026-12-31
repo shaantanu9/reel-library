@@ -61,12 +61,12 @@
       "error": null
     },
     "youtube": {
-      "status": "scheduled",
+      "status": "posted",
       "planned_for": null,
       "claimed_by": "fill-youtube",
       "claimed_at": "2026-12-31T12:27:23+05:30",
-      "post_url": null,
-      "posted_at": null,
+      "post_url": "https://youtu.be/uE6BumN8dwU",
+      "posted_at": "2026-12-31T12:27:31+05:30",
       "error": null
     }
   },
