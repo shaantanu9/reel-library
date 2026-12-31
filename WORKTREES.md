@@ -1,9 +1,9 @@
 # Worktrees
 
-Updated: 2026-12-26
+Updated: 2026-12-31
 What it is for: which task runs in which worktree.
 
 | path | branch | task | owner | started | status | depends on |
 |---|---|---|---|---|---|---|
 | `.claude/worktrees/video-hub` | `feature/video-hub` | bulk store, new channels, collaborators, posting runner, HTML page | extension session | 2026-12-26 | merged 2026-12-27 | - |
-| `.claude/worktrees/app-promos` | `feature/app-promos` | 350 app promos, 50 for each of 7 apps, on hold; new Relog channel | kit session | 2026-12-31 | active | - |
+| `.claude/worktrees/app-promos` | `feature/app-promos` | 350 app promos, 50 for each of 7 apps, on hold; new Relog channel | kit session | 2026-12-31 | merged 2026-12-31 | - |
