@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-31-q19-daily-standup-what-to-say",
+  "channel": "workpulse",
+  "title": "What do I say in a daily standup?",
+  "language": "en",
+  "created": "2026-12-31T11:07:22+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7b5cedf84b76f2cd9b7dc21b36747c55e8607a93569df8c7bbd99e0101c80386",
+    "bytes": 13654151,
+    "duration_s": 54.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "What do I say in a daily standup?",
+      "description": "Say what you finished, what you will do today, and what is blocking you. Name real tasks, keep it under a minute, and take long discussions aside afterwards.\n\nThis video answers: what to say in daily standup, daily standup what to say, how to give a good standup update, daily scrum what to say.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#timesheet",
+    "#zohopeople",
+    "#productivity",
+    "#worklife",
+    "#developer"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

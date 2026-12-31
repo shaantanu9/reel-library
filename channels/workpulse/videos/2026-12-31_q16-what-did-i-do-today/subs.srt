@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,953
+Can't say what you did today at work? Your day is written here already.
+
+2
+00:00:04,300 --> 00:00:06,020
+So, what did you do today at work?
+
+3
+00:00:06,267 --> 00:00:09,747
+Things. Important things. Very important things, mostly.
+
+4
+00:00:09,987 --> 00:00:10,667
+Name one.
+
+5
+00:00:10,933 --> 00:00:13,873
+I opened a file. Then someone said, quick question.
+
+6
+00:00:14,133 --> 00:00:27,073
+Your day left footprints. Open sent messages, then your calendar, then your tickets, and read the times in order. Tonight, three lines is enough to give her a real answer. Tomorrow, write one line after each task.
+
+7
+00:00:27,333 --> 00:00:29,973
+I answered Meenal at ten, and two, and four.
+
+8
+00:00:30,233 --> 00:00:32,373
+So your job is Meenal. Does she pay you?
+
+9
+00:00:32,733 --> 00:00:37,073
+WorkPulse shows a close your day screen with what today went on, already listed.
+
+10
+00:00:37,313 --> 00:00:42,713
+It comes from your hourly answers, so dinner gets a real reply instead of the word things.
+
+11
+00:00:42,967 --> 00:00:50,607
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-31-q50-remember-what-i-learned",
+  "channel": "workpulse",
+  "title": "How do I remember what I learned at work?",
+  "language": "en",
+  "created": "2026-12-31T11:07:35+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8b3253603da5f49a8ff3539a346d730a90b12f1369b7fc2a05ac3b35591e7db2",
+    "bytes": 12722038,
+    "duration_s": 49.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I remember what I learned at work?",
+      "description": "Write one sentence soon after you learn it, with the problem and the fix, and reread the list once a week. Explaining it to someone helps it stick.\n\nThis video answers: how to keep a work diary, work journal template, learning log examples.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#timesheet",
+    "#zohopeople",
+    "#productivity",
+    "#worklife",
+    "#developer"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,373
+Bug fixing hours, logged against the right ticket while the trail is warm.
+
+2
+00:00:04,733 --> 00:00:06,573
+Four hours. It was one comma.
+
+3
+00:00:06,833 --> 00:00:08,773
+So you write, added comma, four hours?
+
+4
+00:00:09,033 --> 00:00:11,333
+My manager will think I type very slowly.
+
+5
+00:00:11,600 --> 00:00:13,160
+Were you typing for four hours?
+
+6
+00:00:13,400 --> 00:00:24,540
+Write what the hours really were. Reproduced the crash, ruled out the server and the cache, found a missing comma, tested it. Now four hours reads like detective work, because it was.
+
+7
+00:00:24,800 --> 00:00:28,080
+I did question the cache very firmly, and then the server.
+
+8
+00:00:28,333 --> 00:00:29,793
+Good. Write that the cache is innocent.
+
+9
+00:00:30,133 --> 00:00:35,433
+When a task timer is running, WorkPulse shows it on the card, so hours stay with that ticket.
+
+10
+00:00:35,673 --> 00:00:40,413
+Check the day's rows later, and add what you ruled out before you copy them across.
+
+11
+00:00:40,667 --> 00:00:48,987
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

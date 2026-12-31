@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,253
+Know what to say in daily standup, because yesterday is already written down.
+
+2
+00:00:04,600 --> 00:00:08,020
+So yesterday I woke up, and the traffic was interesting.
+
+3
+00:00:08,260 --> 00:00:09,360
+Sahil. We're all standing.
+
+4
+00:00:09,600 --> 00:00:11,220
+I haven't reached the office yet.
+
+5
+00:00:11,467 --> 00:00:14,807
+We can see that. Your coffee has gone cold, and so has ours.
+
+6
+00:00:15,067 --> 00:00:26,507
+Three sentences. I finished the refund screen. Today I'm testing it. I'm blocked until Asha sends test data. Then stop talking, and breathe. If someone wants details, meet after.
+
+7
+00:00:26,767 --> 00:00:30,107
+So no traffic, no coffee, and nothing about my bus?
+
+8
+00:00:30,367 --> 00:00:32,827
+Only if the traffic is blocking the refund screen.
+
+9
+00:00:33,167 --> 00:00:39,587
+WorkPulse keeps yesterday's rows with their times, so the sentence about what you finished is one glance away.
+
+10
+00:00:39,827 --> 00:00:44,687
+One question an hour collects them, including the task you'd have forgotten by morning.
+
+11
+00:00:44,933 --> 00:00:53,493
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

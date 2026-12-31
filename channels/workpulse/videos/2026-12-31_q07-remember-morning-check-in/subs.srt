@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,193
+A morning check in reminder that waits on your screen until you deal with it.
+
+2
+00:00:04,533 --> 00:00:06,413
+I've answered forty mails since nine.
+
+3
+00:00:06,667 --> 00:00:08,207
+Lovely. Did you check in?
+
+4
+00:00:08,467 --> 00:00:09,867
+I checked in with everyone.
+
+5
+00:00:10,133 --> 00:00:12,393
+Except attendance, the one that keeps count.
+
+6
+00:00:12,633 --> 00:00:24,813
+Make it a fixed order. Open the browser, check in, then everything else. Coffee can come first, but the inbox cannot. If mornings are a blur, set one reminder that you can't swipe away without thinking.
+
+7
+00:00:25,067 --> 00:00:27,307
+So the forty mails were unpaid fan work?
+
+8
+00:00:27,567 --> 00:00:29,707
+Ask HR. Gently. With snacks.
+
+9
+00:00:30,067 --> 00:00:35,287
+WorkPulse notices there's no check in and puts a card up. It never presses the button for you.
+
+10
+00:00:35,527 --> 00:00:41,067
+Missed one anyway? The days with a problem are listed for you, ready to raise with your manager.
+
+11
+00:00:41,333 --> 00:00:49,673
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

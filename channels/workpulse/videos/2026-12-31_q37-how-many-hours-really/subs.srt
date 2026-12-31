@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,153
+Hours at work and hours logged, side by side, with the gap showing.
+
+2
+00:00:04,500 --> 00:00:06,280
+I worked twelve hours yesterday.
+
+3
+00:00:06,533 --> 00:00:08,433
+You left at ten, came back at seven.
+
+4
+00:00:08,700 --> 00:00:10,740
+That is nine. With feelings, twelve.
+
+5
+00:00:11,000 --> 00:00:13,000
+Feelings don't go on the timesheet, Papa.
+
+6
+00:00:13,267 --> 00:00:23,227
+Take your start and finish, and subtract the real breaks. Then add up the tasks you can name. Wherever they don't meet, ask yourself what filled that space, and write it honestly.
+
+7
+00:00:23,467 --> 00:00:27,447
+If I'm honest, most of the gap was a very long chat about cricket.
+
+8
+00:00:27,700 --> 00:00:30,500
+Then call it a break, Papa, and be proud it was a good one.
+
+9
+00:00:30,867 --> 00:00:36,007
+WorkPulse compares attendance with logged time and marks the gaps with nothing against them.
+
+10
+00:00:36,247 --> 00:00:40,947
+And if you stepped away from the computer, the hourly card can ask whether that was a break.
+
+11
+00:00:41,200 --> 00:00:49,520
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

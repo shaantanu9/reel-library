@@ -1,0 +1,39 @@
+1
+00:00:00,133 --> 00:00:05,413
+Here's a Zoho People timesheet, ready to fill, with every row already saying what happened.
+
+2
+00:00:05,767 --> 00:00:08,647
+I joined on Monday. Where does the timesheet even live?
+
+3
+00:00:08,900 --> 00:00:11,040
+In Zoho People. Look for Time Tracker.
+
+4
+00:00:11,300 --> 00:00:13,160
+I found it. Now it wants a job.
+
+5
+00:00:13,400 --> 00:00:21,880
+Add a time log first. Pick the date and the job, enter your hours, and write a short note. Then make the timesheet for that week, and press submit.
+
+6
+00:00:22,133 --> 00:00:25,573
+Saving a log is not submitting it. Everyone learns that once.
+
+7
+00:00:25,833 --> 00:00:27,713
+So my saved logs are just sitting there?
+
+8
+00:00:28,067 --> 00:00:32,967
+WorkPulse asks one question an hour, so you never stare at an empty note box.
+
+9
+00:00:33,207 --> 00:00:40,047
+Check the rows at the end of the day, then copy them into Zoho People, or set up Time Logs mode to send them.
+
+10
+00:00:40,300 --> 00:00:48,620
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

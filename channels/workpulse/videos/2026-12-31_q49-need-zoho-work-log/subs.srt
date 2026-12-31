@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,353
+No Zoho at your office? The work log card still asks, and saves.
+
+2
+00:00:04,700 --> 00:00:07,060
+I wanted a work log, but I don't have Zoho.
+
+3
+00:00:07,300 --> 00:00:08,800
+Do you have a computer with Chrome?
+
+4
+00:00:09,067 --> 00:00:10,447
+Yes. And a lot of tasks.
+
+5
+00:00:10,700 --> 00:00:12,340
+Then you have the two important things.
+
+6
+00:00:12,600 --> 00:00:24,060
+A work log only needs a date, a task and a result. Any system, or a notebook, can hold it. Start with one line after each job, and connect it to anything fancy later, if you must.
+
+7
+00:00:24,300 --> 00:00:27,400
+I log in this register. Sold rice. Ran out of rice.
+
+8
+00:00:27,667 --> 00:00:29,887
+Your register has better plot than my week.
+
+9
+00:00:30,233 --> 00:00:35,113
+WorkPulse asks the hourly question whether or not your office has Zoho People.
+
+10
+00:00:35,353 --> 00:00:39,953
+It's independent, not made by Zoho, and you can copy or export your day.
+
+11
+00:00:40,200 --> 00:00:48,760
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

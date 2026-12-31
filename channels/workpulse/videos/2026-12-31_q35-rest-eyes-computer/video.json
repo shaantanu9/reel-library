@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-31-q35-rest-eyes-computer",
+  "channel": "workpulse",
+  "title": "How often should I rest my eyes at a computer?",
+  "language": "en",
+  "created": "2026-12-31T11:07:31+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fbef6736bf434173a75b5b59f350dd91d592d3e681a9427a13209d5e42482fd5",
+    "bytes": 12174387,
+    "duration_s": 48.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How often should I rest my eyes at a computer?",
+      "description": "A common rule is every twenty minutes, look about twenty feet away for twenty seconds. For pain, blurred vision or headaches, see an eye doctor.\n\nThis video answers: eye strain at work, screen break rule, how often should you rest your eyes from the computer screen.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#timesheet",
+    "#zohopeople",
+    "#productivity",
+    "#worklife",
+    "#developer"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

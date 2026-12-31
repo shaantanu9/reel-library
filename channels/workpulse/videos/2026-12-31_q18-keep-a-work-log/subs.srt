@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,153
+This is a work log you can actually keep, one dated line at a time.
+
+2
+00:00:04,500 --> 00:00:06,620
+I've kept a shop log for thirty years.
+
+3
+00:00:06,867 --> 00:00:08,267
+Thirty? I managed three days.
+
+4
+00:00:08,507 --> 00:00:09,767
+What did you write on day one?
+
+5
+00:00:10,033 --> 00:00:11,813
+A title. In very nice handwriting.
+
+6
+00:00:12,067 --> 00:00:21,427
+Keep it ugly and short. Task, project, what came out of it, or what's next. One line, straight after the work. If it takes more than a minute, you'll stop doing it.
+
+7
+00:00:21,667 --> 00:00:24,567
+Sold two bags. Ramu owes forty. That's a log.
+
+8
+00:00:24,833 --> 00:00:27,773
+Fixed login. Tester to check tomorrow. That's a log too.
+
+9
+00:00:28,133 --> 00:00:32,233
+WorkPulse asks for that one line each hour, so you don't need the willpower.
+
+10
+00:00:32,473 --> 00:00:36,893
+The week builds up as you go, stored in your browser, ready whenever you look.
+
+11
+00:00:37,133 --> 00:00:45,573
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

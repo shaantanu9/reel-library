@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,273
+Freelancers can log hours with a row per job and times beside it.
+
+2
+00:00:04,633 --> 00:00:06,813
+You've billed twenty hours. For what, exactly?
+
+3
+00:00:07,067 --> 00:00:10,007
+For design, and also design, and some designing.
+
+4
+00:00:10,267 --> 00:00:11,207
+Can I see the days?
+
+5
+00:00:11,467 --> 00:00:14,147
+I have a sticky note that says, Monday, lots.
+
+6
+00:00:14,400 --> 00:00:25,280
+Write the client, the task, the start and the end while you work. Agree early how hours get rounded and reported. Then your invoice is a summary of notes, not a memory game.
+
+7
+00:00:25,533 --> 00:00:27,433
+If I can read it, I can pay it faster.
+
+8
+00:00:27,700 --> 00:00:29,700
+Then Monday gets more than one word.
+
+9
+00:00:30,067 --> 00:00:34,207
+WorkPulse asks hourly, and you name the client work while it's in front of you.
+
+10
+00:00:34,447 --> 00:00:39,647
+Export or copy the rows afterwards, and make your invoice wherever you usually do.
+
+11
+00:00:39,900 --> 00:00:48,200
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

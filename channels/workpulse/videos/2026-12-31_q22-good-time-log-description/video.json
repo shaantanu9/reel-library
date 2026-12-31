@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-31-q22-good-time-log-description",
+  "channel": "workpulse",
+  "title": "How do I write a good time log description?",
+  "language": "en",
+  "created": "2026-12-31T11:07:25+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e4299c537510cc420aa668a178d3dd69c0e4f0e6b4a0fcbf17e483341ef57044",
+    "bytes": 12718918,
+    "duration_s": 50.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I write a good time log description?",
+      "description": "Use a verb, the thing you worked on, and the outcome, plus a ticket number if there is one. A stranger should understand it in a month.\n\nThis video answers: timesheet description, how to fill timesheet, how to log work hours.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#timesheet",
+    "#zohopeople",
+    "#productivity",
+    "#worklife",
+    "#developer"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

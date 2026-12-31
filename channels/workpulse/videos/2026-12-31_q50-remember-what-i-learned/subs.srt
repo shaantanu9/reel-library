@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,873
+Remember what you learned at work by leaving the fix beside the hour.
+
+2
+00:00:04,233 --> 00:00:07,293
+I solved this exact error last month. How did I do it?
+
+3
+00:00:07,533 --> 00:00:09,453
+Every bad cut I made taught me something.
+
+4
+00:00:09,700 --> 00:00:11,060
+And you remember all of them?
+
+5
+00:00:11,300 --> 00:00:14,560
+No. That's why this door frame has pencil notes all over it.
+
+6
+00:00:14,800 --> 00:00:25,900
+Right after you solve something, write the problem and the fix in one sentence. On Friday, read the week's sentences again. Then explain one to a teammate, and it stays much longer.
+
+7
+00:00:26,167 --> 00:00:28,827
+Error said timeout. The fix was the wrong port.
+
+8
+00:00:29,067 --> 00:00:30,407
+There. Now it's carved somewhere.
+
+9
+00:00:30,767 --> 00:00:35,287
+WorkPulse's hourly line is a handy place to note the fix while it's fresh.
+
+10
+00:00:35,527 --> 00:00:40,147
+Those lines stay in your browser, so last month's answer is something you can reread.
+
+11
+00:00:40,400 --> 00:00:48,620
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

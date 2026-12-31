@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "workpulse-2026-12-31-q31-prove-what-i-worked-on",
+  "channel": "workpulse",
+  "title": "How do I prove what I worked on?",
+  "language": "en",
+  "created": "2026-12-31T11:07:30+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5217f8ed21f3a88a0acd0fe6f3ae128cf37bbd6a46998fb5863429cfb376b7a9",
+    "bytes": 12399120,
+    "duration_s": 48.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "youtube": {
+      "title": "How do I prove what I worked on?",
+      "description": "Point to things others can check, such as tickets, commits, documents and messages. Your own dated log helps you find them, but on its own it is just your note.\n\nThis video answers: document my work, how to document my work, document your work.\n\nGet WorkPulse: https://chromewebstore.google.com/detail/workpulse/ehbkoggfiahonllakijacjppkmlehfcg\n1. Search “WorkPulse for Zoho People”\n2. Press Add to Chrome\n3. Answer one short question an hour\nCost: Free, open source. Chrome on a computer. Needs: Chrome on a computer. No account. Independent project, not made by Zoho.\n\nMade by the makers of WorkPulse. Cartoon, computer voice.\n\nWebsite: https://github.com/myind-ai/workpulse-extension\n\n#shorts #timesheet #zohopeople #productivity #worklife #developer"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#timesheet",
+    "#zohopeople",
+    "#productivity",
+    "#worklife",
+    "#developer"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://github.com/myind-ai/workpulse-extension"
+  },
+  "engagement": {},
+  "platforms": {
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

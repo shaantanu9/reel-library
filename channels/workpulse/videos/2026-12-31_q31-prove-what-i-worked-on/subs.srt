@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,533
+Asked to prove what you worked on? Start with a dated list of it.
+
+2
+00:00:03,900 --> 00:00:06,460
+The client is asking about twelve hours in March.
+
+3
+00:00:06,700 --> 00:00:08,540
+I remember March. It was warm.
+
+4
+00:00:08,800 --> 00:00:10,420
+Did you do anything that left a mark?
+
+5
+00:00:10,667 --> 00:00:14,207
+There was a ticket. Maybe two. Possibly a spreadsheet of doom.
+
+6
+00:00:14,467 --> 00:00:25,167
+A note saying I worked hard proves little. A note with a ticket number, a commit or a shared file can be checked. Write those links as you go, and March stops being a mystery.
+
+7
+00:00:25,433 --> 00:00:27,773
+So my note is the map, not the treasure.
+
+8
+00:00:28,033 --> 00:00:29,993
+Very poetic. Now send me the treasure.
+
+9
+00:00:30,333 --> 00:00:35,073
+WorkPulse lets you put the ticket in your hourly line, so each entry points somewhere.
+
+10
+00:00:35,313 --> 00:00:39,453
+Your time logs stay in your browser, and you can export or copy the day.
+
+11
+00:00:39,700 --> 00:00:47,340
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

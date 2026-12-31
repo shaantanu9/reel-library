@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,593
+Handle interruptions at work by writing your place down before you turn around.
+
+2
+00:00:04,933 --> 00:00:06,733
+Hi. Sorry. Just one quick question.
+
+3
+00:00:07,000 --> 00:00:09,480
+The last quick question took an hour and a lunch.
+
+4
+00:00:09,733 --> 00:00:11,693
+This one is smaller. It has a diagram.
+
+5
+00:00:11,933 --> 00:00:13,633
+What was I doing before you arrived?
+
+6
+00:00:13,900 --> 00:00:23,620
+Before you turn around, write one line, what you were about to do. It takes five seconds and saves ten minutes of staring. If it isn't urgent, offer a time, like at three.
+
+7
+00:00:23,867 --> 00:00:25,867
+Three o'clock? My diagram will get old.
+
+8
+00:00:26,133 --> 00:00:28,413
+Bring it at three. It'll age beautifully.
+
+9
+00:00:28,767 --> 00:00:33,087
+WorkPulse asks what you worked on each hour, so interruptions get written too.
+
+10
+00:00:33,327 --> 00:00:38,627
+The close your day screen also lets you set tomorrow's first task, which is your way back in.
+
+11
+00:00:38,867 --> 00:00:47,427
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

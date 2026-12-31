@@ -1,0 +1,39 @@
+1
+00:00:00,133 --> 00:00:04,213
+Missed filling your timesheet? First see which days have gaps, before you panic.
+
+2
+00:00:04,567 --> 00:00:07,287
+The timesheet was due Friday. It's Sunday night.
+
+3
+00:00:07,533 --> 00:00:08,453
+And what happens now?
+
+4
+00:00:08,700 --> 00:00:11,960
+In my head, I'm already fired and living in a village.
+
+5
+00:00:12,200 --> 00:00:13,600
+You don't even like villages.
+
+6
+00:00:13,867 --> 00:00:25,367
+It depends on your company. Some just remind you, some lock the week, and some link it to attendance or pay. Don't guess. Message your manager or HR in the morning, and fill what you truly did.
+
+7
+00:00:25,633 --> 00:00:29,133
+Fine. One small message feels much better than a big mystery.
+
+8
+00:00:29,500 --> 00:00:35,100
+WorkPulse lists days with a missing check out or short hours, so nothing surprises you later.
+
+9
+00:00:35,340 --> 00:00:41,140
+And hourly answers become time logs, so next Friday you're only checking, not remembering.
+
+10
+00:00:41,400 --> 00:00:49,840
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

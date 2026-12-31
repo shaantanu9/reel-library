@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,893
+Left without checking out? The day is named here, with a way to fix it.
+
+2
+00:00:04,233 --> 00:00:07,053
+I never checked out. The system thinks I'm still there.
+
+3
+00:00:07,300 --> 00:00:09,580
+Your longest shift ever. Very dedicated.
+
+4
+00:00:09,820 --> 00:00:10,680
+Should I go back?
+
+5
+00:00:10,933 --> 00:00:13,733
+For a button? No. Write down when you really left.
+
+6
+00:00:14,000 --> 00:00:24,060
+Look for proof of when you left, like your last message or your door tap. Then raise a regularisation request with that time. Put the true time, not the tidy one.
+
+7
+00:00:24,300 --> 00:00:27,500
+My last message was, leaving now, at six forty.
+
+8
+00:00:27,767 --> 00:00:30,067
+There you go. You testified against yourself.
+
+9
+00:00:30,433 --> 00:00:35,113
+WorkPulse scans this month and lists each missing check out, with a How to fix button.
+
+10
+00:00:35,353 --> 00:00:39,793
+And the evening wrap up asks about check out, so tonight's bus ride stays quiet.
+
+11
+00:00:40,033 --> 00:00:48,473
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

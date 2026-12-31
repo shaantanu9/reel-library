@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,053
+Track work hours without a spreadsheet. One card, one line, carry on.
+
+2
+00:00:04,400 --> 00:00:06,920
+My tracker has twelve tabs and three colours.
+
+3
+00:00:07,160 --> 00:00:08,180
+And what did you do today?
+
+4
+00:00:08,420 --> 00:00:09,560
+I fixed the colours.
+
+5
+00:00:09,800 --> 00:00:11,840
+That's not work. That's decorating work.
+
+6
+00:00:12,100 --> 00:00:22,320
+Skip the cells. Each time you change task, write one line with the time on it. Lunch gets a line too. That is your whole system. Add it up at the end of the day, and you're done.
+
+7
+00:00:22,567 --> 00:00:26,147
+But the green column was beautiful. It faded into the next one.
+
+8
+00:00:26,400 --> 00:00:28,660
+Frame it. Hang it. Stop typing in it.
+
+9
+00:00:29,000 --> 00:00:33,200
+WorkPulse asks what you worked on and fills in the time since your last entry.
+
+10
+00:00:33,440 --> 00:00:38,100
+At the end of the day the rows are already there, with totals you can check and fix.
+
+11
+00:00:38,367 --> 00:00:46,587
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

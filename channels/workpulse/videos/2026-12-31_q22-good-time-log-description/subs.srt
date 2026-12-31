@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,493
+A good time log description takes one line. Here's the box you type it in.
+
+2
+00:00:04,833 --> 00:00:07,933
+Monday, work. Tuesday, work. Wednesday, more work.
+
+3
+00:00:08,200 --> 00:00:09,220
+I was being accurate.
+
+4
+00:00:09,467 --> 00:00:13,047
+If I write, taught, on every report card, will you know anything?
+
+5
+00:00:13,287 --> 00:00:14,447
+I'd know you were in the building.
+
+6
+00:00:14,700 --> 00:00:25,540
+Try verb, thing, result. Fixed the login error on the parent portal, ticket two hundred. Now anyone can follow it, including you, next month, when someone asks what that was.
+
+7
+00:00:25,800 --> 00:00:27,420
+And if the result is, still broken?
+
+8
+00:00:27,667 --> 00:00:30,107
+Then write what you ruled out. That's work too.
+
+9
+00:00:30,467 --> 00:00:35,907
+WorkPulse asks what you worked on, and offers suggestions such as your tickets to start the line.
+
+10
+00:00:36,147 --> 00:00:40,847
+You can read every description together at day end and sharpen the lazy ones.
+
+11
+00:00:41,100 --> 00:00:49,440
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

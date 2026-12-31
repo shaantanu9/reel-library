@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,633
+A missed punch note is five small facts. Start with the day that's flagged here.
+
+2
+00:00:05,000 --> 00:00:07,580
+The machine says I never left on Saturday.
+
+3
+00:00:07,833 --> 00:00:09,313
+Did you sleep behind the rice sacks?
+
+4
+00:00:09,567 --> 00:00:10,987
+No! I locked up at nine.
+
+5
+00:00:11,233 --> 00:00:12,953
+Then write it. Not a poem. Facts.
+
+6
+00:00:13,200 --> 00:00:22,540
+Write it like this. Saturday the fifth, out punch missing. I left at nine, I was closing the store, and the closing message shows the time. Please correct it.
+
+7
+00:00:22,800 --> 00:00:25,940
+My closing message also has a photo of the shutter.
+
+8
+00:00:26,200 --> 00:00:29,020
+Attach the shutter. Finally, it's useful for something.
+
+9
+00:00:29,367 --> 00:00:34,067
+WorkPulse lists missing punches and short days for the month, with a How to fix button.
+
+10
+00:00:34,307 --> 00:00:38,607
+And before you head home, the wrap up asks about check out, so it happens less.
+
+11
+00:00:38,867 --> 00:00:46,507
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

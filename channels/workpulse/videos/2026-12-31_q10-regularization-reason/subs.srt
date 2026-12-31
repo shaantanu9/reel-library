@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,173
+Need a reason for attendance regularization? Start with the day, the time and what happened.
+
+2
+00:00:05,533 --> 00:00:07,293
+What if I write, technical issue?
+
+3
+00:00:07,533 --> 00:00:08,793
+Was there a technical issue?
+
+4
+00:00:09,033 --> 00:00:11,333
+The issue was, technically speaking, me.
+
+5
+00:00:11,600 --> 00:00:13,900
+Then don't blame the server. It has feelings.
+
+6
+00:00:14,167 --> 00:00:27,247
+Use the plain truth. Forgot to check out, left at six thirty. Or, was at a client site from ten to four. Never invent one. An honest, boring reason is usually the easiest one for a manager to approve.
+
+7
+00:00:27,500 --> 00:00:30,440
+Boring? I had a beautiful story about a power cut.
+
+8
+00:00:30,700 --> 00:00:31,800
+Save it for your nephew.
+
+9
+00:00:32,167 --> 00:00:38,187
+WorkPulse flags the days that need attention and suggests where to start on each one with How to fix.
+
+10
+00:00:38,427 --> 00:00:43,147
+Your hourly answers remind you what you were doing, so your reason matches your day.
+
+11
+00:00:43,400 --> 00:00:51,620
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

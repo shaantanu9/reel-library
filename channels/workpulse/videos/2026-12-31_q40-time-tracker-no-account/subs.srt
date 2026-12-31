@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,253
+A time tracker without an account, and this is what a finished day looks like.
+
+2
+00:00:04,600 --> 00:00:07,760
+Another app wants my email, a password, and my birthday.
+
+3
+00:00:08,000 --> 00:00:08,900
+To count hours?
+
+4
+00:00:09,167 --> 00:00:11,927
+It sent a code to a phone I'm holding upside down.
+
+5
+00:00:12,167 --> 00:00:14,027
+My order pad never asked my birthday.
+
+6
+00:00:14,267 --> 00:00:25,807
+Before you sign up for anything, ask if counting your own hours needs an account. Often it doesn't. A notebook works, and so does a tool that keeps everything on your computer. Back up what matters.
+
+7
+00:00:26,067 --> 00:00:28,367
+Back up? So if I wipe the browser, it goes?
+
+8
+00:00:28,633 --> 00:00:31,613
+Things that live in one place can leave from one place.
+
+9
+00:00:31,967 --> 00:00:35,967
+WorkPulse needs no account and no server, so you can start in a minute.
+
+10
+00:00:36,207 --> 00:00:39,807
+Export your day when you want a copy, and keep it wherever you like.
+
+11
+00:00:40,067 --> 00:00:48,287
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

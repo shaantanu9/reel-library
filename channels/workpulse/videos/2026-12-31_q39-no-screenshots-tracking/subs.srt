@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,393
+Track time without screenshots of your screen, with a simple hourly question.
+
+2
+00:00:04,733 --> 00:00:06,573
+I've covered my screen with a towel.
+
+3
+00:00:06,833 --> 00:00:09,413
+Dadu, the towel only stops you seeing it.
+
+4
+00:00:09,667 --> 00:00:11,227
+Then what stops the computer?
+
+5
+00:00:11,467 --> 00:00:15,247
+Choosing a tool that never takes pictures in the first place.
+
+6
+00:00:15,500 --> 00:00:27,220
+You don't need pictures to count hours. A list with start times works. So does a tool that just asks what you did. Read the permissions before you install anything, and remove what you don't use.
+
+7
+00:00:27,467 --> 00:00:29,147
+Read the permissions? All of them?
+
+8
+00:00:29,400 --> 00:00:32,700
+Three lines, Dadu. You read the whole newspaper.
+
+9
+00:00:33,067 --> 00:00:37,507
+WorkPulse asks you once an hour, and it doesn't take screenshots of your screen.
+
+10
+00:00:37,747 --> 00:00:42,207
+It's free and open source, so anyone curious can look at how it works.
+
+11
+00:00:42,467 --> 00:00:51,027
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

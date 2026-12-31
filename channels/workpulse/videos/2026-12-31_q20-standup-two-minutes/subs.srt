@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,193
+Standup in two minutes? Yesterday opens in one screen, with what you actually did.
+
+2
+00:00:05,533 --> 00:00:08,513
+Standup's in two minutes. What did I do yesterday?
+
+3
+00:00:08,767 --> 00:00:10,427
+You asked me where the charger was.
+
+4
+00:00:10,667 --> 00:00:13,387
+I can't stand up and say that I looked for a charger!
+
+5
+00:00:13,633 --> 00:00:15,793
+Then look at something with a date on it, quickly.
+
+6
+00:00:16,033 --> 00:00:27,013
+Don't search your memory. Open yesterday's commits, ticket updates or sent messages. Pick two real things. Still nothing? Say what you're on today. Nobody needs a made up story.
+
+7
+00:00:27,267 --> 00:00:31,207
+Fixed the date picker. Reviewed Ira's change. Also, charger.
+
+8
+00:00:31,467 --> 00:00:33,207
+Leave the charger out. Go.
+
+9
+00:00:33,567 --> 00:00:37,847
+WorkPulse lets you step back to yesterday and read the time logs you saved.
+
+10
+00:00:38,087 --> 00:00:43,407
+And each evening it shows where the day went, before your memory quietly clears itself overnight.
+
+11
+00:00:43,667 --> 00:00:51,887
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,633
+Every missing punch this month, listed by date, before payroll week finds you.
+
+2
+00:00:05,000 --> 00:00:08,100
+I'm checking attendance, one day at a time, with my finger.
+
+3
+00:00:08,367 --> 00:00:10,047
+Like a bus timetable?
+
+4
+00:00:10,300 --> 00:00:12,860
+Like a bus timetable that decides my salary.
+
+5
+00:00:13,100 --> 00:00:15,540
+Then why do it on the last evening?
+
+6
+00:00:15,800 --> 00:00:27,220
+Look for three things. An in time with no out time. An absent mark with no leave or holiday. And a day with fewer hours than your shift. Check every Friday, while you remember the day.
+
+7
+00:00:27,467 --> 00:00:30,427
+Friday me remembers Monday. Month end me remembers nothing.
+
+8
+00:00:30,667 --> 00:00:32,987
+I've met month end you. She's scary.
+
+9
+00:00:33,333 --> 00:00:38,393
+WorkPulse scans this month and shows each problem day, with what's wrong written beside it.
+
+10
+00:00:38,633 --> 00:00:42,553
+Open that day's timesheet, and your own logs tell you where you really were.
+
+11
+00:00:42,800 --> 00:00:51,120
+Make next Friday easy. Get WorkPulse. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

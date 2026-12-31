@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,433
+How detailed should a timesheet be? About this much, a clear line per block.
+
+2
+00:00:04,800 --> 00:00:08,300
+Yesterday I wrote one word. Today I wrote my childhood.
+
+3
+00:00:08,540 --> 00:00:09,800
+What did the client need to know?
+
+4
+00:00:10,067 --> 00:00:11,687
+That I fixed the billing printer.
+
+5
+00:00:11,933 --> 00:00:13,513
+Then why is the printer's smell in there?
+
+6
+00:00:13,767 --> 00:00:25,147
+One line for each task, saying the project and what changed. Skip the minute by minute diary. If your company or client wants more, their rule wins, so ask once and stick to it.
+
+7
+00:00:25,400 --> 00:00:27,060
+The smell was important to me.
+
+8
+00:00:27,300 --> 00:00:29,200
+Tell the printer. Not the invoice.
+
+9
+00:00:29,567 --> 00:00:34,727
+WorkPulse can show one row per job or one per task, whichever your reader needs.
+
+10
+00:00:34,967 --> 00:00:39,467
+Short hourly answers keep each line small, because you write it while it's fresh.
+
+11
+00:00:39,733 --> 00:00:48,173
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

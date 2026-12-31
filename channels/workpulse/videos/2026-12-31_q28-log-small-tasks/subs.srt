@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,073
+Small tasks add up. Here they sit in rows instead of vanishing into miscellaneous.
+
+2
+00:00:05,433 --> 00:00:08,253
+Look. My whole Wednesday in one word. Miscellaneous.
+
+3
+00:00:08,500 --> 00:00:10,220
+Is that a project or a cry for help?
+
+4
+00:00:10,467 --> 00:00:13,887
+I reset passwords, renamed files, answered the client twice.
+
+5
+00:00:14,133 --> 00:00:15,693
+Then say that. Those are things.
+
+6
+00:00:15,933 --> 00:00:25,953
+Batch the little ones by project. Client support, two replies and one password reset. It takes ten seconds, and nobody has to guess what you were doing all Wednesday.
+
+7
+00:00:26,200 --> 00:00:28,760
+And the fifteen minutes finding the file I renamed?
+
+8
+00:00:29,000 --> 00:00:32,200
+That one we call research. No, joking. Write file cleanup.
+
+9
+00:00:32,567 --> 00:00:36,807
+WorkPulse catches small jobs hourly, while you can still list all of them.
+
+10
+00:00:37,047 --> 00:00:41,187
+At day end you can show one row per job, so the crumbs land together.
+
+11
+00:00:41,433 --> 00:00:49,873
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

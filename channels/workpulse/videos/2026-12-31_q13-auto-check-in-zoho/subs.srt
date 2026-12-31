@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,733
+Looking for Zoho People auto check in? This one reminds you, and nothing happens until you click.
+
+2
+00:00:06,100 --> 00:00:08,820
+I want my laptop to check in at nine by itself.
+
+3
+00:00:09,060 --> 00:00:10,100
+And where will you be at nine?
+
+4
+00:00:10,367 --> 00:00:11,807
+Right here. Horizontal.
+
+5
+00:00:12,067 --> 00:00:14,447
+That's not a reminder. That's a lie with a timer.
+
+6
+00:00:14,700 --> 00:00:25,960
+Attendance should say when you really started. So don't look for a robot. Set a reminder, then press the button when you're working. If your company has another method, or you keep missing it, ask HR.
+
+7
+00:00:26,200 --> 00:00:28,600
+So I have to be awake for my own attendance?
+
+8
+00:00:28,867 --> 00:00:30,727
+Painful rule. Most people survive it.
+
+9
+00:00:31,067 --> 00:00:35,667
+WorkPulse shows a card if there's no check in, and opens Zoho People for you.
+
+10
+00:00:35,907 --> 00:00:41,567
+It never checks in without your click. Forgot anyway? The day is listed so you can ask properly.
+
+11
+00:00:41,833 --> 00:00:50,273
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

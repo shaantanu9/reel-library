@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,673
+Before leave, hand over your work from a list of what you touched.
+
+2
+00:00:04,033 --> 00:00:06,873
+They're calling. Where's the server file? What's the password?
+
+3
+00:00:07,133 --> 00:00:08,713
+Did you tell anyone before you flew?
+
+4
+00:00:08,967 --> 00:00:11,067
+I said, don't worry, it's all in my head.
+
+5
+00:00:11,307 --> 00:00:12,367
+Your head is on a beach.
+
+6
+00:00:12,633 --> 00:00:24,133
+For every open task write four things, where it is, what happens next, where the file lives, and who covers it. Never put passwords in that note. Use your company's safe way to share access.
+
+7
+00:00:24,400 --> 00:00:26,360
+So future holidays could be quiet.
+
+8
+00:00:26,600 --> 00:00:30,000
+So quiet that you'll finally hear the waves complaining about you.
+
+9
+00:00:30,367 --> 00:00:35,287
+WorkPulse's logged days show what you really worked on, so nothing open gets missed.
+
+10
+00:00:35,527 --> 00:00:39,807
+Keep answering the card, and your next handover is half written before you pack.
+
+11
+00:00:40,067 --> 00:00:47,707
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

@@ -1,0 +1,39 @@
+1
+00:00:00,133 --> 00:00:04,833
+Need to check in on Zoho People? This reminder opens it, and you press the button.
+
+2
+00:00:05,200 --> 00:00:07,720
+I tapped my card at the door. Am I checked in?
+
+3
+00:00:07,967 --> 00:00:10,507
+The door knows you're inside. Does your attendance know?
+
+4
+00:00:10,747 --> 00:00:11,907
+Is there a second thing?
+
+5
+00:00:12,167 --> 00:00:15,587
+In many offices, yes. Ask before you find out on payday.
+
+6
+00:00:15,833 --> 00:00:25,373
+In Zoho People, look for the Check in button near the top or under Attendance. Press it when you start, and Check out when you stop. Then glance at the time it recorded.
+
+7
+00:00:25,633 --> 00:00:27,813
+So two presses a day, and one quick look.
+
+8
+00:00:28,167 --> 00:00:33,167
+If there's no check in yet, WorkPulse reminds you and opens Zoho. You do the clicking.
+
+9
+00:00:33,407 --> 00:00:37,427
+At the end of the day, the wrap up offers check out, so it isn't left behind.
+
+10
+00:00:37,667 --> 00:00:45,307
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

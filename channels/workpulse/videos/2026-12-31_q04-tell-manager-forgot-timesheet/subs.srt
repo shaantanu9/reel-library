@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,213
+Forgot your timesheet and need to tell your manager? Send it with your real days beside you.
+
+2
+00:00:05,567 --> 00:00:09,007
+Listen. Dear Sir, due to an unexpected chain of events.
+
+3
+00:00:09,247 --> 00:00:10,187
+What chain of events?
+
+4
+00:00:10,427 --> 00:00:11,147
+I forgot.
+
+5
+00:00:11,400 --> 00:00:12,860
+Then write that. In nicer shoes.
+
+6
+00:00:13,100 --> 00:00:22,280
+Try this. I missed my timesheet for Monday to Wednesday. I'll fill it by two today. Do you need to reopen it for me? Four short sentences, no drama.
+
+7
+00:00:22,533 --> 00:00:26,173
+No story about your router. Your manager has heard the router one.
+
+8
+00:00:26,433 --> 00:00:28,193
+That was going to be paragraph two.
+
+9
+00:00:28,533 --> 00:00:33,073
+WorkPulse has a close your day screen, so tomorrow's slip is caught before you leave.
+
+10
+00:00:33,313 --> 00:00:37,693
+And it asks what you did each hour, so your dates have real work beside them.
+
+11
+00:00:37,933 --> 00:00:46,493
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

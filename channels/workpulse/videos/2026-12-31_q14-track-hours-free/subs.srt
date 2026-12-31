@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,813
+Your work hours, tracked free, and laid out as a day you can read.
+
+2
+00:00:04,167 --> 00:00:06,127
+In my day, we tracked hours with a pencil.
+
+3
+00:00:06,367 --> 00:00:07,127
+And did it work?
+
+4
+00:00:07,367 --> 00:00:08,987
+Until my grandson took the pencil.
+
+5
+00:00:09,233 --> 00:00:11,373
+I have three apps. I open none of them.
+
+6
+00:00:11,633 --> 00:00:21,313
+The free way is simple. Write when you start, when you stop, and one line for each task. The hard part isn't the tool, it's remembering. So pick something that comes to you.
+
+7
+00:00:21,567 --> 00:00:23,527
+So the pencil needed to tap your shoulder.
+
+8
+00:00:23,767 --> 00:00:26,707
+A pencil that taps. Take my money. Actually, don't.
+
+9
+00:00:27,067 --> 00:00:31,587
+WorkPulse taps you once an hour with a question. It's free and open source.
+
+10
+00:00:31,827 --> 00:00:36,587
+The answers become time logs, with no account, and your log stays in your browser.
+
+11
+00:00:36,833 --> 00:00:45,393
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

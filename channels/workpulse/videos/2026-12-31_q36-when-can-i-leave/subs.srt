@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,693
+When can you leave work today? Start from the time you really came in.
+
+2
+00:00:04,033 --> 00:00:06,293
+Can I go now? I've been here forever.
+
+3
+00:00:06,533 --> 00:00:07,433
+When did you come in?
+
+4
+00:00:07,700 --> 00:00:09,200
+Morning. Somewhere in the morning.
+
+5
+00:00:09,440 --> 00:00:10,580
+That's a mood, not a time.
+
+6
+00:00:10,833 --> 00:00:21,093
+Look at your check in time, then add the hours your company asks for. Find out if lunch counts. If you're not sure, ask HR once, and write the answer somewhere you'll see it.
+
+7
+00:00:21,333 --> 00:00:24,513
+Lunch might not count? I've had very long lunches.
+
+8
+00:00:24,767 --> 00:00:26,767
+Then you'll be keeping the lights company tonight.
+
+9
+00:00:27,133 --> 00:00:32,173
+WorkPulse shows attendance for the day, from check in to check out, next to what you logged.
+
+10
+00:00:32,413 --> 00:00:36,333
+At close, it lays out your day and offers check out, so leaving is tidy.
+
+11
+00:00:36,600 --> 00:00:44,240
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

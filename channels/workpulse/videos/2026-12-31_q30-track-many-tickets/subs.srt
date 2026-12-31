@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,993
+Many tickets, one day, and the hours land against the right job.
+
+2
+00:00:04,333 --> 00:00:08,113
+I touched nine tickets. I'll just divide eight hours by nine.
+
+3
+00:00:08,367 --> 00:00:10,647
+Fifty three minutes each? Even the typo?
+
+4
+00:00:10,900 --> 00:00:14,100
+The typo gets the same respect as the database.
+
+5
+00:00:14,367 --> 00:00:16,087
+Fair to the typo. Not true.
+
+6
+00:00:16,333 --> 00:00:26,013
+Each time you switch, write the new ticket number with the time. That's all. At the end of the day, add them up per ticket. Real numbers will help your next estimate too.
+
+7
+00:00:26,267 --> 00:00:30,147
+So the database took four hours, and the typo, five minutes.
+
+8
+00:00:30,400 --> 00:00:31,800
+The typo can cope with that.
+
+9
+00:00:32,167 --> 00:00:36,867
+WorkPulse suggests your recent tickets on the card, so switching costs one press.
+
+10
+00:00:37,107 --> 00:00:41,227
+The review screen offers one row per task, with totals you can correct.
+
+11
+00:00:41,467 --> 00:00:49,687
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

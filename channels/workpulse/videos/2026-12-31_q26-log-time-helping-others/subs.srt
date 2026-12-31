@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,313
+Time spent helping others deserves a line. Write who, what, and you're done.
+
+2
+00:00:04,667 --> 00:00:06,187
+Two minutes? My build is broken.
+
+3
+00:00:06,433 --> 00:00:08,873
+That's what you said at ten, at noon, and at three.
+
+4
+00:00:09,113 --> 00:00:10,293
+And you fixed it every time.
+
+5
+00:00:10,533 --> 00:00:12,853
+So where does my afternoon go on the timesheet?
+
+6
+00:00:13,100 --> 00:00:22,680
+Write it plainly. Helped Yash fix the build, billing project, forty minutes. It shows where your day went, and it shows your manager which things keep breaking for people.
+
+7
+00:00:22,933 --> 00:00:26,213
+Wait. Are you telling me your timesheet will actually say my name?
+
+8
+00:00:26,467 --> 00:00:28,927
+Every time. You're my most documented bug.
+
+9
+00:00:29,267 --> 00:00:33,767
+When the hourly card appears, type who you helped before the next person arrives.
+
+10
+00:00:34,007 --> 00:00:38,767
+At day end you can see those lines listed, and bring the good ones to your next review.
+
+11
+00:00:39,033 --> 00:00:46,673
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:05,533
+Developers can track time without leaving the flow. One card, ticket already suggested.
+
+2
+00:00:05,900 --> 00:00:09,600
+The bug is dead! I've been hunting that little monster for ages.
+
+3
+00:00:09,840 --> 00:00:10,700
+Nice. How long?
+
+4
+00:00:10,967 --> 00:00:12,447
+Since before the sun did that.
+
+5
+00:00:12,700 --> 00:00:14,780
+Your timesheet doesn't accept sun positions.
+
+6
+00:00:15,033 --> 00:00:26,273
+Put the ticket number in your commit messages. Then the history tells you what you touched and when. Add one short note for the dead ends, because commits never show the three hours you spent being wrong.
+
+7
+00:00:26,533 --> 00:00:30,273
+Those three hours were my finest work. Nobody will ever know.
+
+8
+00:00:30,533 --> 00:00:31,633
+Then log them with pride.
+
+9
+00:00:32,000 --> 00:00:36,520
+WorkPulse suggests recent tasks on its card, so one press can fill the line.
+
+10
+00:00:36,760 --> 00:00:41,760
+By evening the hours sit in rows against their jobs, ready for you to check and copy.
+
+11
+00:00:42,000 --> 00:00:50,560
+Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

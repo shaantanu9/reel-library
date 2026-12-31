@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:03,513
+Time tracking here means you type what you did. You write the line.
+
+2
+00:00:03,867 --> 00:00:06,607
+They want time tracking. Are they watching me eat?
+
+3
+00:00:06,867 --> 00:00:08,427
+Do you eat in interesting ways?
+
+4
+00:00:08,667 --> 00:00:10,107
+I eat with both hands.
+
+5
+00:00:10,367 --> 00:00:12,587
+Then find out what the tool actually records.
+
+6
+00:00:12,833 --> 00:00:24,133
+Ask two questions. What does it record, and who can see it? Writing your own hours is one thing. Screenshots and activity monitoring are another. Your company should tell you, so ask HR.
+
+7
+00:00:24,400 --> 00:00:26,200
+What if the answer is, everything?
+
+8
+00:00:26,467 --> 00:00:28,867
+Then you'll eat with one hand and read the policy.
+
+9
+00:00:29,233 --> 00:00:33,373
+WorkPulse just asks a question, and you decide what goes in the answer.
+
+10
+00:00:33,613 --> 00:00:37,733
+It takes no screenshots of your screen, and your log stays in your browser.
+
+11
+00:00:38,000 --> 00:00:46,440
+One line an hour, and the week writes itself. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome. It's free.

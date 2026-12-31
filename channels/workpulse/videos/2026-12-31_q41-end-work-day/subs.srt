@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,733
+End your work day properly, with today listed and tomorrow's first task chosen.
+
+2
+00:00:05,100 --> 00:00:07,500
+Madam, you left, then came back. Three times.
+
+3
+00:00:07,767 --> 00:00:11,287
+First the charger, then an email, then I forgot if I checked out.
+
+4
+00:00:11,533 --> 00:00:13,613
+I close this gate the same way every night.
+
+5
+00:00:13,853 --> 00:00:14,313
+How?
+
+6
+00:00:14,567 --> 00:00:23,647
+Make a small closing routine in the same order. Write what's done and what's left, choose tomorrow's first task, check out, and only then close the lid.
+
+7
+00:00:23,900 --> 00:00:28,200
+Lock, light, gate. No thinking. In nine years, I never came back for the gate.
+
+8
+00:00:28,467 --> 00:00:31,167
+Done, left, tomorrow, check out. I can chant that.
+
+9
+00:00:31,533 --> 00:00:35,653
+WorkPulse puts a close your day card up, with today's work already listed.
+
+10
+00:00:35,893 --> 00:00:39,993
+From there you can review and copy the timesheet before you even stand up.
+
+11
+00:00:40,233 --> 00:00:47,873
+Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

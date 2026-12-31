@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:04,273
+Log meeting time like this, with its own row, its times and one outcome.
+
+2
+00:00:04,633 --> 00:00:07,633
+I was in meetings all day. Where do those hours go?
+
+3
+00:00:07,873 --> 00:00:08,993
+What did you write last week?
+
+4
+00:00:09,233 --> 00:00:10,893
+I hid them inside development.
+
+5
+00:00:11,133 --> 00:00:13,473
+All five? Development must be very chatty.
+
+6
+00:00:13,733 --> 00:00:23,693
+Give a meeting its own row. Put the times, the project it served, and one outcome, such as agreed on the new delivery date. If it had no outcome, that's worth knowing too.
+
+7
+00:00:23,933 --> 00:00:27,353
+The Thursday one had no outcome at all. Just biscuits.
+
+8
+00:00:27,600 --> 00:00:29,800
+Then log the meeting. Leave the biscuits.
+
+9
+00:00:30,167 --> 00:00:35,307
+WorkPulse rows can sit under a meetings job, with their start and end times you can edit.
+
+10
+00:00:35,547 --> 00:00:39,927
+If a call ate your hour, say so on the card while you remember who said what.
+
+11
+00:00:40,167 --> 00:00:48,387
+Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.
