@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "relog-2026-12-31-q35-remember-take-lunch",
+  "channel": "relog",
+  "title": "How do I remember to take my lunch?",
+  "language": "en",
+  "created": "2026-12-31T10:41:24+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5fef43190637a72d3db50ba57a6a676aa73bf217cabaa1ef1439087aefbf2761",
+    "bytes": 11402781,
+    "duration_s": 45.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Pack it the night before and put your keys with it in the fridge, so you cannot leave without opening the door. Set a reminder for the minute before you go.\n\nThis video answers: forgot lunch at home, lunch reminder, forgot my lunch at home.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    },
+    "youtube": {
+      "title": "How do I remember to take my lunch?",
+      "description": "Pack it the night before and put your keys with it in the fridge, so you cannot leave without opening the door. Set a reminder for the minute before you go.\n\nThis video answers: forgot lunch at home, lunch reminder, forgot my lunch at home.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\nWebsite: https://relog.myind.ai\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#habits",
+    "#habittracker",
+    "#reminder",
+    "#productivity",
+    "#routine",
+    "#relog"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://relog.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "relog-2026-12-31-q28-how-many-habits",
+  "channel": "relog",
+  "title": "How many habits should I start at once?",
+  "language": "en",
+  "created": "2026-12-31T10:41:11+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a31f4baa0fb53e703e35275bbdfeb521353c281b5a81080f9dd5e6bc2e119a6c",
+    "bytes": 11756066,
+    "duration_s": 46.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "One or two is a sensible start. Add the next when the first mostly happens without a fight. There is no strict rule.\n\nThis video answers: how many habits should you build at once, how many habits to start at once, too many habits, how many habits can you start at once.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    },
+    "youtube": {
+      "title": "How many habits should I start at once?",
+      "description": "One or two is a sensible start. Add the next when the first mostly happens without a fight. There is no strict rule.\n\nThis video answers: how many habits should you build at once, how many habits to start at once, too many habits, how many habits can you start at once.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\nWebsite: https://relog.myind.ai\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#habits",
+    "#habittracker",
+    "#reminder",
+    "#productivity",
+    "#routine",
+    "#relog"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://relog.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "relog-2026-12-31-q17-photo-habit-tracker",
+  "channel": "relog",
+  "title": "What is a photo habit tracker?",
+  "language": "en",
+  "created": "2026-12-31T10:40:44+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "91d2bc6c20521cf5ff1ac3974d54f561aea16794433b85ee20eaeba27f7d9eba",
+    "bytes": 12430278,
+    "duration_s": 49.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "It is a habit tracker where you close a task by taking a picture instead of ticking a box. It proves a photo was taken, not that the thing was really done.\n\nThis video answers: photo habit tracker, photo habit tracker app, app to track daily habits.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    },
+    "youtube": {
+      "title": "What is a photo habit tracker?",
+      "description": "It is a habit tracker where you close a task by taking a picture instead of ticking a box. It proves a photo was taken, not that the thing was really done.\n\nThis video answers: photo habit tracker, photo habit tracker app, app to track daily habits.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\nWebsite: https://relog.myind.ai\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#habits",
+    "#habittracker",
+    "#reminder",
+    "#productivity",
+    "#routine",
+    "#relog"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://relog.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

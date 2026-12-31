@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "relog-2026-12-31-q22-consistent-disciplined",
+  "channel": "relog",
+  "title": "How do I be consistent and disciplined in life?",
+  "language": "en",
+  "created": "2026-12-31T10:40:54+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "78a7d30396a4c74e31ae0871842f72879427eefc1915cabd32fe93a7c2b82ee0",
+    "bytes": 12486772,
+    "duration_s": 49.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Discipline is easier when choices are made in advance. Pick a few actions, give each a time and place, and return quickly after a miss.\n\nThis video answers: how to be consistent and disciplined in life, how to be disciplined, self discipline habits.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    },
+    "youtube": {
+      "title": "How do I be consistent and disciplined in life?",
+      "description": "Discipline is easier when choices are made in advance. Pick a few actions, give each a time and place, and return quickly after a miss.\n\nThis video answers: how to be consistent and disciplined in life, how to be disciplined, self discipline habits.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\nWebsite: https://relog.myind.ai\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#habits",
+    "#habittracker",
+    "#reminder",
+    "#productivity",
+    "#routine",
+    "#relog"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://relog.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

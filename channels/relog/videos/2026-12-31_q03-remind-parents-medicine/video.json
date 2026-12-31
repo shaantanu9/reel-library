@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "relog-2026-12-31-q03-remind-parents-medicine",
+  "channel": "relog",
+  "title": "How do I remind my parents to take medicine?",
+  "language": "en",
+  "created": "2026-12-31T10:40:19+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fe932b2336898b1a0047226a9df6779769ad8ea3d2045da4f9009f0be542ffb4",
+    "bytes": 13567975,
+    "duration_s": 54.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Agree on one time with them, set the reminder on their own phone, and ask a kind question instead of nagging. Let their doctor or pharmacist decide anything about doses. Relog does not send you their record.\n\nThis video answers: how to remind elderly to take medication, how to help seniors remember to take medications, best ways to remind elderly to take medication.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    },
+    "youtube": {
+      "title": "How do I remind my parents to take medicine?",
+      "description": "Agree on one time with them, set the reminder on their own phone, and ask a kind question instead of nagging. Let their doctor or pharmacist decide anything about doses. Relog does not send you their record.\n\nThis video answers: how to remind elderly to take medication, how to help seniors remember to take medications, best ways to remind elderly to take medication.\n\nGet Relog: https://apps.apple.com/app/id6805074482\n1. Search “Relog photo proof” on the App Store\n2. Tap Get\n3. Set one reminder and take the photo\nCost: Free. No account. iPhone. Needs: iPhone with iOS 13 or later.\n\nMade by the makers of Relog. Cartoon, computer voice.\n\nWebsite: https://relog.myind.ai\n\n#shorts #habits #habittracker #reminder #productivity #routine #relog"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#habits",
+    "#habittracker",
+    "#reminder",
+    "#productivity",
+    "#routine",
+    "#relog"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://relog.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}
