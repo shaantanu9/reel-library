@@ -15,37 +15,37 @@ And what happens when software reads it?
 It admires the stars?
 
 5
-00:00:13,533 --> 00:00:16,933
+00:00:13,633 --> 00:00:17,013
 Stars are pictures. It may read your columns in a strange order.
 
 6
-00:00:17,200 --> 00:00:20,600
+00:00:17,267 --> 00:00:20,667
 The system files your resume so a recruiter can search and sort.
 
 7
-00:00:20,867 --> 00:00:25,087
+00:00:21,033 --> 00:00:25,253
 Use headings like Experience and Skills. Write the skill, skip the stars.
 
 8
-00:00:25,333 --> 00:00:27,513
+00:00:25,500 --> 00:00:27,680
 Goodbye, five star communication.
 
 9
-00:00:27,767 --> 00:00:31,807
+00:00:27,933 --> 00:00:31,973
 Try copying your resume into a plain note. If it reads well, good sign.
 
 10
-00:00:32,167 --> 00:00:34,987
+00:00:32,333 --> 00:00:35,153
 Next, paste a job link into Kaabil and run the check.
 
 11
-00:00:35,227 --> 00:00:38,847
+00:00:35,400 --> 00:00:39,020
 You see the job's skills, marked as found or missing in your resume.
 
 12
-00:00:39,087 --> 00:00:42,447
+00:00:39,267 --> 00:00:42,627
 Fix the honest gaps, tailor that copy, and note where you sent it.
 
 13
-00:00:42,700 --> 00:00:50,780
+00:00:42,967 --> 00:00:51,047
 Do one job properly today, with Kaabil AI. It's free to start, on iPhone and on the web. Search Kaabil AI on the App Store, and tap Get.
