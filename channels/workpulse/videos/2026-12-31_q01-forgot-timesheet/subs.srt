@@ -7,37 +7,37 @@ Forgot to fill your timesheet? This one was written during the day, one line at 
 Friday, six o'clock. Where's your timesheet?
 
 3
-00:00:07,500 --> 00:00:08,940
+00:00:07,500 --> 00:00:08,640
 What did I do on Tuesday?
 
 4
-00:00:09,200 --> 00:00:09,980
+00:00:09,000 --> 00:00:09,780
 You're asking me?
 
 5
-00:00:10,233 --> 00:00:12,593
+00:00:10,033 --> 00:00:11,873
 I was busy. I was definitely busy.
 
 6
-00:00:12,833 --> 00:00:21,913
+00:00:12,233 --> 00:00:21,313
 Memory won't help. Open your calendar, your sent messages and your tickets. They all have times on them. Write the big blocks first, then fill the gaps.
 
 7
-00:00:22,167 --> 00:00:25,207
+00:00:21,567 --> 00:00:24,027
 One hour of guessing, for a week I already worked.
 
 8
-00:00:25,567 --> 00:00:30,447
+00:00:24,367 --> 00:00:29,247
 Next week, let WorkPulse ask. One small card an hour. One line, and you're back.
 
 9
-00:00:30,687 --> 00:00:36,887
+00:00:29,500 --> 00:00:35,700
 By evening it's a timesheet. Copy it into Zoho People, or switch on Time Logs mode to send it.
 
 10
-00:00:37,127 --> 00:00:41,847
+00:00:35,967 --> 00:00:40,687
 It also names days with a missing check out. And your log stays in your own browser.
 
 11
-00:00:42,100 --> 00:00:49,740
+00:00:41,033 --> 00:00:48,673
 Let WorkPulse remember your day. It's free. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

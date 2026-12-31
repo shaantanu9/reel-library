@@ -1,43 +1,43 @@
 1
-00:00:00,133 --> 00:00:05,573
+00:00:00,133 --> 00:00:05,553
 Attendance regularization sounds scary. On screen it's just a short list of days to correct.
 
 2
-00:00:05,933 --> 00:00:09,213
+00:00:05,900 --> 00:00:08,900
 HR says I need to regularise. Am I irregular?
 
 3
-00:00:09,467 --> 00:00:10,827
+00:00:09,167 --> 00:00:11,107
 You? Very. Your attendance too.
 
 4
-00:00:11,067 --> 00:00:12,107
+00:00:11,367 --> 00:00:12,167
 Is it a punishment?
 
 5
-00:00:12,367 --> 00:00:15,167
+00:00:12,433 --> 00:00:15,393
 It's a correction. You're telling the record what really happened.
 
 6
-00:00:15,433 --> 00:00:26,513
+00:00:15,733 --> 00:00:26,833
 Say you were at work, but the system shows no check out, or marks you absent. You send a request with the date, the right time and a reason. Someone approves it. Companies set limits, so do it soon.
 
 7
-00:00:26,767 --> 00:00:29,127
+00:00:27,100 --> 00:00:29,220
 So it's an eraser with a manager attached.
 
 8
-00:00:29,367 --> 00:00:32,127
+00:00:29,567 --> 00:00:32,307
 Best definition I've heard. Don't write it in the email.
 
 9
-00:00:32,467 --> 00:00:37,607
+00:00:32,667 --> 00:00:37,807
 WorkPulse shows missing punches, absent marks and short days in one place for this month.
 
 10
-00:00:37,847 --> 00:00:42,467
+00:00:38,067 --> 00:00:42,687
 Your hourly logs sit beside them, so you can remember what that day was.
 
 11
-00:00:42,733 --> 00:00:51,273
+00:00:43,033 --> 00:00:51,593
 Try WorkPulse for one day. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.

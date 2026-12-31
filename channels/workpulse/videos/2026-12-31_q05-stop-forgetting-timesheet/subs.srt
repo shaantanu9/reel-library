@@ -3,41 +3,41 @@
 To stop forgetting your timesheet, let a small card ask you once an hour.
 
 2
-00:00:04,333 --> 00:00:06,613
+00:00:04,333 --> 00:00:06,353
 Your office sent you another timesheet email?
 
 3
-00:00:06,853 --> 00:00:07,553
+00:00:06,600 --> 00:00:07,300
 How do you know?
 
 4
-00:00:07,800 --> 00:00:10,140
+00:00:07,567 --> 00:00:09,827
 You say sorry to your laptop every Friday.
 
 5
-00:00:10,400 --> 00:00:12,280
+00:00:10,067 --> 00:00:11,987
 I set an alarm. I snooze the alarm.
 
 6
-00:00:12,533 --> 00:00:24,233
+00:00:12,333 --> 00:00:24,033
 Don't rely on willpower. Tie the timesheet to something you never skip, like closing your laptop. No lid down until the day is written. And jot one line after each task, while it's fresh.
 
 7
-00:00:24,500 --> 00:00:26,320
+00:00:24,300 --> 00:00:26,000
 That's how you learned to brush before bed.
 
 8
-00:00:26,567 --> 00:00:29,167
+00:00:26,367 --> 00:00:28,967
 You also took my tablet away until it was done.
 
 9
-00:00:29,533 --> 00:00:35,113
+00:00:29,333 --> 00:00:34,913
 WorkPulse puts the question on your screen each hour, and you answer in one line, then carry on.
 
 10
-00:00:35,353 --> 00:00:39,533
+00:00:35,167 --> 00:00:39,347
 Before you leave, it shows what you logged, so the laptop rule takes a minute.
 
 11
-00:00:39,800 --> 00:00:48,020
+00:00:39,700 --> 00:00:47,920
 Get WorkPulse today. It's free, with no account. Search WorkPulse for Zoho People in the Chrome Web Store, and press Add to Chrome.
