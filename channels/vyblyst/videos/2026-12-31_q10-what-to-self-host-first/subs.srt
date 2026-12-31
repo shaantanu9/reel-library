@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,693
+Your first self hosted app should be something small that can break safely. Search this directory for ideas by tag.
+
+2
+00:00:07,033 --> 00:00:11,033
+Tonight I start self hosting. First my own email, then passwords!
+
+3
+00:00:11,300 --> 00:00:12,800
+That is learning to swim in a flood.
+
+4
+00:00:13,067 --> 00:00:14,747
+I watched a whole video about it.
+
+5
+00:00:15,000 --> 00:00:17,420
+Choose something you can lose for a week without crying.
+
+6
+00:00:17,667 --> 00:00:21,747
+A recipe book. A bookmark saver. A reader for your favourite blogs.
+
+7
+00:00:22,000 --> 00:00:24,040
+And what do I learn from a recipe book?
+
+8
+00:00:24,300 --> 00:00:29,640
+Installing, updating, backing up and restoring. The same skills everything else needs.
+
+9
+00:00:29,900 --> 00:00:31,740
+So dal first, inbox later.
+
+10
+00:00:32,000 --> 00:00:34,820
+Dal first. Email maybe never, and that is allowed.
+
+11
+00:00:35,167 --> 00:00:40,227
+On Vyblyst, filter the directory by tag and open a few small projects to read about.
+
+12
+00:00:40,467 --> 00:00:46,347
+Found two recipe or bookmark tools? Compare them side by side, then install only one tonight.
+
+13
+00:00:46,600 --> 00:00:52,800
+Open vyblyst.com today. It's free. Search for a tool, or press Submit Product to list your own.

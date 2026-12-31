@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:07,793
+Want a self hosted alternative to Google Photos? It exists, your pictures can live at home, and alternatives are browsable here.
+
+2
+00:00:08,133 --> 00:00:13,213
+Storage full again! Nineteen thousand photos, and half are your brother's feet.
+
+3
+00:00:13,467 --> 00:00:15,587
+The other half are your blurry sunsets, Dad.
+
+4
+00:00:15,833 --> 00:00:19,433
+I don't want to pay more every year. Can they stay in this house?
+
+5
+00:00:19,700 --> 00:00:23,980
+Yes. Run Immich on a computer that stays on. Your phone backs up to it.
+
+6
+00:00:24,233 --> 00:00:26,973
+Excellent. Then the photos are safe forever.
+
+7
+00:00:27,233 --> 00:00:30,373
+Not with one disk. If it dies, your sunsets die with it.
+
+8
+00:00:30,633 --> 00:00:34,533
+Keep a second copy on another disk, and ideally one outside the house.
+
+9
+00:00:34,900 --> 00:00:40,500
+Vyblyst has an alternatives page, so you can begin with one product and look sideways at others.
+
+10
+00:00:40,740 --> 00:00:45,640
+Filter by a tag like Docker, then open the source link and read how setup really works.
+
+11
+00:00:45,900 --> 00:00:51,380
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

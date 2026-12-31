@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,413
+Best free tools for developers? Depends on your daily jobs, and here you can search them by stack.
+
+2
+00:00:05,767 --> 00:00:08,827
+I installed forty free tools for my first project!
+
+3
+00:00:09,067 --> 00:00:10,967
+Nice. What does the project do?
+
+4
+00:00:11,233 --> 00:00:13,513
+It will be very well equipped when it exists.
+
+5
+00:00:13,767 --> 00:00:15,847
+Think of the jobs you do every single day.
+
+6
+00:00:16,100 --> 00:00:20,980
+Save versions, write code, test a request, peek at the database. One tool each.
+
+7
+00:00:21,233 --> 00:00:22,533
+And the other thirty six?
+
+8
+00:00:22,800 --> 00:00:25,400
+Add one only when something actually annoys you.
+
+9
+00:00:25,640 --> 00:00:26,920
+Your code annoys me.
+
+10
+00:00:27,167 --> 00:00:29,927
+There is no tool for that. There is only reading it.
+
+11
+00:00:30,167 --> 00:00:33,067
+Fine. I will open one editor and write one line.
+
+12
+00:00:33,433 --> 00:00:38,213
+Vyblyst is a directory with tags like Docker and Python, so filter to your stack.
+
+13
+00:00:38,453 --> 00:00:42,213
+When two tools do the same job, compare them side by side and keep one.
+
+14
+00:00:42,467 --> 00:00:48,667
+Open vyblyst.com today. It's free. Search for a tool, or press Submit Product to list your own.

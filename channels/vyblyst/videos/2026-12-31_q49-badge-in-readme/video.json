@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q49-badge-in-readme",
+  "channel": "vyblyst",
+  "title": "How do I add a badge to my README?",
+  "language": "en",
+  "created": "2026-12-31T10:34:48+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "56ca0fe5a1b5700c616324f9d7efb4a88938684c0fdac3fb71de3f857b7d875f",
+    "bytes": 13214046,
+    "duration_s": 51.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "In README.md, add an image inside a link using Markdown, with the badge image address and then the page address. On VybLyst, claim your listed open-source project to get its badge.\n\nThis video answers: add badge to readme, how to add badge to github readme, add badges to readme github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "How do I add a badge to my README?",
+      "description": "In README.md, add an image inside a link using Markdown, with the badge image address and then the page address. On VybLyst, claim your listed open-source project to get its badge.\n\nThis video answers: add badge to readme, how to add badge to github readme, add badges to readme github.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

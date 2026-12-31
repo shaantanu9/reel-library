@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q20-github-project-alive",
+  "channel": "vyblyst",
+  "title": "How do I know if a GitHub project is still alive?",
+  "language": "en",
+  "created": "2026-12-31T10:34:01+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6b0b3644ef4390d0b66998bdcfe8193e04a14a664d260d7306898c8381152f65",
+    "bytes": 13272158,
+    "duration_s": 51.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Check the date of the last commit and release, whether recent issues get replies, and whether the repository is marked archived. A quiet, finished tool can still be fine.\n\nThis video answers: github last commit, abandoned open source projects, github last commit date.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "How do I know if a GitHub project is still alive?",
+      "description": "Check the date of the last commit and release, whether recent issues get replies, and whether the repository is marked archived. A quiet, finished tool can still be fine.\n\nThis video answers: github last commit, abandoned open source projects, github last commit date.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

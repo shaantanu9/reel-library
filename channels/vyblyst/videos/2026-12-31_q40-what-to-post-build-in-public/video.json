@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q40-what-to-post-build-in-public",
+  "channel": "vyblyst",
+  "title": "What do I post when building in public?",
+  "language": "en",
+  "created": "2026-12-31T10:34:30+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5e6a2c4e48ee2d3ba0b09415f609328d93f4dd3972c4d3292cbc4b09a83bb174",
+    "bytes": 13248649,
+    "duration_s": 50.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Post one small true thing at a time, a fix with a before and after, a question you are stuck on, something a user said with permission, or a lesson from a mistake.\n\nThis video answers: build in public examples, founder content ideas, how to build in public, founder post ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "What do I post when building in public?",
+      "description": "Post one small true thing at a time, a fix with a before and after, a question you are stuck on, something a user said with permission, or a lesson from a mistake.\n\nThis video answers: build in public examples, founder content ideas, how to build in public, founder post ideas.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

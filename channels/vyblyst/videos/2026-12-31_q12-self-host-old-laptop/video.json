@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q12-self-host-old-laptop",
+  "channel": "vyblyst",
+  "title": "Can I self host on an old laptop?",
+  "language": "en",
+  "created": "2026-12-31T10:33:49+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "23cb6e6676ef54080286435ad3d350962b58d6a94b5ac394bcb3a225a9917ccd",
+    "bytes": 14000320,
+    "duration_s": 54.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Yes, for light jobs like file sync, notes or a music server. Put a current Linux on it, use a cable if you can, keep it cool and check the battery for swelling.\n\nThis video answers: self host on old laptop, old laptop home server, linux server old laptop, repurpose old laptop.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "Can I self host on an old laptop?",
+      "description": "Yes, for light jobs like file sync, notes or a music server. Put a current Linux on it, use a cable if you can, keep it cool and check the battery for swelling.\n\nThis video answers: self host on old laptop, old laptop home server, linux server old laptop, repurpose old laptop.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

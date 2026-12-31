@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q17-is-open-source-free",
+  "channel": "vyblyst",
+  "title": "Is open source really free?",
+  "language": "en",
+  "created": "2026-12-31T10:33:56+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "de8bd860b7a00b53238e8c3a537d1b5c8097ff43d885289eb631cb4834ca46cd",
+    "bytes": 12211713,
+    "duration_s": 47.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "The licence usually costs nothing. Running it can still cost you hosting, setup time and support, and some projects sell a hosted version to pay their bills.\n\nThis video answers: is open source really free, is open source free, open source cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "Is open source really free?",
+      "description": "The licence usually costs nothing. Running it can still cost you hosting, setup time and support, and some projects sell a hosted version to pay their bills.\n\nThis video answers: is open source really free, is open source free, open source cost.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

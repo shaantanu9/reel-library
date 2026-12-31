@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:07,253
+A self hosted alternative to Spotify? Honestly, only for music you own, and here you can search for such tools.
+
+2
+00:00:07,600 --> 00:00:11,880
+I am cancelling my music subscription. I will host every song myself!
+
+3
+00:00:12,133 --> 00:00:13,993
+Every song? From where, exactly?
+
+4
+00:00:14,233 --> 00:00:16,613
+Oh. I thought the server came with the songs.
+
+5
+00:00:16,867 --> 00:00:20,687
+It doesn't. Navidrome or Jellyfin only play files you already have.
+
+6
+00:00:20,933 --> 00:00:24,073
+I have three hundred of Dad's old discs in the shoe cupboard.
+
+7
+00:00:24,333 --> 00:00:28,473
+Then copy them to one folder, and stream your family's music anywhere at home.
+
+8
+00:00:28,733 --> 00:00:30,093
+What about the new songs?
+
+9
+00:00:30,333 --> 00:00:33,713
+Buy the ones you love, or keep a subscription. Both are fine.
+
+10
+00:00:34,067 --> 00:00:39,767
+Vyblyst is a directory of open source and self hosted projects, so search for a music server.
+
+11
+00:00:40,007 --> 00:00:43,947
+Then place two side by side and pick the one your family can actually work.
+
+12
+00:00:44,200 --> 00:00:51,180
+Your next tool may already be there. Open vyblyst.com, and search for the job you need done. It's free to browse.

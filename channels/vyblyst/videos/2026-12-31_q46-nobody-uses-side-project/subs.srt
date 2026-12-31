@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,453
+Nobody using your side project? Find out why first, then give it a page where searchers can look.
+
+2
+00:00:05,800 --> 00:00:09,880
+Eight months of weekends, and nobody uses my plant watering tracker.
+
+3
+00:00:10,133 --> 00:00:12,593
+I have thirty plants. Why am I not using it?
+
+4
+00:00:12,833 --> 00:00:13,793
+You never asked!
+
+5
+00:00:14,033 --> 00:00:15,453
+You never told. Give it here.
+
+6
+00:00:15,700 --> 00:00:19,920
+It wants an account, a garden name and my birth year, before one plant.
+
+7
+00:00:20,167 --> 00:00:21,947
+I thought that would be useful later.
+
+8
+00:00:22,200 --> 00:00:25,320
+Let me add one plant first. Ask questions afterwards.
+
+9
+00:00:25,567 --> 00:00:28,387
+Then watch four more people, and keep your mouth closed.
+
+10
+00:00:28,633 --> 00:00:30,633
+And if they don't care about plants at all?
+
+11
+00:00:30,900 --> 00:00:33,080
+Then that's an answer too. A useful one.
+
+12
+00:00:33,433 --> 00:00:37,693
+Once the first minute works, list it free on Vyblyst so people can find it.
+
+13
+00:00:37,933 --> 00:00:41,873
+Open source and listed? Claim it, and share each fix from your commits.
+
+14
+00:00:42,133 --> 00:00:48,153
+Look it up on Vyblyst. It's free to browse, on any phone or computer. The address is vyblyst.com.

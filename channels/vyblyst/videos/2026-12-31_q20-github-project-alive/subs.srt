@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,073
+Is that GitHub project still alive? Three dates tell you a lot. Find a tool here, then follow its source.
+
+2
+00:00:06,433 --> 00:00:10,673
+Found the perfect library! So many stars, I built the whole feature on it.
+
+3
+00:00:10,913 --> 00:00:11,993
+When was the last commit?
+
+4
+00:00:12,233 --> 00:00:16,573
+The top bug says any update, and the newest comment also says any update.
+
+5
+00:00:16,833 --> 00:00:19,593
+Stars are old applause. Look at what happened this year.
+
+6
+00:00:19,833 --> 00:00:23,553
+Recent commits, a recent release, and maintainers answering people.
+
+7
+00:00:23,800 --> 00:00:25,140
+What is that yellow banner?
+
+8
+00:00:25,400 --> 00:00:28,240
+Archived. The owner is saying no more changes.
+
+9
+00:00:28,500 --> 00:00:30,140
+And if it is quiet but works?
+
+10
+00:00:30,400 --> 00:00:33,940
+A small finished tool can be fine. Just know you may be on your own.
+
+11
+00:00:34,300 --> 00:00:38,400
+Most Vyblyst listings link to their source, so the dates are one tap away.
+
+12
+00:00:38,640 --> 00:00:44,060
+Weigh two candidates side by side, then check both repositories before you write any code.
+
+13
+00:00:44,300 --> 00:00:50,500
+Open vyblyst.com today. It's free. Search for a tool, or press Submit Product to list your own.

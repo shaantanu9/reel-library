@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,873
+Choosing a software license? Decide what strangers may do with your code, then look at how open projects tag theirs.
+
+2
+00:00:07,233 --> 00:00:11,093
+My code is public, so anyone can use it. Very generous of me.
+
+3
+00:00:11,333 --> 00:00:12,653
+Did you add a licence file?
+
+4
+00:00:12,900 --> 00:00:14,260
+No. Isn't public enough?
+
+5
+00:00:14,500 --> 00:00:17,840
+Without one, people mostly have no permission to reuse it.
+
+6
+00:00:18,100 --> 00:00:21,860
+MIT says do what you like, keep my name. Apache adds patent wording.
+
+7
+00:00:22,100 --> 00:00:23,840
+And if I want changes shared back?
+
+8
+00:00:24,100 --> 00:00:27,960
+Look at GPL. Passing on a changed version means passing on the code.
+
+9
+00:00:28,200 --> 00:00:30,160
+And if my office owns part of this?
+
+10
+00:00:30,400 --> 00:00:33,340
+Ask them, or a lawyer, before you publish anything.
+
+11
+00:00:33,700 --> 00:00:37,780
+On Vyblyst, tags such as MIT let you browse projects by what they carry.
+
+12
+00:00:38,020 --> 00:00:41,580
+Open a few with source links and see how their licence files are written.
+
+13
+00:00:41,833 --> 00:00:47,313
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

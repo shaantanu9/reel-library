@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,653
+Python tools on GitHub get easier to find when you narrow the search. You can also start from a Python tag like here.
+
+2
+00:00:07,000 --> 00:00:11,280
+I searched python on GitHub. I will finish reading in the year three thousand.
+
+3
+00:00:11,533 --> 00:00:13,073
+What do you actually want it to do?
+
+4
+00:00:13,333 --> 00:00:17,233
+Rename five hundred invoice files using the date inside each one.
+
+5
+00:00:17,500 --> 00:00:21,020
+Search for that. Say rename PDF by date, not python.
+
+6
+00:00:21,267 --> 00:00:25,827
+Then type language, colon, python. Add pushed, to keep recently updated ones.
+
+7
+00:00:26,067 --> 00:00:27,547
+And which of the results do I trust?
+
+8
+00:00:27,800 --> 00:00:30,960
+Open the README. Can you understand the example in a minute?
+
+9
+00:00:31,200 --> 00:00:34,780
+Then test on copies. Never your only five hundred invoices.
+
+10
+00:00:35,033 --> 00:00:37,153
+You saved my invoices before I lost them.
+
+11
+00:00:37,500 --> 00:00:41,840
+Vyblyst lets you browse the Python tag, with projects linked to their source.
+
+12
+00:00:42,080 --> 00:00:46,260
+Found two that sound right? Compare them side by side before you install anything.
+
+13
+00:00:46,500 --> 00:00:53,480
+Your next tool may already be there. Open vyblyst.com, and search for the job you need done. It's free to browse.

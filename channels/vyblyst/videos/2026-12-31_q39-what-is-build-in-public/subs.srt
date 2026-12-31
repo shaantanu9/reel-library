@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,613
+Build in public means letting people watch the work happen, including small updates from your own code.
+
+2
+00:00:05,967 --> 00:00:09,527
+Nobody sees my app until it is perfect. Two years, so far.
+
+3
+00:00:09,767 --> 00:00:12,247
+People stop and watch me at the wheel all day.
+
+4
+00:00:12,500 --> 00:00:13,920
+Even when the pot collapses?
+
+5
+00:00:14,167 --> 00:00:17,727
+Especially then. That's when they lean closer and ask what happened.
+
+6
+00:00:17,967 --> 00:00:21,067
+By the time the pot is dry, someone already wants it.
+
+7
+00:00:21,333 --> 00:00:24,173
+So I post what I made, what broke, what I learned.
+
+8
+00:00:24,433 --> 00:00:26,693
+Yes. Show the clay, not your bank password.
+
+9
+00:00:26,933 --> 00:00:28,173
+What if someone copies me?
+
+10
+00:00:28,433 --> 00:00:32,093
+They can copy a pot. Copying your customers' trust is harder.
+
+11
+00:00:32,333 --> 00:00:34,793
+Fine. Here is my very lumpy login screen.
+
+12
+00:00:35,133 --> 00:00:40,053
+On Vyblyst, claim your open source project and turn commits into public updates.
+
+13
+00:00:40,293 --> 00:00:44,873
+Not listed yet? Submit your GitHub link free first, and give your updates a home.
+
+14
+00:00:45,133 --> 00:00:50,613
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:05,333
+Free and open source mean different things. Here is how to tell, before you compare two tools.
+
+2
+00:00:05,700 --> 00:00:08,900
+Our free scanner app now wants money. It was free yesterday!
+
+3
+00:00:09,167 --> 00:00:12,227
+Free to use. Did anyone ever promise it would stay that way?
+
+4
+00:00:12,467 --> 00:00:14,627
+I thought free software belonged to all of us.
+
+5
+00:00:14,867 --> 00:00:17,467
+A free app is a free seat on someone else's scooter.
+
+6
+00:00:17,733 --> 00:00:21,213
+Open source hands you the manual and lets you rebuild the scooter.
+
+7
+00:00:21,467 --> 00:00:22,967
+So the owner can't take it back?
+
+8
+00:00:23,233 --> 00:00:28,713
+New versions can change. Code already released openly stays usable under that licence.
+
+9
+00:00:28,967 --> 00:00:31,087
+So I check for a licence, not a zero.
+
+10
+00:00:31,433 --> 00:00:36,233
+Vyblyst lists open source and self hosted tools, most with a link to the source.
+
+11
+00:00:36,473 --> 00:00:41,133
+Put two side by side, then open each licence before you decide which to depend on.
+
+12
+00:00:41,400 --> 00:00:48,180
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.

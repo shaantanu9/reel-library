@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:06,853
+Need an open source alternative to Microsoft Office? Yes, and you can search a big directory of open tools here.
+
+2
+00:00:07,200 --> 00:00:12,140
+New laptop, forty report cards, and the office program wants payment first.
+
+3
+00:00:12,400 --> 00:00:14,200
+What do you actually make in it, Teacher?
+
+4
+00:00:14,467 --> 00:00:18,527
+Marks in a sheet, letters to parents, and slides about the water cycle.
+
+5
+00:00:18,767 --> 00:00:22,027
+LibreOffice does all three. It is free and open source.
+
+6
+00:00:22,267 --> 00:00:26,027
+My marks sheet has formulas I built at midnight. What if they break?
+
+7
+00:00:26,267 --> 00:00:30,567
+Copy that exact file and open the copy. Check three totals by hand.
+
+8
+00:00:30,807 --> 00:00:32,087
+And the fancy headings?
+
+9
+00:00:32,333 --> 00:00:35,193
+Those may wobble a little. The water cycle will survive.
+
+10
+00:00:35,533 --> 00:00:41,073
+On Vyblyst, you can search open source and self hosted tools, and filter them by tags.
+
+11
+00:00:41,313 --> 00:00:46,573
+Torn between two? Put them side by side and read the differences before you install either one.
+
+12
+00:00:46,833 --> 00:00:53,613
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.

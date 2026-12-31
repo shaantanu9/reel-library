@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,133
+Too many subscriptions? List them, cut the unused ones, then look up alternatives for the ones that stay.
+
+2
+00:00:06,500 --> 00:00:09,980
+Why are we paying for a yoga app? Nobody here has bent since May.
+
+3
+00:00:10,233 --> 00:00:11,533
+I was going to start on Monday.
+
+4
+00:00:11,800 --> 00:00:13,180
+Which Monday, exactly?
+
+5
+00:00:13,433 --> 00:00:16,713
+Fine. Let's read the bank statement and the app store list together.
+
+6
+00:00:16,967 --> 00:00:19,427
+Next to each one, write when we last opened it.
+
+7
+00:00:19,667 --> 00:00:22,987
+Two music plans. Three cloud storages. I am a collector.
+
+8
+00:00:23,233 --> 00:00:27,613
+Cancel the unused today. Note the renewal date of anything you're unsure about.
+
+9
+00:00:27,853 --> 00:00:29,113
+And the ones we really use?
+
+10
+00:00:29,367 --> 00:00:31,247
+See if a free tool does that one job.
+
+11
+00:00:31,600 --> 00:00:35,740
+Vyblyst has an alternatives page to start that hunt from a product.
+
+12
+00:00:35,980 --> 00:00:40,680
+You can also search open source and self hosted projects and filter by tag.
+
+13
+00:00:40,933 --> 00:00:47,713
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.

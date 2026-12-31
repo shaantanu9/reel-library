@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:07,173
+Indie made tools are easier to spot this way. Start from a big product and browse the alternatives, or search the directory.
+
+2
+00:00:07,533 --> 00:00:12,093
+This giant app has two hundred buttons. I only rename my wildlife photos.
+
+3
+00:00:12,333 --> 00:00:16,313
+Some person, somewhere, built exactly that because it annoyed them too.
+
+4
+00:00:16,567 --> 00:00:17,927
+How do I find that person?
+
+5
+00:00:18,167 --> 00:00:21,807
+Search the job, not the brand. Say bulk rename photos.
+
+6
+00:00:22,067 --> 00:00:25,367
+Then see who made it, when it last changed, and how to reach them.
+
+7
+00:00:25,633 --> 00:00:28,293
+What if one person gets bored and disappears?
+
+8
+00:00:28,533 --> 00:00:33,453
+It happens. Keep your originals, and prefer tools that leave ordinary files.
+
+9
+00:00:33,693 --> 00:00:34,553
+And if I love it?
+
+10
+00:00:34,800 --> 00:00:37,720
+Tell them. A kind message is rare and very welcome.
+
+11
+00:00:38,067 --> 00:00:42,767
+On Vyblyst, search and filter open source and self hosted tools by tag.
+
+12
+00:00:43,007 --> 00:00:47,767
+Or open the alternatives page and follow a familiar product to smaller options.
+
+13
+00:00:48,033 --> 00:00:54,813
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.

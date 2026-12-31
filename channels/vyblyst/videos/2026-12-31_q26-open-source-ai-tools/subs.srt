@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,333
+AI tools that are open source can be inspected, and often run yourself. Search for them here.
+
+2
+00:00:05,700 --> 00:00:08,980
+You put my secret chutney recipe into that chatting computer?
+
+3
+00:00:09,233 --> 00:00:11,153
+I only asked it to fix the spelling, Nani.
+
+4
+00:00:11,400 --> 00:00:13,220
+And where did my chutney go after that?
+
+5
+00:00:13,467 --> 00:00:17,807
+To a company's computer. Some AI tools can run on your own machine instead.
+
+6
+00:00:18,067 --> 00:00:19,847
+So the chutney never leaves the house?
+
+7
+00:00:20,100 --> 00:00:24,360
+If the whole thing runs locally, yes. But check, because some still call home.
+
+8
+00:00:24,600 --> 00:00:27,700
+The code and the model can have different rules. Read both.
+
+9
+00:00:27,967 --> 00:00:29,647
+Will this old computer manage it?
+
+10
+00:00:29,900 --> 00:00:32,320
+A small model, slowly. Like me on a Sunday.
+
+11
+00:00:32,667 --> 00:00:37,787
+On Vyblyst, search the directory for AI projects and filter by tags such as Python.
+
+12
+00:00:38,027 --> 00:00:42,207
+Then place two side by side, and follow the source links before you trust either.
+
+13
+00:00:42,467 --> 00:00:48,487
+Look it up on Vyblyst. It's free to browse, on any phone or computer. The address is vyblyst.com.

@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:04,933
+Stuck on what to post? A shipped fix, a mistake, a question. Commits can start the update.
+
+2
+00:00:05,300 --> 00:00:09,320
+I have stared at this empty post for forty minutes. I have no news.
+
+3
+00:00:09,560 --> 00:00:10,780
+What did you do yesterday?
+
+4
+00:00:11,033 --> 00:00:13,853
+Nothing. Fixed a button that was hiding under the keyboard.
+
+5
+00:00:14,100 --> 00:00:17,620
+That is the post! Before picture, after picture, one sentence.
+
+6
+00:00:17,867 --> 00:00:19,167
+Who cares about a button?
+
+7
+00:00:19,433 --> 00:00:21,933
+Anyone who has fought a keyboard. So, everyone.
+
+8
+00:00:22,200 --> 00:00:26,480
+Tomorrow, ask which of two designs is clearer. Friday, admit one mistake.
+
+9
+00:00:26,733 --> 00:00:28,653
+And if a user sends a nice message?
+
+10
+00:00:28,900 --> 00:00:31,420
+Ask before you share it, and hide their details.
+
+11
+00:00:31,667 --> 00:00:33,527
+My mistakes could fill a whole year.
+
+12
+00:00:33,867 --> 00:00:38,567
+Vyblyst can turn batches of commits on your claimed project into short posts.
+
+13
+00:00:38,807 --> 00:00:43,307
+Open the roadmap page and see one young product telling what works and what doesn't.
+
+14
+00:00:43,567 --> 00:00:49,767
+Open vyblyst.com today. It's free. Search for a tool, or press Submit Product to list your own.

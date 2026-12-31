@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-q13-self-host-raspberry-pi",
+  "channel": "vyblyst",
+  "title": "Can I self host on a Raspberry Pi?",
+  "language": "en",
+  "created": "2026-12-31T10:33:52+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d850019a2c1234401224363c9538ac12ebe19410d7f265b5bf405dca2f0340b5",
+    "bytes": 12835398,
+    "duration_s": 49.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Yes. A Raspberry Pi handles light services well, such as an ad blocker, notes or file sync. Heavy work like converting video is where it struggles. Use a good power supply and keep a backup of the card.\n\nThis video answers: self host on raspberry pi, raspberry pi home server, raspberry pi self hosted projects, can you self host on a raspberry pi, what can i self host on a raspberry pi.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    },
+    "youtube": {
+      "title": "Can I self host on a Raspberry Pi?",
+      "description": "Yes. A Raspberry Pi handles light services well, such as an ad blocker, notes or file sync. Heavy work like converting video is where it struggles. Use a good power supply and keep a backup of the card.\n\nThis video answers: self host on raspberry pi, raspberry pi home server, raspberry pi self hosted projects, can you self host on a raspberry pi, what can i self host on a raspberry pi.\n\nGet VybLyst: https://vyblyst.com\n1. Open vyblyst.com in any browser\n2. Search or pick a tag\n3. Making something? Press Submit Product\nCost: Free to browse and to list a project. Needs: Any browser. No account needed to browse.\n\nMade by the makers of VybLyst. Cartoon, computer voice.\n\nWebsite: https://vyblyst.com\n\n#shorts #opensource #selfhosted #indiehackers #buildinpublic #devtools"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#opensource",
+    "#selfhosted",
+    "#indiehackers",
+    "#buildinpublic",
+    "#devtools"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://vyblyst.com"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

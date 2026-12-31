@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,793
+Best Docker apps for a home server? The ones your house needs, and you can browse Docker tagged tools here.
+
+2
+00:00:06,133 --> 00:00:08,713
+The computer in the hall is roaring. What is it doing?
+
+3
+00:00:08,967 --> 00:00:11,627
+Running fourteen amazing things in Docker!
+
+4
+00:00:11,867 --> 00:00:12,707
+Name five of them.
+
+5
+00:00:12,967 --> 00:00:16,287
+Photos. Files. Films. The blue one. Another blue one.
+
+6
+00:00:16,533 --> 00:00:19,953
+Write down what this house actually needs, and install only that.
+
+7
+00:00:20,200 --> 00:00:24,500
+Photo backup, shared files, our films. One at a time, a week apart.
+
+8
+00:00:24,767 --> 00:00:26,727
+And where does each one keep its stuff?
+
+9
+00:00:26,967 --> 00:00:29,947
+Map every one to a folder you know, and back that folder up.
+
+10
+00:00:30,187 --> 00:00:31,067
+And the blue one?
+
+11
+00:00:31,333 --> 00:00:33,313
+If you can't say what it does, switch it off.
+
+12
+00:00:33,667 --> 00:00:37,087
+On Vyblyst, pick the Docker tag to see projects that carry it.
+
+13
+00:00:37,327 --> 00:00:40,907
+Before adding container fifteen, compare it with the one you already run.
+
+14
+00:00:41,167 --> 00:00:47,187
+Look it up on Vyblyst. It's free to browse, on any phone or computer. The address is vyblyst.com.

@@ -1,0 +1,59 @@
+1
+00:00:00,133 --> 00:00:06,233
+Free Product Hunt alternatives exist. This is one, small and young, where listing your tool costs nothing.
+
+2
+00:00:06,600 --> 00:00:09,480
+If my launch day flops, my whole year flops.
+
+3
+00:00:09,733 --> 00:00:11,453
+Who told you that you only get one day?
+
+4
+00:00:11,700 --> 00:00:14,260
+The countdown I made. It has flames on it.
+
+5
+00:00:14,500 --> 00:00:18,160
+Spread it out. One directory this week, one community next week.
+
+6
+00:00:18,400 --> 00:00:21,600
+Pick places where your kind of user already asks questions.
+
+7
+00:00:21,867 --> 00:00:24,027
+And which directory has the biggest crowd?
+
+8
+00:00:24,267 --> 00:00:27,207
+For a small tool, a relevant crowd beats a big one.
+
+9
+00:00:27,467 --> 00:00:28,867
+I made the flames myself.
+
+10
+00:00:29,133 --> 00:00:30,673
+Keep them for your tenth customer.
+
+11
+00:00:30,933 --> 00:00:32,413
+So what happens on Monday?
+
+12
+00:00:32,667 --> 00:00:35,867
+You message five people who have the problem, one by one.
+
+13
+00:00:36,233 --> 00:00:40,333
+Vyblyst takes free submissions and reviews them within forty eight hours.
+
+14
+00:00:40,573 --> 00:00:44,753
+Open source and listed? Claim it, and let your commits show you are still building.
+
+15
+00:00:45,000 --> 00:00:50,480
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

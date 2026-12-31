@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,853
+Is self hosting safe? It can be, when you look after it. Start by checking who maintains each tool.
+
+2
+00:00:06,200 --> 00:00:08,980
+I can reach my home server from anywhere on earth now!
+
+3
+00:00:09,233 --> 00:00:10,953
+If you can reach it, who else can?
+
+4
+00:00:11,200 --> 00:00:15,480
+Nobody knows the address. Also the password is admin and three numbers.
+
+5
+00:00:15,733 --> 00:00:18,953
+Unknown addresses get found. Change that password tonight.
+
+6
+00:00:19,200 --> 00:00:23,580
+Turn on two step login, install updates, and don't open it to the internet.
+
+7
+00:00:23,833 --> 00:00:25,993
+Then how do I see my photos from the train?
+
+8
+00:00:26,233 --> 00:00:29,413
+Through a private VPN, so only your devices get in.
+
+9
+00:00:29,667 --> 00:00:30,967
+And if something still goes wrong?
+
+10
+00:00:31,233 --> 00:00:34,053
+Then you restore the backup you tested. Test it first.
+
+11
+00:00:34,400 --> 00:00:39,400
+On Vyblyst, most tools link to their source code, where you can read the open issues.
+
+12
+00:00:39,640 --> 00:00:44,340
+Look for recent work and answered problems before you trust any project with your house.
+
+13
+00:00:44,600 --> 00:00:50,080
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

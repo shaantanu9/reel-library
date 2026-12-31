@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,073
+Open source software is code you are allowed to read, change and share. Browse tools built that way here.
+
+2
+00:00:06,433 --> 00:00:10,013
+Sir, my brother says open source means free software. Full stop.
+
+3
+00:00:10,267 --> 00:00:12,947
+Your mother makes a very good laddoo. Can you buy it?
+
+4
+00:00:13,200 --> 00:00:15,260
+At Diwali, yes. The recipe, never.
+
+5
+00:00:15,500 --> 00:00:19,220
+Now imagine she writes the recipe on the wall, for everyone.
+
+6
+00:00:19,467 --> 00:00:22,567
+You may cook it, change the sugar, and pass your version on.
+
+7
+00:00:22,833 --> 00:00:24,533
+She would never. But that is open source?
+
+8
+00:00:24,800 --> 00:00:28,860
+That is the idea. A licence writes down exactly what you may do.
+
+9
+00:00:29,100 --> 00:00:31,600
+So free laddoo without the recipe is something else.
+
+10
+00:00:31,867 --> 00:00:33,807
+Correct. Full marks, and bring me one.
+
+11
+00:00:34,167 --> 00:00:39,487
+Vyblyst is a directory of open source and self hosted projects, with tags like Python.
+
+12
+00:00:39,727 --> 00:00:43,227
+Open any listing with a source link and peek at the recipe yourself.
+
+13
+00:00:43,467 --> 00:00:49,487
+Look it up on Vyblyst. It's free to browse, on any phone or computer. The address is vyblyst.com.

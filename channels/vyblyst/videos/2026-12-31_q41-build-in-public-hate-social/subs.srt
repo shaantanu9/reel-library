@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:04,913
+Hate social media? You can still build in public, with updates that come from your commits.
+
+2
+00:00:05,267 --> 00:00:08,947
+I posted once. Then I refreshed it until my tea grew a skin.
+
+3
+00:00:09,200 --> 00:00:11,820
+So stop posting there. Did anyone order you to?
+
+4
+00:00:12,067 --> 00:00:13,767
+Every founder video, loudly.
+
+5
+00:00:14,033 --> 00:00:17,353
+Keep a changelog page. Plain dates, plain sentences.
+
+6
+00:00:17,600 --> 00:00:20,820
+Send one short email a month to people who asked for it.
+
+7
+00:00:21,067 --> 00:00:23,907
+Writing is fine. It's the clapping I can't stand.
+
+8
+00:00:24,167 --> 00:00:26,667
+And you already write commit messages every day.
+
+9
+00:00:26,933 --> 00:00:29,093
+Mine say fix, fix again, and why.
+
+10
+00:00:29,333 --> 00:00:31,673
+Then write them like a human might read them.
+
+11
+00:00:32,033 --> 00:00:37,573
+On Vyblyst, a claimed open source project can post commits automatically on every push.
+
+12
+00:00:37,813 --> 00:00:41,193
+Fill in your listing once, and it keeps standing there while you stay quiet.
+
+13
+00:00:41,433 --> 00:00:47,453
+Look it up on Vyblyst. It's free to browse, on any phone or computer. The address is vyblyst.com.

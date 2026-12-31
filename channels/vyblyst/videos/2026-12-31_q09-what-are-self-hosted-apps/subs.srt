@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:06,573
+What are self hosted apps? Programs you run yourself. Here is a directory with more than a thousand open tools.
+
+2
+00:00:06,933 --> 00:00:10,473
+You keep saying self hosted. Is it something I can cook for guests?
+
+3
+00:00:10,733 --> 00:00:13,933
+Close. It's the difference between ordering food and cooking at home.
+
+4
+00:00:14,200 --> 00:00:15,880
+Explain without the food, please.
+
+5
+00:00:16,133 --> 00:00:20,093
+Normally your photos sit on some company's computer, and you visit them.
+
+6
+00:00:20,333 --> 00:00:23,933
+Self hosted means the program runs on a computer you control.
+
+7
+00:00:24,200 --> 00:00:27,040
+So nobody can raise my rent on my own photos!
+
+8
+00:00:27,300 --> 00:00:30,520
+True. But when it stops at dinner time, the repair person is you.
+
+9
+00:00:30,767 --> 00:00:32,987
+No, beta. The repair person is you.
+
+10
+00:00:33,333 --> 00:00:38,713
+Vyblyst lists open source and self hosted projects, each on its own page with tags.
+
+11
+00:00:38,953 --> 00:00:44,933
+Start small. Browse a tag, read one project page, and follow its source link before installing anything.
+
+12
+00:00:45,200 --> 00:00:50,680
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

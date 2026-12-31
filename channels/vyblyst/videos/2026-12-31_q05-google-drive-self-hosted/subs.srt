@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:06,513
+Searching for a self hosted alternative to Google Drive? Yes, you can run your own, and search for tools here.
+
+2
+00:00:06,867 --> 00:00:10,567
+Where is the quotation? I have seven files and all say final.
+
+3
+00:00:10,833 --> 00:00:14,133
+Three are on your laptop, two on mine, and one is in an email.
+
+4
+00:00:14,400 --> 00:00:18,460
+I want one shared folder, on our own machine, in our own office.
+
+5
+00:00:18,700 --> 00:00:22,640
+Nextcloud can do that. Files sync, and you share a link with the team.
+
+6
+00:00:22,900 --> 00:00:25,060
+Wonderful! Set it up and we are finished.
+
+7
+00:00:25,300 --> 00:00:29,580
+Not finished. Who updates it on Monday? Who restores it after a power cut?
+
+8
+00:00:29,833 --> 00:00:31,793
+I was hoping it would look after itself.
+
+9
+00:00:32,033 --> 00:00:35,113
+Nothing does. Pick a person, and test a restore once.
+
+10
+00:00:35,467 --> 00:00:40,747
+On Vyblyst you can search for self hosted tools, and most listings link to their source code.
+
+11
+00:00:40,987 --> 00:00:45,487
+Compare two of them side by side, before the whole office moves its files into one.
+
+12
+00:00:45,733 --> 00:00:51,933
+Open vyblyst.com today. It's free. Search for a tool, or press Submit Product to list your own.

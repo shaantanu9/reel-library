@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,093
+A badge for your README is easy. Claim your listed project here, and there is one for it.
+
+2
+00:00:05,433 --> 00:00:09,613
+My badge shows a broken picture icon. Eleven commits, same icon!
+
+3
+00:00:09,867 --> 00:00:11,627
+Show me the line. What did you type?
+
+4
+00:00:11,867 --> 00:00:13,367
+Brackets, more brackets, and hope.
+
+5
+00:00:13,633 --> 00:00:16,353
+It is a picture wrapped inside a link, nothing more.
+
+6
+00:00:16,600 --> 00:00:21,120
+First square brackets for the link, and inside them, an exclamation mark for the picture.
+
+7
+00:00:21,367 --> 00:00:24,467
+The picture address goes first, the page address goes last.
+
+8
+00:00:24,733 --> 00:00:26,153
+So the click goes to the page.
+
+9
+00:00:26,400 --> 00:00:28,960
+Yes. Preview before you commit, and click it once.
+
+10
+00:00:29,200 --> 00:00:30,840
+Commit twelve will be called finally.
+
+11
+00:00:31,100 --> 00:00:33,140
+Remember, other people can read that.
+
+12
+00:00:33,500 --> 00:00:38,220
+On Vyblyst, claim your open source project, and copy its badge into your README.
+
+13
+00:00:38,460 --> 00:00:44,240
+Project not listed yet? Submit your GitHub link free, and it gets reviewed within forty eight hours.
+
+14
+00:00:44,500 --> 00:00:49,980
+Look before you pay. Open vyblyst.com on any phone or computer. It's free to browse.

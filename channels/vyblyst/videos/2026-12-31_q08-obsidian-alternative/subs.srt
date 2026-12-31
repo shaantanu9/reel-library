@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:06,753
+Is there an open source alternative to Obsidian? Yes, more than one, and you can browse alternatives from here.
+
+2
+00:00:07,100 --> 00:00:11,200
+I just learned my favourite notes app is free, but not open source.
+
+3
+00:00:11,467 --> 00:00:13,527
+Both can be true. Does that bother you?
+
+4
+00:00:13,767 --> 00:00:15,947
+A little. Two years of physics live in there.
+
+5
+00:00:16,200 --> 00:00:19,260
+Good news. Your notes are plain text files in a folder.
+
+6
+00:00:19,500 --> 00:00:23,520
+Copy that folder. Then open the copy in Logseq or bring it into Joplin.
+
+7
+00:00:23,767 --> 00:00:26,167
+Will my fancy graph and plugins come along?
+
+8
+00:00:26,433 --> 00:00:29,893
+Don't count on it. Check links and pictures on ten notes first.
+
+9
+00:00:30,133 --> 00:00:32,713
+Ten notes. That is less studying than I feared.
+
+10
+00:00:33,067 --> 00:00:38,787
+On Vyblyst, the alternatives page is a starting point for finding different tools for the same job.
+
+11
+00:00:39,027 --> 00:00:42,887
+Most listings link to their source, so you can see the code is really open.
+
+12
+00:00:43,133 --> 00:00:49,913
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.

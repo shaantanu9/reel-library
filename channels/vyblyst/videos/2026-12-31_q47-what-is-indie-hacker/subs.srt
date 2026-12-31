@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,773
+An indie hacker is a small builder who makes and sells their own thing. Explore tools from makers here.
+
+2
+00:00:06,133 --> 00:00:09,953
+Your brother told me he is a hacker. Should I hide the television?
+
+3
+00:00:10,200 --> 00:00:13,200
+An indie hacker, Nana. He doesn't break into anything.
+
+4
+00:00:13,467 --> 00:00:14,867
+Then what does he break?
+
+5
+00:00:15,107 --> 00:00:15,967
+Mostly his sleep.
+
+6
+00:00:16,233 --> 00:00:19,433
+He makes a small software tool and sells it to people himself.
+
+7
+00:00:19,700 --> 00:00:24,100
+No big company, and often no investors. Just him and his customers.
+
+8
+00:00:24,367 --> 00:00:27,007
+Like me and my sugarcane juice cart?
+
+9
+00:00:27,267 --> 00:00:29,527
+Very much like that, with more passwords.
+
+10
+00:00:29,767 --> 00:00:32,847
+Then I am an indie juicer. Tell the neighbours.
+
+11
+00:00:33,100 --> 00:00:34,680
+Only if you start building in public.
+
+12
+00:00:35,033 --> 00:00:38,913
+Vyblyst is a directory where makers can list what they build, for free.
+
+13
+00:00:39,153 --> 00:00:43,893
+Those with a claimed open source project can post their commits as progress updates.
+
+14
+00:00:44,133 --> 00:00:51,113
+Your next tool may already be there. Open vyblyst.com, and search for the job you need done. It's free to browse.

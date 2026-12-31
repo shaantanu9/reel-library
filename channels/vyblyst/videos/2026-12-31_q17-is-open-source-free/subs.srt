@@ -1,0 +1,47 @@
+1
+00:00:00,133 --> 00:00:06,353
+Is open source really free? The licence mostly is. Your time is not, so choose carefully from this directory.
+
+2
+00:00:06,700 --> 00:00:10,500
+I found free software for our booking page. Total cost, zero!
+
+3
+00:00:10,767 --> 00:00:12,507
+Zero rupees. How many evenings?
+
+4
+00:00:12,767 --> 00:00:16,387
+Three so far. It keeps asking me for something called a database.
+
+5
+00:00:16,633 --> 00:00:19,173
+It's like a free puppy. The adoption costs nothing.
+
+6
+00:00:19,413 --> 00:00:20,613
+And then it eats your shoes.
+
+7
+00:00:20,867 --> 00:00:25,467
+Hosting, updates and help can cost money. Some projects sell a hosted version.
+
+8
+00:00:25,733 --> 00:00:26,853
+Is paying them cheating?
+
+9
+00:00:27,100 --> 00:00:30,020
+Not at all. It often keeps the people who build it going.
+
+10
+00:00:30,367 --> 00:00:34,647
+On Vyblyst you can search and filter open tools, then follow the source link.
+
+11
+00:00:34,887 --> 00:00:38,727
+Compare two side by side and pick the one with the setup you can manage.
+
+12
+00:00:38,967 --> 00:00:45,947
+Your next tool may already be there. Open vyblyst.com, and search for the job you need done. It's free to browse.

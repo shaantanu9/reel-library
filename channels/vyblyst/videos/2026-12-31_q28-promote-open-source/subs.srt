@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:06,253
+Promoting your open source project starts here. Show what it does, say why, and list it on a page like this.
+
+2
+00:00:06,600 --> 00:00:11,260
+My project had one visitor this week. I checked. It was me, on my phone.
+
+3
+00:00:11,500 --> 00:00:12,980
+What did you tell people about it?
+
+4
+00:00:13,233 --> 00:00:16,273
+I pushed the code. I thought the internet would notice.
+
+5
+00:00:16,533 --> 00:00:19,333
+Put a picture or a short clip at the top of the README.
+
+6
+00:00:19,600 --> 00:00:23,180
+Then tell the story of the annoying problem that made you build it.
+
+7
+00:00:23,433 --> 00:00:26,633
+Posting about myself feels like shouting in a market.
+
+8
+00:00:26,900 --> 00:00:30,920
+Don't shout. Answer people who already have that problem, and say you made it.
+
+9
+00:00:31,160 --> 00:00:32,180
+And directories?
+
+10
+00:00:32,433 --> 00:00:34,893
+Cheap shelf space. Fill them in properly once.
+
+11
+00:00:35,233 --> 00:00:40,853
+On Vyblyst, listing is free. Press Submit Product, and it is reviewed within forty eight hours.
+
+12
+00:00:41,093 --> 00:00:46,093
+Already listed? Claim your open source project and post your GitHub commits as updates.
+
+13
+00:00:46,333 --> 00:00:53,113
+Making something of your own? List it on Vyblyst. It's free. Open vyblyst.com, and press Submit Product.
