@@ -61,13 +61,13 @@
       "error": null
     },
     "youtube": {
-      "status": "ready",
+      "status": "scheduled",
       "planned_for": null,
-      "claimed_by": null,
-      "claimed_at": null,
+      "claimed_by": "post-youtube",
+      "claimed_at": "2026-12-31T12:13:26+05:30",
       "post_url": null,
       "posted_at": null,
-      "error": "daily limit"
+      "error": null
     }
   },
   "priority": 131210
