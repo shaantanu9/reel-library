@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,720
+Still hunting agent skills one repo at a time?
+
+2
+00:00:03,570 --> 00:00:06,073
+You find a great skill, then wonder where it goes.
+
+3
+00:00:07,320 --> 00:00:10,913
+Meet ai-agent-skills: a package manager for agent skills
+
+4
+00:00:11,080 --> 00:00:13,965
+Still early: free, MIT, 1,100+ stars
+
+5
+00:00:14,500 --> 00:00:16,586
+First, browse skills like books on a shelf
+
+6
+00:00:17,580 --> 00:00:19,417
+Then save your own picks for your team
+
+7
+00:00:20,670 --> 00:00:22,656
+Unsure which skill fits? Just ask
+
+8
+00:00:23,760 --> 00:00:24,789
+Here's how it looks
+
+9
+00:00:25,510 --> 00:00:28,268
+One command starts it. Save this for your next build
+
+10
+00:00:29,260 --> 00:00:32,989
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:34,020 --> 00:00:40,245
+Comment AIAGENTSKILL for the page. Claim your project: vyblyst.com
+

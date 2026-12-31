@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-felipebasurto-unslop-ui-unslop-ui-en",
+  "channel": "vyblyst",
+  "title": "unslop-ui skill for AI agents: Your app looks AI-made. Start deleting.",
+  "language": "en",
+  "created": "2026-12-31T13:56:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-felipebasurto-unslop-ui-unslop-ui",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6fc6804cabe848ea7baa84555d9aa82b599febbaca0fce6b86c5a1370b93a70e",
+    "bytes": 15021254,
+    "duration_s": 42.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your UI look AI-made: yes or no?\n\nunslop-ui is an agent skill, a text file of instructions that your AI coding agent loads to strip the AI look from interfaces and charts. It's for developers and makers who want to clean up web pages, apps and dashboards.\n\nWhat it does\n• It cuts decorative 01, 02 numbering that isn't real steps\n• Vague \"Learn more\" links get names that say where they go\n• See the plan first. Nothing changes until you approve\n\nSetup in short\n1. Open a terminal in your project.\n2. Run: npx skills add felipebasurto/unslop-ui --skill unslop-ui\n3. Open your AI coding agent in the same project.\n4. Ask it to use unslop-ui on one screen, and to show the plan first.\n\nComment UNSLOPUI and I'll DM you the link and the full steps.\n\nhttps://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui\nMore: vyblyst.com\n\n#webdev #uidesign #claudecode #cursor #codex"
+    },
+    "youtube": {
+      "title": "unslop-ui skill for AI agents: Your app looks AI-made. Start deleting.",
+      "description": "unslop-ui is an agent skill, a text file of instructions that your AI coding agent loads to strip the AI look from interfaces and charts. It's for developers and makers who want to clean up web pages, apps and dashboards.\n\nGet it: https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui\nOn VybLyst: https://vyblyst.com/saas/unslop-ui\n\nWhat it does\n• It cuts decorative 01, 02 numbering that isn't real steps\n• Vague \"Learn more\" links get names that say where they go\n• See the plan first. Nothing changes until you approve\n\nHow to set it up\n1. Open a terminal in your project.\n2. Run: npx skills add felipebasurto/unslop-ui --skill unslop-ui\n3. Open your AI coding agent in the same project.\n4. Ask it to use unslop-ui on one screen, and to show the plan first.\n5. Read the verdict and the line-by-line changes.\n6. Approve the plan to apply the edits.\n7. Review the diff and the report of what was cut.\n\nYou know it worked when: Your agent loads unslop-ui and gives a verdict (Heavy, Light or None) for your screen.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the unslop-ui agent skill from https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui. First check my OS and whether npx is available. Then install it with: npx skills add felipebasurto/unslop-ui --skill unslop-ui. Verify it works by confirming the skill's files are installed and that you can load its instructions. Next, ask me which screen to clean. Use the skill on that screen, but show me the verdict and the planned changes before editing anything. Apply them only after I approve, then report what you cut. Explain each step briefly.\n\nGood to know\n• 1,400 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#webdev #uidesign #claudecode",
+      "tags": "unslop ui skill, unslop-ui github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#webdev",
+    "#uidesign",
+    "#claudecode",
+    "#cursor",
+    "#codex"
+  ],
+  "alt_text": "Vertical video with captions about unslop-ui. For AI-looking UI, deleting is the default fix.",
+  "links": {
+    "source": "https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui",
+    "listing": "https://vyblyst.com/saas/unslop-ui"
+  },
+  "engagement": {
+    "keyword": "UNSLOPUI",
+    "pinned_comment": "Comment UNSLOPUI for the link. And tell me: does your UI look AI-made, yes or no?",
+    "dm_reply": "Thanks! Here's unslop-ui: https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui\nIt helps your screens stop reading as AI-generated.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

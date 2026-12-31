@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,291
+Still tuning PID gains by guessing?
+
+2
+00:00:02,570 --> 00:00:06,489
+You nudge one gain. It oscillates. What changed?
+
+3
+00:00:07,320 --> 00:00:11,927
+pid-tuning: your AI agent must measure before saying "better"
+
+4
+00:00:12,740 --> 00:00:16,693
+You're early: parent repo has 900+ stars, open source
+
+5
+00:00:16,830 --> 00:00:21,051
+1. Reads your logs, keeps experiments separate
+
+6
+00:00:21,250 --> 00:00:25,136
+2. A script rejects gains that break your limits
+
+7
+00:00:25,670 --> 00:00:29,110
+3. Clearly worse? The skill says roll back
+
+8
+00:00:30,420 --> 00:00:35,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,180 --> 00:00:38,625
+Comment PIDTUNING for the page · vyblyst.com
+

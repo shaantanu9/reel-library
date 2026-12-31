@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,109
+Your clicks can become AI commands
+
+2
+00:00:02,570 --> 00:00:05,662
+Your AI crawls a website, burning tokens
+
+3
+00:00:06,320 --> 00:00:09,787
+BrowserWing: show it once, your AI reruns it
+
+4
+00:00:10,740 --> 00:00:14,878
+Free, open source, 1,400+ stars
+
+5
+00:00:15,160 --> 00:00:18,106
+Chat with a built-in agent to drive your browser
+
+6
+00:00:18,920 --> 00:00:22,147
+Record, edit, replay, without code
+
+7
+00:00:22,670 --> 00:00:26,473
+78 ready scripts: GitHub, Reddit, YouTube data
+
+8
+00:00:26,760 --> 00:00:27,909
+Here's what it looks like
+
+9
+00:00:28,840 --> 00:00:31,613
+One command installs it. Save this.
+
+10
+00:00:32,930 --> 00:00:37,858
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:38,680 --> 00:00:41,273
+Comment BROWSERWING for the vyblyst.com page
+

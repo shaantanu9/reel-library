@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-unbrowse-ai-unbrowse-en",
+  "channel": "vyblyst",
+  "title": "unbrowse (open source): Your AI agent gets stuck at logins",
+  "language": "en",
+  "created": "2026-12-31T13:56:06+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-unbrowse-ai-unbrowse",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d96362e8647aa9b5305ad7a2931f94f9b78299cb83db922bbe40acd2c69d33ed",
+    "bytes": 12294678,
+    "duration_s": 36.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which site does your agent get stuck on?\n\nUnbrowse is an open-source local app and CLI that lets AI agents search, read and act on websites, including ones you are logged in to. It is for developers and makers who use agents such as Claude Code, Cursor or Codex.\n\nWhat it does\n• Clean data instead of a giant messy page\n• Live Amazon prices with zero API fees\n• Logged-in accounts, passwords stay on your computer\n\nSetup in short\n1. Check that you have Node 20.3 or newer.\n2. Install it: npm install -g unbrowse\n3. Start the desktop app and local node: unbrowse app\n4. Connect your agent: unbrowse connect (registers with Claude Code; add --client all for Cursor, Codex and Claude Desktop).\n\nComment UNBROWSE and I'll DM you the link and the full steps.\n\nhttps://github.com/unbrowse-ai/unbrowse\nMore: vyblyst.com\n\n#AIagents #OpenSource #ClaudeCode #MCP #DevTools"
+    },
+    "youtube": {
+      "title": "unbrowse (open source): Your AI agent gets stuck at logins",
+      "description": "Unbrowse is an open-source local app and CLI that lets AI agents search, read and act on websites, including ones you are logged in to. It is for developers and makers who use agents such as Claude Code, Cursor or Codex.\n\nGet it: https://github.com/unbrowse-ai/unbrowse\nWebsite: https://unbrowse.ai\nOn VybLyst: https://vyblyst.com/saas/unbrowse\n\nWhat it does\n• Clean data instead of a giant messy page\n• Live Amazon prices with zero API fees\n• Logged-in accounts, passwords stay on your computer\n\nHow to set it up\n1. Check that you have Node 20.3 or newer.\n2. Install it: npm install -g unbrowse\n3. Start the desktop app and local node: unbrowse app\n4. Connect your agent: unbrowse connect (registers with Claude Code; add --client all for Cursor, Codex and Claude Desktop).\n5. Run a read-only check: unbrowse search \"news\"\n6. When a site needs a login or 2FA, complete it yourself in the local window.\n7. Optional: turn off anonymous usage counts with unbrowse-node telemetry off\n\nYou know it worked when: It worked if unbrowse search \"news\" runs without errors and your agent can see Unbrowse.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Unbrowse from https://github.com/unbrowse-ai/unbrowse so you can reach websites directly. First, check my operating system and confirm I have Node 20.3 or newer. Read the skill file at https://raw.githubusercontent.com/unbrowse-ai/unbrowse/main/skills/unbrowse/SKILL.md. Ask me before running any command. Then install with: npm install -g unbrowse && unbrowse connect. Verify it works by running this read-only check: unbrowse search \"news\". Explain each step briefly. Never ask me to paste passwords into this chat. If a site needs a login, let me sign in myself in the local window. Keep route sharing off unless I ask for it.\n\nGood to know\n• 1,015 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v13.22.0 (2026-12-03)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #OpenSource #ClaudeCode",
+      "tags": "unbrowse, unbrowse github, linkedin post ai, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#OpenSource",
+    "#ClaudeCode",
+    "#MCP",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about unbrowse. It learns a website once, then skips the browser.",
+  "links": {
+    "source": "https://github.com/unbrowse-ai/unbrowse",
+    "homepage": "https://unbrowse.ai",
+    "listing": "https://vyblyst.com/saas/unbrowse"
+  },
+  "engagement": {
+    "keyword": "UNBROWSE",
+    "pinned_comment": "Comment UNBROWSE for the link, and tell us: which site blocks your agent?",
+    "dm_reply": "Thanks! Here's Unbrowse: https://github.com/unbrowse-ai/unbrowse\nIt lets your AI agent learn a site once, then call it directly.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

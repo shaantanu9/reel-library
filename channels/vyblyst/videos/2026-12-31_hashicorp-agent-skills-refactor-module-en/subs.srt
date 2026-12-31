@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,706
+Still splitting giant Terraform files by hand?
+
+2
+00:00:02,900 --> 00:00:06,440
+One huge file, and you're scared to move anything
+
+3
+00:00:07,320 --> 00:00:12,528
+refactor-module: your AI agent splits Terraform and plans the state move
+
+4
+00:00:13,080 --> 00:00:17,254
+Still early: open source, repo has 900+ stars
+
+5
+00:00:17,830 --> 00:00:21,056
+1. Clear inputs and outputs for every module
+
+6
+00:00:21,920 --> 00:00:26,142
+2. Tests and docs, so it's no mystery box
+
+7
+00:00:26,670 --> 00:00:30,971
+3. Moved blocks map old addresses to the new module
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,721
+Comment REFACTORMODU for the page. vyblyst.com
+

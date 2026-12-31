@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,069
+Some coins let you buy, never sell
+
+2
+00:00:02,900 --> 00:00:06,513
+Hot new coin. You wonder: is this safe?
+
+3
+00:00:07,990 --> 00:00:12,801
+query-token-audit: your AI agent audits tokens before you swap
+
+4
+00:00:13,080 --> 00:00:16,396
+Still early: the repo has 1,200+ stars
+
+5
+00:00:16,830 --> 00:00:20,517
+First: flags unusual buy and sell taxes
+
+6
+00:00:20,920 --> 00:00:24,851
+Then: checks for dangerous owner powers
+
+7
+00:00:25,340 --> 00:00:29,098
+The big one: honeypots you can buy, not sell
+
+8
+00:00:30,420 --> 00:00:35,386
+Comment QUERYTOKENAU. Low risk isn't guaranteed safe.
+

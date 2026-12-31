@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ajnart-self-host-en",
+  "channel": "vyblyst",
+  "title": "self-host (open source): Your AI agent can run your home server",
+  "language": "en",
+  "created": "2026-12-31T13:56:13+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ajnart-self-host",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4105d870c4b95581204e8afade2190ca63b2f8a5b8e78547aba5b7a362dfe0a8",
+    "bytes": 14730808,
+    "duration_s": 41.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which app would you self-host first?\n\nself-host is one binary that installs, configures and maintains self-hosted apps with Docker Compose. It's for people who want their own home server, run from a terminal dashboard or through an AI agent.\n\nWhat it does\n• Backups for your app folders\n• It links your apps, so you wire less\n• Tell your agent to replace Google Photos\n\nSetup in short\n1. Use Linux, macOS or WSL2, and make sure Docker with the Compose v2 plugin is installed.\n2. Install the binary: curl -fsSL https://self-host.fyi/install | bash\n3. Run self-host to open the Dashboard. Installing the binary deploys no apps.\n4. Run self-host doctor to check your machine.\n\nComment SELFHOST and I'll DM you the link and the full steps.\n\nhttps://github.com/ajnart/self-host\nMore: vyblyst.com\n\n#selfhosted #homelab #opensource #homeserver #docker"
+    },
+    "youtube": {
+      "title": "self-host (open source): Your AI agent can run your home server",
+      "description": "self-host is one binary that installs, configures and maintains self-hosted apps with Docker Compose. It's for people who want their own home server, run from a terminal dashboard or through an AI agent.\n\nGet it: https://github.com/ajnart/self-host\nWebsite: https://self-host.fyi\nOn VybLyst: https://vyblyst.com/saas/self-host\n\nWhat it does\n• Backups for your app folders\n• It links your apps, so you wire less\n• Tell your agent to replace Google Photos\n\nHow to set it up\n1. Use Linux, macOS or WSL2, and make sure Docker with the Compose v2 plugin is installed.\n2. Install the binary: curl -fsSL https://self-host.fyi/install | bash\n3. Run self-host to open the Dashboard. Installing the binary deploys no apps.\n4. Run self-host doctor to check your machine.\n5. To use an AI agent, run: self-host skill install\n6. Ask your agent for the app you want and review its plan.\n7. Approve only when the apps, storage and access look right.\n8. Run self-host status, then open the app and check that it does its job.\n\nYou know it worked when: self-host status shows your app, and you can open it and upload a test photo.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up self-host on this machine to run my own photo server. Repo: https://github.com/ajnart/self-host. Read https://self-host.fyi/llms.txt as reference. First check my OS and that Docker with the Compose v2 plugin is installed. Ask before installing the CLI with: curl -fsSL https://self-host.fyi/install | bash. Then run self-host doctor --json. Show me the plan for apps, storage and access, and wait for my explicit approval before installing anything. Keep access on my local setup unless I approve otherwise. Verify with self-host status --json and by confirming the app actually works. Explain each step briefly.\n\nGood to know\n• 1,629 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v1.4.0 (2026-11-15)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#selfhosted #homelab #opensource",
+      "tags": "self host, self-host github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#selfhosted",
+    "#homelab",
+    "#opensource",
+    "#homeserver",
+    "#docker"
+  ],
+  "alt_text": "Vertical video with captions about self-host. Your AI agent runs your server, but asks first.",
+  "links": {
+    "source": "https://github.com/ajnart/self-host",
+    "homepage": "https://self-host.fyi",
+    "listing": "https://vyblyst.com/saas/self-host"
+  },
+  "engagement": {
+    "keyword": "SELFHOST",
+    "pinned_comment": "Comment SELFHOST for the link, and tell me: photos, files or passwords?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/ajnart/self-host\nIt helps you or your AI agent run self-hosted apps at home.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

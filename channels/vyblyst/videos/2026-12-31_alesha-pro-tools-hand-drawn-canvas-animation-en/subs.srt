@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,137
+Your coding agent can draw cartoons
+
+2
+00:00:02,570 --> 00:00:06,450
+Want an animation, but can't draw?
+
+3
+00:00:07,660 --> 00:00:12,586
+Cartoons from code, no video model needed
+
+4
+00:00:12,740 --> 00:00:16,710
+Its repo: 1,200+ stars, MIT licensed
+
+5
+00:00:17,160 --> 00:00:21,183
+Pick a look: ink, pencil, riso, photo doodles
+
+6
+00:00:21,580 --> 00:00:24,857
+Then try sand stories and pop-up paper
+
+7
+00:00:25,340 --> 00:00:29,257
+You keep editable source plus an MP4
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,796
+Comment HANDDRAWNCAN · vyblyst.com
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,647
+Your AI agent can crawl entire websites
+
+2
+00:00:02,900 --> 00:00:05,439
+Your agent needs to read a page, and it struggles
+
+3
+00:00:06,990 --> 00:00:11,294
+Meet skills: web scraping with no API key by default
+
+4
+00:00:12,410 --> 00:00:16,032
+Still early: the open-source repo has 1,400+ stars
+
+5
+00:00:16,160 --> 00:00:19,484
+First: clean markdown, menus and footers stripped
+
+6
+00:00:20,250 --> 00:00:22,800
+Then: see a site's pages before scraping
+
+7
+00:00:24,000 --> 00:00:26,958
+And it can crawl a whole docs site for your agent
+
+8
+00:00:28,760 --> 00:00:30,987
+Comment SKILLS and I'll DM you the page
+

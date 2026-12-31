@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,909
+Claude Code can edit your videos
+
+2
+00:00:02,570 --> 00:00:06,029
+One take, and now you're cutting every um by hand
+
+3
+00:00:06,990 --> 00:00:10,614
+Meet OrkasVideoStudio: you ask, your coding agent edits
+
+4
+00:00:11,080 --> 00:00:14,588
+Open source · MIT · 900 stars · You're early
+
+5
+00:00:14,830 --> 00:00:19,056
+Real editing tools, and every scene stays editable
+
+6
+00:00:19,250 --> 00:00:22,667
+Long recordings become captioned highlight clips
+
+7
+00:00:23,000 --> 00:00:27,934
+In Codex with GPT-6.3 Astra: website to launch video
+
+8
+00:00:28,760 --> 00:00:31,972
+2 commands to install. Save this for later
+
+9
+00:00:32,840 --> 00:00:37,287
+Comment ORKASVIDEOST · Compare alternatives on vyblyst.com
+

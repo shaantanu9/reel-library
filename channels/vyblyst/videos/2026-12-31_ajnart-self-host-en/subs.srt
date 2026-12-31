@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,335
+Still paying monthly to store your photos?
+
+2
+00:00:02,900 --> 00:00:05,157
+You want your own server, but Docker scares you
+
+3
+00:00:06,320 --> 00:00:10,108
+self-host: your AI agent runs your server, but asks first
+
+4
+00:00:10,740 --> 00:00:14,345
+Open source, 1,600+ stars, and you're early
+
+5
+00:00:14,830 --> 00:00:16,638
+First: backups for your app folders
+
+6
+00:00:17,580 --> 00:00:19,400
+Then it links your apps, so you wire less
+
+7
+00:00:21,000 --> 00:00:24,877
+Tell your agent to replace Google Photos
+
+8
+00:00:25,760 --> 00:00:27,578
+You also get a terminal dashboard
+
+9
+00:00:28,180 --> 00:00:31,625
+One command, after Docker. Save this for server day
+
+10
+00:00:32,260 --> 00:00:37,188
+Setup steps and AI prompt: free on vyblyst.com
+
+11
+00:00:38,020 --> 00:00:40,431
+Comment SELFHOST and I'll DM you the page
+

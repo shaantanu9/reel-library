@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-binance-binance-skills-hub-query-token-audit-en",
+  "channel": "vyblyst",
+  "title": "query-token-audit skill for AI agents: Check a token for honeypots before you swap",
+  "language": "en",
+  "created": "2026-12-31T13:55:58+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-binance-binance-skills-hub-query-token-audit",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "281f327ae3e42a78b19ae6d7e263f376e82a914e79f1f07e3ad4364e6cc171ba",
+    "bytes": 10189249,
+    "duration_s": 36.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever checked a token before swapping: yes or no?\n\nquery-token-audit is an agent skill, a text file of instructions your AI coding agent loads, that audits tokens for scams, honeypots and malicious contracts. It's for people who want a risk check on BSC, Base, Solana or Ethereum tokens before swapping.\n\nWhat it does\n• Flags unusual buy and sell taxes\n• Checks for dangerous owner powers\n• The big one: honeypots you can buy, not sell\n\nSetup in short\n1. Open your terminal where you use your AI coding agent.\n2. Run: npx skills add binance/binance-skills-hub --skill query-token-audit\n3. Open your AI coding agent so it can load the skill.\n4. Copy the contract address of the token and note its chain: BSC, Base, Solana or Ethereum.\n\nComment QUERYTOKENAU and I'll DM you the link and the full steps.\n\nhttps://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit\nMore: vyblyst.com\n\n#crypto #web3 #aiagents #defi #honeypot"
+    },
+    "youtube": {
+      "title": "query-token-audit skill for AI agents: Check a token for honeypots before you swap",
+      "description": "query-token-audit is an agent skill, a text file of instructions your AI coding agent loads, that audits tokens for scams, honeypots and malicious contracts. It's for people who want a risk check on BSC, Base, Solana or Ethereum tokens before swapping.\n\nGet it: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit\nOn VybLyst: https://vyblyst.com/saas/binance-skills-hub\n\nWhat it does\n• Flags unusual buy and sell taxes\n• Checks for dangerous owner powers\n• The big one: honeypots you can buy, not sell\n\nHow to set it up\n1. Open your terminal where you use your AI coding agent.\n2. Run: npx skills add binance/binance-skills-hub --skill query-token-audit\n3. Open your AI coding agent so it can load the skill.\n4. Copy the contract address of the token and note its chain: BSC, Base, Solana or Ethereum.\n5. Ask: \"Is this token safe?\" and include the address and chain.\n6. Read the risk level, taxes and every risk item. If the agent says data is not available, check the address and chain.\n7. Remember that low risk does not mean safe, and the result is not investment advice.\n\nYou know it worked when: It worked if your agent returns a risk level with tax info and risk items, or clearly says audit data is not available.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the query-token-audit agent skill from https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit. First check my OS and whether npx is available. Then install it with: npx skills add binance/binance-skills-hub --skill query-token-audit. Verify it works by auditing contract 0x55d398326f99059ff775485246999027b3197955 on BSC (chain ID 56), the example in the README. Show me the risk level, buy and sell tax, and all risk items. If data is unavailable, say so and don't guess. Explain each step briefly, and don't give investment advice.\n\nGood to know\n• 1,262 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#crypto #web3 #aiagents",
+      "tags": "query token audit skill, binance-skills-hub github, claude code security, claude code security review, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#crypto",
+    "#web3",
+    "#aiagents",
+    "#defi",
+    "#honeypot"
+  ],
+  "alt_text": "Vertical video with captions about query-token-audit. My AI agent can audit a token before I swap.",
+  "links": {
+    "source": "https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit",
+    "listing": "https://vyblyst.com/saas/binance-skills-hub"
+  },
+  "engagement": {
+    "keyword": "QUERYTOKENAU",
+    "pinned_comment": "Comment QUERYTOKENAU for the link. And tell me: ever hit a honeypot, yes or no?",
+    "dm_reply": "Thanks! Here's query-token-audit: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit\nIt helps your AI agent check token risks before a swap. Low risk isn't guaranteed safe.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

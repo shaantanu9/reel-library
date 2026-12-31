@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-browserwing-browserwing-en",
+  "channel": "vyblyst",
+  "title": "browserwing skill for AI agents: Turn your browser clicks into AI commands",
+  "language": "en",
+  "created": "2026-12-31T13:56:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-browserwing-browserwing",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "911acbc06b38c5930125c858558f74cdc46312e4e37f91a53c193ea29f66a42b",
+    "bytes": 15784961,
+    "duration_s": 41.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which site would you automate first?\n\nBrowserWing is a free, open-source browser automation tool that records browser actions and offers them to AI tools through MCP or Skills. It is for developers and makers who want AI agents or the terminal to run web tasks.\n\nWhat it does\n• Chat with a built-in agent to drive your browser\n• Record, edit, replay, without code\n• 78 ready scripts: GitHub, Reddit, YouTube data\n\nSetup in short\n1. Make sure Google Chrome or Chromium is installed.\n2. Install it: npm install -g browserwing\n3. Start it: browserwing --port 8080\n4. Open http://localhost:8080 in your browser.\n\nComment BROWSERWING and I'll DM you the link and the full steps.\n\nhttps://github.com/browserwing/browserwing\nMore: vyblyst.com\n\n#opensource #browserautomation #aiagents #mcp #claudecode"
+    },
+    "youtube": {
+      "title": "browserwing skill for AI agents: Turn your browser clicks into AI commands",
+      "description": "BrowserWing is a free, open-source browser automation tool that records browser actions and offers them to AI tools through MCP or Skills. It is for developers and makers who want AI agents or the terminal to run web tasks.\n\nGet it: https://github.com/browserwing/browserwing\nWebsite: https://www.browserwing.com\nOn VybLyst: https://vyblyst.com/saas/browserwing\n\nWhat it does\n• Chat with a built-in agent to drive your browser\n• Record, edit, replay, without code\n• 78 ready scripts: GitHub, Reddit, YouTube data\n\nHow to set it up\n1. Make sure Google Chrome or Chromium is installed.\n2. Install it: npm install -g browserwing\n3. Start it: browserwing --port 8080\n4. Open http://localhost:8080 in your browser.\n5. In another terminal, list the scripts: browserwing ls --format=json\n6. Try one: browserwing run github-trending\n7. To connect an AI tool, add an MCP server of type http with URL http://localhost:8080/api/v1/mcp/message\n8. On macOS, if you get a \"killed\" error, run: xattr -d com.apple.quarantine $(which browserwing)\n\nYou know it worked when: It worked if http://localhost:8080 opens and browserwing run github-trending returns data.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up BrowserWing from https://github.com/browserwing/browserwing. Check my operating system first, and check that Google Chrome or Chromium and npm are installed. Then install it with: npm install -g browserwing. Start it with: browserwing --port 8080, and keep it running. If I am on macOS and see a \"killed\" error, follow the fix in the README. Next, connect it to my AI tool as an MCP server of type http with the URL http://localhost:8080/api/v1/mcp/message. Verify it works by running browserwing ls --format=json and then browserwing run github-trending, and show me the output. Explain each step briefly, and ask me before changing any existing config file.\n\nGood to know\n• 1,426 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.1.0 (2026-04-20)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #browserautomation #aiagents",
+      "tags": "browserwing skill, browserwing github, claude code playwright, claude code testing, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#browserautomation",
+    "#aiagents",
+    "#mcp",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about browserwing. Show it a task once, and your AI reruns it.",
+  "links": {
+    "source": "https://github.com/browserwing/browserwing",
+    "homepage": "https://www.browserwing.com",
+    "listing": "https://vyblyst.com/saas/browserwing"
+  },
+  "engagement": {
+    "keyword": "BROWSERWING",
+    "pinned_comment": "Comment BROWSERWING for the link, and tell us in one word: which site would you automate first?",
+    "dm_reply": "Thanks! Here's BrowserWing: https://github.com/browserwing/browserwing\nIt turns recorded browser actions into commands your AI can rerun.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

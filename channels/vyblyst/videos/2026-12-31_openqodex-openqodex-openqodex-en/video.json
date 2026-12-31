@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openqodex-openqodex-openqodex-en",
+  "channel": "vyblyst",
+  "title": "openqodex skill for Claude Code: A separate reviewer for your code before you push",
+  "language": "en",
+  "created": "2026-12-31T13:56:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openqodex-openqodex-openqodex",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ef9264ebce92e76ac642ef505b282332f7636016d04137447b658c1668b7fc65",
+    "bytes": 13341910,
+    "duration_s": 33.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you review AI code before pushing: yes or no?\n\nopenqodex is an agent skill that reviews your code change with scanners and a separate reviewer before you push. It is for developers who use coding agents such as Claude Code, Codex, Cursor or Cline.\n\nWhat it does\n• It runs security, secret and lint scanners on your changes.\n• You get a short report, and you pick the fixes.\n• The reviewer gets every changed line, with no chat memory.\n\nSetup in short\n1. Make sure you have a Claude Code or Codex login, which the reviewer uses by default.\n2. From your repository, run: npx skills add openqodex/openqodex --skill openqodex\n3. Run once, using your agent's name: npx -y openqodex@0.32.0 init --yes --agent claude-code (or codex, cursor, cline).\n4. Wait for it to finish. The first run can take several minutes.\n\nComment OPENQODEX and I'll DM you the link and the full steps.\n\nhttps://github.com/openqodex/openqodex/tree/main/skills/openqodex\nMore: vyblyst.com\n\n#codereview #aicoding #claudecode #codex #opensource"
+    },
+    "youtube": {
+      "title": "openqodex skill for Claude Code: A separate reviewer for your code before you push",
+      "description": "openqodex is an agent skill that reviews your code change with scanners and a separate reviewer before you push. It is for developers who use coding agents such as Claude Code, Codex, Cursor or Cline.\n\nGet it: https://github.com/openqodex/openqodex/tree/main/skills/openqodex\nOn VybLyst: https://vyblyst.com/saas/openqodex\n\nWhat it does\n• It runs security, secret and lint scanners on your changes.\n• You get a short report, and you pick the fixes.\n• The reviewer gets every changed line, with no chat memory.\n\nHow to set it up\n1. Make sure you have a Claude Code or Codex login, which the reviewer uses by default.\n2. From your repository, run: npx skills add openqodex/openqodex --skill openqodex\n3. Run once, using your agent's name: npx -y openqodex@0.32.0 init --yes --agent claude-code (or codex, cursor, cline).\n4. Wait for it to finish. The first run can take several minutes.\n5. Later, review a change with: ~/.openqodex/bin/openqodex review\n6. Read the receipt and open the report.html path it prints.\n7. Tell your agent which findings to fix, then run the review again.\n\nYou know it worked when: It worked when you see a receipt with a verdict and the path to report.html.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the openqodex code review skill in my current repository. Source: https://github.com/openqodex/openqodex/tree/main/skills/openqodex. First check my OS and confirm I have a Claude Code or Codex login. Install it with: npx skills add openqodex/openqodex --skill openqodex. Then read the skill's instructions and run its first-time setup once, using the right agent name. Run it in the background and wait, since it can take several minutes. Verify it works by showing me the review receipt exactly as printed and the report.html path. Do not fix any code until I choose the findings. Explain each step briefly.\n\nGood to know\n• 1,700 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codereview #aicoding #claudecode",
+      "tags": "openqodex skill, openqodex github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codereview",
+    "#aicoding",
+    "#claudecode",
+    "#codex",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about openqodex. Its reviewer checks your code with no memory of your chat.",
+  "links": {
+    "source": "https://github.com/openqodex/openqodex/tree/main/skills/openqodex",
+    "listing": "https://vyblyst.com/saas/openqodex"
+  },
+  "engagement": {
+    "keyword": "OPENQODEX",
+    "pinned_comment": "Comment OPENQODEX for the link. Do you review AI code before pushing: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/openqodex/openqodex/tree/main/skills/openqodex\nIt gets your change reviewed before you push.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

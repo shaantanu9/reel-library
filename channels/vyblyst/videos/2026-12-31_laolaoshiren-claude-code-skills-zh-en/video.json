@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-laolaoshiren-claude-code-skills-zh-en",
+  "channel": "vyblyst",
+  "title": "claude-code-skills-zh skill for Claude Code: Stop your AI from changing too much code",
+  "language": "en",
+  "created": "2026-12-31T13:56:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-laolaoshiren-claude-code-skills-zh",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "02d4ce352f5917f98971c73cb692a38578f51695e095302d236d5b916a3662c5",
+    "bytes": 15772062,
+    "duration_s": 42.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI edit more than you asked? YES or NO\n\nIt is a Chinese-language collection of AI coding skills and resources, including original skills under the MIT licence. It suits developers who use Claude Code or similar tools and want to work in Chinese.\n\nWhat it does\n• Pick a ready-made combo for your exact problem\n• Install only what you need. Keep context lean.\n• Read-only Chinese code review that points to exact lines\n\nSetup in short\n1. Open a Claude Code session, version 2.1 or later.\n2. Run: /plugin marketplace add laolaoshiren/claude-code-skills-zh\n3. Run: /plugin install zh-skills@claude-code-skills-zh\n4. For just one skill instead, run in your terminal: npx skills add laolaoshiren/claude-code-skills-zh --skill zh-anti-overengineering\n\nComment CLAUDECODESK and I'll DM you the link and the full steps.\n\nhttps://github.com/laolaoshiren/claude-code-skills-zh\nMore: vyblyst.com\n\n#ClaudeCode #AICoding #OpenSource #DevTools #AgentSkills"
+    },
+    "youtube": {
+      "title": "claude-code-skills-zh skill for Claude Code: Stop your AI from changing too much code",
+      "description": "It is a Chinese-language collection of AI coding skills and resources, including original skills under the MIT licence. It suits developers who use Claude Code or similar tools and want to work in Chinese.\n\nGet it: https://github.com/laolaoshiren/claude-code-skills-zh\nWebsite: https://claude-skills.bt199.com/\nOn VybLyst: https://vyblyst.com/saas/claude-code-skills-zh\n\nWhat it does\n• Pick a ready-made combo for your exact problem\n• Install only what you need. Keep context lean.\n• Read-only Chinese code review that points to exact lines\n\nHow to set it up\n1. Open a Claude Code session, version 2.1 or later.\n2. Run: /plugin marketplace add laolaoshiren/claude-code-skills-zh\n3. Run: /plugin install zh-skills@claude-code-skills-zh\n4. For just one skill instead, run in your terminal: npx skills add laolaoshiren/claude-code-skills-zh --skill zh-anti-overengineering\n5. Start a new conversation.\n6. Type /concise, or ask in Chinese: 帮我审查当前 git diff\n\nYou know it worked when: In a new conversation, /concise or 帮我审查当前 git diff gets a reply that follows the Chinese graded template.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the skills from https://github.com/laolaoshiren/claude-code-skills-zh. First, check my operating system, my AI coding tool and its version. Read the README before changing anything. If I use Claude Code 2.1 or later, guide me through these two commands inside a session: /plugin marketplace add laolaoshiren/claude-code-skills-zh and then /plugin install zh-skills@claude-code-skills-zh. If I use another tool or want only one skill, use: npx skills add laolaoshiren/claude-code-skills-zh --skill zh-anti-overengineering. Ask before overwriting any existing files. Explain each step briefly. Verify it works by having me start a new conversation and ask it to review my current git diff, or type /concise.\n\nGood to know\n• 954 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2026.11 (2026-11-25)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AICoding #OpenSource",
+      "tags": "claude code skills zh skill, claude-code-skills-zh github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AICoding",
+    "#OpenSource",
+    "#DevTools",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about claude-code-skills-zh. One skill tells your AI to change less.",
+  "links": {
+    "source": "https://github.com/laolaoshiren/claude-code-skills-zh",
+    "homepage": "https://claude-skills.bt199.com/",
+    "listing": "https://vyblyst.com/saas/claude-code-skills-zh"
+  },
+  "engagement": {
+    "keyword": "CLAUDECODESK",
+    "pinned_comment": "Comment CLAUDECODESK for the link. Does your AI edit too much: YES or NO?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/laolaoshiren/claude-code-skills-zh\nWorth it for Chinese-language skills that keep AI changes small. More: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

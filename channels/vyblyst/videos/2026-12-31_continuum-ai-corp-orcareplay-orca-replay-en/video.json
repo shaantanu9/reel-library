@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-continuum-ai-corp-orcareplay-orca-replay-en",
+  "channel": "vyblyst",
+  "title": "orca-replay skill for AI agents: Why did your agent delete that?",
+  "language": "en",
+  "created": "2026-12-31T13:56:05+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-continuum-ai-corp-orcareplay-orca-replay",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a61cbdaf9542fe827990c4e99de2da75b9c9d9036d413e4dcc8f40f60399489a",
+    "bytes": 14782918,
+    "duration_s": 38.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has an agent ever surprised you? YES or NO\n\norca-replay is an agent skill that answers questions about a past agent run from its recording, and can replay or fork that run. It's for developers who use coding agents and want to know why something happened.\n\nWhat it does\n• Try that moment on other models (costs money)\n• See the cause, with guesses marked as inferred\n• Replay with zero tokens. Shell commands run again\n\nSetup in short\n1. Install the skill: npx skills add Continuum-AI-Corp/OrcaReplay --skill orca-replay\n2. Check whether the orca command is already installed.\n3. If it isn't, and you're happy with a global install, run: npm i -g orcareplay\n4. Record your next session: orca record claude (or codex, opencode, openclaw, grok).\n\nComment ORCAREPLAY and I'll DM you the link and the full steps.\n\nhttps://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay\nMore: vyblyst.com\n\n#aiagents #claudecode #devtools #opensource #debugging"
+    },
+    "youtube": {
+      "title": "orca-replay skill for AI agents: Why did your agent delete that?",
+      "description": "orca-replay is an agent skill that answers questions about a past agent run from its recording, and can replay or fork that run. It's for developers who use coding agents and want to know why something happened.\n\nGet it: https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay\nOn VybLyst: https://vyblyst.com/saas/orcareplay\n\nWhat it does\n• Try that moment on other models (costs money)\n• See the cause, with guesses marked as inferred\n• Replay with zero tokens. Shell commands run again\n\nHow to set it up\n1. Install the skill: npx skills add Continuum-AI-Corp/OrcaReplay --skill orca-replay\n2. Check whether the orca command is already installed.\n3. If it isn't, and you're happy with a global install, run: npm i -g orcareplay\n4. Record your next session: orca record claude (or codex, opencode, openclaw, grok).\n5. Ask your agent why the recorded run did something.\n6. Before any replay, review the run's shell commands, because they execute again.\n7. Replay with worktree: true to protect your working tree. It is not a sandbox.\n\nYou know it worked when: It worked if your recorded run shows up when the agent lists runs.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the orca-replay agent skill from https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay . Check my OS and which coding agent I use first. Install the skill with: npx skills add Continuum-AI-Corp/OrcaReplay --skill orca-replay . Check whether the orca command exists. If it doesn't, ask me before running: npm i -g orcareplay . Show me how to record a session with orca record. Verify it works by recording a small, harmless run and listing it. Explain each step briefly. Before any replay, tell me which shell commands will run again, and use worktree: true. Never run a model comparison without my approval, since it uploads the recording and costs money.\n\nGood to know\n• 1,252 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #claudecode #devtools",
+      "tags": "orca replay skill, orcareplay github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#claudecode",
+    "#devtools",
+    "#opensource",
+    "#debugging"
+  ],
+  "alt_text": "Vertical video with captions about orca-replay. Your agent's memory isn't evidence. The recording is.",
+  "links": {
+    "source": "https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay",
+    "listing": "https://vyblyst.com/saas/orcareplay"
+  },
+  "engagement": {
+    "keyword": "ORCAREPLAY",
+    "pinned_comment": "Comment ORCAREPLAY for the link. Has an agent ever surprised you: YES or NO?",
+    "dm_reply": "Thanks! Here's orca-replay: https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay\nIt helps your agent answer from recorded runs, not memory.\nMore: vyblyst.com\nBuilding open source? Claim your project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

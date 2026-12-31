@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-duyunzhoudyz-dyz-gongwen-skills-gongwen-en",
+  "channel": "vyblyst",
+  "title": "gongwen skill for AI agents: Vague writing task? This agent skill picks the route",
+  "language": "en",
+  "created": "2026-12-31T13:56:12+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-duyunzhoudyz-dyz-gongwen-skills-gongwen",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b1f017fd65498e9227d8f72cdb3145d084a82c6a8217f1af4ea767d53f23d88e",
+    "bytes": 14507525,
+    "duration_s": 33.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever been handed a vague writing task?\n\ngongwen is an agent skill that serves as the entry point for Chinese official document writing. It is for people with unclear writing tasks: it identifies the need and plans which skill to use, but does not draft or edit.\n\nWhat it does\n• Fuzzy task in, ordered writing steps out\n• A document type call, with the rule cited\n• If material is marked classified, it's told to stop\n\nSetup in short\n1. Run: npx skills add duyunzhoudyz/dyz-gongwen-skills --skill gongwen\n2. Open your AI coding agent and describe your writing task in plain words, or ask 你能做什么 (what can you do).\n3. Remove ID numbers, medical record numbers and real names first. Never paste classified or internal-only material.\n4. On first use, answer the short profile questions (at most 3) if you want a saved profile.\n\nComment GONGWEN and I'll DM you the link and the full steps.\n\nhttps://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen\nMore: vyblyst.com\n\n#AIAgents #AgentSkills #ClaudeCode #Codex #Cursor"
+    },
+    "youtube": {
+      "title": "gongwen skill for AI agents: Vague writing task? This agent skill picks the route",
+      "description": "gongwen is an agent skill that serves as the entry point for Chinese official document writing. It is for people with unclear writing tasks: it identifies the need and plans which skill to use, but does not draft or edit.\n\nGet it: https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen\nOn VybLyst: https://vyblyst.com/saas/dyz-gongwen-skills\n\nWhat it does\n• Fuzzy task in, ordered writing steps out\n• A document type call, with the rule cited\n• If material is marked classified, it's told to stop\n\nHow to set it up\n1. Run: npx skills add duyunzhoudyz/dyz-gongwen-skills --skill gongwen\n2. Open your AI coding agent and describe your writing task in plain words, or ask 你能做什么 (what can you do).\n3. Remove ID numbers, medical record numbers and real names first. Never paste classified or internal-only material.\n4. On first use, answer the short profile questions (at most 3) if you want a saved profile.\n5. Read the one-line judgment and the suggested route. Correct anything that is wrong.\n6. If the next skill is not installed, follow the handoff card and install instructions it gives you.\n7. If a profile is saved at .gongwen/单位画像.md, keep it out of public repositories.\n\nYou know it worked when: It works when asking 你能做什么 returns a grouped overview of the skills and what they won't do.\n\nPaste this prompt into your AI agent and it helps you set it up\nPlease help me set up the gongwen agent skill from https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen. First check my operating system and whether npx is available. Then run: npx skills add duyunzhoudyz/dyz-gongwen-skills --skill gongwen. Explain each step briefly and ask before installing anything else. Verify it works by confirming the skill is installed, then asking it 你能做什么 and showing me the reply. Remind me that gongwen only plans the route and does not draft documents, and that I should not paste classified or personal information.\n\nGood to know\n• 1,117 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #AgentSkills #ClaudeCode",
+      "tags": "gongwen skill, dyz-gongwen-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor"
+  ],
+  "alt_text": "Vertical video with captions about gongwen. It doesn't write the document. It picks the route.",
+  "links": {
+    "source": "https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen",
+    "listing": "https://vyblyst.com/saas/dyz-gongwen-skills"
+  },
+  "engagement": {
+    "keyword": "GONGWEN",
+    "pinned_comment": "Comment GONGWEN for the link, and tell me: ever got a vague writing task?",
+    "dm_reply": "Thanks! Here's gongwen: https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen\nIt turns a fuzzy Chinese official-writing task into a clear route.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

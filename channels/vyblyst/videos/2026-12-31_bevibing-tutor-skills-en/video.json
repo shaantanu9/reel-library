@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-bevibing-tutor-skills-en",
+  "channel": "vyblyst",
+  "title": "tutor-skills for Claude Code: Your PDFs can now quiz you back",
+  "language": "en",
+  "created": "2026-12-31T13:56:02+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-bevibing-tutor-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "78bad43686cbc876e7d7d446b70450d59631284f2e4cf7e10e3e8f77f56744c7",
+    "bytes": 11473332,
+    "duration_s": 42.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you blank after reading? Yes or no?\n\ntutor-skills is a pair of Claude Code skills that turn documents or source code into an Obsidian study vault, then quiz you on it. It suits students, self-learners and developers getting to know a codebase.\n\nWhat it does\n• PDFs or code → linked study notes in Obsidian\n• 4 questions a round, mistakes explained\n• Tracks weak concepts, then asks them differently\n\nSetup in short\n1. Install and configure the Claude Code CLI. Obsidian is recommended for reading the notes.\n2. Run: npx skills add RoundTable02/tutor-skills (the README's command names RoundTable02, not bevibing, so check that it is the same project first).\n3. Or install manually: clone the repo named in the README, open the tutor-skills folder and run ./install.sh.\n4. Go to your study materials or code project folder and start claude.\n\nComment TUTORSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/bevibing/tutor-skills\nMore: vyblyst.com\n\n#ClaudeCode #Obsidian #OpenSource #StudyTips #DevTools"
+    },
+    "youtube": {
+      "title": "tutor-skills for Claude Code: Your PDFs can now quiz you back",
+      "description": "tutor-skills is a pair of Claude Code skills that turn documents or source code into an Obsidian study vault, then quiz you on it. It suits students, self-learners and developers getting to know a codebase.\n\nGet it: https://github.com/bevibing/tutor-skills\nOn VybLyst: https://vyblyst.com/saas/tutor-skills\n\nWhat it does\n• PDFs or code → linked study notes in Obsidian\n• 4 questions a round, mistakes explained\n• Tracks weak concepts, then asks them differently\n\nHow to set it up\n1. Install and configure the Claude Code CLI. Obsidian is recommended for reading the notes.\n2. Run: npx skills add RoundTable02/tutor-skills (the README's command names RoundTable02, not bevibing, so check that it is the same project first).\n3. Or install manually: clone the repo named in the README, open the tutor-skills folder and run ./install.sh.\n4. Go to your study materials or code project folder and start claude.\n5. Type /tutor-setup to generate the StudyVault.\n6. Open the StudyVault folder in Obsidian and review the notes.\n7. Start claude again and type /tutor to take your first quiz.\n\nYou know it worked when: A StudyVault folder with a 00-Dashboard appears, and /tutor offers you a quiz session.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up tutor-skills from https://github.com/bevibing/tutor-skills. First check my OS, and confirm that Claude Code CLI is installed. Read the README. Its install command is: npx skills add RoundTable02/tutor-skills. That owner name differs from the link above, so verify that both point to the same project and tell me what you find before running anything. Review the skill files, then ask for my approval to install. Next, help me open my study folder, run /tutor-setup, and then /tutor. Verify it works by checking that a StudyVault folder with a 00-Dashboard folder exists and that a quiz question appears. Explain each step briefly.\n\nGood to know\n• 1,489 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Obsidian #OpenSource",
+      "tags": "tutor skills, tutor-skills github, claude code obsidian, claude code obsidian second brain, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Obsidian",
+    "#OpenSource",
+    "#StudyTips",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about tutor-skills. It turns your notes into a quiz that remembers your mistakes.",
+  "links": {
+    "source": "https://github.com/bevibing/tutor-skills",
+    "listing": "https://vyblyst.com/saas/tutor-skills"
+  },
+  "engagement": {
+    "keyword": "TUTORSKILLS",
+    "pinned_comment": "Comment TUTORSKILLS for the link. Also, do you blank after reading: yes or no?",
+    "dm_reply": "Thanks! Here's tutor-skills: https://github.com/bevibing/tutor-skills\nIt turns your docs or code into notes, then quizzes you on weak spots.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

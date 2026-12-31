@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-chatcut-inc-agent-plugin-en",
+  "channel": "vyblyst",
+  "title": "agent-plugin (open source): Edit video by chatting with your AI agent",
+  "language": "en",
+  "created": "2026-12-31T13:56:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-chatcut-inc-agent-plugin",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "247a40a490b16e8e74ed470855ae90ab211d59c23a8654aa7bfc86e81feacf08",
+    "bytes": 12401404,
+    "duration_s": 37.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What eats most of your editing time?\n\nChatCut is an AI video editor plugin and MCP server that lets agents like Claude Code, Codex and Cursor edit your own footage by chat. It is for creators, developers and makers who want captions, cleanup and an editable timeline.\n\nWhat it does\n• Animated captions, timed to each word, no typing\n• Edit the transcript, and you edit the video\n• Removes silences, filler words and repeated takes\n\nSetup in short\n1. Use a computer with a graphical desktop: macOS 13+, Windows 10+ (x64) or Linux x64.\n2. In Claude Code, Codex or another local agent, paste: Read ChatCut.io/desktop to install ChatCut\n3. Let the agent install ChatCut Desktop, then sign in when it opens.\n4. For Claude Code by hand, install ChatCut Desktop, then run: claude plugin marketplace add https://github.com/ChatCut-Inc/agent-plugin.git#main\n\nComment AGENTPLUGIN and I'll DM you the link and the full steps.\n\nhttps://github.com/ChatCut-Inc/agent-plugin\nMore: vyblyst.com\n\n#videoediting #aivideoeditor #claudecode #mcp #opensource"
+    },
+    "youtube": {
+      "title": "agent-plugin (open source): Edit video by chatting with your AI agent",
+      "description": "ChatCut is an AI video editor plugin and MCP server that lets agents like Claude Code, Codex and Cursor edit your own footage by chat. It is for creators, developers and makers who want captions, cleanup and an editable timeline.\n\nGet it: https://github.com/ChatCut-Inc/agent-plugin\nWebsite: https://chatcut.io\nOn VybLyst: https://vyblyst.com/saas/agent-plugin\n\nWhat it does\n• Animated captions, timed to each word, no typing\n• Edit the transcript, and you edit the video\n• Removes silences, filler words and repeated takes\n\nHow to set it up\n1. Use a computer with a graphical desktop: macOS 13+, Windows 10+ (x64) or Linux x64.\n2. In Claude Code, Codex or another local agent, paste: Read ChatCut.io/desktop to install ChatCut\n3. Let the agent install ChatCut Desktop, then sign in when it opens.\n4. For Claude Code by hand, install ChatCut Desktop, then run: claude plugin marketplace add https://github.com/ChatCut-Inc/agent-plugin.git#main\n5. Then run: claude plugin install chatcut@chatcut-inc\n6. Ask your agent for the active project to confirm the connection.\n7. Ask for an edit, such as removing silences and filler words. Generation uses ChatCut credits, and the agent asks before spending them.\n\nYou know it worked when: Asking for the active project returns a response with surface: \"desktop\", even if no project is open.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ChatCut, an AI video editor for agents, from https://github.com/ChatCut-Inc/agent-plugin. First, check my OS and confirm I have a graphical desktop that ChatCut Desktop supports. Then read ChatCut.io/desktop and follow it to install ChatCut. If I am using Claude Code, the plugin commands are: claude plugin marketplace add https://github.com/ChatCut-Inc/agent-plugin.git#main and then claude plugin install chatcut@chatcut-inc. If I use a different agent, follow that agent's row in the README instead. Explain each step briefly and ask before changing anything. Verify it works by calling get_active_project and checking that the response shows surface: \"desktop\". Do not spend ChatCut credits without asking me.\n\nGood to know\n• 1,247 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v1.12.0 (2026-12-25)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#videoediting #aivideoeditor #claudecode",
+      "tags": "agent plugin, agent-plugin github, gemini api tutorial, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#videoediting",
+    "#aivideoeditor",
+    "#claudecode",
+    "#mcp",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about agent-plugin. You can edit video just by chatting with your coding agent.",
+  "links": {
+    "source": "https://github.com/ChatCut-Inc/agent-plugin",
+    "homepage": "https://chatcut.io",
+    "listing": "https://vyblyst.com/saas/agent-plugin"
+  },
+  "engagement": {
+    "keyword": "AGENTPLUGIN",
+    "pinned_comment": "Comment AGENTPLUGIN for the link, and tell us in one word: what eats your editing time?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/ChatCut-Inc/agent-plugin\nIt lets your AI agent edit your own footage by chat.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

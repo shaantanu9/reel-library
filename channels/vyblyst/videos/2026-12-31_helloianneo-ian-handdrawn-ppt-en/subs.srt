@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,062
+Turn notes into hand-drawn diagrams
+
+2
+00:00:02,240 --> 00:00:05,174
+Clear idea. Slides still look templated?
+
+3
+00:00:05,660 --> 00:00:10,169
+Ian Handdrawn PPT: plans the story before drawing, in Chinese
+
+4
+00:00:10,410 --> 00:00:14,072
+Open source · MIT · 1,500+ GitHub stars
+
+5
+00:00:14,500 --> 00:00:17,743
+Check many pages fast with a contact sheet
+
+6
+00:00:18,250 --> 00:00:22,369
+A 21:9 cover plus matching 16:9 pages
+
+7
+00:00:22,670 --> 00:00:25,996
+One locked style across your whole set
+
+8
+00:00:26,420 --> 00:00:27,970
+Here's what it actually draws
+
+9
+00:00:28,510 --> 00:00:32,098
+Clone, copy into Codex. Save this for setup
+
+10
+00:00:33,260 --> 00:00:38,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,020 --> 00:00:41,640
+Comment IANHANDDRAWN and I'll DM you the page
+

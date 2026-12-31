@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hashicorp-agent-skills-new-terraform-provider-en",
+  "channel": "vyblyst",
+  "title": "new-terraform-provider skill for AI agents: Your AI agent can scaffold Terraform providers",
+  "language": "en",
+  "created": "2026-12-31T13:55:47+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hashicorp-agent-skills-new-terraform-provider",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e77c1a345aa9e0e21126b96aa0bb63cd6727a720bd34ab10e8d29d2353b05d52",
+    "bytes": 14130388,
+    "duration_s": 41.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which API would you build a provider for?\n\nnew-terraform-provider is an agent skill, a text file of instructions that an AI coding agent loads. It is for developers starting a new Terraform provider with the Plugin Framework.\n\nWhat it does\n• A properly named workspace with Go set up\n• Provider code, adapted to your API\n• It builds and tests the project\n\nSetup in short\n1. Install the skill: npx skills add hashicorp/agent-skills --skill new-terraform-provider\n2. Ask your AI coding agent to start a new Terraform provider and name the target API.\n3. If you are already in a provider workspace, confirm that you want a new one.\n4. Let the agent create a terraform-provider- workspace, initialize the Go module and add the Plugin Framework.\n\nComment NEWTERRAFORM and I'll DM you the link and the full steps.\n\nhttps://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider\nMore: vyblyst.com\n\n#terraform #devops #golang #aiagents #opensource"
+    },
+    "youtube": {
+      "title": "new-terraform-provider skill for AI agents: Your AI agent can scaffold Terraform providers",
+      "description": "new-terraform-provider is an agent skill, a text file of instructions that an AI coding agent loads. It is for developers starting a new Terraform provider with the Plugin Framework.\n\nGet it: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider\nOn VybLyst: https://vyblyst.com/saas/hashicorp-agent-skills\n\nWhat it does\n• A properly named workspace with Go set up\n• Provider code, adapted to your API\n• It builds and tests the project\n\nHow to set it up\n1. Install the skill: npx skills add hashicorp/agent-skills --skill new-terraform-provider\n2. Ask your AI coding agent to start a new Terraform provider and name the target API.\n3. If you are already in a provider workspace, confirm that you want a new one.\n4. Let the agent create a terraform-provider- workspace, initialize the Go module and add the Plugin Framework.\n5. Check that main.go and internal/provider/provider.go use your API's names, environment variables and authentication attributes.\n6. Let the agent remove TODO comments and run go mod tidy.\n7. Confirm that go build -o /dev/null and go test ./... run cleanly.\n\nYou know it worked when: It worked if go build -o /dev/null and go test ./... finish without errors.\n\nPaste this prompt into your AI agent and it helps you set it up\nI want to start a new Terraform provider with the Plugin Framework for this API: [API name]. First check my operating system and whether Go and Node's npx are available, and tell me if anything is missing. Then install the skill from https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider with: npx skills add hashicorp/agent-skills --skill new-terraform-provider. Follow the skill's steps. If I am already in a provider workspace, ask before creating a new one. Name the new directory with the terraform-provider- prefix. Rename the demo provider, DEMO_ environment variables and authentication attributes to match my API. Verify it works by running go mod tidy, go build -o /dev/null and go test ./.... Explain each step briefly as you go.\n\nGood to know\n• 966 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MPL-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#terraform #devops #golang",
+      "tags": "new terraform provider skill, hashicorp agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#terraform",
+    "#devops",
+    "#golang",
+    "#aiagents",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about new-terraform-provider. One text file teaches your coding agent to start a Terraform provider.",
+  "links": {
+    "source": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider",
+    "listing": "https://vyblyst.com/saas/hashicorp-agent-skills"
+  },
+  "engagement": {
+    "keyword": "NEWTERRAFORM",
+    "pinned_comment": "Comment NEWTERRAFORM for the link. And tell me in one word: which API would you build for?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider\nIt helps your agent scaffold a Terraform provider. More: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

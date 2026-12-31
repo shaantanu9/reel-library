@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-orkas-ai-orkas-videostudio-video-router-en",
+  "channel": "vyblyst",
+  "title": "video-router skill for AI agents: Read this before installing video-router",
+  "language": "en",
+  "created": "2026-12-31T13:56:03+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-orkas-ai-orkas-videostudio-video-router",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5bdef036405e0de672fd2c71b0065670e674097dcfa6c8907570b589bc202d33",
+    "bytes": 10897930,
+    "duration_s": 33.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Edit or generate: which do you need?\n\nvideo-router is an agent skill kept as a compatibility entry for earlier installations in the Orkas-VideoStudio repo. It is for people who already use it; the README says to start new work with video-studio.\n\nWhat it does\n• Know your edit? It points to stage-edit\n• Footage: stage-decide. Page mechanics: stage-compose\n• New requests get no mandatory approvals from old gates\n\nSetup in short\n1. Open the video-router folder on GitHub and read its instructions.\n2. If you are starting new work, read video-studio first for the current workflow.\n3. To install video-router, run: npx skills add Orkas-AI/Orkas-VideoStudio --skill video-router\n4. Ask your coding agent to load the skill and follow it to video-studio.\n\nComment VIDEOROUTER and I'll DM you the link and the full steps.\n\nhttps://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #videoediting #aivideo"
+    },
+    "youtube": {
+      "title": "video-router skill for AI agents: Read this before installing video-router",
+      "description": "video-router is an agent skill kept as a compatibility entry for earlier installations in the Orkas-VideoStudio repo. It is for people who already use it; the README says to start new work with video-studio.\n\nGet it: https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router\nOn VybLyst: https://vyblyst.com/saas/orkas-videostudio\n\nWhat it does\n• Know your edit? It points to stage-edit\n• Footage: stage-decide. Page mechanics: stage-compose\n• New requests get no mandatory approvals from old gates\n\nHow to set it up\n1. Open the video-router folder on GitHub and read its instructions.\n2. If you are starting new work, read video-studio first for the current workflow.\n3. To install video-router, run: npx skills add Orkas-AI/Orkas-VideoStudio --skill video-router\n4. Ask your coding agent to load the skill and follow it to video-studio.\n5. Use stage-edit for a known edit, stage-decide to select footage, and stage-compose for page mechanics.\n6. Use the earlier plan and gate commands only if an existing production needs them.\n\nYou know it worked when: Your agent can load the skill and tells you it points to video-studio for current work.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the video-router agent skill from https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router. Check my OS and coding agent first. Read the README and note that video-router is a compatibility entry and new work should start with video-studio. Tell me whether I need video-router at all, and check the repo for how to get video-studio. If I do need video-router, install it with: npx skills add Orkas-AI/Orkas-VideoStudio --skill video-router. Verify it works by confirming the skill files are present and that you can load them. Explain each step briefly and ask before changing anything else.\n\nGood to know\n• 900 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+      "tags": "video router skill, orkas-videostudio github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#videoediting",
+    "#aivideo"
+  ],
+  "alt_text": "Vertical video with captions about video-router. video-router is the old door; new work starts with video-studio.",
+  "links": {
+    "source": "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router",
+    "listing": "https://vyblyst.com/saas/orkas-videostudio"
+  },
+  "engagement": {
+    "keyword": "VIDEOROUTER",
+    "pinned_comment": "Comment VIDEOROUTER for the link, and tell me: edit or generate?",
+    "dm_reply": "Thanks! Here's video-router: https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router\nWhy: it helps earlier installs find the current workflow. New work starts with video-studio.\nMore: vyblyst.com\nClaim your own open-source project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

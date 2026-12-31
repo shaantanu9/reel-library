@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,254
+Teach your AI 3Blue1Brown-style animation
+
+2
+00:00:03,570 --> 00:00:06,505
+Your AI writes Manim code, and it won't run
+
+3
+00:00:07,320 --> 00:00:12,223
+Meet manim_skill: Manim best practices for your coding agent
+
+4
+00:00:12,740 --> 00:00:15,596
+Open source (MIT) with 1,400+ stars
+
+5
+00:00:15,830 --> 00:00:19,429
+Manim's two versions don't mix, so each gets a skill
+
+6
+00:00:20,250 --> 00:00:22,745
+Your agent loads the right skill from your import
+
+7
+00:00:24,000 --> 00:00:27,195
+You get tested code examples, plus mistakes to avoid
+
+8
+00:00:27,760 --> 00:00:31,021
+One command adds both. Save this for later.
+
+9
+00:00:31,510 --> 00:00:36,134
+Setup steps + ready-to-paste AI prompt, free on vyblyst.com
+
+10
+00:00:36,930 --> 00:00:39,518
+Comment MANIMSKILL and I'll DM you the page
+

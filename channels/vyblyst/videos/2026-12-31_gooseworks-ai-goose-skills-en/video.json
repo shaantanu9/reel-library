@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-gooseworks-ai-goose-skills-en",
+  "channel": "vyblyst",
+  "title": "goose-skills for Claude Code: Put your coding agent on the growth team",
+  "language": "en",
+  "created": "2026-12-31T13:56:01+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-gooseworks-ai-goose-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "852c569454b6d3f3e48c64c57824963884a52636d537a8aaffd560eefd3dd732",
+    "bytes": 14126763,
+    "duration_s": 43.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ads or research: what would you hand your agent first?\n\ngoose-skills is an MIT-licensed library of marketing playbooks and video-ad skills for coding agents like Claude Code, Cursor and Codex. It's for developers and makers who want help researching, creating and analyzing campaigns.\n\nWhat it does\n• Fresh static ads for your brand\n• A video ad for your new product\n• See what competitors are running and what works\n\nSetup in short\n1. Open your coding agent, such as Claude Code, Cursor or Codex.\n2. Paste this line: Install gooseworks: https://gooseworks.ai/creative-agent/install.md\n3. Review what the agent plans to install and approve it when it asks.\n4. Sign in with Google in the browser window that opens.\n\nComment GOOSESKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/gooseworks-ai/goose-skills\nMore: vyblyst.com\n\n#ClaudeCode #Cursor #Codex #OpenSource #Marketing"
+    },
+    "youtube": {
+      "title": "goose-skills for Claude Code: Put your coding agent on the growth team",
+      "description": "goose-skills is an MIT-licensed library of marketing playbooks and video-ad skills for coding agents like Claude Code, Cursor and Codex. It's for developers and makers who want help researching, creating and analyzing campaigns.\n\nGet it: https://github.com/gooseworks-ai/goose-skills\nWebsite: https://gooseworks.ai/cli\nOn VybLyst: https://vyblyst.com/saas/goose-skills\n\nWhat it does\n• Fresh static ads for your brand\n• A video ad for your new product\n• See what competitors are running and what works\n\nHow to set it up\n1. Open your coding agent, such as Claude Code, Cursor or Codex.\n2. Paste this line: Install gooseworks: https://gooseworks.ai/creative-agent/install.md\n3. Review what the agent plans to install and approve it when it asks.\n4. Sign in with Google in the browser window that opens.\n5. Let the agent check the install with npx gooseworks@latest doctor.\n6. Restart your agent.\n7. Type /gooseworks onboard me to set up your company context.\n\nYou know it worked when: The doctor check passes and, after a restart, /gooseworks onboard me starts asking about your company.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up goose-skills from https://github.com/gooseworks-ai/goose-skills in my coding agent. First, check my operating system and which agent I'm using. Then read https://gooseworks.ai/creative-agent/install.md and follow it. Ask me before installing anything. If I need to run it by hand, the command is npx gooseworks@latest install with --claude, --cursor or --codex, plus --mcp. Tell me before any step that needs a Google sign-in or could use paid credits. Verify it works by running npx gooseworks@latest doctor. After I restart the agent, help me run /gooseworks onboard me. Explain each step briefly.\n\nGood to know\n• 1,435 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Cursor #Codex",
+      "tags": "goose skills, goose-skills github, claude code seo, claude code seo skill, claude code seo audit, claude code marketing, claude code marketing skills, claude code copywriting, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Cursor",
+    "#Codex",
+    "#OpenSource",
+    "#Marketing"
+  ],
+  "alt_text": "Vertical video with captions about goose-skills. It puts your coding agent on the growth team.",
+  "links": {
+    "source": "https://github.com/gooseworks-ai/goose-skills",
+    "homepage": "https://gooseworks.ai/cli",
+    "listing": "https://vyblyst.com/saas/goose-skills"
+  },
+  "engagement": {
+    "keyword": "GOOSESKILLS",
+    "pinned_comment": "Comment GOOSESKILLS for the link. Also, one word: ads or research?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/gooseworks-ai/goose-skills\nIt gives your coding agent marketing playbooks and video-ad skills.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-getsentry-skills-en",
+  "channel": "vyblyst",
+  "title": "getsentry skills for Claude Code: Sentry's team agent skills are public",
+  "language": "en",
+  "created": "2026-12-31T13:55:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-getsentry-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1e9a53ac8ff739383ab82c8cf606c0ee5529eb701e43f209b00e16be35ed91a9",
+    "bytes": 10555941,
+    "duration_s": 35.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What breaks more often for you: tests or CI?\n\nSentry Skills is a set of agent skills that Sentry employees use, following the Agent Skills open format. It suits developers using coding agents such as Claude Code, Cursor, Cline or GitHub Copilot, though some skills are specific to Sentry's own conventions.\n\nWhat it does\n• Check your branch for bugs and security holes\n• Scan other agent skills for security issues\n• Keeps fixing your PR until CI passes\n\nSetup in short\n1. For Claude Code, run: claude plugin marketplace add getsentry/skills\n2. Then run: claude plugin install sentry-skills@sentry-skills\n3. Restart Claude Code. Skills activate automatically when relevant.\n4. For other compatible agents, use instead: npx skills add getsentry/skills\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/getsentry/skills\nMore: vyblyst.com\n\n#AgentSkills #ClaudeCode #Cursor #GitHubCopilot #OpenSource"
+    },
+    "youtube": {
+      "title": "getsentry skills for Claude Code: Sentry's team agent skills are public",
+      "description": "Sentry Skills is a set of agent skills that Sentry employees use, following the Agent Skills open format. It suits developers using coding agents such as Claude Code, Cursor, Cline or GitHub Copilot, though some skills are specific to Sentry's own conventions.\n\nGet it: https://github.com/getsentry/skills\nOn VybLyst: https://vyblyst.com/saas/getsentry-skills\n\nWhat it does\n• Check your branch for bugs and security holes\n• Scan other agent skills for security issues\n• Keeps fixing your PR until CI passes\n\nHow to set it up\n1. For Claude Code, run: claude plugin marketplace add getsentry/skills\n2. Then run: claude plugin install sentry-skills@sentry-skills\n3. Restart Claude Code. Skills activate automatically when relevant.\n4. For other compatible agents, use instead: npx skills add getsentry/skills\n5. In Claude Code, run /plugin to open the plugin manager.\n6. To update, run: claude plugin marketplace update, then claude plugin update sentry-skills@sentry-skills\n\nYou know it worked when: In Claude Code, after a restart, run /plugin and confirm sentry-skills shows as installed.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the agent skills from https://github.com/getsentry/skills. First check my OS and which coding agent I use. If I use Claude Code, run `claude plugin marketplace add getsentry/skills`, then `claude plugin install sentry-skills@sentry-skills`, and tell me to restart Claude Code. For another compatible agent, use `npx skills add getsentry/skills`. Ask before running any command. Verify it works by confirming the skills are installed and listing them. Then point out which skills follow Sentry-specific conventions, so I know what may not fit my project. Explain each step briefly.\n\nGood to know\n• 1,283 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AgentSkills #ClaudeCode #Cursor",
+      "tags": "skills, getsentry skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#Cursor",
+    "#GitHubCopilot",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about skills. It's Sentry's engineering playbook, packaged for coding agents.",
+  "links": {
+    "source": "https://github.com/getsentry/skills",
+    "listing": "https://vyblyst.com/saas/getsentry-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link. And tell me in one word: what breaks more, tests or CI?",
+    "dm_reply": "Thanks! Here it is: https://github.com/getsentry/skills\nIt's Sentry's team playbook for coding agents, so you can borrow what fits your work.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

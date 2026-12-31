@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,318
+Your coding agent keeps guessing commands?
+
+2
+00:00:02,570 --> 00:00:06,352
+You ask for one test. It grabs the wrong package manager.
+
+3
+00:00:07,320 --> 00:00:12,250
+Meet agents-md: agent instruction files, aiming for under 60 lines
+
+4
+00:00:12,410 --> 00:00:15,998
+Still early: its repo has 1,200+ stars (Apache-2.0)
+
+5
+00:00:16,830 --> 00:00:21,256
+First: checks lock files for the right package manager
+
+6
+00:00:21,920 --> 00:00:26,081
+Then: finds real commands and verifies they exist
+
+7
+00:00:27,000 --> 00:00:29,781
+And: points to your docs instead of copying them
+
+8
+00:00:31,090 --> 00:00:36,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,519
+Comment AGENTSMD and I'll DM you the page
+

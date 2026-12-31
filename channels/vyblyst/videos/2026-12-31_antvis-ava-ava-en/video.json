@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-antvis-ava-ava-en",
+  "channel": "vyblyst",
+  "title": "ava skill for AI agents: Make your AI prove its numbers",
+  "language": "en",
+  "created": "2026-12-31T13:55:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-antvis-ava-ava",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c24572f0c1d2510a21bcfa64f444b9a55e685d4e06c863641ab25435c1881cef",
+    "bytes": 11490587,
+    "duration_s": 31.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "CSV, Excel or database: which one do you use?\n\nava is an agent skill that guides an AI coding agent through data queries, analysis, charts and reports with evidence checks. It's for developers and makers who want to question their data and verify the answers.\n\nWhat it does\n• Query CSV, Excel or databases, read-only\n• A number shifts? It tests explanations\n• Reports get key numbers rechecked from raw data\n\nSetup in short\n1. Check that you have Node.js version 22.13 or newer.\n2. In your project folder, run: npx skills add antvis/AVA --skill ava\n3. Ask your AI agent to set up the AVA CLI by following the skill's setup guide.\n4. Give the agent a data file you're allowed to use, such as a CSV or Excel file.\n\nComment AVA and I'll DM you the link and the full steps.\n\nhttps://github.com/antvis/AVA/tree/ai/skills/ava\nMore: vyblyst.com\n\n#opensource #aiagents #dataanalysis #texttosql #duckdb"
+    },
+    "youtube": {
+      "title": "ava skill for AI agents: Make your AI prove its numbers",
+      "description": "ava is an agent skill that guides an AI coding agent through data queries, analysis, charts and reports with evidence checks. It's for developers and makers who want to question their data and verify the answers.\n\nGet it: https://github.com/antvis/AVA/tree/ai/skills/ava\nOn VybLyst: https://vyblyst.com/saas/ava\n\nWhat it does\n• Query CSV, Excel or databases, read-only\n• A number shifts? It tests explanations\n• Reports get key numbers rechecked from raw data\n\nHow to set it up\n1. Check that you have Node.js version 22.13 or newer.\n2. In your project folder, run: npx skills add antvis/AVA --skill ava\n3. Ask your AI agent to set up the AVA CLI by following the skill's setup guide.\n4. Give the agent a data file you're allowed to use, such as a CSV or Excel file.\n5. Ask one clear question, and say who the answer is for.\n6. Check the key figures, their units and any limitations in the answer.\n7. When you're done, have the agent close the session with ava dispose and the session ID.\n\nYou know it worked when: It worked if your agent shows your file's columns and answers a question along with the query it ran.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the ava agent skill from https://github.com/antvis/AVA/tree/ai/skills/ava. First check my operating system and whether I have Node.js 22.13 or newer. Then install the skill with: npx skills add antvis/AVA --skill ava. Read the skill's SKILL.md and setup guide, and set up the AVA CLI exactly as documented, without guessing commands. Verify it works by loading a small CSV file I choose, showing its schema and answering one simple question with a read-only query. Show me the query you used, close the session afterwards, and explain each step briefly.\n\nGood to know\n• 1,762 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #dataanalysis",
+      "tags": "ava skill, ava github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#dataanalysis",
+    "#texttosql",
+    "#duckdb"
+  ],
+  "alt_text": "Vertical video with captions about ava. It makes your AI back its answers with evidence.",
+  "links": {
+    "source": "https://github.com/antvis/AVA/tree/ai/skills/ava",
+    "listing": "https://vyblyst.com/saas/ava"
+  },
+  "engagement": {
+    "keyword": "AVA",
+    "pinned_comment": "Comment AVA for the link, and tell me: CSV, Excel or database?",
+    "dm_reply": "Thanks! Here's ava: https://github.com/antvis/AVA/tree/ai/skills/ava\nIt guides your AI agent to analyze data and verify claims.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,713
+Sentry's engineers made their agent skills public
+
+2
+00:00:02,900 --> 00:00:06,821
+Agent says done. You open a PR. CI fails.
+
+3
+00:00:07,990 --> 00:00:10,994
+Sentry Skills: Sentry's engineering playbook for coding agents
+
+4
+00:00:11,740 --> 00:00:15,218
+Open source, 1,200+ stars. You're still early.
+
+5
+00:00:15,830 --> 00:00:19,369
+Check your branch for bugs and security holes
+
+6
+00:00:20,250 --> 00:00:23,312
+Scan other agent skills for security issues
+
+7
+00:00:24,000 --> 00:00:27,249
+Keeps fixing your PR until CI passes
+
+8
+00:00:28,090 --> 00:00:31,441
+One command installs them. Save this for later.
+
+9
+00:00:32,840 --> 00:00:35,067
+Comment SKILLS and I'll DM you the page
+

@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,350
+Your AI website looks like everyone's
+
+2
+00:00:02,570 --> 00:00:05,843
+You ask for stunning. You get three identical cards.
+
+3
+00:00:06,320 --> 00:00:09,821
+genjutsu shows you the design before writing a line
+
+4
+00:00:10,410 --> 00:00:14,225
+Still early: 1,000+ GitHub stars, updated this month
+
+5
+00:00:14,830 --> 00:00:18,761
+First: motion, visual identity, or a whole website
+
+6
+00:00:18,920 --> 00:00:22,211
+Then, proof: a real private chef's site in Astro
+
+7
+00:00:23,000 --> 00:00:26,241
+And it throws out the obvious idea
+
+8
+00:00:27,090 --> 00:00:28,239
+Here's what it looks like
+
+9
+00:00:29,180 --> 00:00:32,122
+One command installs it. Save this for your next build.
+
+10
+00:00:32,930 --> 00:00:37,858
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:38,680 --> 00:00:41,283
+Comment GENJUTSU for the page · vyblyst.com
+

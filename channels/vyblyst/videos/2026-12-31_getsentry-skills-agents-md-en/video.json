@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-getsentry-skills-agents-md-en",
+  "channel": "vyblyst",
+  "title": "agents-md skill for AI agents: Stop your coding agent guessing commands",
+  "language": "en",
+  "created": "2026-12-31T13:55:55+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-getsentry-skills-agents-md",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c0ae113e4656c6d2dac5080b3a0f2a13e13591c6e42bc72f96783b249b24e86c",
+    "bytes": 13424499,
+    "duration_s": 40.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nagents-md is an agent skill that creates and maintains short AGENTS.md and CLAUDE.md instruction files. It is for developers who want AI coding agents to follow their project's real commands and conventions.\n\nWhat it does\n• Checks lock files for the right package manager\n• Finds real commands and verifies they exist\n• Points to your docs instead of copying them\n\nSetup in short\n1. Open a terminal in your project's root folder.\n2. Run: npx skills add getsentry/skills --skill agents-md\n3. Ask your coding agent to create or update AGENTS.md.\n4. Review the package manager and commands it lists.\n\nComment AGENTSMD and I'll DM you the link and the full steps.\n\nhttps://github.com/getsentry/skills/tree/main/skills/agents-md\nMore: vyblyst.com\n\n#AGENTSmd #ClaudeCode #AICoding #CodingAgents #OpenSource"
+    },
+    "youtube": {
+      "title": "agents-md skill for AI agents: Stop your coding agent guessing commands",
+      "description": "agents-md is an agent skill that creates and maintains short AGENTS.md and CLAUDE.md instruction files. It is for developers who want AI coding agents to follow their project's real commands and conventions.\n\nGet it: https://github.com/getsentry/skills/tree/main/skills/agents-md\nOn VybLyst: https://vyblyst.com/saas/getsentry-skills\n\nWhat it does\n• Checks lock files for the right package manager\n• Finds real commands and verifies they exist\n• Points to your docs instead of copying them\n\nHow to set it up\n1. Open a terminal in your project's root folder.\n2. Run: npx skills add getsentry/skills --skill agents-md\n3. Ask your coding agent to create or update AGENTS.md.\n4. Review the package manager and commands it lists.\n5. Check that every path and command in the file exists.\n6. If you need CLAUDE.md, merge any existing content first, then symlink it to AGENTS.md.\n7. Keep the file short: target under 60 lines, never over 100.\n\nYou know it worked when: You have a short AGENTS.md at your project root, and every command and path in it really exists.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the agents-md skill from https://github.com/getsentry/skills/tree/main/skills/agents-md in this project. Check my OS first. Install it with: npx skills add getsentry/skills --skill agents-md. Then use it to create or update AGENTS.md at the repository root. Inspect lock files, manifests, task runners, CI workflows and existing docs before writing. Link to docs instead of copying them, and aim for under 60 lines. If CLAUDE.md already exists, do not overwrite it without asking me. Verify it works by checking that every listed path and command exists. Explain each step briefly.\n\nGood to know\n• 1,283 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AGENTSmd #ClaudeCode #AICoding",
+      "tags": "agents md skill, getsentry skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AGENTSmd",
+    "#ClaudeCode",
+    "#AICoding",
+    "#CodingAgents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about agents-md. A good agent instruction file should fit in under sixty lines.",
+  "links": {
+    "source": "https://github.com/getsentry/skills/tree/main/skills/agents-md",
+    "listing": "https://vyblyst.com/saas/getsentry-skills"
+  },
+  "engagement": {
+    "keyword": "AGENTSMD",
+    "pinned_comment": "Comment AGENTSMD for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's agents-md: https://github.com/getsentry/skills/tree/main/skills/agents-md\nIt helps your agent write short, checked project instructions.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

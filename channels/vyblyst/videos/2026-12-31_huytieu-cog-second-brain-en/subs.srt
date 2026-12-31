@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,026
+Still losing good ideas in old AI chats?
+
+2
+00:00:03,240 --> 00:00:06,913
+You explain your project. Then you explain it again.
+
+3
+00:00:07,660 --> 00:00:12,192
+COG: plain markdown files become your AI's second brain
+
+4
+00:00:12,740 --> 00:00:17,267
+Open source · 1,600+ stars · December release
+
+5
+00:00:17,500 --> 00:00:20,270
+Dump messy thoughts. It sorts them for you.
+
+6
+00:00:21,580 --> 00:00:24,778
+Run the cleanup pass, then keep or undo each change
+
+7
+00:00:25,670 --> 00:00:29,405
+Closed-loop mode: the worker never grades its own homework
+
+8
+00:00:30,090 --> 00:00:33,265
+One command to install. Save this for later.
+
+9
+00:00:34,840 --> 00:00:39,768
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:40,600 --> 00:00:43,451
+Comment COGSECONDBRA for the page · vyblyst.com
+

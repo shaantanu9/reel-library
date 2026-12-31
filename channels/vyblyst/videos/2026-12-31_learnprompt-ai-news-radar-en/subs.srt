@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,695
+Still opening dozens of tabs for AI news?
+
+2
+00:00:03,240 --> 00:00:05,754
+You click a headline and realize you already read it
+
+3
+00:00:06,990 --> 00:00:11,585
+AI News Radar merges duplicates into one storyline
+
+4
+00:00:11,740 --> 00:00:14,940
+MIT open source, 1,800+ GitHub stars
+
+5
+00:00:15,500 --> 00:00:17,811
+See which sources are mostly noise
+
+6
+00:00:18,580 --> 00:00:21,723
+Same event, many sources, one card
+
+7
+00:00:22,340 --> 00:00:25,511
+Your AI agent briefs you, no API key
+
+8
+00:00:26,420 --> 00:00:27,961
+Or just read it on the live site
+
+9
+00:00:29,510 --> 00:00:31,860
+One command adds it. Save this for later
+
+10
+00:00:32,600 --> 00:00:35,336
+Comment AINEWSRADAR for the page · vyblyst.com
+

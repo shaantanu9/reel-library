@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-helloianneo-ian-handdrawn-ppt-en",
+  "channel": "vyblyst",
+  "title": "Ian Handdrawn PPT skill for AI agents: Turn notes into Chinese hand-drawn diagrams",
+  "language": "en",
+  "created": "2026-12-31T13:56:25+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-helloianneo-ian-handdrawn-ppt",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "991fc6c5701216ee1a74580324b63e85e3169d695e8588526ad2acb3f9cd9910",
+    "bytes": 14092122,
+    "duration_s": 42.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you draw first: article or course?\n\nIan Handdrawn PPT is a Codex skill that turns articles, course notes or outlines into Chinese hand-drawn explainer images in PNG format. It suits writers and teachers who don't need editable PPTX files.\n\nWhat it does\n• Check many pages fast with a contact sheet\n• A 21:9 cover plus matching 16:9 pages\n• One locked style across your whole set\n\nSetup in short\n1. Clone the repo: git clone https://github.com/helloianneo/ian-handdrawn-ppt.git\n2. Enter the folder: cd ian-handdrawn-ppt\n3. Create the skills folder: mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"\n4. Copy the skill: cp -R ./ian-handdrawn-ppt \"${CODEX_HOME:-$HOME/.codex}/skills/\"\n\nComment IANHANDDRAWN and I'll DM you the link and the full steps.\n\nhttps://github.com/helloianneo/ian-handdrawn-ppt\nMore: vyblyst.com\n\n#opensource #github #codex #aiagents #imagegeneration"
+    },
+    "youtube": {
+      "title": "Ian Handdrawn PPT skill for AI agents: Turn notes into Chinese hand-drawn diagrams",
+      "description": "Ian Handdrawn PPT is a Codex skill that turns articles, course notes or outlines into Chinese hand-drawn explainer images in PNG format. It suits writers and teachers who don't need editable PPTX files.\n\nGet it: https://github.com/helloianneo/ian-handdrawn-ppt\nWebsite: https://ianneo.xyz\nOn VybLyst: https://vyblyst.com/saas/ian-handdrawn-ppt\n\nWhat it does\n• Check many pages fast with a contact sheet\n• A 21:9 cover plus matching 16:9 pages\n• One locked style across your whole set\n\nHow to set it up\n1. Clone the repo: git clone https://github.com/helloianneo/ian-handdrawn-ppt.git\n2. Enter the folder: cd ian-handdrawn-ppt\n3. Create the skills folder: mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"\n4. Copy the skill: cp -R ./ian-handdrawn-ppt \"${CODEX_HOME:-$HOME/.codex}/skills/\"\n5. In Codex, type: Use $ian-handdrawn-ppt, then describe your material and how many pages you want.\n6. Use the best image model available. The README recommends ChatGPT Image 2.0.\n7. Check the Chinese text on every page. If it renders wrong, shorten the text and regenerate.\n\nYou know it worked when: Codex recognises $ian-handdrawn-ppt and returns a page-by-page plan for your test content.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Ian Handdrawn PPT Codex skill from https://github.com/helloianneo/ian-handdrawn-ppt. Check my operating system and whether Git and Codex are installed first. Then adapt these commands if my system needs it: git clone https://github.com/helloianneo/ian-handdrawn-ppt.git, cd ian-handdrawn-ppt, mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\", cp -R ./ian-handdrawn-ppt \"${CODEX_HOME:-$HOME/.codex}/skills/\". Ask before overwriting any existing files. Verify it works by confirming SKILL.md exists in the installed skill folder, then give me a Codex test request that uses $ian-handdrawn-ppt to plan a short deck without generating images. Explain each step briefly.\n\nGood to know\n• 1,575 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #codex",
+      "tags": "ian handdrawn ppt skill, ian-handdrawn-ppt github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#codex",
+    "#aiagents",
+    "#imagegeneration"
+  ],
+  "alt_text": "Vertical video with captions about Ian Handdrawn PPT. It makes your AI plan the story before it draws anything.",
+  "links": {
+    "source": "https://github.com/helloianneo/ian-handdrawn-ppt",
+    "homepage": "https://ianneo.xyz",
+    "listing": "https://vyblyst.com/saas/ian-handdrawn-ppt"
+  },
+  "engagement": {
+    "keyword": "IANHANDDRAWN",
+    "pinned_comment": "Comment IANHANDDRAWN for the link. Also, what would you draw first: article or course?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/helloianneo/ian-handdrawn-ppt\nIt turns your material into Chinese hand-drawn explainer PNGs.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

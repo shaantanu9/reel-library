@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-product-on-purpose-pm-skills-en",
+  "channel": "vyblyst",
+  "title": "product-on-purpose pm-skills for Claude Code: Stop writing PRDs from scratch",
+  "language": "en",
+  "created": "2026-12-31T13:55:54+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-product-on-purpose-pm-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "374adaca061133a1706e425cf0314dcf307265e7e334dcee76b62c6ad05a3d65",
+    "bytes": 12945292,
+    "duration_s": 36.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which takes you longer: PRDs or user stories?\n\npm-skills is an open-source library of 68 product management skills for AI agents, with templates, workflows and sample outputs. It is for solo PMs, team leads and builders who use AI for product work.\n\nWhat it does\n• Run a Design Sprint with guided skills, step by step\n• 200+ sample outputs show what good looks like\n• One optional file: your PRD reuses your research personas\n\nSetup in short\n1. In Claude Code, run: /plugin marketplace add product-on-purpose/agent-plugins\n2. Then run: /plugin install pm-skills@product-on-purpose\n3. For Cursor, Copilot, Cline and others, run this instead: npx skills add product-on-purpose/pm-skills\n4. In Claude Code, try your first skill: /pm-skills:deliver-prd\n\nComment PMSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/product-on-purpose/pm-skills\nMore: vyblyst.com\n\n#ProductManagement #AIAgents #ClaudeCode #OpenSource #PRD"
+    },
+    "youtube": {
+      "title": "product-on-purpose pm-skills for Claude Code: Stop writing PRDs from scratch",
+      "description": "pm-skills is an open-source library of 68 product management skills for AI agents, with templates, workflows and sample outputs. It is for solo PMs, team leads and builders who use AI for product work.\n\nGet it: https://github.com/product-on-purpose/pm-skills\nWebsite: https://product-on-purpose.github.io/pm-skills/\nOn VybLyst: https://vyblyst.com/saas/pm-skills-myb8j1jx\n\nWhat it does\n• Run a Design Sprint with guided skills, step by step\n• 200+ sample outputs show what good looks like\n• One optional file: your PRD reuses your research personas\n\nHow to set it up\n1. In Claude Code, run: /plugin marketplace add product-on-purpose/agent-plugins\n2. Then run: /plugin install pm-skills@product-on-purpose\n3. For Cursor, Copilot, Cline and others, run this instead: npx skills add product-on-purpose/pm-skills\n4. In Claude Code, try your first skill: /pm-skills:deliver-prd\n5. Optional: add .claude/pm-skills.local.md to your .gitignore, then create it with your phase and current initiative.\n6. Run discover-interview-synthesis on your research, confirm the entry it offers to record, then run deliver-prd.\n\nYou know it worked when: It worked if the deliver-prd skill runs and returns a structured PRD for your example feature.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up pm-skills from https://github.com/product-on-purpose/pm-skills, a library of product management skills for AI agents. First, check my operating system and which AI tool I use. If I use Claude Code, guide me through /plugin marketplace add product-on-purpose/agent-plugins and then /plugin install pm-skills@product-on-purpose. For Cursor, Copilot, Cline or another supported agent, use npx skills add product-on-purpose/pm-skills. Ask before running anything that changes my system. Verify it works by checking that the skills are listed and running the deliver-prd skill on a small example feature I describe. Explain each step briefly, and stop to help if anything fails.\n\nGood to know\n• 900 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v2.36.1 (2026-12-26)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ProductManagement #AIAgents #ClaudeCode",
+      "tags": "pm skills, pm-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ProductManagement",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#OpenSource",
+    "#PRD"
+  ],
+  "alt_text": "Vertical video with captions about pm-skills. It's a product management playbook your AI agent can run.",
+  "links": {
+    "source": "https://github.com/product-on-purpose/pm-skills",
+    "homepage": "https://product-on-purpose.github.io/pm-skills/",
+    "listing": "https://vyblyst.com/saas/pm-skills-myb8j1jx"
+  },
+  "engagement": {
+    "keyword": "PMSKILLS",
+    "pinned_comment": "Comment PMSKILLS for the link, and tell me: PRDs or user stories, which takes longer?",
+    "dm_reply": "Thanks! Here's pm-skills: https://github.com/product-on-purpose/pm-skills\nIt gives your AI agent ready-made product management skills.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

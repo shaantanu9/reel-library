@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-orkas-ai-orkas-videostudio-en",
+  "channel": "vyblyst",
+  "title": "OrkasVideoStudio (open source): Your coding agent can edit your videos",
+  "language": "en",
+  "created": "2026-12-31T13:56:22+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-orkas-ai-orkas-videostudio",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0bda6d9e3670370de0a4836f47403b69ea2596c172337b20bf28d61df85e6467",
+    "bytes": 13378757,
+    "duration_s": 37.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nOrkasVideoStudio is an open-source AI video editor that lets your coding agent edit footage, make motion graphics and render an MP4. It is for developers and makers who use Claude Code, Codex or another agent that can run a shell or speak MCP.\n\nWhat it does\n• Real editing tools, and every scene stays editable\n• Long recordings become captioned highlight clips\n• In Codex with GPT-6.3 Astra: website to launch video\n\nSetup in short\n1. Install the package: npm install -g @orkas-ai/video-studio\n2. For Claude Code, add the skill pack: ovs skills --install --target claude\n3. For Codex, use this instead: ovs skills --install --target codex\n4. Open your agent and describe the video you want, including your file paths.\n\nComment ORKASVIDEOST and I'll DM you the link and the full steps.\n\nhttps://github.com/Orkas-AI/Orkas-VideoStudio\nMore: vyblyst.com\n\n#ClaudeCode #Codex #VideoEditing #OpenSource #AIVideo"
+    },
+    "youtube": {
+      "title": "OrkasVideoStudio (open source): Your coding agent can edit your videos",
+      "description": "OrkasVideoStudio is an open-source AI video editor that lets your coding agent edit footage, make motion graphics and render an MP4. It is for developers and makers who use Claude Code, Codex or another agent that can run a shell or speak MCP.\n\nGet it: https://github.com/Orkas-AI/Orkas-VideoStudio\nWebsite: https://orkas.ai?source=github\nOn VybLyst: https://vyblyst.com/saas/orkas-videostudio\n\nWhat it does\n• Real editing tools, and every scene stays editable\n• Long recordings become captioned highlight clips\n• In Codex with GPT-6.3 Astra: website to launch video\n\nHow to set it up\n1. Install the package: npm install -g @orkas-ai/video-studio\n2. For Claude Code, add the skill pack: ovs skills --install --target claude\n3. For Codex, use this instead: ovs skills --install --target codex\n4. Open your agent and describe the video you want, including your file paths.\n5. Ask to see a still of each scene before it renders.\n6. Change text, colors or timing in the scene files or browser canvas, then render again.\n7. Add your own provider keys only if you want narration or generated shots.\n\nYou know it worked when: You get a playable MP4 of your test video on your machine.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up OrkasVideoStudio from https://github.com/Orkas-AI/Orkas-VideoStudio. First, check my operating system and whether npm is available, and read the repo README for any other requirements. Then run: npm install -g @orkas-ai/video-studio. Next, install the skill pack for the agent I use: ovs skills --install --target claude, or ovs skills --install --target codex. If I use another agent, follow the README's MCP instructions. Do not ask for API keys unless I want narration or generated shots. Verify it works by making a short motion graphics video with a title and one feature card, showing me stills before rendering, then confirming the MP4 exists. Explain each step briefly.\n\nGood to know\n• 900 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2026.12.24 (2026-12-24)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #VideoEditing",
+      "tags": "orkasvideostudio, orkas-videostudio github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#VideoEditing",
+    "#OpenSource",
+    "#AIVideo"
+  ],
+  "alt_text": "Vertical video with captions about OrkasVideoStudio. You ask, and your coding agent edits the video.",
+  "links": {
+    "source": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+    "homepage": "https://orkas.ai?source=github",
+    "listing": "https://vyblyst.com/saas/orkas-videostudio"
+  },
+  "engagement": {
+    "keyword": "ORKASVIDEOST",
+    "pinned_comment": "Comment ORKASVIDEOST for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's OrkasVideoStudio: https://github.com/Orkas-AI/Orkas-VideoStudio\nIt lets your coding agent edit footage and render an MP4.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-getsentry-skills-code-review-en",
+  "channel": "vyblyst",
+  "title": "code-review skill for AI agents: Sentry's code review checklist for your AI agent",
+  "language": "en",
+  "created": "2026-12-31T13:55:55+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-getsentry-skills-code-review",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "959c813e9e1d851761d7d3e15c955440df6d1aa329c9f82ae5a34b4fa9e6b77e",
+    "bytes": 12453454,
+    "duration_s": 40.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What slips through your reviews most: bugs, security or speed?\n\ncode-review is an agent skill, a text file of instructions that guides an AI coding agent through code reviews using Sentry engineering practices. It's for developers who want reviews that cover security, performance, testing and design.\n\nWhat it does\n• It hunts N+1 queries that can slow your app\n• SQL injection, exposed secrets, access gaps\n\nSetup in short\n1. Open your project in a terminal.\n2. Run: npx skills add getsentry/skills --skill code-review\n3. Follow any prompts to choose your AI coding agent.\n4. Open that agent in your project.\n\nComment CODEREVIEW and I'll DM you the link and the full steps.\n\nhttps://github.com/getsentry/skills/tree/main/skills/code-review\nMore: vyblyst.com\n\n#codereview #aiagents #opensource #developers #coding"
+    },
+    "youtube": {
+      "title": "code-review skill for AI agents: Sentry's code review checklist for your AI agent",
+      "description": "code-review is an agent skill, a text file of instructions that guides an AI coding agent through code reviews using Sentry engineering practices. It's for developers who want reviews that cover security, performance, testing and design.\n\nGet it: https://github.com/getsentry/skills/tree/main/skills/code-review\nOn VybLyst: https://vyblyst.com/saas/getsentry-skills\n\nWhat it does\n• It hunts N+1 queries that can slow your app\n• SQL injection, exposed secrets, access gaps\n\nHow to set it up\n1. Open your project in a terminal.\n2. Run: npx skills add getsentry/skills --skill code-review\n3. Follow any prompts to choose your AI coding agent.\n4. Open that agent in your project.\n5. Ask it to review your pull request or code changes using the code-review skill.\n6. Read the feedback and check each suggestion before changing your code.\n\nYou know it worked when: Ask for a review: it worked if your agent loads code-review and comments on things like security, performance and test coverage.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the code-review agent skill from https://github.com/getsentry/skills/tree/main/skills/code-review in my project. First, check my OS and whether npx is available, and tell me if anything is missing. Then install it with this exact command: npx skills add getsentry/skills --skill code-review. Ask me which coding agent I use if you can't tell. Verify it works by confirming the skill file was installed, then use it to review my latest code changes. Check security, performance, tests and design. Explain each step briefly, and ask before changing any of my code.\n\nGood to know\n• 1,283 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codereview #aiagents #opensource",
+      "tags": "code review skill, getsentry skills, claude code security, claude code security review, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codereview",
+    "#aiagents",
+    "#opensource",
+    "#developers",
+    "#coding"
+  ],
+  "alt_text": "Vertical video with captions about code-review. It's Sentry's code review practices in a text file your AI agent loads.",
+  "links": {
+    "source": "https://github.com/getsentry/skills/tree/main/skills/code-review",
+    "listing": "https://vyblyst.com/saas/getsentry-skills"
+  },
+  "engagement": {
+    "keyword": "CODEREVIEW",
+    "pinned_comment": "Comment CODEREVIEW for the link. And tell me in one word: bugs, security or speed?",
+    "dm_reply": "Thanks! Here's code-review: https://github.com/getsentry/skills/tree/main/skills/code-review\nIt gives your AI agent a review checklist based on Sentry's practices.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

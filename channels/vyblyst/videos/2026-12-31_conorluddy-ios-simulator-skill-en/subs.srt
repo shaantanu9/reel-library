@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,635
+Xcode logs are eating your agent's context
+
+2
+00:00:02,900 --> 00:00:05,325
+You ask for one build, and logs flood your chat
+
+3
+00:00:06,660 --> 00:00:11,349
+Meet ios-simulator-skill: build and drive iPhone apps with short summaries
+
+4
+00:00:11,740 --> 00:00:15,586
+Still early: 1,300+ stars, open source, November release
+
+5
+00:00:15,830 --> 00:00:19,235
+First, it taps buttons by name, not pixels
+
+6
+00:00:19,580 --> 00:00:23,495
+Then, a build returns one summary line. Errors on demand
+
+7
+00:00:24,000 --> 00:00:28,133
+And a screen costs ~35 tokens, not ~1,500 like a screenshot
+
+8
+00:00:28,760 --> 00:00:31,538
+One command installs it. Save this for your next app
+
+9
+00:00:32,510 --> 00:00:35,345
+Comment IOSSIMULATOR and I'll DM you the page
+

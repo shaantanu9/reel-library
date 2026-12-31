@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,664
+Your agent disconnects. The task keeps running.
+
+2
+00:00:02,900 --> 00:00:06,966
+Long AI task, lost connection. What survived?
+
+3
+00:00:07,660 --> 00:00:11,547
+workflow-agent-kit: agent skills into reusable workflows
+
+4
+00:00:12,080 --> 00:00:15,701
+Still early: its repo has 1,200+ stars
+
+5
+00:00:16,500 --> 00:00:21,074
+Compare workflows by inputs and outputs, not names
+
+6
+00:00:21,250 --> 00:00:24,245
+Turn your skill into a validated workflow
+
+7
+00:00:25,670 --> 00:00:29,939
+Hosted tasks run on, even if your agent disconnects
+
+8
+00:00:30,090 --> 00:00:32,766
+Comment WORKFLOWAGEN for the page. vyblyst.com
+

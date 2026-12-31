@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,430
+Your AI agent can scaffold Terraform providers
+
+2
+00:00:02,900 --> 00:00:07,122
+New API to manage, and an empty folder
+
+3
+00:00:08,320 --> 00:00:13,829
+new-terraform-provider: one text file that teaches your coding agent
+
+4
+00:00:14,080 --> 00:00:17,067
+Its repo has 900+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:21,774
+First: a properly named workspace with Go set up
+
+6
+00:00:22,250 --> 00:00:26,481
+Then: provider code, adapted to your API
+
+7
+00:00:27,340 --> 00:00:30,806
+And it builds and tests the project
+
+8
+00:00:32,090 --> 00:00:37,018
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,556
+Comment NEWTERRAFORM for the page · vyblyst.com
+

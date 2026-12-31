@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,963
+Your AI can learn Terraform testing from HashiCorp
+
+2
+00:00:03,240 --> 00:00:07,419
+Apply works... then the next plan shows changes
+
+3
+00:00:07,990 --> 00:00:12,592
+Meet provider-test-patterns: acceptance testing, taught to your agent
+
+4
+00:00:12,740 --> 00:00:16,567
+Its open source repo has 900+ stars
+
+5
+00:00:17,500 --> 00:00:21,240
+Config steps catch drift without extra assertions
+
+6
+00:00:21,580 --> 00:00:25,704
+Bug fix with proof: failing test committed first
+
+7
+00:00:26,340 --> 00:00:30,530
+Test a resource deleted behind Terraform's back
+
+8
+00:00:31,420 --> 00:00:36,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,180 --> 00:00:39,623
+Comment PROVIDERTEST for the page · vyblyst.com
+

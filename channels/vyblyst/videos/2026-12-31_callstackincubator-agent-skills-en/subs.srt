@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,356
+Your AI can learn real React Native
+
+2
+00:00:02,900 --> 00:00:05,857
+Laggy screen. Generic advice.
+
+3
+00:00:06,660 --> 00:00:10,527
+agent-skills: production app experience your AI can install
+
+4
+00:00:10,740 --> 00:00:14,696
+Still early: MIT licensed, 1,700+ stars
+
+5
+00:00:14,830 --> 00:00:17,418
+Plan your native app's move to React Native
+
+6
+00:00:18,250 --> 00:00:20,777
+Guided upgrades, verification included
+
+7
+00:00:21,340 --> 00:00:24,888
+Fix slow startup, dropped frames and memory
+
+8
+00:00:25,760 --> 00:00:27,198
+Just ask in plain words
+
+9
+00:00:27,840 --> 00:00:30,782
+One command to install. Save this.
+
+10
+00:00:31,600 --> 00:00:34,334
+Comment AGENTSKILLS for the page · vyblyst.com
+

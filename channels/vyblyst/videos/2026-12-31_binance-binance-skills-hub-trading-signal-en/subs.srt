@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,651
+Your AI agent can watch smart money wallets
+
+2
+00:00:03,240 --> 00:00:06,548
+Token pumping. Did smart money already sell?
+
+3
+00:00:07,660 --> 00:00:11,884
+trading-signal: hints whether smart money already left
+
+4
+00:00:12,410 --> 00:00:16,116
+You're early. Its repo has 1,200+ stars
+
+5
+00:00:17,160 --> 00:00:21,252
+Smart money buys and sells on Solana and BSC
+
+6
+00:00:22,580 --> 00:00:26,289
+Trigger price vs current price, plus max gain
+
+7
+00:00:27,340 --> 00:00:30,569
+High exit rate? You may be too late
+
+8
+00:00:31,760 --> 00:00:34,575
+Comment TRADINGSIGNA for the page on vyblyst.com
+

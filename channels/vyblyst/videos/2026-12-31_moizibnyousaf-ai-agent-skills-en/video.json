@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-moizibnyousaf-ai-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "ai-agent-skills for Claude Code: A package manager for your AI agent's skills",
+  "language": "en",
+  "created": "2026-12-31T13:56:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-moizibnyousaf-ai-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c8731e0f233019edc4613debd501895c84fa0908cbd1faf8601bbb4ac1ad156a",
+    "bytes": 13696268,
+    "duration_s": 40.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which agent do you code with?\n\nai-agent-skills is a hand-picked set of skills for coding agents, plus a program to browse, install and manage them. It's for developers who use agents such as Claude Code or Codex.\n\nWhat it does\n• Browse skills like books on a shelf\n• Save your own picks for your team\n• Unsure which skill fits? Just ask\n\nSetup in short\n1. Check your system: macOS 15 or newer, 64-bit Linux, or Windows 10 or 11 (x64), with Node 20 or newer, Git and curl.\n2. Preview the plugin setup: npx ai-agent-skills setup --dry-run\n3. Install the plugin: npx ai-agent-skills setup (runs for Claude Code, Codex and Antigravity where found).\n4. Start a new agent session and say what you want in plain words.\n\nComment AIAGENTSKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/MoizIbnYousaf/ai-agent-skills\nMore: vyblyst.com\n\n#AIAgents #ClaudeCode #Codex #Cursor #DevTools"
+    },
+    "youtube": {
+      "title": "ai-agent-skills for Claude Code: A package manager for your AI agent's skills",
+      "description": "ai-agent-skills is a hand-picked set of skills for coding agents, plus a program to browse, install and manage them. It's for developers who use agents such as Claude Code or Codex.\n\nGet it: https://github.com/MoizIbnYousaf/ai-agent-skills\nWebsite: https://www.npmjs.com/package/ai-agent-skills\nOn VybLyst: https://vyblyst.com/saas/ai-agent-skills-myb8matx\n\nWhat it does\n• Browse skills like books on a shelf\n• Save your own picks for your team\n• Unsure which skill fits? Just ask\n\nHow to set it up\n1. Check your system: macOS 15 or newer, 64-bit Linux, or Windows 10 or 11 (x64), with Node 20 or newer, Git and curl.\n2. Preview the plugin setup: npx ai-agent-skills setup --dry-run\n3. Install the plugin: npx ai-agent-skills setup (runs for Claude Code, Codex and Antigravity where found).\n4. Start a new agent session and say what you want in plain words.\n5. Unsure which skill fits? Type /ai-agent-skills:ask in Claude Code, or $ask in Codex.\n6. Browse the library in your terminal: npx ai-agent-skills\n7. Read a skill before installing it, and don't add both the plugin and copies of the same skills to one agent.\n\nYou know it worked when: In a new session, the ask skill responds (/ai-agent-skills:ask in Claude Code, $ask in Codex).\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ai-agent-skills from https://github.com/MoizIbnYousaf/ai-agent-skills. My goal is to give my coding agent this skill library. Check my OS first, and confirm I have Node 20 or newer, Git and curl. Ask me which agent I use. Read the README, then run `npx ai-agent-skills setup --dry-run` and show me what would change. Wait for my approval before running `npx ai-agent-skills setup`. If my agent isn't covered by setup, follow the README's instructions for it. Don't install both the plugin and copies of the same skills. Verify it works by having me start a new session and use the ask skill. Explain each step briefly.\n\nGood to know\n• 1,179 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v7.0.0 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ClaudeCode #Codex",
+      "tags": "ai agent skills, ai-agent-skills github, claude code skills, claude skills, agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about ai-agent-skills. It's a package manager for your AI agent's skills.",
+  "links": {
+    "source": "https://github.com/MoizIbnYousaf/ai-agent-skills",
+    "homepage": "https://www.npmjs.com/package/ai-agent-skills",
+    "listing": "https://vyblyst.com/saas/ai-agent-skills-myb8matx"
+  },
+  "engagement": {
+    "keyword": "AIAGENTSKILL",
+    "pinned_comment": "Comment AIAGENTSKILL for the link, and tell me in one word: which agent do you use?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/MoizIbnYousaf/ai-agent-skills\nIt gives your coding agent a hand-picked skill library and a tool to manage it.\nMore: vyblyst.com\nClaim your own open-source project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

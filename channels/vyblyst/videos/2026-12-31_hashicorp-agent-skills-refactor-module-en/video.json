@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hashicorp-agent-skills-refactor-module-en",
+  "channel": "vyblyst",
+  "title": "refactor-module skill for AI agents: Split your giant Terraform file with an AI agent skill",
+  "language": "en",
+  "created": "2026-12-31T13:55:50+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hashicorp-agent-skills-refactor-module",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9d558f40077fc5c660d0436fc9aaa3e23d811cbf2e69f8b1f0536ccf5155b1fa",
+    "bytes": 12262176,
+    "duration_s": 41.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Modules or one giant main.tf: which do you have?\n\nrefactor-module is an agent skill that guides an AI coding agent to turn monolithic Terraform into reusable modules. It's for people who have an existing Terraform configuration and want to restructure it.\n\nWhat it does\n• 1. Clear inputs and outputs for every module\n• 2. Tests and docs, so it's no mystery box\n• 3. Moved blocks map old addresses to the new module\n\nSetup in short\n1. Have your existing Terraform configuration ready, with access to inspect its current state.\n2. Install the skill: npx skills add hashicorp/agent-skills --skill refactor-module\n3. Ask your agent to use refactor-module, giving it the source directory and new module name.\n4. Tell it whether to preserve state compatibility, and optionally the abstraction level.\n\nComment REFACTORMODU and I'll DM you the link and the full steps.\n\nhttps://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/refactor-module\nMore: vyblyst.com\n\n#terraform #devops #infrastructureascode #aiagents #opensource"
+    },
+    "youtube": {
+      "title": "refactor-module skill for AI agents: Split your giant Terraform file with an AI agent skill",
+      "description": "refactor-module is an agent skill that guides an AI coding agent to turn monolithic Terraform into reusable modules. It's for people who have an existing Terraform configuration and want to restructure it.\n\nGet it: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/refactor-module\nOn VybLyst: https://vyblyst.com/saas/hashicorp-agent-skills\n\nWhat it does\n• 1. Clear inputs and outputs for every module\n• 2. Tests and docs, so it's no mystery box\n• 3. Moved blocks map old addresses to the new module\n\nHow to set it up\n1. Have your existing Terraform configuration ready, with access to inspect its current state.\n2. Install the skill: npx skills add hashicorp/agent-skills --skill refactor-module\n3. Ask your agent to use refactor-module, giving it the source directory and new module name.\n4. Tell it whether to preserve state compatibility, and optionally the abstraction level.\n5. Before migrating, list current resource addresses with: terraform state list\n6. Review the proposed module, its variables, outputs and moved blocks.\n7. Never paste state contents into logs or chat, because state holds sensitive values in plaintext.\n\nYou know it worked when: Your agent loads refactor-module and proposes a module with variables, outputs and a state migration plan.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the refactor-module agent skill from https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/refactor-module. First check my OS and whether I can run npx and terraform. Then install the skill with: npx skills add hashicorp/agent-skills --skill refactor-module. Ask me for the source directory, the new module name, and whether to preserve state. Analyze my Terraform and propose a module design before changing files. Include clear variables and outputs, documentation, tests and a state migration plan with moved blocks. Never print state contents, and do not apply anything without my approval. Verify it works by confirming the skill is loaded and that every existing resource address has a planned destination. Explain each step briefly.\n\nGood to know\n• 966 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MPL-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#terraform #devops #infrastructureascode",
+      "tags": "refactor module skill, hashicorp agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#terraform",
+    "#devops",
+    "#infrastructureascode",
+    "#aiagents",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about refactor-module. It guides your AI agent to split Terraform and plan the state move.",
+  "links": {
+    "source": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/refactor-module",
+    "listing": "https://vyblyst.com/saas/hashicorp-agent-skills"
+  },
+  "engagement": {
+    "keyword": "REFACTORMODU",
+    "pinned_comment": "Comment REFACTORMODU for the link. And tell me: modules or monolith?",
+    "dm_reply": "Thanks! Here's refactor-module: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/refactor-module\nIt guides your AI agent to turn monolithic Terraform into reusable modules.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,912
+Still scrubbing videos for one quote?
+
+2
+00:00:02,570 --> 00:00:05,358
+You saved a great video. Now that line is lost.
+
+3
+00:00:06,660 --> 00:00:11,032
+14 AI agent skills. Your feed forgets; your knowledge base remembers.
+
+4
+00:00:11,740 --> 00:00:15,696
+Still early: open source, 1,400 GitHub stars
+
+5
+00:00:16,160 --> 00:00:20,094
+YouTube + RSS in one daily digest
+
+6
+00:00:20,250 --> 00:00:23,740
+Bilibili + YouTube subtitles → searchable notes, no GPU
+
+7
+00:00:24,340 --> 00:00:28,064
+Pull exact quotes with line numbers and sources
+
+8
+00:00:28,760 --> 00:00:31,590
+One pipx command installs it. Save this.
+
+9
+00:00:32,180 --> 00:00:37,108
+Free setup steps + AI prompt on vyblyst.com
+
+10
+00:00:37,930 --> 00:00:40,508
+Comment CHUBBYSKILLS for the page · vyblyst.com
+

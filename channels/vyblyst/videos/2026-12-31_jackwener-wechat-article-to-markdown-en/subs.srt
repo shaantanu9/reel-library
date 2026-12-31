@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,356
+Still copying WeChat articles by hand?
+
+2
+00:00:02,570 --> 00:00:06,428
+You paste a great post, and it turns messy
+
+3
+00:00:07,660 --> 00:00:11,422
+wechat-article-to-markdown: one link in, clean Markdown out
+
+4
+00:00:11,740 --> 00:00:15,839
+1,100+ GitHub stars, written in Python
+
+5
+00:00:16,500 --> 00:00:20,042
+Keeps title, account, time and source link
+
+6
+00:00:20,920 --> 00:00:24,453
+Code snippets stay as code blocks
+
+7
+00:00:25,000 --> 00:00:28,680
+Images saved locally, links rewritten
+
+8
+00:00:29,420 --> 00:00:32,586
+One command to install. Save this.
+
+9
+00:00:33,510 --> 00:00:36,331
+Comment WECHATARTICL and I'll DM you
+

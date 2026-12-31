@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,881
+Make your AI prove its numbers
+
+2
+00:00:02,570 --> 00:00:05,899
+You ask why sales dropped. AI confidently guesses.
+
+3
+00:00:06,320 --> 00:00:10,448
+Meet ava: a skill for answers with evidence
+
+4
+00:00:11,080 --> 00:00:14,856
+Its repo: 1,700+ stars, MIT open source
+
+5
+00:00:15,500 --> 00:00:19,332
+Query CSV, Excel or databases, read-only
+
+6
+00:00:19,920 --> 00:00:23,722
+A number shifts? It tests explanations
+
+7
+00:00:24,340 --> 00:00:28,616
+Reports get key numbers rechecked from raw data
+
+8
+00:00:28,760 --> 00:00:31,203
+Comment AVA for the page · vyblyst.com
+

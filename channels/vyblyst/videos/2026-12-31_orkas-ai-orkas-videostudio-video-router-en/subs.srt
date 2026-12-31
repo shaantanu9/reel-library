@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,614
+Installing this video skill? Read this first
+
+2
+00:00:02,900 --> 00:00:05,578
+You grab the command and skip the fine print
+
+3
+00:00:06,660 --> 00:00:10,605
+video-router is the old door. New work? video-studio
+
+4
+00:00:11,410 --> 00:00:15,430
+Its repo: 900 stars, MIT license, open source
+
+5
+00:00:16,160 --> 00:00:19,619
+Know your edit? It points to stage-edit
+
+6
+00:00:20,580 --> 00:00:25,200
+Footage: stage-decide. Page mechanics: stage-compose
+
+7
+00:00:25,340 --> 00:00:29,664
+New requests get no mandatory approvals from old gates
+
+8
+00:00:30,090 --> 00:00:32,706
+Comment VIDEOROUTER and I'll DM you the page
+

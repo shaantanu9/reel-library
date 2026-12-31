@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,270
+Still hunting trending tokens by hand?
+
+2
+00:00:02,570 --> 00:00:06,648
+You jump between tabs to see what's getting attention
+
+3
+00:00:07,320 --> 00:00:11,226
+crypto-market-rank turns "what's trending?" into a ranked list
+
+4
+00:00:11,740 --> 00:00:15,149
+Its repo has 1,200+ GitHub stars. You're early.
+
+5
+00:00:16,160 --> 00:00:19,371
+First: tokens with the most social buzz, plus sentiment
+
+6
+00:00:20,250 --> 00:00:23,025
+Then: top traders ranked by PnL
+
+7
+00:00:23,670 --> 00:00:26,795
+Best: see where smart money is flowing
+
+8
+00:00:28,090 --> 00:00:30,801
+Comment CRYPTOMARKET and I'll DM you the page
+

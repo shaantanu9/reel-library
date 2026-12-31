@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,387
+Inspectors are coming. Prepare what, exactly?
+
+2
+00:00:02,570 --> 00:00:06,155
+"Pull some material together." Which document?
+
+3
+00:00:06,990 --> 00:00:11,725
+Meet gongwen: it doesn't write your Chinese document. It picks the route.
+
+4
+00:00:12,410 --> 00:00:16,204
+Still early: its repo has 1,100+ GitHub stars
+
+5
+00:00:16,500 --> 00:00:20,069
+First: fuzzy task in, ordered writing steps out
+
+6
+00:00:20,920 --> 00:00:24,596
+Then: a document type call, with the rule cited
+
+7
+00:00:25,670 --> 00:00:29,380
+And if material is marked classified, it's told to stop
+
+8
+00:00:30,420 --> 00:00:32,685
+Comment GONGWEN and I'll DM you the page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,711
+Your coding agent can hunt for security bugs
+
+2
+00:00:03,240 --> 00:00:06,131
+You stare at your branch and everything looks fine
+
+3
+00:00:07,660 --> 00:00:12,213
+Meet find-bugs: your agent double-checks bugs before reporting
+
+4
+00:00:12,410 --> 00:00:16,136
+Its repo: open source, over a thousand stars
+
+5
+00:00:17,160 --> 00:00:20,900
+Each issue gets a severity and suggested fix
+
+6
+00:00:21,580 --> 00:00:26,075
+Every changed file gets a security checklist
+
+7
+00:00:26,340 --> 00:00:29,570
+It checks if it's already handled or tested
+
+8
+00:00:30,420 --> 00:00:33,833
+Comment FINDBUGS for the page · vyblyst.com
+

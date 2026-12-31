@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-lazyagi-lazymind-workflow-agent-kit-en",
+  "channel": "vyblyst",
+  "title": "workflow-agent-kit skill for AI agents: Your agent disconnects. The task keeps running.",
+  "language": "en",
+  "created": "2026-12-31T13:56:13+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-lazyagi-lazymind-workflow-agent-kit",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "49580d0599618fc1f49c4769c70590d780cddce9bd7eff26eba4793d44b1ecaa",
+    "bytes": 11432328,
+    "duration_s": 33.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever lost an agent task midway? Yes or no?\n\nworkflow-agent-kit is an agent skill for finding, building, running and editing LazyMind Workflows. It is for developers who use AI coding agents and want repeatable multi-step tasks.\n\nWhat it does\n• Compare workflows by inputs and outputs, not names\n• Turn your skill into a validated workflow\n• Hosted tasks run on, even if your agent disconnects\n\nSetup in short\n1. In your terminal, run: npx skills add LazyAGI/LazyMind --skill workflow-agent-kit\n2. Open your AI coding agent and check that it can load the workflow-agent-kit skill.\n3. Make sure the agent has the public LazyMind Workflow tools. If not, read references/installation-and-connection.md in the skill folder.\n4. Ask the agent to check the connection with workflow_connection_status, if your host offers it.\n\nComment WORKFLOWAGEN and I'll DM you the link and the full steps.\n\nhttps://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit\nMore: vyblyst.com\n\n#AIAgents #AgentSkills #OpenSource #GitHub #DevTools"
+    },
+    "youtube": {
+      "title": "workflow-agent-kit skill for AI agents: Your agent disconnects. The task keeps running.",
+      "description": "workflow-agent-kit is an agent skill for finding, building, running and editing LazyMind Workflows. It is for developers who use AI coding agents and want repeatable multi-step tasks.\n\nGet it: https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit\nOn VybLyst: https://vyblyst.com/saas/lazymind\n\nWhat it does\n• Compare workflows by inputs and outputs, not names\n• Turn your skill into a validated workflow\n• Hosted tasks run on, even if your agent disconnects\n\nHow to set it up\n1. In your terminal, run: npx skills add LazyAGI/LazyMind --skill workflow-agent-kit\n2. Open your AI coding agent and check that it can load the workflow-agent-kit skill.\n3. Make sure the agent has the public LazyMind Workflow tools. If not, read references/installation-and-connection.md in the skill folder.\n4. Ask the agent to check the connection with workflow_connection_status, if your host offers it.\n5. Ask it to list the available Workflows with list_workflows.\n6. Pick a Workflow by its purpose, inputs and outputs, or ask the agent to convert one of your skills.\n\nYou know it worked when: It worked if your agent can load the skill and list Workflows from your LazyMind deployment.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the workflow-agent-kit agent skill from https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit. First, check my OS, my shell, and whether I can run npx. Then install it with: npx skills add LazyAGI/LazyMind --skill workflow-agent-kit. Read its SKILL.md and references/installation-and-connection.md before connecting to LazyMind. Ask me for any deployment details you need, and never guess an endpoint or port. Verify it works by checking the connection status, if available, and listing the available Workflows. Do not publish or run any Workflow without asking me. Explain each step briefly.\n\nGood to know\n• 1,231 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #AgentSkills #OpenSource",
+      "tags": "workflow agent kit skill, lazymind github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#AgentSkills",
+    "#OpenSource",
+    "#GitHub",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about workflow-agent-kit. It turns agent skills into reusable LazyMind workflows.",
+  "links": {
+    "source": "https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit",
+    "listing": "https://vyblyst.com/saas/lazymind"
+  },
+  "engagement": {
+    "keyword": "WORKFLOWAGEN",
+    "pinned_comment": "Comment WORKFLOWAGEN for the link, and tell us: ever lost an agent task midway, yes or no?",
+    "dm_reply": "Thanks! Here's workflow-agent-kit: https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit\nIt helps your agent turn skills into reusable LazyMind workflows.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

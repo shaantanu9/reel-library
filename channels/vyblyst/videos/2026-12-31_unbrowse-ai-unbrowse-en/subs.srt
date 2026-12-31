@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,615
+Your AI agent gets stuck at login screens
+
+2
+00:00:03,240 --> 00:00:06,555
+You ask it to check your dashboard. Nothing.
+
+3
+00:00:07,660 --> 00:00:11,127
+Meet unbrowse: learns a site once, then skips the browser
+
+4
+00:00:11,740 --> 00:00:15,598
+Open source, 1,000+ stars, and you're still early
+
+5
+00:00:16,160 --> 00:00:19,914
+First: clean data instead of a giant messy page
+
+6
+00:00:20,580 --> 00:00:24,163
+Then: live Amazon prices with zero API fees
+
+7
+00:00:24,340 --> 00:00:28,220
+And: logged-in accounts, passwords stay on your computer
+
+8
+00:00:29,090 --> 00:00:32,265
+One command installs it. Save this for later.
+
+9
+00:00:33,840 --> 00:00:36,201
+Comment UNBROWSE and I'll DM the vyblyst.com page
+

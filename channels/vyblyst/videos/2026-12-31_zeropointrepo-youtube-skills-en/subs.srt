@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,217
+Your AI agent can now read YouTube
+
+2
+00:00:02,900 --> 00:00:06,001
+Long video. You need one useful part.
+
+3
+00:00:07,320 --> 00:00:11,539
+youtube-skills: your agent reads the transcript
+
+4
+00:00:12,080 --> 00:00:16,012
+Open source (MIT) · 1.3K+ stars
+
+5
+00:00:16,500 --> 00:00:20,297
+Search YouTube in plain English
+
+6
+00:00:20,920 --> 00:00:24,184
+"What did TED post this week?"
+
+7
+00:00:25,340 --> 00:00:27,851
+Paste a link, get a summary
+
+8
+00:00:29,420 --> 00:00:33,557
+One command · 100 free credits · Save this
+
+9
+00:00:34,180 --> 00:00:36,910
+Comment YOUTUBESKILL · vyblyst.com
+

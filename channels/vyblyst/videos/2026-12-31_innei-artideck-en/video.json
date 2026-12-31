@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-innei-artideck-en",
+  "channel": "vyblyst",
+  "title": "artideck (open source): Your coding agent can draw the options",
+  "language": "en",
+  "created": "2026-12-31T13:56:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-innei-artideck",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f2494a3aae8cfeef1a9d6fa2de71432ff94372e7738fafa998405ed7a8b55fdc",
+    "bytes": 15580897,
+    "duration_s": 43.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nartideck lets your coding agent draw layouts, documents, diagrams and verify reports that open in your browser. It's for developers and makers who want to pick and comment instead of reading long descriptions.\n\nWhat it does\n• See layouts side by side, agent's pick marked.\n• Check the build against your approved design.\n• Click your app. Agent gets the exact React line.\n\nSetup in short\n1. Check that you have Node.js 20.12 or newer: node --version\n2. Run the installer: npx artideck install\n3. Choose a mode. Pick Artifacts only if you're unsure, and select your coding agent.\n4. Restart your agent session. In Codex, also trust Artideck's hooks in /hooks.\n\nComment ARTIDECK and I'll DM you the link and the full steps.\n\nhttps://github.com/Innei/artideck\nMore: vyblyst.com\n\n#codingagents #claudecode #codex #cursor #devtools"
+    },
+    "youtube": {
+      "title": "artideck (open source): Your coding agent can draw the options",
+      "description": "artideck lets your coding agent draw layouts, documents, diagrams and verify reports that open in your browser. It's for developers and makers who want to pick and comment instead of reading long descriptions.\n\nGet it: https://github.com/Innei/artideck\nWebsite: https://artideck.dev\nOn VybLyst: https://vyblyst.com/saas/artideck\n\nWhat it does\n• See layouts side by side, agent's pick marked.\n• Check the build against your approved design.\n• Click your app. Agent gets the exact React line.\n\nHow to set it up\n1. Check that you have Node.js 20.12 or newer: node --version\n2. Run the installer: npx artideck install\n3. Choose a mode. Pick Artifacts only if you're unsure, and select your coding agent.\n4. Restart your agent session. In Codex, also trust Artideck's hooks in /hooks.\n5. Run adeck doctor and follow any PATH instruction from the installer.\n6. Ask your agent: \"Show me three directions for a retry drawer\".\n7. Pick an option, pin comments and click Submit.\n8. Optional: run adeck extension install to comment on your localhost app.\n\nYou know it worked when: adeck doctor looks good, and asking for three design directions opens an artboard in your browser.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Artideck from https://github.com/Innei/artideck on my computer. First, check my operating system and confirm I have Node.js 20.12 or newer. Read the \"Installing with an AI agent\" section of the README. Before running anything, ask me whether I want Artifacts only or the Full workflow, and wait for my answer. Then run npx artideck install with the matching --mode, the --harness for the agent I use, and --yes. Verify it works by running adeck doctor, and tell me about any PATH step or restart I need. Explain each step briefly. Ask before changing any of my agent's settings.\n\nGood to know\n• 1,327 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.3.28 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codingagents #claudecode #codex",
+      "tags": "artideck, artideck github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codingagents",
+    "#claudecode",
+    "#codex",
+    "#cursor",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about artideck. Your coding agent draws the options, and you just pick.",
+  "links": {
+    "source": "https://github.com/Innei/artideck",
+    "homepage": "https://artideck.dev",
+    "listing": "https://vyblyst.com/saas/artideck"
+  },
+  "engagement": {
+    "keyword": "ARTIDECK",
+    "pinned_comment": "Comment ARTIDECK for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks! Here's artideck: https://github.com/Innei/artideck\nYour agent draws the options, so you pick instead of guessing.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

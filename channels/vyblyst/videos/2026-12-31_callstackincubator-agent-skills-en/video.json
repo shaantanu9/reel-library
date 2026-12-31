@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-callstackincubator-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "callstackincubator agent-skills for Claude Code: Teach your AI assistant React Native",
+  "language": "en",
+  "created": "2026-12-31T13:55:52+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-callstackincubator-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9a7e9436ad897a91fcfa8d1481054010e591802a3f664975ddb20e75a39460b6",
+    "bytes": 10486979,
+    "duration_s": 34.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What slows your app most: startup, FPS or memory?\n\nagent-skills is a collection of React Native skills for AI coding assistants, made by Callstack. It is for developers who build, test, upgrade or migrate React Native apps.\n\nWhat it does\n• Plan your native app's move to React Native\n• Guided upgrades, verification included\n• Fix slow startup, dropped frames and memory\n\nSetup in short\n1. Open your React Native project and your coding assistant.\n2. On OpenAI Codex, open Plugins, search for `react native` and install the bundle you need.\n3. On Claude Code, Cursor, GitHub Copilot, Gemini CLI or OpenCode, run: npx skills@latest add callstackincubator/agent-skills --skill '*'\n4. Choose your assistant and installation scope when the CLI asks.\n\nComment AGENTSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/callstackincubator/agent-skills\nMore: vyblyst.com\n\n#ReactNative #AICoding #OpenSource #MobileDev #ClaudeCode"
+    },
+    "youtube": {
+      "title": "callstackincubator agent-skills for Claude Code: Teach your AI assistant React Native",
+      "description": "agent-skills is a collection of React Native skills for AI coding assistants, made by Callstack. It is for developers who build, test, upgrade or migrate React Native apps.\n\nGet it: https://github.com/callstackincubator/agent-skills\nOn VybLyst: https://vyblyst.com/saas/callstackincubator-agent-skills\n\nWhat it does\n• Plan your native app's move to React Native\n• Guided upgrades, verification included\n• Fix slow startup, dropped frames and memory\n\nHow to set it up\n1. Open your React Native project and your coding assistant.\n2. On OpenAI Codex, open Plugins, search for `react native` and install the bundle you need.\n3. On Claude Code, Cursor, GitHub Copilot, Gemini CLI or OpenCode, run: npx skills@latest add callstackincubator/agent-skills --skill '*'\n4. Choose your assistant and installation scope when the CLI asks.\n5. For just the performance skill, run: npx skills@latest add callstackincubator/agent-skills --skill react-native-best-practices\n6. Ask your assistant: Review this React Native screen for performance problems.\n\nYou know it worked when: Your assistant picks a relevant React Native skill when you ask it to review a screen for performance problems.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Callstack's agent-skills for my React Native work. Repository: https://github.com/callstackincubator/agent-skills. First, check my OS, which coding assistant I use, and whether npx is available. Read the repository README before changing anything. If I use OpenAI Codex, guide me to Plugins to search for `react native` and install the right bundle. Otherwise, run: npx skills@latest add callstackincubator/agent-skills --skill '*' and help me choose the assistant and installation scope. If my assistant does not support the skills CLI, follow the repository's AI Assistant Integration Guide. Verify it works by confirming the skills are installed, then review one React Native screen for performance problems. Explain each step briefly.\n\nGood to know\n• 1,763 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ReactNative #AICoding #OpenSource",
+      "tags": "agent skills, callstackincubator agent-skills, claude code react, claude code skills, claude skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ReactNative",
+    "#AICoding",
+    "#OpenSource",
+    "#MobileDev",
+    "#ClaudeCode"
+  ],
+  "alt_text": "Vertical video with captions about agent-skills. It's production app experience your coding assistant can install.",
+  "links": {
+    "source": "https://github.com/callstackincubator/agent-skills",
+    "listing": "https://vyblyst.com/saas/callstackincubator-agent-skills"
+  },
+  "engagement": {
+    "keyword": "AGENTSKILLS",
+    "pinned_comment": "Comment AGENTSKILLS for the link, and tell us: startup, FPS or memory?",
+    "dm_reply": "Thanks! Here's agent-skills: https://github.com/callstackincubator/agent-skills\nIt gives your AI assistant practical React Native guidance.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

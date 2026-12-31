@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,060
+Your PDFs can now quiz you back
+
+2
+00:00:02,900 --> 00:00:05,599
+You finish a chapter, then blank on question one
+
+3
+00:00:06,660 --> 00:00:10,523
+tutor-skills: a quiz that remembers your mistakes
+
+4
+00:00:11,080 --> 00:00:15,310
+Open source · 1,400+ GitHub stars · MIT
+
+5
+00:00:15,830 --> 00:00:19,775
+PDFs or code → linked study notes in Obsidian
+
+6
+00:00:19,920 --> 00:00:23,457
+4 questions a round, mistakes explained
+
+7
+00:00:24,340 --> 00:00:27,734
+Tracks weak concepts, then asks them differently
+
+8
+00:00:29,090 --> 00:00:33,136
+One-command install. Save this for exam time
+
+9
+00:00:34,180 --> 00:00:38,611
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,260 --> 00:00:41,923
+Comment TUTORSKILLS for the page · vyblyst.com
+

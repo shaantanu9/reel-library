@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,225
+Still shipping iOS apps by hand?
+
+2
+00:00:02,570 --> 00:00:05,650
+You finish the code, then App Store chores eat your evening.
+
+3
+00:00:06,990 --> 00:00:11,673
+app-store-connect-cli-skills: it teaches your AI agent to ship apps.
+
+4
+00:00:12,080 --> 00:00:16,056
+Few know it yet: 1,200+ stars, free, open source (MIT).
+
+5
+00:00:16,830 --> 00:00:20,684
+First: rough bullets become polished, localized What's New notes.
+
+6
+00:00:20,920 --> 00:00:24,329
+Then: it finds submission blockers and routes the fixes.
+
+7
+00:00:25,340 --> 00:00:29,521
+And: stage, dry run, then submit after you confirm.
+
+8
+00:00:30,760 --> 00:00:34,148
+One command installs it. Save this for release day.
+
+9
+00:00:35,180 --> 00:00:37,691
+Comment APPSTORECONN and I'll DM you the page.
+

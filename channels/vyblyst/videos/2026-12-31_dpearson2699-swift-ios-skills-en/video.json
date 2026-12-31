@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-dpearson2699-swift-ios-skills-en",
+  "channel": "vyblyst",
+  "title": "swift-ios-skills for Claude Code: 98 iOS skills for your coding agent",
+  "language": "en",
+  "created": "2026-12-31T13:56:15+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-dpearson2699-swift-ios-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a9f4d38b6e6c127b4afab1907b9a1b8bde71a3fab28f39c59d6e3791a89bc82d",
+    "bytes": 11409860,
+    "duration_s": 36.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "SwiftUI, UIKit interop or App Store: what are you building with?\n\nA collection of 98 Agent Skills for iOS and iPadOS 27, Xcode 27 and Swift 6.4. It is for developers who build, migrate, test or review iOS apps with a coding agent.\n\nWhat it does\n• Works with Claude Code, Codex, Cursor, Copilot and more\n• Building for iOS 27? It flags iOS 26 paths too\n• Before you ship: a skill for App Store review\n\nSetup in short\n1. Open a terminal and run: npx skills add dpearson2699/swift-ios-skills\n2. In the skills CLI screen, choose the skills you want.\n3. Choose which agent or agents to install them for.\n4. For Claude Code plugins instead, run: /plugin marketplace add dpearson2699/swift-ios-skills\n\nComment SWIFTIOSSKIL and I'll DM you the link and the full steps.\n\nhttps://github.com/dpearson2699/swift-ios-skills\nMore: vyblyst.com\n\n#iOSDev #SwiftUI #Swift #ClaudeCode #Cursor"
+    },
+    "youtube": {
+      "title": "swift-ios-skills for Claude Code: 98 iOS skills for your coding agent",
+      "description": "A collection of 98 Agent Skills for iOS and iPadOS 27, Xcode 27 and Swift 6.4. It is for developers who build, migrate, test or review iOS apps with a coding agent.\n\nGet it: https://github.com/dpearson2699/swift-ios-skills\nWebsite: https://skills.sh\nOn VybLyst: https://vyblyst.com/saas/skills-myatsg0u\n\nWhat it does\n• Works with Claude Code, Codex, Cursor, Copilot and more\n• Building for iOS 27? It flags iOS 26 paths too\n• Before you ship: a skill for App Store review\n\nHow to set it up\n1. Open a terminal and run: npx skills add dpearson2699/swift-ios-skills\n2. In the skills CLI screen, choose the skills you want.\n3. Choose which agent or agents to install them for.\n4. For Claude Code plugins instead, run: /plugin marketplace add dpearson2699/swift-ios-skills\n5. Then install a bundle, for example: /plugin install swiftui-skills@swift-ios-skills\n6. If you used the skills CLI, check for updates with: npx skills check\n7. Update installed skills with: npx skills update\n\nYou know it worked when: Your agent lists the skills you chose and can use one when you ask an iOS question.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Agent Skills from https://github.com/dpearson2699/swift-ios-skills for my iOS work. First, check my operating system, which coding agent I use, and whether npx is available. Read the README before running anything. Ask what I am building, then suggest only the skills I need. Install them with: npx skills add dpearson2699/swift-ios-skills. If the interactive screen needs my input, tell me what to select. Do not install all 98 unless I ask. Verify it works by confirming the skill files are installed for my agent and that the agent can see one of them. Explain each step briefly.\n\nGood to know\n• 1,395 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v3.11.0 (2026-12-14)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#iOSDev #SwiftUI #Swift",
+      "tags": "swift ios skills, swift-ios-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#iOSDev",
+    "#SwiftUI",
+    "#Swift",
+    "#ClaudeCode",
+    "#Cursor"
+  ],
+  "alt_text": "Vertical video with captions about swift-ios-skills. It's an iOS playbook your coding agent reads.",
+  "links": {
+    "source": "https://github.com/dpearson2699/swift-ios-skills",
+    "homepage": "https://skills.sh",
+    "listing": "https://vyblyst.com/saas/skills-myatsg0u"
+  },
+  "engagement": {
+    "keyword": "SWIFTIOSSKIL",
+    "pinned_comment": "Comment SWIFTIOSSKIL for the link. And tell me: SwiftUI or UIKit?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/dpearson2699/swift-ios-skills\nIt gives your coding agent 98 iOS skills.\nMore: vyblyst.com\nGot your own project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

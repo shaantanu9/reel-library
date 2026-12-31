@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hashicorp-agent-skills-terraform-stacks-en",
+  "channel": "vyblyst",
+  "title": "terraform-stacks skill for AI agents: Stop copying Terraform for every region",
+  "language": "en",
+  "created": "2026-12-31T13:55:51+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hashicorp-agent-skills-terraform-stacks",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e7a83371de3814de49594b0462ed19f8a98cb4314c6cd5251921840e8019825a",
+    "bytes": 14957073,
+    "duration_s": 40.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do your environments drift? Yes or no?\n\nterraform-stacks is an agent skill that guides an AI coding agent in creating, changing and validating HashiCorp Terraform Stacks. It's for developers managing multiple environments, regions or cloud accounts.\n\nWhat it does\n• Modules from folders, registries, or Git\n• OIDC login, so no long-lived keys\n• Dev and prod from the same components\n\nSetup in short\n1. Install the skill: npx skills add hashicorp/agent-skills --skill terraform-stacks\n2. Use Terraform v1.13.x or later, and add a .terraform-version file at your Stack's root.\n3. Ask your agent to create .tfcomponent.hcl files for variables, providers and components.\n4. Ask it to define your environments in a .tfdeploy.hcl file.\n\nComment TERRAFORMSTA and I'll DM you the link and the full steps.\n\nhttps://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks\nMore: vyblyst.com\n\n#terraform #devops #hashicorp #infrastructureascode #aiagents"
+    },
+    "youtube": {
+      "title": "terraform-stacks skill for AI agents: Stop copying Terraform for every region",
+      "description": "terraform-stacks is an agent skill that guides an AI coding agent in creating, changing and validating HashiCorp Terraform Stacks. It's for developers managing multiple environments, regions or cloud accounts.\n\nGet it: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks\nOn VybLyst: https://vyblyst.com/saas/hashicorp-agent-skills\n\nWhat it does\n• Modules from folders, registries, or Git\n• OIDC login, so no long-lived keys\n• Dev and prod from the same components\n\nHow to set it up\n1. Install the skill: npx skills add hashicorp/agent-skills --skill terraform-stacks\n2. Use Terraform v1.13.x or later, and add a .terraform-version file at your Stack's root.\n3. Ask your agent to create .tfcomponent.hcl files for variables, providers and components.\n4. Ask it to define your environments in a .tfdeploy.hcl file.\n5. Run terraform stacks init, then terraform stacks validate.\n6. Upload with terraform stacks configuration upload. This triggers deployment runs in HCP Terraform, where Stacks count toward billed resources.\n7. Review the plans and approve them if auto-approve isn't configured.\n\nYou know it worked when: It worked if terraform stacks init creates the lock file and terraform stacks validate passes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Terraform Stacks using the terraform-stacks agent skill from https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks. First check my OS and Terraform version; I need v1.13.x or later. Install the skill with: npx skills add hashicorp/agent-skills --skill terraform-stacks. Then ask me which modules, regions and environments I use. Create the .terraform-version, .tfcomponent.hcl and .tfdeploy.hcl files at the Stack root, preferring OIDC workload identity over static keys. Verify it works by running terraform stacks init and terraform stacks validate. Do not upload the configuration or approve any plan without my confirmation, since uploading triggers deployment runs. Explain each step briefly.\n\nGood to know\n• 966 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MPL-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#terraform #devops #hashicorp",
+      "tags": "terraform stacks skill, hashicorp agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#terraform",
+    "#devops",
+    "#hashicorp",
+    "#infrastructureascode",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about terraform-stacks. One Terraform Stack holds up to twenty deployments.",
+  "links": {
+    "source": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks",
+    "listing": "https://vyblyst.com/saas/hashicorp-agent-skills"
+  },
+  "engagement": {
+    "keyword": "TERRAFORMSTA",
+    "pinned_comment": "Comment TERRAFORMSTA for the link. Do your environments drift: yes or no?",
+    "dm_reply": "Thanks! Here's terraform-stacks: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks\nIt guides your AI agent through Terraform Stacks files and commands.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

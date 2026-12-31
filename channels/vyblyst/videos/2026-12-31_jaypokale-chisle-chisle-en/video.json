@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-jaypokale-chisle-chisle-en",
+  "channel": "vyblyst",
+  "title": "chisle skill for AI agents: Your AI agent talks too much. Try chisle.",
+  "language": "en",
+  "created": "2026-12-31T13:56:09+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-jaypokale-chisle-chisle",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6231f5aada60ff889e810ec70dd62b58eca653007a4d7a0f2b6954d86e1c4633",
+    "bytes": 15009286,
+    "duration_s": 40.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which wastes more: AI words or code?\n\nchisle is an agent skill, a text file of instructions that asks your AI coding agent for terse answers and lean code. It's for developers who want less filler and less unnecessary code.\n\nWhat it does\n• Security warnings and risky steps stay written in full.\n• Your agent searches first instead of reading whole files.\n• Before any code: does this need to exist?\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add JayPokale/Chisle --skill chisle\n3. Open your AI coding agent.\n4. Type /chisle, or say \"chisle mode\".\n\nComment CHISLE and I'll DM you the link and the full steps.\n\nhttps://github.com/JayPokale/Chisle/tree/main/skills/chisle\nMore: vyblyst.com\n\n#ClaudeCode #AIagents #AgentSkills #Cursor #DeveloperTools"
+    },
+    "youtube": {
+      "title": "chisle skill for AI agents: Your AI agent talks too much. Try chisle.",
+      "description": "chisle is an agent skill, a text file of instructions that asks your AI coding agent for terse answers and lean code. It's for developers who want less filler and less unnecessary code.\n\nGet it: https://github.com/JayPokale/Chisle/tree/main/skills/chisle\nOn VybLyst: https://vyblyst.com/saas/chisle\n\nWhat it does\n• Security warnings and risky steps stay written in full.\n• Your agent searches first instead of reading whole files.\n• Before any code: does this need to exist?\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add JayPokale/Chisle --skill chisle\n3. Open your AI coding agent.\n4. Type /chisle, or say \"chisle mode\".\n5. Ask a normal coding question and check that the answer is short and direct.\n6. To turn it off, say \"stop chisle\" or \"normal mode\".\n\nYou know it worked when: After you type /chisle, answers come back short and direct, with no filler.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the chisle agent skill from https://github.com/JayPokale/Chisle/tree/main/skills/chisle. Check my OS first, and check which AI coding agent I use and whether npx is available. Then install it with: npx skills add JayPokale/Chisle --skill chisle. Ask me before changing anything else on my machine. Verify it works by having me activate it with /chisle or \"chisle mode\" and ask a small coding question; the reply should be terse and keep the important facts. Also show me how to turn it off with \"stop chisle\". Explain each step briefly.\n\nGood to know\n• 1,413 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIagents #AgentSkills",
+      "tags": "chisle skill, chisle github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIagents",
+    "#AgentSkills",
+    "#Cursor",
+    "#DeveloperTools"
+  ],
+  "alt_text": "Vertical video with captions about chisle. It cuts the words around facts, never the facts.",
+  "links": {
+    "source": "https://github.com/JayPokale/Chisle/tree/main/skills/chisle",
+    "listing": "https://vyblyst.com/saas/chisle"
+  },
+  "engagement": {
+    "keyword": "CHISLE",
+    "pinned_comment": "Comment CHISLE for the link, and tell me: what wastes more, words or code?",
+    "dm_reply": "Thanks! Here's chisle: https://github.com/JayPokale/Chisle/tree/main/skills/chisle\nIt helps your agent answer tersely and write lean code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

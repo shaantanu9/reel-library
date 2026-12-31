@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,869
+Still cutting every um by hand?
+
+2
+00:00:02,570 --> 00:00:06,452
+One take, then your whole evening deleting pauses
+
+3
+00:00:06,990 --> 00:00:10,604
+Meet ChatCut: edit video by chatting with your agent
+
+4
+00:00:11,410 --> 00:00:15,255
+Still early: open source, 1,200+ stars
+
+5
+00:00:15,830 --> 00:00:19,019
+Animated captions, timed to each word, no typing
+
+6
+00:00:19,250 --> 00:00:21,860
+Edit the transcript, and you edit the video
+
+7
+00:00:22,670 --> 00:00:26,139
+Removes silences, filler words and repeated takes
+
+8
+00:00:26,760 --> 00:00:28,595
+Here's your new editor
+
+9
+00:00:29,510 --> 00:00:33,272
+Install with one pasted sentence. Save this.
+
+10
+00:00:34,260 --> 00:00:37,026
+Comment AGENTPLUGIN for the page · vyblyst.com
+

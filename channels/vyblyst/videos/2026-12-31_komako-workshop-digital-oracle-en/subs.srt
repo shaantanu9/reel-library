@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,428
+Stop reading news. Read prices instead.
+
+2
+00:00:02,570 --> 00:00:05,872
+10 recession headlines, and still no odds?
+
+3
+00:00:06,660 --> 00:00:10,490
+digital-oracle: your AI reads market prices, not headlines
+
+4
+00:00:10,740 --> 00:00:13,846
+Few know it yet: 1,100+ stars, open source
+
+5
+00:00:14,500 --> 00:00:17,504
+First: NVIDIA's share price, no API key
+
+6
+00:00:18,580 --> 00:00:22,193
+Then: its 24/7 perpetual price, weekends too
+
+7
+00:00:22,340 --> 00:00:26,013
+And: median H100 rental price across clouds
+
+8
+00:00:26,420 --> 00:00:29,694
+One command to install. Save this.
+
+9
+00:00:30,510 --> 00:00:35,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:36,260 --> 00:00:39,085
+Comment DIGITALORACL for the page
+

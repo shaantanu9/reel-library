@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,013
+Your AI agent talks too much.
+
+2
+00:00:02,570 --> 00:00:05,907
+You ask for one fix and get an essay.
+
+3
+00:00:07,660 --> 00:00:12,013
+chisle cuts the words around facts, never the facts.
+
+4
+00:00:12,740 --> 00:00:16,835
+Few know this yet. Repo: 1,400+ stars, open source.
+
+5
+00:00:17,160 --> 00:00:20,901
+Security warnings and risky steps stay written in full.
+
+6
+00:00:21,580 --> 00:00:25,400
+Your agent searches first instead of reading whole files.
+
+7
+00:00:26,340 --> 00:00:30,167
+Before any code: does this need to exist?
+
+8
+00:00:31,420 --> 00:00:36,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,180 --> 00:00:39,394
+Comment CHISLE and I'll DM you the page.
+

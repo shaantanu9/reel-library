@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,631
+Still hand-checking your AI's Terraform provider code?
+
+2
+00:00:02,900 --> 00:00:06,870
+It compiles, then trips on real cases
+
+3
+00:00:07,320 --> 00:00:11,534
+Meet provider-resources: a text file that teaches your agent
+
+4
+00:00:12,410 --> 00:00:16,253
+Its repo: open source, 900+ stars
+
+5
+00:00:17,160 --> 00:00:21,024
+First: what deserves its own resource
+
+6
+00:00:21,580 --> 00:00:25,163
+Then: waiters for APIs that lag behind
+
+7
+00:00:26,340 --> 00:00:30,457
+Deleted outside Terraform? Next plan recreates it
+
+8
+00:00:30,760 --> 00:00:35,688
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:39,295
+Comment PROVIDERRESO and I'll DM you the page
+

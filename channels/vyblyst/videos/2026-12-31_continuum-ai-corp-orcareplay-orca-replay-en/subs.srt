@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,635
+Why did your agent delete that?
+
+2
+00:00:02,570 --> 00:00:05,106
+You ask, and it answers from memory
+
+3
+00:00:06,320 --> 00:00:11,013
+orca-replay: memory isn't evidence, the recording is
+
+4
+00:00:11,410 --> 00:00:15,031
+Its repo: 1,200+ stars, open source, Apache-2.0
+
+5
+00:00:15,830 --> 00:00:19,206
+Try that moment on other models (costs money)
+
+6
+00:00:20,250 --> 00:00:23,821
+See the cause, with guesses marked as inferred
+
+7
+00:00:24,670 --> 00:00:28,465
+Replay with zero tokens. Shell commands run again
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,618
+Comment ORCAREPLAY for the page (vyblyst.com)
+

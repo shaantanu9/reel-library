@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-binance-binance-skills-hub-crypto-market-rank-en",
+  "channel": "vyblyst",
+  "title": "crypto-market-rank skill for AI agents: Ask your AI agent what's trending in crypto",
+  "language": "en",
+  "created": "2026-12-31T13:55:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-binance-binance-skills-hub-crypto-market-rank",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b19b22abd7497abed5c12a1b6db68d3854db8ae5ee7c42f9358bfcd20f9cac8c",
+    "bytes": 9765367,
+    "duration_s": 31.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which chain do you watch most?\n\ncrypto-market-rank is an agent skill that lets an AI coding agent query crypto leaderboards, including social hype, trending tokens, smart-money inflow, meme tokens and trader PnL. It is for developers and makers who want these ranked lists from inside their agent.\n\nWhat it does\n• Tokens with the most social buzz, plus sentiment\n• Top traders ranked by PnL\n• Best: see where smart money is flowing\n\nSetup in short\n1. Make sure Node.js is installed, since the skill uses npx and a Node command-line script.\n2. Run: npx skills add binance/binance-skills-hub --skill crypto-market-rank\n3. Open your AI coding agent where the skill is installed.\n4. Ask for a list, for example: show trending tokens on BSC.\n\nComment CRYPTOMARKET and I'll DM you the link and the full steps.\n\nhttps://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/crypto-market-rank\nMore: vyblyst.com\n\n#crypto #aiagents #agentskills #github #python"
+    },
+    "youtube": {
+      "title": "crypto-market-rank skill for AI agents: Ask your AI agent what's trending in crypto",
+      "description": "crypto-market-rank is an agent skill that lets an AI coding agent query crypto leaderboards, including social hype, trending tokens, smart-money inflow, meme tokens and trader PnL. It is for developers and makers who want these ranked lists from inside their agent.\n\nGet it: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/crypto-market-rank\nOn VybLyst: https://vyblyst.com/saas/binance-skills-hub\n\nWhat it does\n• Tokens with the most social buzz, plus sentiment\n• Top traders ranked by PnL\n• Best: see where smart money is flowing\n\nHow to set it up\n1. Make sure Node.js is installed, since the skill uses npx and a Node command-line script.\n2. Run: npx skills add binance/binance-skills-hub --skill crypto-market-rank\n3. Open your AI coding agent where the skill is installed.\n4. Ask for a list, for example: show trending tokens on BSC.\n5. Name a chain: BSC, Solana, Base or Ethereum. Support differs by leaderboard, and meme rank is BSC only.\n6. Let the agent read the matching reference file before it calls the command.\n7. Add a time window or filters, such as market cap or volume, where that leaderboard supports them.\n\nYou know it worked when: It worked if your agent returns a ranked list of trending tokens on BSC.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the crypto-market-rank agent skill for me. Source: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/crypto-market-rank\nFirst, check my operating system and whether Node.js and npx are available. Then install the skill with: npx skills add binance/binance-skills-hub --skill crypto-market-rank\nRead the skill's instructions and the relevant reference file before calling anything. Verify it works by fetching the trending token rank on BSC (chainId 56) and showing me the first few results. Explain each step briefly, and tell me if any command fails instead of guessing. Do not place trades or ask for wallet keys.\n\nGood to know\n• 1,262 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#crypto #aiagents #agentskills",
+      "tags": "crypto market rank skill, binance-skills-hub github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#crypto",
+    "#aiagents",
+    "#agentskills",
+    "#github",
+    "#python"
+  ],
+  "alt_text": "Vertical video with captions about crypto-market-rank. It turns \"what's trending?\" into a ranked list.",
+  "links": {
+    "source": "https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/crypto-market-rank",
+    "listing": "https://vyblyst.com/saas/binance-skills-hub"
+  },
+  "engagement": {
+    "keyword": "CRYPTOMARKET",
+    "pinned_comment": "Comment CRYPTOMARKET for the link. Which chain do you watch most?",
+    "dm_reply": "Thanks! Here's crypto-market-rank: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/crypto-market-rank\nIt lets your AI agent pull ranked token and trader lists.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

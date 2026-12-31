@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hashicorp-agent-skills-provider-test-patterns-en",
+  "channel": "vyblyst",
+  "title": "provider-test-patterns skill for AI agents: Teach your AI Terraform provider testing",
+  "language": "en",
+  "created": "2026-12-31T13:55:49+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hashicorp-agent-skills-provider-test-patterns",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d53cf6c80d184ed0d0371d5497d2ab9ca980fa29fab14d9f3f9110c40fc30b1a",
+    "bytes": 14301231,
+    "duration_s": 40.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write acceptance tests for your provider? Yes or no?\n\nprovider-test-patterns is an agent skill: a text file of instructions your AI coding agent loads. It is for people writing, reviewing or debugging acceptance tests for Terraform providers.\n\nWhat it does\n• Config steps catch drift without extra assertions\n• Bug fix with proof: failing test committed first\n• Test a resource deleted behind Terraform's back\n\nSetup in short\n1. Open a terminal in your Terraform provider project.\n2. Run: npx skills add hashicorp/agent-skills --skill provider-test-patterns\n3. Make sure your tests use terraform-plugin-testing with the Plugin Framework, which the skill is written for.\n4. Ask your AI coding agent to use provider-test-patterns on one resource.\n\nComment PROVIDERTEST and I'll DM you the link and the full steps.\n\nhttps://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-test-patterns\nMore: vyblyst.com\n\n#terraform #hashicorp #devops #golang #aiagents"
+    },
+    "youtube": {
+      "title": "provider-test-patterns skill for AI agents: Teach your AI Terraform provider testing",
+      "description": "provider-test-patterns is an agent skill: a text file of instructions your AI coding agent loads. It is for people writing, reviewing or debugging acceptance tests for Terraform providers.\n\nGet it: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-test-patterns\nOn VybLyst: https://vyblyst.com/saas/hashicorp-agent-skills\n\nWhat it does\n• Config steps catch drift without extra assertions\n• Bug fix with proof: failing test committed first\n• Test a resource deleted behind Terraform's back\n\nHow to set it up\n1. Open a terminal in your Terraform provider project.\n2. Run: npx skills add hashicorp/agent-skills --skill provider-test-patterns\n3. Make sure your tests use terraform-plugin-testing with the Plugin Framework, which the skill is written for.\n4. Ask your AI coding agent to use provider-test-patterns on one resource.\n5. Ask it for basic, update, import and disappears scenarios.\n6. Review the generated tests, including CheckDestroy and PreCheck, before running them.\n\nYou know it worked when: Your agent loads the skill, and your new acceptance tests compile and pass.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the provider-test-patterns agent skill for my Terraform provider. Skill link: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-test-patterns. First check my operating system and project setup. Then install it with: npx skills add hashicorp/agent-skills --skill provider-test-patterns. Confirm my project uses terraform-plugin-testing with the Plugin Framework. Pick one resource with me and write acceptance tests for basic, update, import and disappears scenarios, using ConfigStateChecks and a CheckDestroy function. Ask before running tests that create real resources. Verify it works by confirming the skill is loaded and the tests compile and pass. Explain each step briefly.\n\nGood to know\n• 966 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MPL-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#terraform #hashicorp #devops",
+      "tags": "provider test patterns skill, hashicorp agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#terraform",
+    "#hashicorp",
+    "#devops",
+    "#golang",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about provider-test-patterns. Terraform's test framework catches drift without a single extra assertion.",
+  "links": {
+    "source": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-test-patterns",
+    "listing": "https://vyblyst.com/saas/hashicorp-agent-skills"
+  },
+  "engagement": {
+    "keyword": "PROVIDERTEST",
+    "pinned_comment": "Comment PROVIDERTEST for the link. And tell me: do you write acceptance tests, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-test-patterns\nIt gives your AI agent patterns for Terraform provider acceptance tests.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-athevon-genjutsu-en",
+  "channel": "vyblyst",
+  "title": "genjutsu skill for Claude Code: Your AI website looks like everyone's",
+  "language": "en",
+  "created": "2026-12-31T13:56:10+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-athevon-genjutsu",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d88022144d35df4eab08f354f2dc1fbc7425c73472db09ec7ad7bd8077b4f728",
+    "bytes": 14324009,
+    "duration_s": 41.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What are you building: app or site?\n\ngenjutsu is a set of design skills that helps coding agents with motion, visual identity and whole websites. It is for developers and makers using Claude Code, Codex, Cursor, Gemini CLI or another agent that runs skills.\n\nWhat it does\n• Motion, visual identity, or a whole website\n• Proof: a real private chef's site in Astro\n• It throws out the obvious idea\n\nSetup in short\n1. Open your terminal on the machine where your coding agent is installed.\n2. Run: npx skills add https://genjutsu.athevon.dev -g\n3. Use that URL, because adding AThevon/genjutsu by name installs the skills without their modules.\n4. Open your project in your agent.\n\nComment GENJUTSU and I'll DM you the link and the full steps.\n\nhttps://github.com/AThevon/genjutsu\nMore: vyblyst.com\n\n#claudecode #aiagents #webdesign #motiondesign #uiux"
+    },
+    "youtube": {
+      "title": "genjutsu skill for Claude Code: Your AI website looks like everyone's",
+      "description": "genjutsu is a set of design skills that helps coding agents with motion, visual identity and whole websites. It is for developers and makers using Claude Code, Codex, Cursor, Gemini CLI or another agent that runs skills.\n\nGet it: https://github.com/AThevon/genjutsu\nWebsite: https://genjutsu.athevon.dev\nOn VybLyst: https://vyblyst.com/saas/genjutsu\n\nWhat it does\n• Motion, visual identity, or a whole website\n• Proof: a real private chef's site in Astro\n• It throws out the obvious idea\n\nHow to set it up\n1. Open your terminal on the machine where your coding agent is installed.\n2. Run: npx skills add https://genjutsu.athevon.dev -g\n3. Use that URL, because adding AThevon/genjutsu by name installs the skills without their modules.\n4. Open your project in your agent.\n5. Describe the result you want, or call the genjutsu skill by name.\n6. Review the proposal in the room that opens in your browser.\n7. Confirm the take you like, then review the edits your agent makes.\n\nYou know it worked when: Your agent finds the genjutsu skill and shows a design proposal before it writes code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up genjutsu, a set of design skills for coding agents. Repo: https://github.com/AThevon/genjutsu. First, check my OS and which coding agent I use. Then check that npx is available, and note that some genjutsu scripts also use node and python3. Install it with: npx skills add https://genjutsu.athevon.dev -g. Use that URL, not the repo name, so the modules are included. Verify it works by confirming that your skills list shows genjutsu; tell me if I need to restart the agent. Then ask me what I want to design, and show me the proposal before writing code. Explain each step briefly and ask before installing anything else.\n\nGood to know\n• 1,084 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v4.5.0 (2026-12-23)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#claudecode #aiagents #webdesign",
+      "tags": "genjutsu skill, genjutsu github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#aiagents",
+    "#webdesign",
+    "#motiondesign",
+    "#uiux"
+  ],
+  "alt_text": "Vertical video with captions about genjutsu. It shows you the design before writing a line.",
+  "links": {
+    "source": "https://github.com/AThevon/genjutsu",
+    "homepage": "https://genjutsu.athevon.dev",
+    "listing": "https://vyblyst.com/saas/genjutsu"
+  },
+  "engagement": {
+    "keyword": "GENJUTSU",
+    "pinned_comment": "Comment GENJUTSU for the link. One word: what are you building, app or site?",
+    "dm_reply": "Thanks! Here it is: https://github.com/AThevon/genjutsu\nIt shows your agent's design before it builds. More: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

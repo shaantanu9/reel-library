@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,368
+AI changing code you never asked for?
+
+2
+00:00:02,900 --> 00:00:06,729
+You ask for one small fix. It rebuilds half the project.
+
+3
+00:00:07,660 --> 00:00:12,011
+claude-code-skills-zh: one skill tells your AI to change less
+
+4
+00:00:12,410 --> 00:00:15,953
+Open source, MIT, 900+ stars. You're still early.
+
+5
+00:00:16,500 --> 00:00:19,705
+Pick a ready-made combo for your exact problem
+
+6
+00:00:20,250 --> 00:00:23,509
+Install only what you need. Keep context lean.
+
+7
+00:00:24,000 --> 00:00:28,018
+Read-only Chinese code review that points to exact lines
+
+8
+00:00:28,420 --> 00:00:32,524
+All 24 original skills, 2 commands. Save this.
+
+9
+00:00:33,180 --> 00:00:38,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:38,930 --> 00:00:41,615
+Comment CLAUDECODESK for the page. vyblyst.com
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-adithya-s-k-manim-skill-en",
+  "channel": "vyblyst",
+  "title": "manim_skill for AI agents: Teach your AI 3Blue1Brown-style animation",
+  "language": "en",
+  "created": "2026-12-31T13:56:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-adithya-s-k-manim-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "27759e3f8e3b5fade5cddff058641bc1dc0684987dd8fcd76ed365e638148161",
+    "bytes": 12457576,
+    "duration_s": 40.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which Manim do you use: Community or GL?\n\nmanim_skill is a set of agent skills with best practices and code examples for Manim Community Edition and ManimGL. It is for people who make mathematical animations with an AI coding agent.\n\nWhat it does\n• Manim's two versions don't mix, so each gets a skill\n• Your agent loads the right skill from your import\n• You get tested code examples, plus mistakes to avoid\n\nSetup in short\n1. Make sure you have Python 3.7 or newer, FFmpeg and LaTeX installed.\n2. Add both skills to your AI agent: npx skills add adithya-s-k/manim_skill\n3. Pick one version. For Manim Community Edition, run: pip install manim\n4. For ManimGL instead, run: pip install manimgl (ARM Macs also need: arch -arm64 brew install pkg-config cairo)\n\nComment MANIMSKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/adithya-s-k/manim_skill\nMore: vyblyst.com\n\n#manim #3blue1brown #aiagents #agentskills #python"
+    },
+    "youtube": {
+      "title": "manim_skill for AI agents: Teach your AI 3Blue1Brown-style animation",
+      "description": "manim_skill is a set of agent skills with best practices and code examples for Manim Community Edition and ManimGL. It is for people who make mathematical animations with an AI coding agent.\n\nGet it: https://github.com/adithya-s-k/manim_skill\nWebsite: https://skills.sh/adithya-s-k/manim_skill\nOn VybLyst: https://vyblyst.com/saas/manim-skill\n\nWhat it does\n• Manim's two versions don't mix, so each gets a skill\n• Your agent loads the right skill from your import\n• You get tested code examples, plus mistakes to avoid\n\nHow to set it up\n1. Make sure you have Python 3.7 or newer, FFmpeg and LaTeX installed.\n2. Add both skills to your AI agent: npx skills add adithya-s-k/manim_skill\n3. Pick one version. For Manim Community Edition, run: pip install manim\n4. For ManimGL instead, run: pip install manimgl (ARM Macs also need: arch -arm64 brew install pkg-config cairo)\n5. Verify with manim --version or manimgl --version.\n6. Ask your agent to create scene.py with a BasicExample scene that draws a circle.\n7. Render it. Community: manim -pql scene.py BasicExample. ManimGL: manimgl scene.py BasicExample --write_file\n\nYou know it worked when: It worked if your BasicExample renders a video showing a blue circle.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Manim agent skills from https://github.com/adithya-s-k/manim_skill. First check my operating system and whether Python 3.7+, FFmpeg, LaTeX and npx are available. Tell me what is missing and ask before installing anything. Then add the skills with: npx skills add adithya-s-k/manim_skill. Ask whether I want Manim Community Edition (pip install manim) or ManimGL (pip install manimgl), since their code is not compatible. Install only the one I choose. Verify it works by checking the version, then writing a BasicExample scene with a blue circle in scene.py and rendering it to video. Follow the matching skill's best practices. Explain each step briefly.\n\nGood to know\n• 1,486 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#manim #3blue1brown #aiagents",
+      "tags": "manim_skill, manim_skill github, claude code animation, claude code animation skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#manim",
+    "#3blue1brown",
+    "#aiagents",
+    "#agentskills",
+    "#python"
+  ],
+  "alt_text": "Vertical video with captions about manim_skill. Manim has two versions, and their code doesn't mix.",
+  "links": {
+    "source": "https://github.com/adithya-s-k/manim_skill",
+    "homepage": "https://skills.sh/adithya-s-k/manim_skill",
+    "listing": "https://vyblyst.com/saas/manim-skill"
+  },
+  "engagement": {
+    "keyword": "MANIMSKILL",
+    "pinned_comment": "Comment MANIMSKILL for the link, and tell me: Community or GL?",
+    "dm_reply": "Thanks for commenting! Here's manim_skill: https://github.com/adithya-s-k/manim_skill\nIt gives your AI agent Manim best practices and tested examples.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,657
+98 iOS skills for your coding agent
+
+2
+00:00:02,900 --> 00:00:07,024
+You ask AI for SwiftUI and get outdated patterns
+
+3
+00:00:07,320 --> 00:00:11,169
+Swift iOS Skills: an iOS playbook your agent reads
+
+4
+00:00:11,410 --> 00:00:15,577
+Early find: 1,300+ stars, new release in December
+
+5
+00:00:15,830 --> 00:00:19,775
+Works with Claude Code, Codex, Cursor, Copilot and more
+
+6
+00:00:19,920 --> 00:00:23,363
+Building for iOS 27? It flags iOS 26 paths too
+
+7
+00:00:24,000 --> 00:00:26,973
+Before you ship: a skill for App Store review
+
+8
+00:00:28,420 --> 00:00:31,595
+One command to install. Save this for later
+
+9
+00:00:33,180 --> 00:00:35,841
+Comment SWIFTIOSSKIL for the page · vyblyst.com
+

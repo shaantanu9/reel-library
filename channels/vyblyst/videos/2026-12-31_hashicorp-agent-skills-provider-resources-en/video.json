@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hashicorp-agent-skills-provider-resources-en",
+  "channel": "vyblyst",
+  "title": "provider-resources skill for AI agents: Teach your AI agent Terraform provider patterns",
+  "language": "en",
+  "created": "2026-12-31T13:55:48+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hashicorp-agent-skills-provider-resources",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5dadb06d5429f6edac6ad40736a71969b0d487bbbff7e486599fa44b66d4d7f3",
+    "bytes": 13756565,
+    "duration_s": 39.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write Terraform providers: yes or no?\n\nprovider-resources is an agent skill from the hashicorp/agent-skills repo that guides building Terraform Provider resources and data sources. It is for developers who add, change or review provider code with an AI coding agent.\n\nWhat it does\n• What deserves its own resource\n• Waiters for APIs that lag behind\n• Deleted outside Terraform? Next plan recreates it\n\nSetup in short\n1. Open your Terraform provider project in a terminal.\n2. Run: npx skills add hashicorp/agent-skills --skill provider-resources\n3. Check go.mod to see whether your provider uses the Plugin Framework, SDKv2, or both.\n4. Ask your coding agent to add or review a resource using the provider-resources skill.\n\nComment PROVIDERRESO and I'll DM you the link and the full steps.\n\nhttps://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-resources\nMore: vyblyst.com\n\n#Terraform #HashiCorp #DevOps #AIAgents #OpenSource"
+    },
+    "youtube": {
+      "title": "provider-resources skill for AI agents: Teach your AI agent Terraform provider patterns",
+      "description": "provider-resources is an agent skill from the hashicorp/agent-skills repo that guides building Terraform Provider resources and data sources. It is for developers who add, change or review provider code with an AI coding agent.\n\nGet it: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-resources\nOn VybLyst: https://vyblyst.com/saas/hashicorp-agent-skills\n\nWhat it does\n• What deserves its own resource\n• Waiters for APIs that lag behind\n• Deleted outside Terraform? Next plan recreates it\n\nHow to set it up\n1. Open your Terraform provider project in a terminal.\n2. Run: npx skills add hashicorp/agent-skills --skill provider-resources\n3. Check go.mod to see whether your provider uses the Plugin Framework, SDKv2, or both.\n4. Ask your coding agent to add or review a resource using the provider-resources skill.\n5. Confirm that Read removes a missing resource from state and Delete treats 'already gone' as success.\n6. Ask for import support and the required acceptance test coverage.\n\nYou know it worked when: Your agent can load the provider-resources skill and reviews one of your resources against its guidance.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the provider-resources agent skill for my Terraform provider. Skill page: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-resources . First check my OS and whether I can run npx. Then install it with: npx skills add hashicorp/agent-skills --skill provider-resources . Verify it works by confirming the skill files are installed and that you can load them. Next, check go.mod to see which plugin library my provider uses. Then review one existing resource against the skill, covering schema design, not-found handling, waiters, import support and acceptance tests. Explain each step briefly and ask me before changing any code.\n\nGood to know\n• 966 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MPL-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Terraform #HashiCorp #DevOps",
+      "tags": "provider resources skill, hashicorp agent-skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Terraform",
+    "#HashiCorp",
+    "#DevOps",
+    "#AIAgents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about provider-resources. It's a text file that teaches your AI agent Terraform provider patterns.",
+  "links": {
+    "source": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-resources",
+    "listing": "https://vyblyst.com/saas/hashicorp-agent-skills"
+  },
+  "engagement": {
+    "keyword": "PROVIDERRESO",
+    "pinned_comment": "Comment PROVIDERRESO for the link. Do you write Terraform providers: yes or no?",
+    "dm_reply": "Thanks! Here it is: https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/provider-resources\nIt guides your agent through Terraform resources and data sources.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

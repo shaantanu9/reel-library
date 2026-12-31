@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,269
+Still letting AI review its own code?
+
+2
+00:00:02,900 --> 00:00:05,967
+Your agent says it looks good, and you push it.
+
+3
+00:00:07,660 --> 00:00:11,572
+Meet openqodex: a separate reviewer checks your change before you push.
+
+4
+00:00:11,740 --> 00:00:15,569
+It's open source, and its repo has 1700 stars.
+
+5
+00:00:16,160 --> 00:00:20,134
+First, it runs security, secret and lint scanners on your changes.
+
+6
+00:00:20,580 --> 00:00:23,416
+Then you get a short report, and you pick the fixes.
+
+7
+00:00:25,000 --> 00:00:28,438
+And the reviewer gets every changed line, with no chat memory.
+
+8
+00:00:29,760 --> 00:00:32,421
+Comment OPENQODEX and I'll DM you the page.
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-kingston-115-llm-pid-tuner-pid-tuning-en",
+  "channel": "vyblyst",
+  "title": "pid-tuning skill for AI agents: Stop guessing your PID gains",
+  "language": "en",
+  "created": "2026-12-31T13:56:00+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-kingston-115-llm-pid-tuner-pid-tuning",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e69916eeb0ef75ee773e126993c868fca89b4ff33294ae095d90640794c9aeec",
+    "bytes": 15179881,
+    "duration_s": 39.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you tune PID by hand? Yes or no?\n\npid-tuning is an agent skill that helps an AI coding agent tune and diagnose PID or other clearly defined feedback controllers. It is for developers and makers dealing with overshoot, oscillation, slow tracking or steady-state error.\n\nWhat it does\n• 1. Reads your logs, keeps experiments separate\n• 2. A script rejects gains that break your limits\n• 3. Clearly worse? The skill says roll back\n\nSetup in short\n1. In your project, run: npx skills add KINGSTON-115/llm-pid-tuner --skill pid-tuning\n2. Make sure Python 3.10 or newer is available for the log analysis helper.\n3. Open your AI coding agent and ask it to use the pid-tuning skill.\n4. Try the offline example first: ask it to use assets/thermal-demo.json with simulate.\n\nComment PIDTUNING and I'll DM you the link and the full steps.\n\nhttps://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning\nMore: vyblyst.com\n\n#PIDControl #ControlSystems #Robotics #Embedded #Python"
+    },
+    "youtube": {
+      "title": "pid-tuning skill for AI agents: Stop guessing your PID gains",
+      "description": "pid-tuning is an agent skill that helps an AI coding agent tune and diagnose PID or other clearly defined feedback controllers. It is for developers and makers dealing with overshoot, oscillation, slow tracking or steady-state error.\n\nGet it: https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning\nOn VybLyst: https://vyblyst.com/saas/llm-pid-tuner\n\nWhat it does\n• 1. Reads your logs, keeps experiments separate\n• 2. A script rejects gains that break your limits\n• 3. Clearly worse? The skill says roll back\n\nHow to set it up\n1. In your project, run: npx skills add KINGSTON-115/llm-pid-tuner --skill pid-tuning\n2. Make sure Python 3.10 or newer is available for the log analysis helper.\n3. Open your AI coding agent and ask it to use the pid-tuning skill.\n4. Try the offline example first: ask it to use assets/thermal-demo.json with simulate.\n5. Share your response logs, setpoint, sample time, current gains and actuator limits.\n6. Set your acceptance limits, maximum gain changes and number of experiments.\n7. Review the baseline and proposal before allowing any change on real hardware.\n\nYou know it worked when: Your agent runs the offline thermal demo and shows you the simulated response.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the pid-tuning agent skill from https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning. First check my OS and whether Python 3.10 or newer is available. Then install it with: npx skills add KINGSTON-115/llm-pid-tuner --skill pid-tuning. Read the skill's instructions. Verify it works by running its offline example, assets/thermal-demo.json with simulate, and show me the result. Then ask me for my response logs, controller equation, setpoint, sample time, current gains, actuator limits and acceptance limits. Do not change any device gains or setpoints without my authorization. Explain each step briefly.\n\nGood to know\n• 936 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PIDControl #ControlSystems #Robotics",
+      "tags": "pid tuning skill, llm-pid-tuner github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PIDControl",
+    "#ControlSystems",
+    "#Robotics",
+    "#Embedded",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about pid-tuning. Your AI agent must measure a gain change before calling it better.",
+  "links": {
+    "source": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning",
+    "listing": "https://vyblyst.com/saas/llm-pid-tuner"
+  },
+  "engagement": {
+    "keyword": "PIDTUNING",
+    "pinned_comment": "Comment PIDTUNING for the link. Do you tune PID by hand: yes or no?",
+    "dm_reply": "Thanks! Here's pid-tuning: https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning\nIt helps your AI agent measure gain changes before trusting them.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

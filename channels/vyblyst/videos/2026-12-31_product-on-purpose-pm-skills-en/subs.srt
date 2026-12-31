@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,036
+Still writing PRDs from scratch?
+
+2
+00:00:02,240 --> 00:00:05,071
+You ask AI for a spec and get something generic
+
+3
+00:00:05,990 --> 00:00:10,164
+Meet pm-skills: a PM playbook your AI agent can run
+
+4
+00:00:10,410 --> 00:00:14,288
+Open source · 900 stars · updated December. You're still early
+
+5
+00:00:14,500 --> 00:00:18,024
+Run a Design Sprint with guided skills, step by step
+
+6
+00:00:19,250 --> 00:00:22,752
+200+ sample outputs show what good looks like
+
+7
+00:00:23,670 --> 00:00:28,057
+One optional file: your PRD reuses your research personas
+
+8
+00:00:28,420 --> 00:00:32,012
+One command to install. Save this for your next spec
+
+9
+00:00:33,510 --> 00:00:36,146
+Comment PMSKILLS for the page · vyblyst.com
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-zeropointrepo-youtube-skills-en",
+  "channel": "vyblyst",
+  "title": "youtube-skills for Claude Code: Your AI agent can now read YouTube",
+  "language": "en",
+  "created": "2026-12-31T13:56:04+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-zeropointrepo-youtube-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "09f8fbae328ad70493c0c9bf7da773bc6efd2729418cafdaf62ddb3c07a8344d",
+    "bytes": 11122666,
+    "duration_s": 37.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Summaries, search, or channel updates: which would you use first?\n\nyoutube-skills is a set of skills that lets AI agents get YouTube transcripts, search videos, browse channels and extract playlists. It's for people using agents like Claude Code, Cursor, OpenClaw or Hermes Agent, and it runs on TranscriptAPI (100 free credits, then paid plans).\n\nWhat it does\n• Search YouTube in plain English\n• \"What did TED post this week?\"\n• Paste a link, get a summary\n\nSetup in short\n1. For Claude Code, Cursor, Cline or Codex, run: npx skills add ZeroPointRepo/youtube-skills --skill youtube-full\n2. On OpenClaw, run instead: npx clawhub@latest install youtube-full\n3. On Hermes Agent, run instead: hermes skills install skills-sh/ZeroPointRepo/youtube-skills/skills/youtube-full\n4. Run your agent and give it your email address when it asks, to register with TranscriptAPI.\n\nComment YOUTUBESKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/ZeroPointRepo/youtube-skills\nMore: vyblyst.com\n\n#AIAgents #OpenSource #GitHub #YouTube #ClaudeCode"
+    },
+    "youtube": {
+      "title": "youtube-skills for Claude Code: Your AI agent can now read YouTube",
+      "description": "youtube-skills is a set of skills that lets AI agents get YouTube transcripts, search videos, browse channels and extract playlists. It's for people using agents like Claude Code, Cursor, OpenClaw or Hermes Agent, and it runs on TranscriptAPI (100 free credits, then paid plans).\n\nGet it: https://github.com/ZeroPointRepo/youtube-skills\nWebsite: https://transcriptapi.com\nOn VybLyst: https://vyblyst.com/saas/youtube-skills\n\nWhat it does\n• Search YouTube in plain English\n• \"What did TED post this week?\"\n• Paste a link, get a summary\n\nHow to set it up\n1. For Claude Code, Cursor, Cline or Codex, run: npx skills add ZeroPointRepo/youtube-skills --skill youtube-full\n2. On OpenClaw, run instead: npx clawhub@latest install youtube-full\n3. On Hermes Agent, run instead: hermes skills install skills-sh/ZeroPointRepo/youtube-skills/skills/youtube-full\n4. Run your agent and give it your email address when it asks, to register with TranscriptAPI.\n5. Enter the one-time code (OTP) sent to your email.\n6. Let the agent save your API key to your shell and agent config.\n7. Ask: \"Summarize this video: [URL]\"\n\nYou know it worked when: Your agent returns a transcript with timestamps for a public YouTube video that has captions.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the youtube-skills repo so you can get YouTube transcripts, search videos and browse channels for me: https://github.com/ZeroPointRepo/youtube-skills. First check my OS, shell and which agent I'm using. For Claude Code, Cursor or Codex, install with: npx skills add ZeroPointRepo/youtube-skills --skill youtube-full. For OpenClaw or Hermes Agent, use the command in the README. Then guide me through the free TranscriptAPI key setup: ask for my email, then the one-time code. Never print my full key. Verify it works by getting the transcript of a captioned video URL I give you. Explain each step briefly, and tell me before anything uses paid credits.\n\nGood to know\n• 1,307 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #OpenSource #GitHub",
+      "tags": "youtube skills, youtube-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#OpenSource",
+    "#GitHub",
+    "#YouTube",
+    "#ClaudeCode"
+  ],
+  "alt_text": "Vertical video with captions about youtube-skills. My agent doesn't watch YouTube. It reads the transcript.",
+  "links": {
+    "source": "https://github.com/ZeroPointRepo/youtube-skills",
+    "homepage": "https://transcriptapi.com",
+    "listing": "https://vyblyst.com/saas/youtube-skills"
+  },
+  "engagement": {
+    "keyword": "YOUTUBESKILL",
+    "pinned_comment": "Comment YOUTUBESKILL for the link, and tell me: summary, search or channels?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/ZeroPointRepo/youtube-skills\nIt lets your agent get transcripts and search YouTube. 100 free credits, then paid.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

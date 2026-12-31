@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:03,023
+Sentry's code review checklist, free for your AI
+
+2
+00:00:03,240 --> 00:00:06,874
+You ask AI for a review. It says "looks good."
+
+3
+00:00:08,320 --> 00:00:13,258
+code-review: a text file teaching your agent Sentry's review practices
+
+4
+00:00:13,410 --> 00:00:16,871
+Still early: its repo has 1,200+ stars · Apache-2.0
+
+5
+00:00:17,830 --> 00:00:21,381
+First: it hunts N+1 queries that can slow your app
+
+6
+00:00:22,580 --> 00:00:26,796
+Then: SQL injection, exposed secrets, access gaps
+
+7
+00:00:27,000 --> 00:00:30,820
+Best part: no blocking PRs over style preferences
+
+8
+00:00:31,760 --> 00:00:36,538
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,180 --> 00:00:39,751
+Comment CODEREVIEW for the page · vyblyst.com
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-getsentry-skills-find-bugs-en",
+  "channel": "vyblyst",
+  "title": "find-bugs skill for AI agents: Your coding agent can hunt for security bugs",
+  "language": "en",
+  "created": "2026-12-31T13:55:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-getsentry-skills-find-bugs",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "58fa1270ae93164f847059de78315284cb8e3a9949afae1923af75090fd6edc9",
+    "bytes": 10673393,
+    "duration_s": 34.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you review your own code before merging: yes or no?\n\nfind-bugs is an agent skill, a text file of instructions that an AI coding agent loads to review your branch changes. It's for developers who want bugs, security issues and code quality problems reported before they act.\n\nWhat it does\n• Each issue gets a severity and suggested fix\n• Every changed file gets a security checklist\n• It checks if it's already handled or tested\n\nSetup in short\n1. Open a terminal in your project.\n2. Install the skill: npx skills add getsentry/skills --skill find-bugs\n3. Make sure the GitHub CLI (gh) works in this repo, because the skill uses it to find the default branch.\n4. Switch to the branch that has the changes you want reviewed.\n\nComment FINDBUGS and I'll DM you the link and the full steps.\n\nhttps://github.com/getsentry/skills/tree/main/skills/find-bugs\nMore: vyblyst.com\n\n#coding #aiagents #codereview #appsec #opensource"
+    },
+    "youtube": {
+      "title": "find-bugs skill for AI agents: Your coding agent can hunt for security bugs",
+      "description": "find-bugs is an agent skill, a text file of instructions that an AI coding agent loads to review your branch changes. It's for developers who want bugs, security issues and code quality problems reported before they act.\n\nGet it: https://github.com/getsentry/skills/tree/main/skills/find-bugs\nOn VybLyst: https://vyblyst.com/saas/getsentry-skills\n\nWhat it does\n• Each issue gets a severity and suggested fix\n• Every changed file gets a security checklist\n• It checks if it's already handled or tested\n\nHow to set it up\n1. Open a terminal in your project.\n2. Install the skill: npx skills add getsentry/skills --skill find-bugs\n3. Make sure the GitHub CLI (gh) works in this repo, because the skill uses it to find the default branch.\n4. Switch to the branch that has the changes you want reviewed.\n5. Ask your AI coding agent to use find-bugs to review the changes on this branch.\n6. Read the findings and decide which ones to fix.\n\nYou know it worked when: Your agent lists the files it reviewed and reports its findings, or says it found nothing significant, without changing your code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the find-bugs agent skill from https://github.com/getsentry/skills/tree/main/skills/find-bugs in my project. First check my OS and whether the tools needed to run npx, git and the GitHub CLI (gh) are available. If something is missing, tell me before installing it. Then install the skill with: npx skills add getsentry/skills --skill find-bugs. Verify it works by confirming the skill is loaded, then use it to review the changes on my current branch against the default branch. List every file you reviewed and anything you could not verify. Do not change my code, only report findings with severity and a suggested fix. Explain each step briefly as you go.\n\nGood to know\n• 1,283 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#coding #aiagents #codereview",
+      "tags": "find bugs skill, getsentry skills, claude code security, claude code security review, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#coding",
+    "#aiagents",
+    "#codereview",
+    "#appsec",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about find-bugs. It makes your AI agent double-check bugs before reporting them.",
+  "links": {
+    "source": "https://github.com/getsentry/skills/tree/main/skills/find-bugs",
+    "listing": "https://vyblyst.com/saas/getsentry-skills"
+  },
+  "engagement": {
+    "keyword": "FINDBUGS",
+    "pinned_comment": "Comment FINDBUGS for the link. And tell me: do you review before merging, yes or no?",
+    "dm_reply": "Thanks! Here's find-bugs: https://github.com/getsentry/skills/tree/main/skills/find-bugs\nIt reviews your branch changes for bugs and security issues.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

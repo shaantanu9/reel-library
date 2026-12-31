@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-affitor-affiliate-skills-en",
+  "channel": "vyblyst",
+  "title": "affiliate-skills for Claude Code: Turn any AI into your affiliate marketing team",
+  "language": "en",
+  "created": "2026-12-31T13:56:01+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-affitor-affiliate-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1a54c249b640b73113211268ff143046ecc3aac240e1e7adff168c656a8a84f7",
+    "bytes": 14280885,
+    "duration_s": 42.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which platform do you post on?\n\naffiliate-skills is a set of AI agent skills for affiliate marketing, covering research, content, landing pages and analytics. It's for affiliates, creators and marketers who work with an AI assistant.\n\nWhat it does\n• It builds and deploys your landing page\n• Compare programs by commission and cookie days\n• See what's winning on TikTok, YouTube, X, Reddit\n\nSetup in short\n1. For Claude Code or Pi, run: npx skills add Affitor/affiliate-skills\n2. Or clone it: git clone https://github.com/Affitor/affiliate-skills.git ~/.claude/skills/affiliate-skills\n3. If you cloned it, run: cd ~/.claude/skills/affiliate-skills && ./setup\n4. Tell your agent to add affiliate-skills to your project's CLAUDE.md.\n\nComment AFFILIATESKI and I'll DM you the link and the full steps.\n\nhttps://github.com/Affitor/affiliate-skills\nMore: vyblyst.com\n\n#affiliatemarketing #aiagents #claudecode #contentcreator #opensource"
+    },
+    "youtube": {
+      "title": "affiliate-skills for Claude Code: Turn any AI into your affiliate marketing team",
+      "description": "affiliate-skills is a set of AI agent skills for affiliate marketing, covering research, content, landing pages and analytics. It's for affiliates, creators and marketers who work with an AI assistant.\n\nGet it: https://github.com/Affitor/affiliate-skills\nWebsite: https://affitor.com\nOn VybLyst: https://vyblyst.com/saas/affiliate-skills\n\nWhat it does\n• It builds and deploys your landing page\n• Compare programs by commission and cookie days\n• See what's winning on TikTok, YouTube, X, Reddit\n\nHow to set it up\n1. For Claude Code or Pi, run: npx skills add Affitor/affiliate-skills\n2. Or clone it: git clone https://github.com/Affitor/affiliate-skills.git ~/.claude/skills/affiliate-skills\n3. If you cloned it, run: cd ~/.claude/skills/affiliate-skills && ./setup\n4. Tell your agent to add affiliate-skills to your project's CLAUDE.md.\n5. For ChatGPT or Gemini, paste prompts/bootstrap.md into your conversation or project instructions.\n6. For Cursor or Windsurf, run npx skills add Affitor/affiliate-skills, or clone the repo and open the folder.\n7. Try: \"Scout trending content about AI writing tools, then find me the best program\"\n\nYou know it worked when: Ask it to scout AI writing tool content and suggest a program; you should get a researched answer using the skills.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up affiliate-skills from https://github.com/Affitor/affiliate-skills. First, check my operating system, which AI tool I use, and whether git and Node.js with npx are available. Read the README before running anything. For Claude Code, Pi, Cursor or Windsurf, the install command is: npx skills add Affitor/affiliate-skills. If I use ChatGPT or Gemini, guide me to use prompts/bootstrap.md instead. Ask me before installing anything extra or changing existing files. Explain each step briefly in plain words. Verify it works by running this request: \"Scout trending content about AI writing tools, then find me the best program\". Tell me which skills were used, and help me fix any errors.\n\nGood to know\n• 890 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#affiliatemarketing #aiagents #claudecode",
+      "tags": "affiliate skills, affiliate-skills github, claude code marketing, claude code marketing skills, claude code copywriting, claude code deploy, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#affiliatemarketing",
+    "#aiagents",
+    "#claudecode",
+    "#contentcreator",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about affiliate-skills. It turns any AI into your affiliate marketing team.",
+  "links": {
+    "source": "https://github.com/Affitor/affiliate-skills",
+    "homepage": "https://affitor.com",
+    "listing": "https://vyblyst.com/saas/affiliate-skills"
+  },
+  "engagement": {
+    "keyword": "AFFILIATESKI",
+    "pinned_comment": "Comment AFFILIATESKI and I'll DM you the link. Which platform do you post on?",
+    "dm_reply": "Thanks for commenting! Here's affiliate-skills: https://github.com/Affitor/affiliate-skills\nWhy it's handy: your AI can research programs before you write a word.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

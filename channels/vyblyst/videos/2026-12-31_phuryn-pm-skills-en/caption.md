@@ -1,4 +1,4 @@
-# pm-skills for Claude Code: Give your AI product structure, not just text
+# phuryn pm-skills for Claude Code: Give your AI product structure, not just text
 
 id: `vyblyst-2026-12-31-phuryn-pm-skills-en` · channel: `vyblyst`
 
@@ -33,7 +33,7 @@ More: vyblyst.com
 Title:
 
 ```
-pm-skills for Claude Code: Give your AI product structure, not just text
+phuryn pm-skills for Claude Code: Give your AI product structure, not just text
 ```
 
 Description:

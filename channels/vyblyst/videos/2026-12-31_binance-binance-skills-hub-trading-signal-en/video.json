@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-binance-binance-skills-hub-trading-signal-en",
+  "channel": "vyblyst",
+  "title": "trading-signal skill for AI agents: Your AI agent can watch smart money wallets",
+  "language": "en",
+  "created": "2026-12-31T13:55:58+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-binance-binance-skills-hub-trading-signal",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3366cfec4a857cbbccba93bcbe85a474a450cd0cb71e0c4c34e4637f9c30492d",
+    "bytes": 10018096,
+    "duration_s": 35.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Solana or BSC: which do you watch?\n\ntrading-signal is an agent skill that retrieves on-chain smart money buy and sell signals on BSC and Solana. It is for people who use an AI coding agent and want to follow what tracked wallets are doing.\n\nWhat it does\n• Smart money buys and sells on Solana and BSC\n• Trigger price vs current price, plus max gain\n• High exit rate? You may be too late\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add binance/binance-skills-hub --skill trading-signal\n3. Open your AI coding agent and check that it can see the trading-signal skill.\n4. Ask it for smart money signals on Solana (chainId CT_501) or BSC (chainId 56).\n\nComment TRADINGSIGNA and I'll DM you the link and the full steps.\n\nhttps://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/trading-signal\nMore: vyblyst.com\n\n#AIagents #crypto #Solana #BSC #SmartMoney"
+    },
+    "youtube": {
+      "title": "trading-signal skill for AI agents: Your AI agent can watch smart money wallets",
+      "description": "trading-signal is an agent skill that retrieves on-chain smart money buy and sell signals on BSC and Solana. It is for people who use an AI coding agent and want to follow what tracked wallets are doing.\n\nGet it: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/trading-signal\nOn VybLyst: https://vyblyst.com/saas/binance-skills-hub\n\nWhat it does\n• Smart money buys and sells on Solana and BSC\n• Trigger price vs current price, plus max gain\n• High exit rate? You may be too late\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add binance/binance-skills-hub --skill trading-signal\n3. Open your AI coding agent and check that it can see the trading-signal skill.\n4. Ask it for smart money signals on Solana (chainId CT_501) or BSC (chainId 56).\n5. Ask it to prefer active signals and to show direction, trigger price, current price, max gain and exit rate.\n6. Treat a high exit rate as a sign the opportunity may have passed. Signals are not financial advice.\n\nYou know it worked when: Your agent returns a list of buy or sell signals with trigger price, max gain and exit rate.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the trading-signal agent skill for me. It lives here: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/trading-signal . First check my OS and whether Node and npx are available. Before installing, read the skill files and tell me what they run and which services they contact. Then install it with: npx skills add binance/binance-skills-hub --skill trading-signal . Verify it works by fetching smart money signals for Solana (chainId CT_501). Show direction, status, trigger price, current price, max gain and exit rate, preferring active signals. Explain each step briefly, and do not place any trades.\n\nGood to know\n• 1,262 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #crypto #Solana",
+      "tags": "trading signal skill, binance-skills-hub github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#crypto",
+    "#Solana",
+    "#BSC",
+    "#SmartMoney"
+  ],
+  "alt_text": "Vertical video with captions about trading-signal. It hints whether smart money already left the trade.",
+  "links": {
+    "source": "https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/trading-signal",
+    "listing": "https://vyblyst.com/saas/binance-skills-hub"
+  },
+  "engagement": {
+    "keyword": "TRADINGSIGNA",
+    "pinned_comment": "Comment TRADINGSIGNA for the link. And tell me in one word: Solana or BSC?",
+    "dm_reply": "Thanks! Here's trading-signal: https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/trading-signal\nIt shows smart money signals with exit rate, so you can spot stale moves.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

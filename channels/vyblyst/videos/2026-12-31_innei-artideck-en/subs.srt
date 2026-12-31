@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,425
+Still picturing layouts from AI paragraphs?
+
+2
+00:00:02,570 --> 00:00:06,140
+You ask for a UI, get 3 paragraphs, and guess.
+
+3
+00:00:07,660 --> 00:00:11,541
+artideck: your agent draws the options, you pick.
+
+4
+00:00:12,080 --> 00:00:15,196
+Still early: 1,300+ stars, free locally.
+
+5
+00:00:15,500 --> 00:00:18,926
+See layouts side by side, agent's pick marked.
+
+6
+00:00:19,580 --> 00:00:22,580
+Check the build against your approved design.
+
+7
+00:00:23,340 --> 00:00:28,073
+Click your app. Agent gets the exact React line.
+
+8
+00:00:29,090 --> 00:00:30,585
+Here's what that loop looks like.
+
+9
+00:00:31,510 --> 00:00:33,969
+One command installs it. Save this for later.
+
+10
+00:00:34,600 --> 00:00:39,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,350 --> 00:00:42,898
+Comment ARTIDECK for the page. vyblyst.com
+
