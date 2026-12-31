@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-simon-he95-markstream-vue-markstream-install-en",
+  "channel": "vyblyst",
+  "title": "markstream-install skill for AI agents: Teach your AI which packages to skip",
+  "language": "en",
+  "created": "2026-12-31T14:00:11+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-simon-he95-markstream-vue-markstream-install",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f8f301a999197c4d38068f5b726a687dbfbaa8d3ade8d8dfcbf2b6421ca80807",
+    "bytes": 13292603,
+    "duration_s": 37.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has your AI ever broken your CSS while adding a library? Yes or no?\n\nmarkstream-install is an agent skill, a text file of instructions your AI coding agent loads. It is for developers who want to add Markstream to an app or fix a broken Markstream install.\n\nWhat it does\n• The right package for your app, like Vue or React\n• Only the extras your features need\n• Your CSS order is right: resets first, Markstream after\n\nSetup in short\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-install\n2. Ask your AI agent to use markstream-install to add Markstream to your app.\n3. Have it check package.json, app entry files and your CSS setup, then choose the matching framework package.\n4. Tell it which features you need, so it installs only those peer packages.\n\nComment MARKSTREAMIN and I'll DM you the link and the full steps.\n\nhttps://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nMore: vyblyst.com\n\n#AIcoding #AgentSkills #VueJS #ReactJS #Markdown"
+    },
+    "youtube": {
+      "title": "markstream-install skill for AI agents: Teach your AI which packages to skip",
+      "description": "markstream-install is an agent skill, a text file of instructions your AI coding agent loads. It is for developers who want to add Markstream to an app or fix a broken Markstream install.\n\nGet it: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nOn VybLyst: https://vyblyst.com/saas/markstream-vue\n\nWhat it does\n• The right package for your app, like Vue or React\n• Only the extras your features need\n• Your CSS order is right: resets first, Markstream after\n\nHow to set it up\n1. In your project, run: npx skills add Simon-He95/markstream-vue --skill markstream-install\n2. Ask your AI agent to use markstream-install to add Markstream to your app.\n3. Have it check package.json, app entry files and your CSS setup, then choose the matching framework package.\n4. Tell it which features you need, so it installs only those peer packages.\n5. Check that reset styles load before Markstream styles and the package CSS is imported explicitly.\n6. Let it add a small working render example.\n7. Run your project's build, typecheck or test command.\n\nYou know it worked when: Your build or test passes and the example renders Markdown with the expected styles.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the markstream-install agent skill in my project and use it to add Markstream. Skill: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nCheck my OS first. Install it with: npx skills add Simon-He95/markstream-vue --skill markstream-install\nThen read the skill and its references/scenarios.md. Detect my framework and CSS stack, choose the matching Markstream package, and ask which features I need before installing any optional peers. Put reset styles before Markstream styles and add the smallest working render example. Keep the safe HTML and Mermaid defaults. Verify it works by running the smallest relevant build, typecheck or test. Explain each step briefly, and report which peers you installed and where the CSS lives.\n\nGood to know\n• 3,076 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIcoding #AgentSkills #VueJS",
+      "tags": "markstream install skill, markstream-vue github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIcoding",
+    "#AgentSkills",
+    "#VueJS",
+    "#ReactJS",
+    "#Markdown"
+  ],
+  "alt_text": "Vertical video with captions about markstream-install. It's a text file that teaches your AI which packages to skip.",
+  "links": {
+    "source": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install",
+    "listing": "https://vyblyst.com/saas/markstream-vue"
+  },
+  "engagement": {
+    "keyword": "MARKSTREAMIN",
+    "pinned_comment": "Comment MARKSTREAMIN for the link. Has AI ever broken your CSS: yes or no?",
+    "dm_reply": "Thanks! Here's markstream-install: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install\nIt helps your AI install only the peers you need. More: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 192
+}

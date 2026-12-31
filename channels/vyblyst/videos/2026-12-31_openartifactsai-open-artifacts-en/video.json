@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openartifactsai-open-artifacts-en",
+  "channel": "vyblyst",
+  "title": "Open Artifacts (open source): Edit what your coding agent makes",
+  "language": "en",
+  "created": "2026-12-31T14:00:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openartifactsai-open-artifacts",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2c9777502fec9ec385ce19291022d534c3e629be916d4167446ab7fde4c671e7",
+    "bytes": 13578809,
+    "duration_s": 41.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Slides, designs or docs: which first?\n\nOpen Artifacts lets your coding agent make slides, designs, docs, dashboards and more as plain files you can edit and comment on. It's for developers and makers who already use an agent such as Claude Code, Codex or Cursor.\n\nWhat it does\n• Slides, dashboards, whiteboards, even short animated films\n• Fix titles, move notes, export to PowerPoint\n• Comment on the page. Your agent gets the notes.\n\nSetup in short\n1. Install Node.js 22.18 or newer, plus Git.\n2. For Claude Code, run: claude plugin marketplace add openartifactsai/open-artifacts-claude-code\n3. Then run: claude plugin install open-artifacts@open-artifacts\n4. For another agent app, follow its row in the README's Quick start table.\n\nComment OPENARTIFACT and I'll DM you the link and the full steps.\n\nhttps://github.com/openartifactsai/open-artifacts\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #codex #cursor"
+    },
+    "youtube": {
+      "title": "Open Artifacts (open source): Edit what your coding agent makes",
+      "description": "Open Artifacts lets your coding agent make slides, designs, docs, dashboards and more as plain files you can edit and comment on. It's for developers and makers who already use an agent such as Claude Code, Codex or Cursor.\n\nGet it: https://github.com/openartifactsai/open-artifacts\nWebsite: https://open-artifacts.ai\nOn VybLyst: https://vyblyst.com/saas/open-artifacts\n\nWhat it does\n• Slides, dashboards, whiteboards, even short animated films\n• Fix titles, move notes, export to PowerPoint\n• Comment on the page. Your agent gets the notes.\n\nHow to set it up\n1. Install Node.js 22.18 or newer, plus Git.\n2. For Claude Code, run: claude plugin marketplace add openartifactsai/open-artifacts-claude-code\n3. Then run: claude plugin install open-artifacts@open-artifacts\n4. For another agent app, follow its row in the README's Quick start table.\n5. Start a new agent session and type: /open-artifacts slides a 6-slide pitch\n6. Open the local page, fix a title and leave a comment.\n7. Press \"Send to agent\" to send your comments back.\n\nYou know it worked when: It works when your deck opens in a local page where you can edit a title and send a comment back to your agent.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Open Artifacts from https://github.com/openartifactsai/open-artifacts. My goal is to have my coding agent make a slide deck that I can edit and comment on locally. Check my OS first, then check that Node.js 22.18 or newer and Git are installed. For Claude Code, run `claude plugin marketplace add openartifactsai/open-artifacts-claude-code`, then `claude plugin install open-artifacts@open-artifacts`. If I use another agent app, follow that app's instructions in the README. Verify it works by making a 6-slide pitch with /open-artifacts and confirming the local page opens. Explain each step briefly.\n\nGood to know\n• 2,365 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.42.0 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+      "tags": "open artifacts, open-artifacts github, ai powerpoint, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#codex",
+    "#cursor"
+  ],
+  "alt_text": "Vertical video with captions about Open Artifacts. You comment on the page, and your coding agent gets the notes.",
+  "links": {
+    "source": "https://github.com/openartifactsai/open-artifacts",
+    "homepage": "https://open-artifacts.ai",
+    "listing": "https://vyblyst.com/saas/open-artifacts"
+  },
+  "engagement": {
+    "keyword": "OPENARTIFACT",
+    "pinned_comment": "Comment OPENARTIFACT for the link. Slides, designs or docs: which first?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/openartifactsai/open-artifacts\nYou can edit and comment on what your coding agent makes.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 2355
+}

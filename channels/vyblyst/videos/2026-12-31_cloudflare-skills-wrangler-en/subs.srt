@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,261
+Your local Worker can touch real data
+
+2
+00:00:02,900 --> 00:00:06,687
+You test locally, feel safe, and let your agent run commands
+
+3
+00:00:07,660 --> 00:00:12,592
+Meet the wrangler skill: local isn't always safe
+
+4
+00:00:12,740 --> 00:00:16,224
+Its repo: 3,800+ stars · Apache-2.0 · open source
+
+5
+00:00:17,160 --> 00:00:21,272
+First: a working default doesn't prove staging is set up
+
+6
+00:00:21,920 --> 00:00:25,842
+Then: dashboard changes checked, so deploys don't overwrite your routes
+
+7
+00:00:26,340 --> 00:00:30,817
+And: before test writes, it checks for real resources
+
+8
+00:00:31,090 --> 00:00:36,718
+Comment WRANGLER for setup steps + AI prompt · vyblyst.com
+

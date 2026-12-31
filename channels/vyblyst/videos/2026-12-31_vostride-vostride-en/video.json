@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vostride-vostride-en",
+  "channel": "vyblyst",
+  "title": "vostride (open source): An AI QA engineer with memory",
+  "language": "en",
+  "created": "2026-12-31T14:00:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vostride-vostride",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5fd21d44fd9ee017bc1ef053946c4e3a8cb1d05858b447a1dd17327f90ca1000",
+    "bytes": 15892335,
+    "duration_s": 43.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still test your app by hand? Yes or no?\n\nvostride's agent-qa is an AI QA tool that tests user journeys you describe in plain language on web, Android or iOS. It is for developers and software teams who want test evidence and a memory they can review.\n\nWhat it does\n• Describe a journey in plain words, web or mobile\n• Test fails? See the step and screenshot\n• It remembers lessons as files you can review\n\nSetup in short\n1. Check that you have Node.js 24 or newer.\n2. Open a terminal in your project folder.\n3. Install it: npm install -D agent-qa\n4. Initialise it: npx agent-qa init\n\nComment VOSTRIDE and I'll DM you the link and the full steps.\n\nhttps://github.com/vostride/vostride\nMore: vyblyst.com\n\n#testing #qa #aiagents #webdev #mobiledev"
+    },
+    "youtube": {
+      "title": "vostride (open source): An AI QA engineer with memory",
+      "description": "vostride's agent-qa is an AI QA tool that tests user journeys you describe in plain language on web, Android or iOS. It is for developers and software teams who want test evidence and a memory they can review.\n\nGet it: https://github.com/vostride/vostride\nWebsite: https://vostride.com\nOn VybLyst: https://vyblyst.com/saas/vostride\n\nWhat it does\n• Describe a journey in plain words, web or mobile\n• Test fails? See the step and screenshot\n• It remembers lessons as files you can review\n\nHow to set it up\n1. Check that you have Node.js 24 or newer.\n2. Open a terminal in your project folder.\n3. Install it: npm install -D agent-qa\n4. Initialise it: npx agent-qa init\n5. Follow the quickstart in the docs to connect a model.\n6. Run the demo from the quickstart.\n7. Optional: set it up with your coding agent through MCP and skills.\n\nYou know it worked when: The demo runs: the checkout test passes and the test on the deliberate cart-total bug fails.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up agent-qa from https://github.com/vostride/vostride in my project. It is an AI QA tool that tests user journeys described in plain language on web, Android or iOS. First check my operating system and confirm I have Node.js 24 or newer. Then, in my project folder, run: npm install -D agent-qa, followed by: npx agent-qa init. Next, follow the official quickstart in the repository or docs to connect a model and run the demo. Do not invent commands or flags; read the docs first. Ask me before adding any API key, and never print it. Explain each step briefly. Verify it works by running the demo and showing me the results and evidence. Note that the project is early stage, so tell me about any errors clearly.\n\nGood to know\n• 849 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v0.3.16 (2026-12-28)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#testing #qa #aiagents",
+      "tags": "vostride, vostride github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#testing",
+    "#qa",
+    "#aiagents",
+    "#webdev",
+    "#mobiledev"
+  ],
+  "alt_text": "Vertical video with captions about vostride. It's an AI QA engineer with memory.",
+  "links": {
+    "source": "https://github.com/vostride/vostride",
+    "homepage": "https://vostride.com",
+    "listing": "https://vyblyst.com/saas/vostride"
+  },
+  "engagement": {
+    "keyword": "VOSTRIDE",
+    "pinned_comment": "Comment VOSTRIDE for the link, and tell me: do you still test by hand, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's vostride: https://github.com/vostride/vostride\nWhy: you describe tests in plain words, and it keeps the evidence.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 848
+}

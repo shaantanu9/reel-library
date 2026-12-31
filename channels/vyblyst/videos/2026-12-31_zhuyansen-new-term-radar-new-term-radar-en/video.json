@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-zhuyansen-new-term-radar-new-term-radar-en",
+  "channel": "vyblyst",
+  "title": "new-term-radar skill for AI agents: Turn fresh AI names into a keyword to-do list",
+  "language": "en",
+  "created": "2026-12-31T14:00:15+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-zhuyansen-new-term-radar-new-term-radar",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ae97b652b46056eeb41189ec0cfd135f550f5ae65fb13208568b46de7073614c",
+    "bytes": 14079572,
+    "duration_s": 38.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you track new AI keywords? Yes or no?\n\nnew-term-radar is an agent skill that finds new AI model, product and repo names and sizes the search terms behind them. It's for developers, makers and SEO folks deciding what page or tool to build.\n\nWhat it does\n• AI names from the last 24 hours on X, GitHub\n• Does page one have room for you?\n• A verdict: prioritize, watch, or skip\n\nSetup in short\n1. Install the skill: npx skills add zhuyansen/new-term-radar --skill new-term-radar\n2. Make sure you have uv, or Python 3.10 or newer with pip.\n3. Set up a key: an AISA_API_KEY alone covers everything. The README lists GLASSER_API_KEY as first choice for paid data, with a model endpoint alongside it.\n4. Run every command from one folder, by default ~/new-term-radar, so snapshots carry over.\n\nComment NEWTERMRADAR and I'll DM you the link and the full steps.\n\nhttps://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nMore: vyblyst.com\n\n#AItools #SEO #KeywordResearch #ClaudeCode #AgentSkills"
+    },
+    "youtube": {
+      "title": "new-term-radar skill for AI agents: Turn fresh AI names into a keyword to-do list",
+      "description": "new-term-radar is an agent skill that finds new AI model, product and repo names and sizes the search terms behind them. It's for developers, makers and SEO folks deciding what page or tool to build.\n\nGet it: https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nOn VybLyst: https://vyblyst.com/saas/new-term-radar\n\nWhat it does\n• AI names from the last 24 hours on X, GitHub\n• Does page one have room for you?\n• A verdict: prioritize, watch, or skip\n\nHow to set it up\n1. Install the skill: npx skills add zhuyansen/new-term-radar --skill new-term-radar\n2. Make sure you have uv, or Python 3.10 or newer with pip.\n3. Set up a key: an AISA_API_KEY alone covers everything. The README lists GLASSER_API_KEY as first choice for paid data, with a model endpoint alongside it.\n4. Run every command from one folder, by default ~/new-term-radar, so snapshots carry over.\n5. Ask your agent for today's new AI keywords. Check the quoted cost and say yes only if you accept it.\n6. The full run uses: uvx new-term-radar==0.8.0 daily --out report.md (about 0.80 USD with the example config, without markets).\n7. Expect little from the first daily run, because it mainly builds snapshots. Don't run it twice in a row.\n\nYou know it worked when: After your first approved daily run, report.md and report.json appear in your working folder.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the new-term-radar agent skill from https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar. First check my OS, and whether I have uv or Python 3.10 or newer. Install the skill with: npx skills add zhuyansen/new-term-radar --skill new-term-radar. Then read its SKILL instructions and tell me which API keys I need. Never print my keys. Create the working folder ~/new-term-radar if it is missing. Before any paid command, tell me the estimated cost in USD and the time, and wait for my yes. Verify it works by running the free command uvx new-term-radar==0.8.0 --help. Explain each step briefly.\n\nGood to know\n• 2,313 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AItools #SEO #KeywordResearch",
+      "tags": "new term radar skill, new-term-radar github, claude code seo, claude code seo skill, claude code seo audit, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AItools",
+    "#SEO",
+    "#KeywordResearch",
+    "#ClaudeCode",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about new-term-radar. It turns fresh AI names into a keyword to-do list.",
+  "links": {
+    "source": "https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar",
+    "listing": "https://vyblyst.com/saas/new-term-radar"
+  },
+  "engagement": {
+    "keyword": "NEWTERMRADAR",
+    "pinned_comment": "Comment NEWTERMRADAR for the link. Do you track new AI keywords: yes or no?",
+    "dm_reply": "Thanks! Here's new-term-radar: https://github.com/zhuyansen/new-term-radar/tree/main/skills/new-term-radar\nIt turns fresh AI names into keyword decisions (data APIs are paid).\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 2313
+}

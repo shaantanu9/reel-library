@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,219
+Still hunting AI keywords by hand?
+
+2
+00:00:02,570 --> 00:00:06,582
+New AI model drops. Everyone already wrote about it.
+
+3
+00:00:07,660 --> 00:00:11,918
+new-term-radar: fresh AI names into a keyword to-do list
+
+4
+00:00:12,740 --> 00:00:16,759
+Source repo: 2,300+ stars · MIT · paid data APIs
+
+5
+00:00:17,830 --> 00:00:22,195
+First: AI names from the last 24 hours on X, GitHub
+
+6
+00:00:23,250 --> 00:00:26,920
+Then: does page one have room for you?
+
+7
+00:00:28,000 --> 00:00:31,127
+And a verdict: prioritize, watch, or skip
+
+8
+00:00:31,760 --> 00:00:38,042
+Comment NEWTERMRADAR for setup steps + AI prompt · vyblyst.com
+

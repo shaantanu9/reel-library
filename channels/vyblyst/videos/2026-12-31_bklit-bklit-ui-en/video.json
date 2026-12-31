@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-bklit-bklit-ui-en",
+  "channel": "vyblyst",
+  "title": "bklit-ui (open source): Animated React charts you copy into your app",
+  "language": "en",
+  "created": "2026-12-31T14:00:13+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-bklit-bklit-ui",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d4ab53fe8ad79f8a878dfbe66db28753ea170310bea5724b29476d9ae6147c16",
+    "bytes": 12948349,
+    "duration_s": 42.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which chart do you need most? 📊\n\nbklit-ui is an open-source library of animated chart components for React and React Native (beta). It's for developers who want to copy charts into their app and customize them.\n\nWhat it does\n• Line, candlestick, Sankey, even globe charts\n• Ready-made dashboard sections: SaaS analytics, finance\n\nSetup in short\n1. Open a React project that uses Tailwind CSS, such as a Next.js or Vite app.\n2. If you use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart\n3. If you don't use shadcn/ui, run: npx @bklit/add line-chart\n4. Without Tailwind CSS, install the beta package instead: npm install @bklit/ui@beta, then follow the npm package guide.\n\nComment BKLITUI and I'll DM you the link and the full steps.\n\nhttps://github.com/bklit/bklit-ui\nMore: vyblyst.com\n\n#reactjs #typescript #shadcn #dataviz #webdev"
+    },
+    "youtube": {
+      "title": "bklit-ui (open source): Animated React charts you copy into your app",
+      "description": "bklit-ui is an open-source library of animated chart components for React and React Native (beta). It's for developers who want to copy charts into their app and customize them.\n\nGet it: https://github.com/bklit/bklit-ui\nWebsite: https://bklit.com\nOn VybLyst: https://vyblyst.com/saas/bklit-ui\n\nWhat it does\n• Line, candlestick, Sankey, even globe charts\n• Ready-made dashboard sections: SaaS analytics, finance\n\nHow to set it up\n1. Open a React project that uses Tailwind CSS, such as a Next.js or Vite app.\n2. If you use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart\n3. If you don't use shadcn/ui, run: npx @bklit/add line-chart\n4. Without Tailwind CSS, install the beta package instead: npm install @bklit/ui@beta, then follow the npm package guide.\n5. Add the chart to a page and start your app.\n6. Open Studio on bklit.com/studio to tweak styling and animation, then copy the generated React code.\n7. To match your brand, follow the Theming guide.\n\nYou know it worked when: Your app runs without errors and an animated line chart appears on the page.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me add an animated line chart from bklit-ui to my React project. Repo: https://github.com/bklit/bklit-ui. First, check my OS, my framework, and whether I use Tailwind CSS and shadcn/ui. Read the repo README before running anything. If I use shadcn/ui, run: npx shadcn@latest add @bklit/line-chart. If I use Tailwind without shadcn/ui, run: npx @bklit/add line-chart. If I don't use Tailwind, use the beta package: npm install @bklit/ui@beta, and follow its npm package guide. Then show the chart on a test page with sample data. Verify it works by running the app and confirming the chart renders without errors. Explain each step briefly, and ask me before changing existing files.\n\nGood to know\n• 2,359 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #typescript #shadcn",
+      "tags": "bklit ui, bklit-ui github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactjs",
+    "#typescript",
+    "#shadcn",
+    "#dataviz",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about bklit-ui. They're animated React charts you copy into your own app and customize.",
+  "links": {
+    "source": "https://github.com/bklit/bklit-ui",
+    "homepage": "https://bklit.com",
+    "listing": "https://vyblyst.com/saas/bklit-ui"
+  },
+  "engagement": {
+    "keyword": "BKLITUI",
+    "pinned_comment": "Comment BKLITUI for the link. Which chart do you need most: line, bar or pie?",
+    "dm_reply": "Thanks for commenting! Here's bklit-ui: https://github.com/bklit/bklit-ui\nAnimated React charts you can copy and customize.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 2356
+}

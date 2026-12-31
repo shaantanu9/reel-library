@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,112
+Your coding agent can deploy your app
+
+2
+00:00:02,900 --> 00:00:06,209
+AI writes the code. Then you're stuck shipping it.
+
+3
+00:00:07,660 --> 00:00:12,066
+edgeone-makers-tools: one skill, a whole platform inside
+
+4
+00:00:12,410 --> 00:00:16,348
+Few know it yet: MIT, 1,700+ stars
+
+5
+00:00:16,500 --> 00:00:19,954
+Ask it to deploy and get a preview link
+
+6
+00:00:20,920 --> 00:00:24,256
+Then build an AI chat agent on EdgeOne
+
+7
+00:00:25,340 --> 00:00:29,476
+Leaving Vercel? Nothing changes until you confirm
+
+8
+00:00:29,760 --> 00:00:32,852
+One command install. Save this for your next deploy.
+
+9
+00:00:33,510 --> 00:00:40,050
+Comment EDGEONEMAKER for steps + AI prompt. vyblyst.com
+

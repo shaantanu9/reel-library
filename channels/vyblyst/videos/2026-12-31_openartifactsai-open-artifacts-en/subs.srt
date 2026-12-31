@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,162
+Stop re-prompting to fix one title
+
+2
+00:00:02,570 --> 00:00:06,288
+Your agent builds a deck. One tiny typo, back to chat.
+
+3
+00:00:07,660 --> 00:00:11,900
+Open Artifacts: your agent's work opens in a real editor
+
+4
+00:00:12,080 --> 00:00:15,935
+Open source, 2,000+ stars. Few people know it yet.
+
+5
+00:00:16,830 --> 00:00:20,251
+First: slides, dashboards, whiteboards, even short animated films
+
+6
+00:00:20,580 --> 00:00:24,579
+Then fix titles, move notes, export to PowerPoint
+
+7
+00:00:25,000 --> 00:00:28,759
+Comment on the page. Your agent gets the notes.
+
+8
+00:00:29,760 --> 00:00:32,894
+Install it as a plugin. Save this for later.
+
+9
+00:00:34,510 --> 00:00:40,739
+Comment OPENARTIFACT for setup steps + AI prompt. vyblyst.com
+

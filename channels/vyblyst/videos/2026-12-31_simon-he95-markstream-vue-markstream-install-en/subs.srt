@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,678
+AI agent installing every optional package? Stop that.
+
+2
+00:00:03,240 --> 00:00:07,352
+You ask AI for streaming markdown, and your styles break
+
+3
+00:00:07,990 --> 00:00:12,585
+markstream-install: a text file that teaches AI which packages to skip
+
+4
+00:00:13,080 --> 00:00:16,705
+Still early: its repo has 3,000+ stars (MIT)
+
+5
+00:00:17,500 --> 00:00:21,677
+First: the right package for your app, like Vue or React
+
+6
+00:00:22,580 --> 00:00:26,037
+Then: only the extras your features need
+
+7
+00:00:26,670 --> 00:00:30,541
+And your CSS order is right: resets first, Markstream after
+
+8
+00:00:30,760 --> 00:00:37,203
+Comment MARKSTREAMIN for steps + AI prompt. vyblyst.com
+

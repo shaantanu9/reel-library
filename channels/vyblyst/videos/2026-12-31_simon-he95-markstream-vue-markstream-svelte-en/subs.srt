@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,571
+Your coding agent can learn streaming Markdown
+
+2
+00:00:02,900 --> 00:00:07,457
+Your Svelte 5 AI chat gets Markdown piece by piece
+
+3
+00:00:07,990 --> 00:00:12,863
+markstream-svelte: a cheat sheet your AI coding agent loads
+
+4
+00:00:13,080 --> 00:00:16,988
+Few know this yet. Source repo: 3,000+ stars
+
+5
+00:00:17,830 --> 00:00:21,644
+Your agent adds only the extras you ask for
+
+6
+00:00:22,580 --> 00:00:26,436
+Browser-only workers stay on the client side
+
+7
+00:00:27,000 --> 00:00:31,147
+Live replies stream smoothly. Old history skips pacing
+
+8
+00:00:31,420 --> 00:00:37,994
+Comment MARKSTREAMSV for setup steps + AI prompt. vyblyst.com
+

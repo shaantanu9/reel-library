@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-callstackincubator-agent-skills-react-native-best-practices",
+  "channel": "vyblyst",
+  "title": "react-native-best-practices skill: Make your AI measure before it optimizes React Native",
+  "language": "en",
+  "created": "2026-12-31T14:00:06+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-callstackincubator-agent-skills-react-native-best-practices",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c6b3429001489fb2c4ba336e91185f3032b1bf2b621957d934854857f31e386e",
+    "bytes": 12640037,
+    "duration_s": 38.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What lags most: lists, startup, or animations?\n\nIt is an agent skill: a set of instructions your AI coding agent loads to work on React Native performance. It is for developers dealing with jank, slow startup, large bundles or memory leaks.\n\nWhat it does\n• Hunt memory leaks in JS and native\n• Startup timed on cold starts only\n• No improvement in the numbers? Revert it\n\nSetup in short\n1. Open a terminal in your React Native project.\n2. Run: npx skills add callstackincubator/agent-skills --skill react-native-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use react-native-best-practices on one specific slow interaction.\n\nComment REACTNATIVEB and I'll DM you the link and the full steps.\n\nhttps://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nMore: vyblyst.com\n\n#reactnative #mobiledev #aiagents #opensource #javascript"
+    },
+    "youtube": {
+      "title": "react-native-best-practices skill: Make your AI measure before it optimizes React Native",
+      "description": "It is an agent skill: a set of instructions your AI coding agent loads to work on React Native performance. It is for developers dealing with jank, slow startup, large bundles or memory leaks.\n\nGet it: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nOn VybLyst: https://vyblyst.com/saas/callstackincubator-agent-skills\n\nWhat it does\n• Hunt memory leaks in JS and native\n• Startup timed on cold starts only\n• No improvement in the numbers? Revert it\n\nHow to set it up\n1. Open a terminal in your React Native project.\n2. Run: npx skills add callstackincubator/agent-skills --skill react-native-best-practices\n3. Open your AI coding agent in the same project.\n4. Ask it to use react-native-best-practices on one specific slow interaction.\n5. Have it record baseline numbers before changing any code.\n6. Review any shell command before you run it.\n7. Re-measure after each fix, and revert it if the numbers did not improve.\n\nYou know it worked when: Your agent can load the skill and asks for, or records, a baseline measurement before suggesting a fix.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the react-native-best-practices agent skill in my React Native project. Skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices . First check my OS and that this is a React Native project. Then install it with: npx skills add callstackincubator/agent-skills --skill react-native-best-practices . Verify it works by confirming the skill files are present and that you can load them. Then ask me which screen or interaction feels slow, measure a baseline before changing anything, suggest one targeted fix, and re-measure. Revert the fix if the numbers do not improve. Explain each step briefly and ask before running shell commands.\n\nGood to know\n• 1,763 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactnative #mobiledev #aiagents",
+      "tags": "react native best practices skill, callstackincubator agent-skills, claude code react, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactnative",
+    "#mobiledev",
+    "#aiagents",
+    "#opensource",
+    "#javascript"
+  ],
+  "alt_text": "Vertical video with captions about react-native-best-practices. It tells your AI to measure before optimizing.",
+  "links": {
+    "source": "https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices",
+    "listing": "https://vyblyst.com/saas/callstackincubator-agent-skills"
+  },
+  "engagement": {
+    "keyword": "REACTNATIVEB",
+    "pinned_comment": "Comment REACTNATIVEB for the link. And what lags most: lists, startup, or animations?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/react-native-best-practices\nIt guides your AI agent to measure before optimizing React Native.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 440
+}

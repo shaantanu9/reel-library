@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,276
+Still upgrading React Native by hand?
+
+2
+00:00:02,570 --> 00:00:06,543
+You bump 1 version, and nothing builds
+
+3
+00:00:06,990 --> 00:00:11,885
+upgrading-react-native teaches your AI agent the upgrade
+
+4
+00:00:12,080 --> 00:00:16,430
+Free, MIT. Its repo has 1,700+ stars
+
+5
+00:00:17,160 --> 00:00:21,662
+First: it checks your third-party packages
+
+6
+00:00:21,920 --> 00:00:26,021
+Then: see which template files changed
+
+7
+00:00:27,000 --> 00:00:30,906
+And both iOS and Android must build
+
+8
+00:00:31,760 --> 00:00:37,907
+Comment UPGRADINGREA for steps + AI prompt. vyblyst.com
+

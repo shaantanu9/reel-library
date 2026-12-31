@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:03,417
+This AI tester scored 100% on AndroidWorld
+
+2
+00:00:03,570 --> 00:00:06,503
+You change one button, and your old test breaks
+
+3
+00:00:07,320 --> 00:00:10,249
+Meet vostride: an AI QA engineer with memory
+
+4
+00:00:10,410 --> 00:00:13,565
+Still early: 800+ GitHub stars
+
+5
+00:00:14,160 --> 00:00:17,926
+Describe a journey in plain words, web or mobile
+
+6
+00:00:18,920 --> 00:00:21,605
+Test fails? See the step and screenshot
+
+7
+00:00:23,000 --> 00:00:26,333
+It remembers lessons as files you can review
+
+8
+00:00:27,420 --> 00:00:29,707
+Caught: cart shows $29 instead of $53
+
+9
+00:00:30,840 --> 00:00:33,761
+One command to install (Node.js 24+). Save this
+
+10
+00:00:34,930 --> 00:00:39,858
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,680 --> 00:00:43,191
+Comment VOSTRIDE and I'll DM you the page
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-expo-skills-eas-hosting-en",
+  "channel": "vyblyst",
+  "title": "eas-hosting skill for AI agents: Your coding agent can ship Expo websites",
+  "language": "en",
+  "created": "2026-12-31T14:00:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-expo-skills-eas-hosting",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1371b268f542561d3b55cfd2289b3475da391bcfe4c11d20d23b5888e48df8ad",
+    "bytes": 12340678,
+    "duration_s": 38.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Deploying web or API first?\n\neas-hosting is an agent skill that teaches AI coding agents to deploy Expo websites and Expo Router API routes to EAS Hosting. It's for Expo developers shipping to the web, not for native builds or store releases.\n\nWhat it does\n• Keep API keys off the client\n• A preview link before production\n• One deploy command ships website and API routes\n\nSetup in short\n1. Check pricing at https://expo.dev/pricing, because EAS Hosting is a paid service with free-tier limits.\n2. In your Expo project, install the skill: npx skills add expo/skills --skill eas-hosting\n3. Log in: npx --yes eas-cli@latest login\n4. If you have API routes, test them locally with: npx expo serve\n\nComment EASHOSTING and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nMore: vyblyst.com\n\n#expo #reactnative #aiagents #claudecode #webdev"
+    },
+    "youtube": {
+      "title": "eas-hosting skill for AI agents: Your coding agent can ship Expo websites",
+      "description": "eas-hosting is an agent skill that teaches AI coding agents to deploy Expo websites and Expo Router API routes to EAS Hosting. It's for Expo developers shipping to the web, not for native builds or store releases.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• Keep API keys off the client\n• A preview link before production\n• One deploy command ships website and API routes\n\nHow to set it up\n1. Check pricing at https://expo.dev/pricing, because EAS Hosting is a paid service with free-tier limits.\n2. In your Expo project, install the skill: npx skills add expo/skills --skill eas-hosting\n3. Log in: npx --yes eas-cli@latest login\n4. If you have API routes, test them locally with: npx expo serve\n5. Add production secrets with npx --yes eas-cli@latest env:create or the Expo dashboard.\n6. Export the web bundle: npx expo export -p web\n7. Deploy a preview: npx --yes eas-cli@latest deploy\n8. When the preview looks right, deploy to production: npx --yes eas-cli@latest deploy --prod\n\nYou know it worked when: The preview URL opens your website, and any API route on it returns the response you expect.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me deploy my Expo website and any Expo Router API routes to EAS Hosting using the eas-hosting agent skill: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\n\nFirst, check my operating system and confirm this is an Expo project. Remind me that EAS Hosting is a paid service with free-tier limits. Install the skill with: npx skills add expo/skills --skill eas-hosting\n\nThen follow the skill to log in, set up server-side secrets without exposing them in client code, export the web bundle and deploy a preview. Ask me before deploying to production. Verify it works by opening the preview URL and testing an API route if I have one. Explain each step briefly, and stop to ask if anything fails.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #aiagents",
+      "tags": "eas hosting skill, expo skills, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#expo",
+    "#reactnative",
+    "#aiagents",
+    "#claudecode",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about eas-hosting. It's a text file that teaches your AI agent to deploy Expo websites.",
+  "links": {
+    "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting",
+    "listing": "https://vyblyst.com/saas/expo-skills"
+  },
+  "engagement": {
+    "keyword": "EASHOSTING",
+    "pinned_comment": "Comment EASHOSTING for the link. And tell me: web or API first?",
+    "dm_reply": "Thanks! Here's EAS Hosting: https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting\nIt teaches your AI agent to deploy Expo websites and API routes. Hosting costs can apply.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 4497
+}

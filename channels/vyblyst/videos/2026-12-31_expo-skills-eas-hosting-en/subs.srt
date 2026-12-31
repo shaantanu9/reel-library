@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,424
+Your coding agent can ship Expo websites
+
+2
+00:00:02,900 --> 00:00:07,278
+Runs locally. Now your website and API need to be online.
+
+3
+00:00:07,990 --> 00:00:13,093
+EAS Hosting: a text file teaching your AI agent to deploy
+
+4
+00:00:13,410 --> 00:00:17,888
+Repo: 4,500+ stars, MIT. Hosting costs can apply.
+
+5
+00:00:18,160 --> 00:00:21,766
+First: keep API keys off the client
+
+6
+00:00:22,920 --> 00:00:25,675
+Then: a preview link before production
+
+7
+00:00:27,000 --> 00:00:30,596
+And: one deploy command ships website and API routes
+
+8
+00:00:31,090 --> 00:00:37,473
+Comment EASHOSTING for setup steps + AI prompt. vyblyst.com
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,141
+Still re-explaining Node.js to your AI?
+
+2
+00:00:02,570 --> 00:00:05,872
+You ask for Node code, then keep correcting it
+
+3
+00:00:06,990 --> 00:00:11,030
+skills: Node.js best practices, packaged for your AI
+
+4
+00:00:11,410 --> 00:00:15,343
+Free, MIT, 2,000+ stars. You're early
+
+5
+00:00:15,500 --> 00:00:19,764
+First: benchmark skills across AI models
+
+6
+00:00:19,920 --> 00:00:24,605
+Then: an AGENTS.md guide for your repo
+
+7
+00:00:25,340 --> 00:00:28,372
+And: help wiping out `any` types
+
+8
+00:00:29,420 --> 00:00:35,465
+Comment SKILLS for setup + AI prompt · vyblyst.com
+

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,166
+Still building React charts by hand?
+
+2
+00:00:02,570 --> 00:00:06,578
+One dashboard chart. Your whole afternoon gone.
+
+3
+00:00:06,990 --> 00:00:11,611
+bklit-ui: animated charts you copy and customize
+
+4
+00:00:11,740 --> 00:00:15,832
+2,359 stars · charts are MIT licensed
+
+5
+00:00:16,160 --> 00:00:19,382
+Line, candlestick, Sankey, even globe charts
+
+6
+00:00:19,920 --> 00:00:23,529
+Ready-made dashboard sections: SaaS analytics, finance
+
+7
+00:00:23,670 --> 00:00:27,449
+Tweak it live in Studio, copy the React code
+
+8
+00:00:28,420 --> 00:00:29,569
+Here's what it looks like 👇
+
+9
+00:00:30,510 --> 00:00:33,853
+One command adds a chart. Save this for later.
+
+10
+00:00:35,260 --> 00:00:41,982
+Comment BKLITUI for setup steps + AI prompt · vyblyst.com
+

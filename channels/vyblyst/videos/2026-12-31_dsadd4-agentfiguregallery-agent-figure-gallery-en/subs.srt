@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,956
+Your AI can learn your chart taste
+
+2
+00:00:02,900 --> 00:00:06,797
+You fix one ugly AI plot. Next session, same mess.
+
+3
+00:00:07,320 --> 00:00:11,069
+agent-figure-gallery: a skill that remembers which charts you hate
+
+4
+00:00:11,740 --> 00:00:15,807
+Still early and free: its repo has 800+ stars
+
+5
+00:00:16,830 --> 00:00:20,663
+First, browse 16k+ figure references and pick favorites
+
+6
+00:00:21,250 --> 00:00:24,674
+Then it checks for clipped text and overlapping labels
+
+7
+00:00:25,670 --> 00:00:29,623
+Best part: each like or reject updates your style guide
+
+8
+00:00:30,420 --> 00:00:33,296
+Comment AGENTFIGUREG and I'll DM you the page
+

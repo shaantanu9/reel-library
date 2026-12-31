@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,765
+Still guessing why your app lags?
+
+2
+00:00:02,570 --> 00:00:06,228
+It stutters, so you add useMemo everywhere, hoping
+
+3
+00:00:07,320 --> 00:00:12,204
+It tells your AI to measure before optimizing
+
+4
+00:00:12,410 --> 00:00:16,556
+Its repo: 1,700+ stars, MIT licensed
+
+5
+00:00:16,830 --> 00:00:21,106
+Hunt memory leaks in JS and native
+
+6
+00:00:21,580 --> 00:00:25,838
+Startup timed on cold starts only
+
+7
+00:00:26,340 --> 00:00:29,886
+No improvement in the numbers? Revert it
+
+8
+00:00:31,420 --> 00:00:38,045
+Comment REACTNATIVEB for steps + AI prompt. vyblyst.com
+

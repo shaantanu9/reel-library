@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mcollina-skills-en",
+  "channel": "vyblyst",
+  "title": "mcollina skills for AI agents: Node.js best practices for your AI assistant",
+  "language": "en",
+  "created": "2026-12-31T14:00:18+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mcollina-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "54e5d051c1b75c10bb40a3f49709a8d56c19d7fd8bbc2e84b80448e07c49a2b9",
+    "bytes": 10679525,
+    "duration_s": 36.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you use more: JavaScript or TypeScript?\n\nskills is Matteo Collina's collection of skills for modern Node.js development. It is for developers who build with AI assistance.\n\nWhat it does\n• Benchmark skills across AI models\n• An AGENTS.md guide for your repo\n• Help wiping out `any` types\n\nSetup in short\n1. Open https://github.com/mcollina/skills.\n2. Read the Available Skills table in the README.\n3. Pick the skill that matches your task, such as node, fastify or typescript-magician.\n4. Find that skill's files in the repo and read them before using them.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/mcollina/skills\nMore: vyblyst.com\n\n#nodejs #typescript #opensource #aicoding #fastify"
+    },
+    "youtube": {
+      "title": "mcollina skills for AI agents: Node.js best practices for your AI assistant",
+      "description": "skills is Matteo Collina's collection of skills for modern Node.js development. It is for developers who build with AI assistance.\n\nGet it: https://github.com/mcollina/skills\nOn VybLyst: https://vyblyst.com/saas/mcollina-skills\n\nWhat it does\n• Benchmark skills across AI models\n• An AGENTS.md guide for your repo\n• Help wiping out `any` types\n\nHow to set it up\n1. Open https://github.com/mcollina/skills.\n2. Read the Available Skills table in the README.\n3. Pick the skill that matches your task, such as node, fastify or typescript-magician.\n4. Find that skill's files in the repo and read them before using them.\n5. Add the skill to your AI assistant, following your assistant's own instructions for skills.\n6. Give your assistant a small task that matches the skill and review the result.\n\nYou know it worked when: Your assistant can find the chosen skill and uses it on a matching task.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up skills from https://github.com/mcollina/skills for my AI coding assistant. First, check my OS and ask which assistant I use. Read the repository and its README before doing anything. The README summary lists no install command, so do not guess one: confirm the correct method from the repository files and my assistant's official documentation. Ask me which skills I need, such as node, fastify or typescript-magician. Install only those. Verify it works by confirming the assistant can see each skill and by running one small matching task. Explain each step briefly.\n\nGood to know\n• 2,008 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#nodejs #typescript #opensource",
+      "tags": "skills, mcollina skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#nodejs",
+    "#typescript",
+    "#opensource",
+    "#aicoding",
+    "#fastify"
+  ],
+  "alt_text": "Vertical video with captions about skills. It's Node.js best practices, packaged for your AI.",
+  "links": {
+    "source": "https://github.com/mcollina/skills",
+    "listing": "https://vyblyst.com/saas/mcollina-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me: JavaScript or TypeScript?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/mcollina/skills\nIt packages Node.js best practices for AI-assisted development.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 2008
+}

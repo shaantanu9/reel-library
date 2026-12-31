@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-tencentedgeone-edgeone-makers-tools-en",
+  "channel": "vyblyst",
+  "title": "edgeone-makers-tools skill for Claude Code: Let your coding agent deploy your app",
+  "language": "en",
+  "created": "2026-12-31T14:00:19+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-tencentedgeone-edgeone-makers-tools",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "033e3741875231455aa03b31ed0d703f77415252537f7bc6909aeed4b85ece99",
+    "bytes": 14184953,
+    "duration_s": 40.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where do you deploy today? One word.\n\nIt is the official AI agent skill for developing and deploying projects on EdgeOne Makers. It is for developers who use coding agents such as Claude Code, Cursor, Codex or CodeBuddy.\n\nWhat it does\n• Ask it to deploy and get a preview link\n• Build an AI chat agent on EdgeOne\n• Leaving Vercel? Nothing changes until you confirm\n\nSetup in short\n1. Check that Node.js 16 or newer is installed.\n2. Create or sign in to an EdgeOne account (China site or Global site).\n3. In your project, run: npx skills add TencentEdgeOne/edgeone-makers-tools\n4. Confirm the edgeone-makers-tools folder is in your agent's skills directory, for example .claude/skills/ or .cursor/skills/.\n\nComment EDGEONEMAKER and I'll DM you the link and the full steps.\n\nhttps://github.com/TencentEdgeOne/edgeone-makers-tools\nMore: vyblyst.com\n\n#AIAgents #ClaudeCode #Cursor #WebDev #OpenSource"
+    },
+    "youtube": {
+      "title": "edgeone-makers-tools skill for Claude Code: Let your coding agent deploy your app",
+      "description": "It is the official AI agent skill for developing and deploying projects on EdgeOne Makers. It is for developers who use coding agents such as Claude Code, Cursor, Codex or CodeBuddy.\n\nGet it: https://github.com/TencentEdgeOne/edgeone-makers-tools\nOn VybLyst: https://vyblyst.com/saas/edgeone-makers-tools\n\nWhat it does\n• Ask it to deploy and get a preview link\n• Build an AI chat agent on EdgeOne\n• Leaving Vercel? Nothing changes until you confirm\n\nHow to set it up\n1. Check that Node.js 16 or newer is installed.\n2. Create or sign in to an EdgeOne account (China site or Global site).\n3. In your project, run: npx skills add TencentEdgeOne/edgeone-makers-tools\n4. Confirm the edgeone-makers-tools folder is in your agent's skills directory, for example .claude/skills/ or .cursor/skills/.\n5. Open your coding agent in the project.\n6. Ask it: Deploy my project to EdgeOne\n7. For a Vercel project, ask: Migrate this Vercel project to EdgeOne Makers and verify a preview. Review the plan before confirming.\n\nYou know it worked when: The edgeone-makers-tools folder with SKILL.md is in your agent's skills directory, and a test deploy gives you a preview URL.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the EdgeOne Makers agent skill and use it on my current project. Repo: https://github.com/TencentEdgeOne/edgeone-makers-tools. First, check my operating system and confirm Node.js 16 or newer is installed. Then install the skill with: npx skills add TencentEdgeOne/edgeone-makers-tools. Verify it works by finding the edgeone-makers-tools folder and its SKILL.md in your skills directory. Remind me that I need an EdgeOne account (China or Global site). Then read my project, tell me which framework it uses, and propose how to deploy it to EdgeOne Makers. Ask for my confirmation before changing files or deploying. After deploying, give me the preview URL. Explain each step briefly, and stop to tell me if anything fails.\n\nGood to know\n• 1,798 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ClaudeCode #Cursor",
+      "tags": "edgeone makers tools skill, edgeone-makers-tools github, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Cursor",
+    "#WebDev",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about edgeone-makers-tools. One skill in your list, a whole platform inside.",
+  "links": {
+    "source": "https://github.com/TencentEdgeOne/edgeone-makers-tools",
+    "listing": "https://vyblyst.com/saas/edgeone-makers-tools"
+  },
+  "engagement": {
+    "keyword": "EDGEONEMAKER",
+    "pinned_comment": "Comment EDGEONEMAKER for the link, and tell me in one word: where do you deploy today?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/TencentEdgeOne/edgeone-makers-tools\nIt teaches your coding agent to build and deploy on EdgeOne Makers.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 1798
+}

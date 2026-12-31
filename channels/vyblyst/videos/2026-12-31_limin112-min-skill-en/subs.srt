@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,389
+Your Claude Code can now remake videos
+
+2
+00:00:02,900 --> 00:00:05,422
+You see a cool video and wish you had your version
+
+3
+00:00:06,990 --> 00:00:11,225
+min-skill, a Claude Code kit: just ask, no commands to memorize
+
+4
+00:00:11,740 --> 00:00:14,592
+Few people know it: 800+ stars so far
+
+5
+00:00:15,500 --> 00:00:19,599
+First: turn video into HDR so highlights glow on HDR screens
+
+6
+00:00:20,250 --> 00:00:23,830
+Then: one idea becomes a narrated, subtitled explainer
+
+7
+00:00:24,000 --> 00:00:26,931
+And remake a clip: same camera moves, a whole new world
+
+8
+00:00:28,090 --> 00:00:31,485
+Install one skill by copying its folder. Save this.
+
+9
+00:00:32,180 --> 00:00:34,420
+Comment MINSKILL and I'll DM you the page
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-callstackincubator-agent-skills-upgrading-react-native-en",
+  "channel": "vyblyst",
+  "title": "upgrading-react-native skill for AI agents: Still upgrading React Native by hand?",
+  "language": "en",
+  "created": "2026-12-31T14:00:07+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-callstackincubator-agent-skills-upgrading-react-native",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6044481a98dccb1593474d96932e9665abb7ebf9b714f6dfe519079a8fa9800e",
+    "bytes": 12740751,
+    "duration_s": 38.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Have React Native upgrades broken your build? Yes or no?\n\nupgrading-react-native is an agent skill, a set of instructions your AI coding agent loads to upgrade a React Native app. It is for developers moving an app to a newer React Native version, with or without Expo.\n\nWhat it does\n• It checks your third-party packages\n• See which template files changed\n• Both iOS and Android must build\n\nSetup in short\n1. Open a terminal in your project and run: npx skills add callstackincubator/agent-skills --skill upgrading-react-native\n2. Open the project in your AI coding agent and ask it to upgrade React Native using this skill.\n3. Have it detect your current version and the latest one, then confirm your target version.\n4. Have it fetch the Upgrade Helper template diff and review the changed files.\n\nComment UPGRADINGREA and I'll DM you the link and the full steps.\n\nhttps://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nMore: vyblyst.com\n\n#ReactNative #AIAgents #MobileDev #OpenSource #JavaScript"
+    },
+    "youtube": {
+      "title": "upgrading-react-native skill for AI agents: Still upgrading React Native by hand?",
+      "description": "upgrading-react-native is an agent skill, a set of instructions your AI coding agent loads to upgrade a React Native app. It is for developers moving an app to a newer React Native version, with or without Expo.\n\nGet it: https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nOn VybLyst: https://vyblyst.com/saas/callstackincubator-agent-skills\n\nWhat it does\n• It checks your third-party packages\n• See which template files changed\n• Both iOS and Android must build\n\nHow to set it up\n1. Open a terminal in your project and run: npx skills add callstackincubator/agent-skills --skill upgrading-react-native\n2. Open the project in your AI coding agent and ask it to upgrade React Native using this skill.\n3. Have it detect your current version and the latest one, then confirm your target version.\n4. Have it fetch the Upgrade Helper template diff and review the changed files.\n5. Let it assess third-party packages, then update package.json and native iOS and Android configuration.\n6. If your app uses Expo, have it apply the Expo SDK steps.\n7. Install dependencies, run pod install for iOS, and build both platforms.\n\nYou know it worked when: It worked when both your Android and iOS apps build successfully on the new React Native version.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me upgrade my React Native app using the upgrading-react-native agent skill from https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native. First check my OS and project setup, including whether I use Expo or a monorepo. Install the skill with: npx skills add callstackincubator/agent-skills --skill upgrading-react-native. Then follow its workflow: detect my current React Native version, confirm the target version with me, fetch the template diff, assess my third-party dependencies, and apply the changes, including native iOS and Android configuration. Verify it works by building both the Android and iOS apps successfully. Explain each step briefly, and ask me before making risky changes.\n\nGood to know\n• 1,763 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ReactNative #AIAgents #MobileDev",
+      "tags": "upgrading react native skill, callstackincubator agent-skills, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ReactNative",
+    "#AIAgents",
+    "#MobileDev",
+    "#OpenSource",
+    "#JavaScript"
+  ],
+  "alt_text": "Vertical video with captions about upgrading-react-native. It teaches your AI agent how to upgrade React Native.",
+  "links": {
+    "source": "https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native",
+    "listing": "https://vyblyst.com/saas/callstackincubator-agent-skills"
+  },
+  "engagement": {
+    "keyword": "UPGRADINGREA",
+    "pinned_comment": "Comment UPGRADINGREA for the link. Has an RN upgrade ever broken your build: yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native\nIt guides your AI agent through a React Native upgrade, from template diff to build checks.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  },
+  "priority": 110
+}
