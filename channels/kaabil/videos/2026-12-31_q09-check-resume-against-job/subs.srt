@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,033
+Checking your resume against a job post takes two colours. Found in green, missing in red.
+
+2
+00:00:05,400 --> 00:00:08,200
+I have read this post nine times. Am I a match?
+
+3
+00:00:08,467 --> 00:00:10,487
+What does it ask for? Say it without looking.
+
+4
+00:00:10,733 --> 00:00:13,993
+A team player with passion, and, um, something with dashboards.
+
+5
+00:00:14,233 --> 00:00:16,413
+Passion is free. Dashboards are the job.
+
+6
+00:00:16,667 --> 00:00:20,187
+Draw two columns. Every request goes left, your proof goes right.
+
+7
+00:00:20,433 --> 00:00:22,033
+And an empty box on the right?
+
+8
+00:00:22,300 --> 00:00:25,060
+Either you forgot to write it, or you still need to learn it.
+
+9
+00:00:25,300 --> 00:00:28,240
+I built three dashboards last year and never mentioned them.
+
+10
+00:00:28,600 --> 00:00:32,220
+If drawing columns sounds slow, paste the job link into Kaabil.
+
+11
+00:00:32,460 --> 00:00:36,120
+It draws them for you, skill by skill, from that post and your resume.
+
+12
+00:00:36,360 --> 00:00:39,560
+For a real gap, a practice quiz is a calm place to start.
+
+13
+00:00:39,800 --> 00:00:46,920
+Let Kaabil AI check it with you. Search Kaabil AI on the App Store, tap Get, and paste one job post. It's free to start.

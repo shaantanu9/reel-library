@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-31-q38-resume-one-or-two-pages",
+  "channel": "kaabil",
+  "title": "Should my resume be one page or two?",
+  "language": "en",
+  "created": "2026-12-31T10:32:58+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "33397fc8a2849083ae289184cfb273be9a6510eb29c6c3dcd64019b4cd36a7af",
+    "bytes": 11801340,
+    "duration_s": 48.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "One page suits freshers and early careers. Two can be right with many years of relevant work. Every line should help for this job, whatever the length.\n\nThis video answers: resume: one page or two?, one page or two page resume, resume length, how long should a resume be, fresher resume one page.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Should my resume be one page or two?",
+      "description": "One page suits freshers and early careers. Two can be right with many years of relevant work. Every line should help for this job, whatever the length.\n\nThis video answers: resume: one page or two?, one page or two page resume, resume length, how long should a resume be, fresher resume one page.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\nWebsite: https://kaabil.myind.ai\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#resume",
+    "#jobsearch",
+    "#ats",
+    "#interviewtips",
+    "#careeradvice",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-31-q07-resume-keywords-where",
+  "channel": "kaabil",
+  "title": "What are resume keywords and where do they go?",
+  "language": "en",
+  "created": "2026-12-31T10:32:07+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b7051fc4855f012bee2edf8b78c1bfdfcd0cb17b0e4179f9da305839e441c972",
+    "bytes": 12736632,
+    "duration_s": 52.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "They are the skills, tools and job titles a post repeats. Put the true ones in your summary, skills list and work bullets, where they describe real work.\n\nThis video answers: what are resume keywords?, resume keywords, ats keywords, where to put keywords in resume, skills for resume.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "What are resume keywords and where do they go?",
+      "description": "They are the skills, tools and job titles a post repeats. Put the true ones in your summary, skills list and work bullets, where they describe real work.\n\nThis video answers: what are resume keywords?, resume keywords, ats keywords, where to put keywords in resume, skills for resume.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\nWebsite: https://kaabil.myind.ai\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#resume",
+    "#jobsearch",
+    "#ats",
+    "#interviewtips",
+    "#careeradvice",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

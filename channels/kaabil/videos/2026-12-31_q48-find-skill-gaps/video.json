@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-31-q48-find-skill-gaps",
+  "channel": "kaabil",
+  "title": "How do I find my skill gaps for a job?",
+  "language": "en",
+  "created": "2026-12-31T10:33:23+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a48093a2435204733df334f233c1810f7d97faa547097eaf63f16c01704ffca6",
+    "bytes": 12553665,
+    "duration_s": 51.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "List the skills from several posts for the same role, mark the ones you can show, and count the rest. Learn the most repeated gap first.\n\nThis video answers: skill gap analysis, find my skill gaps, skills needed for job, what to learn to get a job.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "How do I find my skill gaps for a job?",
+      "description": "List the skills from several posts for the same role, mark the ones you can show, and count the rest. Learn the most repeated gap first.\n\nThis video answers: skill gap analysis, find my skill gaps, skills needed for job, what to learn to get a job.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\nWebsite: https://kaabil.myind.ai\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#resume",
+    "#jobsearch",
+    "#ats",
+    "#interviewtips",
+    "#careeradvice",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

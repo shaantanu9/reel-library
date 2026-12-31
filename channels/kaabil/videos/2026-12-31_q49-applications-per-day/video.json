@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-31-q49-applications-per-day",
+  "channel": "kaabil",
+  "title": "How many jobs should I apply to in a day?",
+  "language": "en",
+  "created": "2026-12-31T10:33:25+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0b3cbf632c3b697e09476f0be7cdbdd99c1b798e043409e0211ef51a458551c7",
+    "bytes": 11369613,
+    "duration_s": 45.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "There is no magic number. A few well matched, tailored applications a day often serve you better than dozens of rushed ones. Pick a pace you can keep.\n\nThis video answers: how many jobs should you apply to in a day?, how to apply to 100 jobs a day, how many jobs to apply per day, job application strategy, daily job search routine.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "How many jobs should I apply to in a day?",
+      "description": "There is no magic number. A few well matched, tailored applications a day often serve you better than dozens of rushed ones. Pick a pace you can keep.\n\nThis video answers: how many jobs should you apply to in a day?, how to apply to 100 jobs a day, how many jobs to apply per day, job application strategy, daily job search routine.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\nWebsite: https://kaabil.myind.ai\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#resume",
+    "#jobsearch",
+    "#ats",
+    "#interviewtips",
+    "#careeradvice",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

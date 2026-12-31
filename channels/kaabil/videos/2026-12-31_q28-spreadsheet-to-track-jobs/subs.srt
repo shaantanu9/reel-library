@@ -1,0 +1,51 @@
+1
+00:00:00,133 --> 00:00:05,553
+A spreadsheet can track job applications. Or keep the post, stage and timeline in one card.
+
+2
+00:00:05,900 --> 00:00:08,960
+My tracker has twelve colours. Lime means maybe.
+
+3
+00:00:09,200 --> 00:00:10,700
+And what does the second lime mean?
+
+4
+00:00:10,967 --> 00:00:12,647
+Also maybe. But sadder.
+
+5
+00:00:12,887 --> 00:00:14,147
+When did you last update it?
+
+6
+00:00:14,400 --> 00:00:17,920
+A sheet works well. Keep the columns few, and fill them immediately.
+
+7
+00:00:18,167 --> 00:00:21,387
+The job posts vanish though. I forget what they asked.
+
+8
+00:00:21,633 --> 00:00:24,933
+Then paste the post text beside each row before it goes.
+
+9
+00:00:25,200 --> 00:00:28,340
+Stage, next step, the words they wanted. No lime.
+
+10
+00:00:28,700 --> 00:00:33,200
+Kaabil is free to start, and its tracker takes a pasted post or manual entry.
+
+11
+00:00:33,440 --> 00:00:37,340
+Each card holds the stage and a timeline, no colour code required.
+
+12
+00:00:37,580 --> 00:00:40,340
+Because the post is saved with it, you can see what it asked.
+
+13
+00:00:40,600 --> 00:00:48,680
+Do one job properly today, with Kaabil AI. It's free to start, on iPhone and on the web. Search Kaabil AI on the App Store, and tap Get.

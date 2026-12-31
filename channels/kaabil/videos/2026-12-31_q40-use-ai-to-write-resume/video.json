@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "kaabil-2026-12-31-q40-use-ai-to-write-resume",
+  "channel": "kaabil",
+  "title": "Can I use AI to write my resume?",
+  "language": "en",
+  "created": "2026-12-31T10:33:02+05:30",
+  "source": {
+    "tool": "app promo",
+    "run": "out",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "795b831de22ec88b01bd3164cede5bc6626d5d15bf7d8641d616de23dcbfe219",
+    "bytes": 11717082,
+    "duration_s": 48.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Yes, as a helper. Let it arrange and tighten your real experience, then check every line yourself. Never keep a claim you could not explain in an interview.\n\nThis video answers: can you use AI to write your resume?, can i use ai to write my resume, ai resume builder, ai resume tailor, resume writing help.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    },
+    "youtube": {
+      "title": "Can I use AI to write my resume?",
+      "description": "Yes, as a helper. Let it arrange and tighten your real experience, then check every line yourself. Never keep a claim you could not explain in an interview.\n\nThis video answers: can you use AI to write your resume?, can i use ai to write my resume, ai resume builder, ai resume tailor, resume writing help.\n\nGet Kaabil AI: https://apps.apple.com/app/id6762041911\n1. Search “Kaabil AI” on the App Store\n2. Tap Get\n3. Add your resume and paste a job post\nCost: Free to start. iPhone and web. Needs: iPhone with iOS 13 or later, or any browser.\n\nMade by the makers of Kaabil AI. Cartoon, computer voice.\n\nWebsite: https://kaabil.myind.ai\n\n#shorts #resume #jobsearch #ats #interviewtips #careeradvice #kaabil #kaabilai"
+    }
+  },
+  "hashtags": [
+    "#shorts",
+    "#resume",
+    "#jobsearch",
+    "#ats",
+    "#interviewtips",
+    "#careeradvice",
+    "#kaabil",
+    "#kaabilai"
+  ],
+  "alt_text": "",
+  "links": {
+    "website": "https://kaabil.myind.ai"
+  },
+  "engagement": {},
+  "platforms": {
+    "instagram": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    },
+    "youtube": {
+      "status": "hold",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": "Made 2026-12-31. The owner has not watched it yet."
+    }
+  }
+}

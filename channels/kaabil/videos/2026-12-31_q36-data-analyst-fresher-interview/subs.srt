@@ -1,0 +1,55 @@
+1
+00:00:00,133 --> 00:00:05,513
+Data analyst fresher interview coming? Test yourself now, before someone across the table does.
+
+2
+00:00:05,867 --> 00:00:09,067
+My project has fourteen charts, sir. Three are round.
+
+3
+00:00:09,333 --> 00:00:10,773
+Excellent. What did you find out?
+
+4
+00:00:11,033 --> 00:00:12,433
+That data is... there.
+
+5
+00:00:12,700 --> 00:00:14,940
+If they ask that in the room, please don't say there.
+
+6
+00:00:15,200 --> 00:00:18,160
+Say the question, how you cleaned the data, and what you learned.
+
+7
+00:00:18,400 --> 00:00:23,400
+Why hostel water bills jumped. Removed duplicates. Found one leaking block.
+
+8
+00:00:23,667 --> 00:00:26,667
+Now revise joins, grouping, averages and the median.
+
+9
+00:00:26,933 --> 00:00:28,873
+One leak beats fourteen charts.
+
+10
+00:00:29,233 --> 00:00:33,293
+Paste the analyst post into Kaabil, since each one asks for different tools.
+
+11
+00:00:33,533 --> 00:00:36,753
+You'll see which of those tools your resume shows and which it doesn't.
+
+12
+00:00:36,993 --> 00:00:39,913
+Practise the likely questions that come from that post.
+
+13
+00:00:40,153 --> 00:00:42,713
+And drill the basics with short quizzes on your bus ride.
+
+14
+00:00:42,967 --> 00:00:49,907
+Try Kaabil AI before your next application. Find it on the App Store, tap Get, and add your resume. It's free to start.
