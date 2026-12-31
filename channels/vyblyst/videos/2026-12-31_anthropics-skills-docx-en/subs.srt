@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,780
+Your AI agent can redline Word documents
+
+2
+00:00:02,900 --> 00:00:06,811
+You need tracked changes. Pasting chat text won't cut it.
+
+3
+00:00:08,320 --> 00:00:13,720
+docx: a Word file is secretly a ZIP of XML
+
+4
+00:00:14,410 --> 00:00:18,279
+Its repo has 200,000+ stars on GitHub
+
+5
+00:00:19,160 --> 00:00:23,582
+Ask for a report and dodge formatting traps
+
+6
+00:00:24,250 --> 00:00:27,786
+Then it checks your document as page images
+
+7
+00:00:29,000 --> 00:00:33,080
+Edit contracts with tracked changes and real comments
+
+8
+00:00:33,760 --> 00:00:40,014
+Comment DOCX for setup steps + AI prompt. vyblyst.com
+
