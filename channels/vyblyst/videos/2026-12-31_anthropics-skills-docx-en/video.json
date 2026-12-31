@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-docx-en",
+  "channel": "vyblyst",
+  "title": "Anthropic docx skill for AI agents: Your AI agent can redline Word documents",
+  "language": "en",
+  "created": "2026-12-31T11:12:43+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-docx",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a5ca3299d612510a341acca1b6ac987113b88ea88e57fe11007cd517bb780c29",
+    "bytes": 12091256,
+    "duration_s": 40.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you edit Word files at work: yes or no?\n\ndocx is an agent skill, a set of instructions that an AI coding agent loads to create, edit and analyze Word documents. It is for developers and makers who want their agent to handle .docx and .dotx files.\n\nWhat it does\n• Ask for a report and dodge formatting traps\n• It checks your document as page images\n• Edit contracts with tracked changes and real comments\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill docx\n3. Check that the tools the skill lists are available: the docx npm package, pandoc, LibreOffice (soffice) and pdftoppm (Poppler).\n4. If require('docx') fails, run: npm install docx\n\nComment DOCX and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/docx\nMore: vyblyst.com\n\n#AIagents #AgentSkills #docx #MicrosoftWord #ClaudeCode"
+    },
+    "youtube": {
+      "title": "Anthropic docx skill for AI agents: Your AI agent can redline Word documents",
+      "description": "docx is an agent skill, a set of instructions that an AI coding agent loads to create, edit and analyze Word documents. It is for developers and makers who want their agent to handle .docx and .dotx files.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/docx\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Ask for a report and dodge formatting traps\n• It checks your document as page images\n• Edit contracts with tracked changes and real comments\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill docx\n3. Check that the tools the skill lists are available: the docx npm package, pandoc, LibreOffice (soffice) and pdftoppm (Poppler).\n4. If require('docx') fails, run: npm install docx\n5. Ask your agent to create a short Word report with headings and a table.\n6. Ask it to render the file to page images and check the layout.\n\nYou know it worked when: You have a test .docx file, and its rendered page image shows the heading and table correctly.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the docx agent skill from https://github.com/anthropics/skills/tree/main/skills/docx. First, check my OS and which coding agent I am using. Install the skill with: npx skills add anthropics/skills --skill docx. Then check whether the docx npm package, pandoc, LibreOffice (soffice) and pdftoppm (Poppler) are available. Tell me what is missing and ask before installing anything. Verify it works by creating a one-page test .docx with a heading and a table, rendering it to page images, and looking at them. Explain each step briefly.\n\nGood to know\n• 213,823 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #AgentSkills #docx",
+      "tags": "docx skill, anthropics skills, claude code word document, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#AgentSkills",
+    "#docx",
+    "#MicrosoftWord",
+    "#ClaudeCode"
+  ],
+  "alt_text": "Vertical video with captions about docx. A Word file is secretly a ZIP full of XML.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "DOCX",
+    "pinned_comment": "Comment DOCX for the link. Do you edit Word files at work: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the docx skill: https://github.com/anthropics/skills/tree/main/skills/docx\nIt guides your AI agent through creating and editing Word files, including tracked changes.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

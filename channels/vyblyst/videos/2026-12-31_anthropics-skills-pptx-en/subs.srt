@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,592
+Your coding agent can build PowerPoint decks
+
+2
+00:00:02,900 --> 00:00:06,357
+Slides due tonight, still nudging text boxes?
+
+3
+00:00:06,990 --> 00:00:11,610
+Meet pptx. A PowerPoint file is really zipped XML
+
+4
+00:00:11,740 --> 00:00:15,521
+Its repo has over two hundred thousand GitHub stars
+
+5
+00:00:16,160 --> 00:00:19,985
+Reads your decks, tables and speaker notes included
+
+6
+00:00:20,580 --> 00:00:24,200
+Charts stay native and editable
+
+7
+00:00:25,340 --> 00:00:29,285
+Checks the file and names the fix
+
+8
+00:00:29,760 --> 00:00:32,561
+Comment PPTX for the page · vyblyst.com
+

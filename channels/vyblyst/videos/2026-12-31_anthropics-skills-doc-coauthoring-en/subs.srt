@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,675
+Your doc only makes sense to you
+
+2
+00:00:02,900 --> 00:00:05,652
+You send a spec. Teammate: "what did you mean?"
+
+3
+00:00:07,320 --> 00:00:11,428
+doc-coauthoring: tests your doc on a fresh Claude
+
+4
+00:00:12,410 --> 00:00:16,279
+Its repo has 200K+ stars on GitHub
+
+5
+00:00:17,160 --> 00:00:20,623
+First: dump messy notes, it asks what's missing
+
+6
+00:00:21,580 --> 00:00:25,164
+Then: it brainstorms, you pick what stays
+
+7
+00:00:26,000 --> 00:00:29,748
+Finally: catch blind spots before your team does
+
+8
+00:00:30,420 --> 00:00:35,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,180 --> 00:00:38,976
+Comment DOCCOAUTHORI for the page · vyblyst.com
+

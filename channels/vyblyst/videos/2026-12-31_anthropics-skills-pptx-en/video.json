@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-pptx-en",
+  "channel": "vyblyst",
+  "title": "Anthropic pptx skill for AI agents: Your coding agent can build PowerPoint decks",
+  "language": "en",
+  "created": "2026-12-31T11:12:46+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-pptx",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "904aad8ae8342eda135bc64a33a7987f0f57d4695eac9677542dcf8badee16b3",
+    "bytes": 9839203,
+    "duration_s": 33.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Slides: love them or hate them?\n\npptx is an agent skill that helps an AI coding agent create, edit and read PowerPoint files. It's for developers and makers who want help with slide decks and templates.\n\nWhat it does\n• Reads your decks, tables and speaker notes included\n• Charts stay native and editable\n• Checks the file and names the fix\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill pptx\n3. Ask your agent for a deck, or give it an existing .pptx file to read or edit.\n4. For new decks the skill uses pptxgenjs. If loading it fails, run: npm install pptxgenjs\n\nComment PPTX and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/pptx\nMore: vyblyst.com\n\n#PowerPoint #AIagents #AgentSkills #ClaudeCode #Python"
+    },
+    "youtube": {
+      "title": "Anthropic pptx skill for AI agents: Your coding agent can build PowerPoint decks",
+      "description": "pptx is an agent skill that helps an AI coding agent create, edit and read PowerPoint files. It's for developers and makers who want help with slide decks and templates.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/pptx\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Reads your decks, tables and speaker notes included\n• Charts stay native and editable\n• Checks the file and names the fix\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill pptx\n3. Ask your agent for a deck, or give it an existing .pptx file to read or edit.\n4. For new decks the skill uses pptxgenjs. If loading it fails, run: npm install pptxgenjs\n5. To read a deck, the agent runs scripts/slide_text.py from the skill folder on your file.\n6. After creating or editing, have the agent run scripts/office/validate.py on the deck.\n\nYou know it worked when: The test deck opens in PowerPoint, validation passes, and the slide text prints back correctly.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the pptx agent skill from https://github.com/anthropics/skills/tree/main/skills/pptx. First check my operating system and whether Node and Python are available, and tell me what is missing. Then install the skill with: npx skills add anthropics/skills --skill pptx. Read the skill's instructions and follow them. Verify it works by creating a short test deck with a title slide and one native chart, running scripts/office/validate.py on it, and reading it back with scripts/slide_text.py. Fix any reported failures in the generator script. Explain each step briefly, and ask me before installing any extra packages.\n\nGood to know\n• 213,824 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PowerPoint #AIagents #AgentSkills",
+      "tags": "pptx skill, anthropics skills, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PowerPoint",
+    "#AIagents",
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about pptx. A PowerPoint file is really zipped XML.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "PPTX",
+    "pinned_comment": "Comment PPTX for the link, and tell us: slides, love or hate?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/anthropics/skills/tree/main/skills/pptx\nIt lets your coding agent create, edit and read PowerPoint files.\nMore: vyblyst.com\nBuilt something yourself? Claim your open-source project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}
