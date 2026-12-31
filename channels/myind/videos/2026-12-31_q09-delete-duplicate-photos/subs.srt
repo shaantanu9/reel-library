@@ -3,49 +3,49 @@
 Delete duplicate photos, then see what else can be freed because your backup has a copy.
 
 2
-00:00:05,733 --> 00:00:07,993
+00:00:05,733 --> 00:00:07,953
 Look at this cake. And this cake. And this one.
 
 3
-00:00:08,233 --> 00:00:10,673
+00:00:08,200 --> 00:00:10,700
 Mom, it's the same cake. It hasn't moved.
 
 4
-00:00:10,933 --> 00:00:14,253
+00:00:10,967 --> 00:00:14,287
 Every family has one cake that got a full photo shoot.
 
 5
-00:00:14,500 --> 00:00:16,300
+00:00:14,633 --> 00:00:16,293
 In this one the candle is braver.
 
 6
-00:00:16,567 --> 00:00:19,707
+00:00:16,533 --> 00:00:19,493
 Forty one braver candles are why your phone cries.
 
 7
-00:00:19,967 --> 00:00:25,547
+00:00:19,833 --> 00:00:25,413
 In Photos, go to Collections, Utilities, Duplicates, and tap Merge. It keeps the best version.
 
 8
-00:00:25,800 --> 00:00:28,560
+00:00:25,667 --> 00:00:28,507
 Nearly the same is different. You pick those by eye.
 
 9
-00:00:28,800 --> 00:00:29,940
+00:00:28,767 --> 00:00:29,707
 Keep the brave candle.
 
 10
-00:00:30,200 --> 00:00:33,040
+00:00:29,967 --> 00:00:32,827
 The brave candle is safe. The other forty can rest.
 
 11
-00:00:33,400 --> 00:00:38,720
+00:00:33,167 --> 00:00:38,487
 Myind finds duplicate files too, keeps one of each, and you choose which copies go.
 
 12
-00:00:38,960 --> 00:00:43,280
+00:00:38,733 --> 00:00:43,053
 Picked the wrong cake? What Myind removed can come back for thirty days.
 
 13
-00:00:43,533 --> 00:00:50,373
+00:00:43,400 --> 00:00:50,240
 Try it on your messiest folder. Get Myind. Search Myind file manager on the App Store, and tap Get. It's free.
