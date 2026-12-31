@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-parthjadhav-app-store-screenshots-app-store-screenshots-en",
+  "channel": "vyblyst",
+  "title": "app-store-screenshots skill for AI agents: Still making App Store screenshots by hand?",
+  "language": "en",
+  "created": "2026-12-31T11:38:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-parthjadhav-app-store-screenshots-app-store-screenshots",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48e3acd6e08dbb13c347643b984954859cc8ca0d68933c57f2bb776d17060f05",
+    "bytes": 15927270,
+    "duration_s": 42.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "iOS or Android: which do you ship first?\n\napp-store-screenshots is an agent skill that sets up a local editor for designing and exporting App Store and Google Play screenshots. It's for app developers and makers who use an AI coding agent.\n\nWhat it does\n• Drag to reorder. Edit headlines right on the preview.\n• One phone mockup, across two screens.\n• One click: every device, store sizes, one zip.\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Install the skill: npx skills add ParthJadhav/app-store-screenshots --skill app-store-screenshots\n3. Ask your AI coding agent to build your App Store or Google Play screenshots with the skill.\n4. Give it your app screenshots and app icon. It copies the editor template and installs dependencies.\n\nComment APPSTORESCRE and I'll DM you the link and the full steps.\n\nhttps://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots\nMore: vyblyst.com\n\n#appstore #googleplay #iosdev #androiddev #indiedev"
+    },
+    "youtube": {
+      "title": "app-store-screenshots skill for AI agents: Still making App Store screenshots by hand?",
+      "description": "app-store-screenshots is an agent skill that sets up a local editor for designing and exporting App Store and Google Play screenshots. It's for app developers and makers who use an AI coding agent.\n\nGet it: https://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots\nOn VybLyst: https://vyblyst.com/saas/app-store-screenshots\n\nWhat it does\n• Drag to reorder. Edit headlines right on the preview.\n• One phone mockup, across two screens.\n• One click: every device, store sizes, one zip.\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Install the skill: npx skills add ParthJadhav/app-store-screenshots --skill app-store-screenshots\n3. Ask your AI coding agent to build your App Store or Google Play screenshots with the skill.\n4. Give it your app screenshots and app icon. It copies the editor template and installs dependencies.\n5. Open the editor in your browser once the agent starts the dev server.\n6. Edit headlines, reorder screens and pick a theme. You can also drop PNG or JPEG files on Screens.\n7. Use the bulk export to download your PNGs.\n\nYou know it worked when: The editor opens in your browser, shows a live preview of your screens and exports PNG files.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the app-store-screenshots agent skill so I can make store screenshots for my app. Skill page: https://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots\nFirst, check my OS and whether Node.js and a package manager are available. Then install it with: npx skills add ParthJadhav/app-store-screenshots --skill app-store-screenshots\nRead its SKILL.md and follow it. Check for an existing screenshot project before creating one, and ask me before overwriting or migrating anything. Ask me for my screenshots and app icon. Verify it works by starting the dev server, giving me the URL and confirming a test PNG export. Explain each step briefly.\n\nGood to know\n• 8,459 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#appstore #googleplay #iosdev",
+      "tags": "app store screenshots skill, app-store-screenshots github, claude code app store screenshots, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#appstore",
+    "#googleplay",
+    "#iosdev",
+    "#androiddev",
+    "#indiedev"
+  ],
+  "alt_text": "Vertical video with captions about app-store-screenshots. Screenshots are ads, not documentation.",
+  "links": {
+    "source": "https://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots",
+    "listing": "https://vyblyst.com/saas/app-store-screenshots"
+  },
+  "engagement": {
+    "keyword": "APPSTORESCRE",
+    "pinned_comment": "Comment APPSTORESCRE for the link, and tell me: iOS or Android?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots\nIt sets up a local editor for App Store and Google Play screenshots.\nMore: vyblyst.com\nBuilding open source? Claim your project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

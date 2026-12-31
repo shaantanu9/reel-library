@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,009
+Your AI can't reach that API?
+
+2
+00:00:02,570 --> 00:00:05,628
+You ask your agent. It has no way in.
+
+3
+00:00:07,660 --> 00:00:12,370
+mcp-builder: teaches AI to build its own connectors
+
+4
+00:00:13,080 --> 00:00:16,949
+Its repo has 200K+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:22,287
+1. Plans endpoints and names tools clearly
+
+6
+00:00:22,580 --> 00:00:25,482
+2. Errors that say what to try next
+
+7
+00:00:26,670 --> 00:00:31,015
+3. 10 tough questions test if AI can use it
+
+8
+00:00:32,420 --> 00:00:37,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,180 --> 00:00:40,595
+Comment MCPBUILDER for the page
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,436
+Your coding agent can use your logins
+
+2
+00:00:02,900 --> 00:00:06,290
+Your agent hits a login wall and stops
+
+3
+00:00:07,990 --> 00:00:12,517
+Meet ego-browser: your agent browses using your logins
+
+4
+00:00:12,740 --> 00:00:16,884
+Its repo: 30K+ stars, MIT licensed
+
+5
+00:00:17,160 --> 00:00:20,960
+First: read pages, grab data, take screenshots
+
+6
+00:00:21,250 --> 00:00:24,150
+Then: fill forms and test your web app
+
+7
+00:00:25,670 --> 00:00:29,596
+Separate agent Spaces, on sites you're signed into
+
+8
+00:00:30,420 --> 00:00:35,348
+Free setup steps and AI prompt on vyblyst.com
+
+9
+00:00:36,180 --> 00:00:38,926
+Comment EGOBROWSER and I'll DM you the page
+

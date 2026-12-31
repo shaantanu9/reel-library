@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-web-artifacts-builder-en",
+  "channel": "vyblyst",
+  "title": "Anthropic web-artifacts-builder skill for AI agents: A whole React app in one HTML file",
+  "language": "en",
+  "created": "2026-12-31T11:37:17+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-web-artifacts-builder",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c8f1781edd6627927e7608e4fbdc124e47745c64e80112e123d90eae75c56e20",
+    "bytes": 13674687,
+    "duration_s": 40.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you build first? One word.\n\nweb-artifacts-builder is an agent skill for building complex claude.ai HTML artifacts with React, Tailwind CSS and shadcn/ui. It is for people who need things like state management or routing, not simple single-file pages.\n\nWhat it does\n• React, TypeScript and Tailwind already set up\n• 40+ shadcn/ui components, already installed\n• Best part: one HTML file you can share in Claude\n\nSetup in short\n1. Make sure you have Node 18 or newer and can run bash scripts.\n2. Install the skill: npx skills add anthropics/skills --skill web-artifacts-builder\n3. Ask your AI agent to use web-artifacts-builder for your app idea.\n4. Initialize the project with the skill's scripts/init-artifact.sh, giving it a project name, then cd into that folder.\n\nComment WEBARTIFACTS and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder\nMore: vyblyst.com\n\n#ClaudeAI #AgentSkills #ReactJS #TailwindCSS #shadcn"
+    },
+    "youtube": {
+      "title": "Anthropic web-artifacts-builder skill for AI agents: A whole React app in one HTML file",
+      "description": "web-artifacts-builder is an agent skill for building complex claude.ai HTML artifacts with React, Tailwind CSS and shadcn/ui. It is for people who need things like state management or routing, not simple single-file pages.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• React, TypeScript and Tailwind already set up\n• 40+ shadcn/ui components, already installed\n• Best part: one HTML file you can share in Claude\n\nHow to set it up\n1. Make sure you have Node 18 or newer and can run bash scripts.\n2. Install the skill: npx skills add anthropics/skills --skill web-artifacts-builder\n3. Ask your AI agent to use web-artifacts-builder for your app idea.\n4. Initialize the project with the skill's scripts/init-artifact.sh, giving it a project name, then cd into that folder.\n5. Edit the generated files to build your app.\n6. From the project root, which needs an index.html, run the skill's scripts/bundle-artifact.sh.\n7. Share the resulting bundle.html in your Claude conversation to view it as an artifact.\n\nYou know it worked when: You have a bundle.html file that opens and shows your working app.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the web-artifacts-builder agent skill from https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder. First, check my OS, that Node 18 or newer is installed, and that I can run bash scripts. Then install it with: npx skills add anthropics/skills --skill web-artifacts-builder. Read the skill's instructions, initialize a small test project with its init-artifact.sh script, make a simple interactive app, and bundle it with its bundle-artifact.sh script. Follow its design guidance: avoid excessive centered layouts, purple gradients, uniform rounded corners and the Inter font. Verify it works by confirming bundle.html exists and opens correctly. Explain each step briefly.\n\nGood to know\n• 213,765 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeAI #AgentSkills #ReactJS",
+      "tags": "web artifacts builder skill, anthropics skills, claude code design, claude code skills for web design, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeAI",
+    "#AgentSkills",
+    "#ReactJS",
+    "#TailwindCSS",
+    "#shadcn"
+  ],
+  "alt_text": "Vertical video with captions about web-artifacts-builder. It tells AI to skip purple gradients.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "WEBARTIFACTS",
+    "pinned_comment": "Comment WEBARTIFACTS for the link. What would you build first, in one word?",
+    "dm_reply": "Thanks! Here's web-artifacts-builder: https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder\nIt helps your agent bundle a React app into one HTML file.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

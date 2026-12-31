@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,640
+Still hand-coding logins for your AI agent?
+
+2
+00:00:02,900 --> 00:00:06,273
+Great plan. But it can't open your email.
+
+3
+00:00:07,320 --> 00:00:10,841
+Composio plugs your agent into 2000+ apps
+
+4
+00:00:11,410 --> 00:00:16,008
+31,000+ stars, MIT, new release this week
+
+5
+00:00:16,160 --> 00:00:20,398
+Fits your stack: TypeScript or Python
+
+6
+00:00:20,580 --> 00:00:24,060
+Claude or Cursor? Connect with one MCP link
+
+7
+00:00:24,670 --> 00:00:28,645
+It finds the right tool when needed
+
+8
+00:00:29,420 --> 00:00:33,427
+One command installs the CLI. Save this.
+
+9
+00:00:34,180 --> 00:00:36,818
+Comment COMPOSIO and I'll DM you
+

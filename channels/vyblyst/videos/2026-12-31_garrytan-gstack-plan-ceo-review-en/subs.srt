@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,868
+Is your AI building the wrong thing?
+
+2
+00:00:02,900 --> 00:00:05,840
+You ask for a feature. Your agent just starts coding.
+
+3
+00:00:07,320 --> 00:00:11,197
+plan-ceo-review asks if you should build it at all
+
+4
+00:00:12,740 --> 00:00:16,719
+Its repo: 100K+ stars, open source (MIT)
+
+5
+00:00:17,500 --> 00:00:21,020
+Ask it to think bigger: up to 3 bolder versions
+
+6
+00:00:22,250 --> 00:00:25,347
+It finds what already does the job
+
+7
+00:00:27,000 --> 00:00:30,679
+It checks who loses something that works today
+
+8
+00:00:31,760 --> 00:00:36,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,510 --> 00:00:40,220
+Comment PLANCEOREVIE for the page. vyblyst.com
+

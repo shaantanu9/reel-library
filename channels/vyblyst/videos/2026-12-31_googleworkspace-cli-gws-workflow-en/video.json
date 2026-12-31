@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-googleworkspace-cli-gws-workflow-en",
+  "channel": "vyblyst",
+  "title": "gws-workflow skill for AI agents: Your terminal can write your standup",
+  "language": "en",
+  "created": "2026-12-31T11:38:31+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-googleworkspace-cli-gws-workflow",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9354441fedddd902a756f854a12ec02adc14d168e9a953f866fda459c5c85f0e",
+    "bytes": 13110074,
+    "duration_s": 39.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which takes longer for you: standup or meeting prep?\n\ngws-workflow is an agent skill, a text file of instructions for AI coding agents, covering cross-service Google Workspace workflows. It is for people who want standup summaries, meeting prep and email-to-task from the terminal.\n\nWhat it does\n• Gmail message → Google Tasks entry\n• This week's meetings + unread count, one summary\n• Meeting: agenda, attendees, linked docs\n\nSetup in short\n1. Check that the gws command-line tool is installed, using the googleworkspace/cli repo instructions.\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-workflow\n3. Read ../gws-shared/SKILL.md for authentication, global flags and security rules.\n4. If that file is missing, run: gws generate-skills\n\nComment GWSWORKFLOW and I'll DM you the link and the full steps.\n\nhttps://github.com/googleworkspace/cli/tree/main/skills/gws-workflow\nMore: vyblyst.com\n\n#GoogleWorkspace #AIAgents #AgentSkills #OpenSource #CLI"
+    },
+    "youtube": {
+      "title": "gws-workflow skill for AI agents: Your terminal can write your standup",
+      "description": "gws-workflow is an agent skill, a text file of instructions for AI coding agents, covering cross-service Google Workspace workflows. It is for people who want standup summaries, meeting prep and email-to-task from the terminal.\n\nGet it: https://github.com/googleworkspace/cli/tree/main/skills/gws-workflow\nOn VybLyst: https://vyblyst.com/saas/googleworkspace-cli\n\nWhat it does\n• Gmail message → Google Tasks entry\n• This week's meetings + unread count, one summary\n• Meeting: agenda, attendees, linked docs\n\nHow to set it up\n1. Check that the gws command-line tool is installed, using the googleworkspace/cli repo instructions.\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-workflow\n3. Read ../gws-shared/SKILL.md for authentication, global flags and security rules.\n4. If that file is missing, run: gws generate-skills\n5. Browse the available commands: gws workflow --help\n6. Ask your agent to run the +standup-report helper.\n\nYou know it worked when: gws workflow --help lists the helper commands, and +standup-report shows today's meetings and open tasks.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the gws-workflow agent skill for me from https://github.com/googleworkspace/cli/tree/main/skills/gws-workflow. First check my OS and whether the gws command-line tool is installed. If it is not, follow the official instructions in the googleworkspace/cli repo. Then run: npx skills add googleworkspace/cli --skill gws-workflow. Read the gws-shared SKILL.md file for authentication and security rules; if it is missing, run gws generate-skills. Verify the setup by running gws workflow --help, then the +standup-report helper. Ask me before doing anything that creates or posts content. Explain each step briefly.\n\nGood to know\n• 32,985 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#GoogleWorkspace #AIAgents #AgentSkills",
+      "tags": "gws workflow skill, googleworkspace cli, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#GoogleWorkspace",
+    "#AIAgents",
+    "#AgentSkills",
+    "#OpenSource",
+    "#CLI"
+  ],
+  "alt_text": "Vertical video with captions about gws-workflow. One command turns meetings and open tasks into your standup.",
+  "links": {
+    "source": "https://github.com/googleworkspace/cli/tree/main/skills/gws-workflow",
+    "listing": "https://vyblyst.com/saas/googleworkspace-cli"
+  },
+  "engagement": {
+    "keyword": "GWSWORKFLOW",
+    "pinned_comment": "Comment GWSWORKFLOW for the link. And which takes longer: standup or meeting prep?",
+    "dm_reply": "Thanks! Here's gws-workflow: https://github.com/googleworkspace/cli/tree/main/skills/gws-workflow\nIt helps with standups and meeting prep from your terminal.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,541
+Purple gradients again? Your agent did that.
+
+2
+00:00:02,900 --> 00:00:06,645
+You ask for a page. You get cards inside cards.
+
+3
+00:00:07,660 --> 00:00:11,460
+Impeccable gives your coding agent a design vocabulary
+
+4
+00:00:12,080 --> 00:00:15,857
+Open source. 133K+ GitHub stars.
+
+5
+00:00:16,160 --> 00:00:19,993
+Say bolder or quieter. Your agent gets a playbook.
+
+6
+00:00:20,580 --> 00:00:24,366
+Pick an element. Try variants live in your browser.
+
+7
+00:00:25,340 --> 00:00:29,435
+Claude Code or Codex: slop flagged before "done"
+
+8
+00:00:30,420 --> 00:00:33,934
+One command installs it. Save for your next build.
+
+9
+00:00:34,510 --> 00:00:39,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:40,260 --> 00:00:42,865
+Comment IMPECCABLE for the page. vyblyst.com
+

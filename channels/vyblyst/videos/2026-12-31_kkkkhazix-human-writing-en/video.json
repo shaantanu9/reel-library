@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-kkkkhazix-human-writing-en",
+  "channel": "vyblyst",
+  "title": "human-writing skill for Claude Code: AI Chinese that sounds like a person",
+  "language": "en",
+  "created": "2026-12-31T11:39:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-kkkkhazix-human-writing",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "41107c42e25953a453fe49eeb85b1dc29d6128ede05f128139cc547ad1358753",
+    "bytes": 15681047,
+    "duration_s": 42.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Can you spot AI writing: yes or no?\n\nhuman-writing is an open-source Agent Skill that helps AI write and edit Chinese so it sounds like a specific person. It's for Chinese posts, articles, blogs, fiction and scripts, not official documents, contracts, technical docs, code or translation.\n\nWhat it does\n• Send your agent the link. It installs the skill.\n• A final pass cuts repetition and AI phrasing\n• It researches or asks. No invented experiences.\n\nSetup in short\n1. Easiest: send your agent this message: 帮我安装这个 skill：https://github.com/KKKKhazix/human-writing\n2. Claude Code plugin option: run /plugin marketplace add KKKKhazix/human-writing, then /plugin install human-writing@human-writing\n3. Manual option: download the human-writing version zip from Releases and unzip it.\n4. Copy the whole human-writing folder, including references/ and scripts/, to ~/.claude/skills/ (Claude Code) or ~/.agents/skills/ (Codex).\n\nComment HUMANWRITING and I'll DM you the link and the full steps.\n\nhttps://github.com/KKKKhazix/human-writing\nMore: vyblyst.com\n\n#AIWriting #AgentSkills #ClaudeCode #Codex #ChineseWriting"
+    },
+    "youtube": {
+      "title": "human-writing skill for Claude Code: AI Chinese that sounds like a person",
+      "description": "human-writing is an open-source Agent Skill that helps AI write and edit Chinese so it sounds like a specific person. It's for Chinese posts, articles, blogs, fiction and scripts, not official documents, contracts, technical docs, code or translation.\n\nGet it: https://github.com/KKKKhazix/human-writing\nOn VybLyst: https://vyblyst.com/saas/human-writing\n\nWhat it does\n• Send your agent the link. It installs the skill.\n• A final pass cuts repetition and AI phrasing\n• It researches or asks. No invented experiences.\n\nHow to set it up\n1. Easiest: send your agent this message: 帮我安装这个 skill：https://github.com/KKKKhazix/human-writing\n2. Claude Code plugin option: run /plugin marketplace add KKKKhazix/human-writing, then /plugin install human-writing@human-writing\n3. Manual option: download the human-writing version zip from Releases and unzip it.\n4. Copy the whole human-writing folder, including references/ and scripts/, to ~/.claude/skills/ (Claude Code) or ~/.agents/skills/ (Codex).\n5. Ask for writing or editing as usual, or name it by adding 活人感写作 to your request.\n6. Chat window only? Paste dist/human-writing-lite.md after your writing request.\n\nYou know it worked when: Your tool lists the skill as 活人感写作 and uses it when you name it in a writing request.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me install the human-writing skill from https://github.com/KKKKhazix/human-writing. First check my OS and which agent tool I use, and read the repo's README. In Claude Code, the plugin commands are: /plugin marketplace add KKKKhazix/human-writing, then /plugin install human-writing@human-writing. Tell me to type them if you can't run them. Otherwise, copy the whole human-writing folder, including references and scripts, into the tool's skills directory without renaming it. Ask before overwriting anything. Verify it works by confirming SKILL.md is in place and the skill 活人感写作 is listed, then try a short Chinese writing request. Explain each step briefly.\n\nGood to know\n• 5,166 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.2.0 (2026-11-08)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIWriting #AgentSkills #ClaudeCode",
+      "tags": "human writing skill, human-writing github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIWriting",
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#Codex",
+    "#ChineseWriting"
+  ],
+  "alt_text": "Vertical video with captions about human-writing. It makes AI Chinese sound like one specific person.",
+  "links": {
+    "source": "https://github.com/KKKKhazix/human-writing",
+    "listing": "https://vyblyst.com/saas/human-writing"
+  },
+  "engagement": {
+    "keyword": "HUMANWRITING",
+    "pinned_comment": "Comment HUMANWRITING for the link, and tell me: can you spot AI writing, yes or no?",
+    "dm_reply": "Thanks! Here's human-writing: https://github.com/KKKKhazix/human-writing\nIt helps AI write Chinese like a specific person.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

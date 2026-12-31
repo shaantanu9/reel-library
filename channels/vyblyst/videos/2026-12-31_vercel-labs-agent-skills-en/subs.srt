@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,852
+Does your AI write slow React?
+
+2
+00:00:02,570 --> 00:00:05,025
+You ship your agent's page, and it loads slowly
+
+3
+00:00:05,990 --> 00:00:09,954
+Agent Skills: Vercel's React rules for your agent
+
+4
+00:00:10,080 --> 00:00:13,331
+36,000+ GitHub stars, new release in December
+
+5
+00:00:13,500 --> 00:00:17,051
+It reviews your UI against 100+ rules
+
+6
+00:00:17,250 --> 00:00:20,277
+It audits your project and ranks ways to save
+
+7
+00:00:21,340 --> 00:00:25,199
+No Vercel login? It still deploys a claimable site
+
+8
+00:00:26,420 --> 00:00:29,362
+One command installs it. Save this for later
+
+9
+00:00:30,180 --> 00:00:35,108
+Free setup steps + AI prompt on vyblyst.com
+
+10
+00:00:35,930 --> 00:00:38,664
+Comment AGENTSKILLS for the page · vyblyst.com
+

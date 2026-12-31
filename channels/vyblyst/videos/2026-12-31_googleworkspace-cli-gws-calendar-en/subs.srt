@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,633
+Your AI agent can manage Google Calendar
+
+2
+00:00:02,900 --> 00:00:06,326
+You stop working and hunt for a free slot
+
+3
+00:00:07,660 --> 00:00:11,516
+gws-calendar: a text file that teaches AI agents Google Calendar
+
+4
+00:00:12,410 --> 00:00:16,575
+Its repo: open source, 32,000+ stars
+
+5
+00:00:17,160 --> 00:00:20,511
+See what's next across all your calendars
+
+6
+00:00:21,580 --> 00:00:24,526
+Check who's busy before you pick a time
+
+7
+00:00:25,670 --> 00:00:28,127
+One line of text becomes a new event
+
+8
+00:00:29,760 --> 00:00:32,489
+Comment GWSCALENDAR and I'll DM you the page
+

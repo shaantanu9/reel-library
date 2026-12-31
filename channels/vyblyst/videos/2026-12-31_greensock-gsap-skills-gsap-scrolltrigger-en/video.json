@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-greensock-gsap-skills-gsap-scrolltrigger-en",
+  "channel": "vyblyst",
+  "title": "gsap-scrolltrigger skill for AI agents: Teach your AI agent scroll animation",
+  "language": "en",
+  "created": "2026-12-31T11:38:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-greensock-gsap-skills-gsap-scrolltrigger",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e719fac478532aed8334a9bf927a14161b0ecba654e42da6b232e766037122e5",
+    "bytes": 14779795,
+    "duration_s": 39.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Pin or scrub: which would you use?\n\ngsap-scrolltrigger is an official GSAP agent skill: a text file of instructions about ScrollTrigger that your AI coding agent loads. It is for developers and makers building scroll animations, parallax or pinned sections.\n\nWhat it does\n• Cards animate together as they scroll into view\n• Pin a section while visitors keep scrolling\n• Scrub: your visitor's scroll drives the motion\n\nSetup in short\n1. Open a terminal in your web project.\n2. Run: npx skills add greensock/gsap-skills --skill gsap-scrolltrigger\n3. Open your AI coding agent in the same project.\n4. Ask it for one scroll effect, such as a pinned section with scrub.\n\nComment GSAPSCROLLTR and I'll DM you the link and the full steps.\n\nhttps://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger\nMore: vyblyst.com\n\n#gsap #scrolltrigger #webdev #frontend #aiagents"
+    },
+    "youtube": {
+      "title": "gsap-scrolltrigger skill for AI agents: Teach your AI agent scroll animation",
+      "description": "gsap-scrolltrigger is an official GSAP agent skill: a text file of instructions about ScrollTrigger that your AI coding agent loads. It is for developers and makers building scroll animations, parallax or pinned sections.\n\nGet it: https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger\nOn VybLyst: https://vyblyst.com/saas/gsap-skills\n\nWhat it does\n• Cards animate together as they scroll into view\n• Pin a section while visitors keep scrolling\n• Scrub: your visitor's scroll drives the motion\n\nHow to set it up\n1. Open a terminal in your web project.\n2. Run: npx skills add greensock/gsap-skills --skill gsap-scrolltrigger\n3. Open your AI coding agent in the same project.\n4. Ask it for one scroll effect, such as a pinned section with scrub.\n5. Check that GSAP and ScrollTrigger are loaded, and that the code calls gsap.registerPlugin(ScrollTrigger) once.\n6. Add markers: true while testing to see where the trigger starts and ends.\n7. Remove the markers before you publish.\n\nYou know it worked when: It worked if the section stays pinned while you scroll and the animation moves with your scroll.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gsap-scrolltrigger agent skill in my web project. Skill link: https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger\nFirst, check my operating system, my project setup and whether npx is available. Then install the skill with: npx skills add greensock/gsap-skills --skill gsap-scrolltrigger\nNext, read the skill and make sure GSAP and ScrollTrigger are loaded in my project. Register the plugin once with gsap.registerPlugin(ScrollTrigger). Build a small demo: one pinned section with a child element animated using scrub. Add markers: true for testing. Verify it works by having me scroll and confirm that the section pins and the animation follows the scroll. Explain each step briefly, and remove the markers once I confirm.\n\nGood to know\n• 20,750 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#gsap #scrolltrigger #webdev",
+      "tags": "gsap scrolltrigger skill, gsap-skills github, claude code animation, claude code animation skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#gsap",
+    "#scrolltrigger",
+    "#webdev",
+    "#frontend",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about gsap-scrolltrigger. It's a text file that teaches your AI ScrollTrigger.",
+  "links": {
+    "source": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger",
+    "listing": "https://vyblyst.com/saas/gsap-skills"
+  },
+  "engagement": {
+    "keyword": "GSAPSCROLLTR",
+    "pinned_comment": "Comment GSAPSCROLLTR for the link, then tell me: pin or scrub?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger\nIt teaches your AI agent scroll animation and pinning.\nMore: vyblyst.com\nBuilding open source? Claim your project free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

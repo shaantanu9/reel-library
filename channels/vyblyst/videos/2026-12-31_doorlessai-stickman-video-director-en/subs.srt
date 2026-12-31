@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,944
+Your script becomes a stickman video
+
+2
+00:00:02,570 --> 00:00:05,522
+You have an idea, but animating it feels endless
+
+3
+00:00:06,320 --> 00:00:10,316
+Stickman Video Director turns your coding agent into an animator
+
+4
+00:00:10,740 --> 00:00:14,375
+Free, open source, 15,000+ GitHub stars
+
+5
+00:00:14,500 --> 00:00:17,369
+First: a matching thumbnail, title and description
+
+6
+00:00:17,920 --> 00:00:21,355
+Then: fix one weak section, keep the approved parts
+
+7
+00:00:21,670 --> 00:00:25,667
+Code mode: zero video model credits, uses your agent quota
+
+8
+00:00:26,090 --> 00:00:29,055
+Paste the repo link into your agent. Save this.
+
+9
+00:00:30,180 --> 00:00:35,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:35,930 --> 00:00:38,545
+Comment STICKMANVIDE and I'll DM you the page
+

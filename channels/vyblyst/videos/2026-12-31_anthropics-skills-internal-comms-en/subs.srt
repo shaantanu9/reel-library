@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,280
+Still writing status reports by hand?
+
+2
+00:00:02,570 --> 00:00:06,060
+You stare at a blank page, wondering about the format
+
+3
+00:00:07,320 --> 00:00:11,738
+internal-comms: a playbook for company updates for your AI agent
+
+4
+00:00:12,080 --> 00:00:15,389
+Its repo has 200K+ stars on GitHub
+
+5
+00:00:16,160 --> 00:00:19,625
+Newsletters, FAQs, incident reports, leadership updates
+
+6
+00:00:19,920 --> 00:00:23,011
+It loads the matching guide for format and tone
+
+7
+00:00:24,000 --> 00:00:27,209
+Team updates: Progress, Plans, Problems
+
+8
+00:00:27,760 --> 00:00:32,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:33,510 --> 00:00:36,229
+Comment INTERNALCOMM for the page
+

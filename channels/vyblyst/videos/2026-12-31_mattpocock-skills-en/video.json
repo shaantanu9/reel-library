@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mattpocock-skills-en",
+  "channel": "vyblyst",
+  "title": "mattpocock skills for Claude Code: Make your coding agent interview you first",
+  "language": "en",
+  "created": "2026-12-31T11:39:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mattpocock-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e0e15c5bb387632c7c2aa5bd25b6165a2187a17d3e50b46f1ef6a429ab1674b2",
+    "bytes": 12309755,
+    "duration_s": 37.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What does your agent botch most?\n\nA set of small, adaptable agent skills from Matt Pocock's own .agents directory. It's for developers who use coding agents and want better alignment, testing, debugging and code design.\n\nWhat it does\n• A failing test, then the fix\n• Hard bugs get a strict loop, not guesses\n• A shared glossary, so your agent rambles less\n\nSetup in short\n1. In Claude Code, run: claude plugin install mattpocock-skills@claude-plugins-official\n2. For other agents such as Cursor, run: npx skills@latest add mattpocock/skills (include setup-matt-pocock-skills). Use only one install method per agent.\n3. In your agent, run /setup-matt-pocock-skills once in each repo.\n4. Choose your issue tracker: GitHub, GitLab, local files or another.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/mattpocock/skills\nMore: vyblyst.com\n\n#opensource #github #claudecode #aicoding #codingagents"
+    },
+    "youtube": {
+      "title": "mattpocock skills for Claude Code: Make your coding agent interview you first",
+      "description": "A set of small, adaptable agent skills from Matt Pocock's own .agents directory. It's for developers who use coding agents and want better alignment, testing, debugging and code design.\n\nGet it: https://github.com/mattpocock/skills\nWebsite: https://aihero.dev/skills\nOn VybLyst: https://vyblyst.com/saas/skills\n\nWhat it does\n• A failing test, then the fix\n• Hard bugs get a strict loop, not guesses\n• A shared glossary, so your agent rambles less\n\nHow to set it up\n1. In Claude Code, run: claude plugin install mattpocock-skills@claude-plugins-official\n2. For other agents such as Cursor, run: npx skills@latest add mattpocock/skills (include setup-matt-pocock-skills). Use only one install method per agent.\n3. In your agent, run /setup-matt-pocock-skills once in each repo.\n4. Choose your issue tracker: GitHub, GitLab, local files or another.\n5. Choose your triage labels and where to save docs.\n6. Before your next change, run /grill-with-docs and answer its questions.\n\nYou know it worked when: Type /grill-me with an idea: it works if your agent starts asking you detailed questions about it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Matt Pocock's agent skills from https://github.com/mattpocock/skills. First, check my OS and which coding agent I use. If it is Claude Code, use: claude plugin install mattpocock-skills@claude-plugins-official. For another agent, follow the README; the general command is npx skills@latest add mattpocock/skills, and include setup-matt-pocock-skills. Use only one install method so skills are not duplicated. Then have me run /setup-matt-pocock-skills once in this repo and help me choose an issue tracker, triage labels and a docs location. Verify it works by confirming /grill-me is available and starts asking me questions. Explain each step briefly and ask before changing anything.\n\nGood to know\n• 362,589 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.3.2 (2026-10-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #claudecode",
+      "tags": "skills, mattpocock skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#claudecode",
+    "#aicoding",
+    "#codingagents"
+  ],
+  "alt_text": "Vertical video with captions about skills. It makes your coding agent interview you before it builds.",
+  "links": {
+    "source": "https://github.com/mattpocock/skills",
+    "homepage": "https://aihero.dev/skills",
+    "listing": "https://vyblyst.com/saas/skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me in one word: what does your agent botch most?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/mattpocock/skills\nWhy try it: your agent can grill you on the plan before building.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

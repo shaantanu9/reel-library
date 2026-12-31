@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,756
+Your text-only model can now read screenshots
+
+2
+00:00:02,900 --> 00:00:05,806
+You paste an error screenshot, and your model can't read it
+
+3
+00:00:06,990 --> 00:00:10,935
+Meet ModLens: text-only models get sight. Just paste the image
+
+4
+00:00:11,080 --> 00:00:14,672
+Open source, 5,200+ stars, and you're still early
+
+5
+00:00:15,160 --> 00:00:18,299
+It stays light: no hooks, no local proxy
+
+6
+00:00:19,250 --> 00:00:22,784
+It can reuse your Claude Code or Codex login, after asking
+
+7
+00:00:23,670 --> 00:00:27,390
+It returns text and layout, so answers quote real details
+
+8
+00:00:28,090 --> 00:00:29,249
+Here it is in action
+
+9
+00:00:30,180 --> 00:00:33,355
+One command installs it. Save this for later
+
+10
+00:00:34,930 --> 00:00:37,320
+Comment MODLENS and I'll DM you the page
+

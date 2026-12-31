@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-browser-use-video-use-en",
+  "channel": "vyblyst",
+  "title": "video-use (open source): Your coding agent can edit your videos",
+  "language": "en",
+  "created": "2026-12-31T11:39:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-browser-use-video-use",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fdfd649e3f96d798b79b05a159f5b3beff8bc2352e2f90a7b3e8b9e8b6759aa4",
+    "bytes": 12026694,
+    "duration_s": 37.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you edit your own videos? Yes or no?\n\nvideo-use is an open-source tool that lets a coding agent such as Claude Code or Codex edit your raw footage through chat. It is for people who make talking head, tutorial, travel, interview or montage videos and are comfortable using an agent with shell access.\n\nWhat it does\n• Subtitles burned in, your style\n• It cuts ums and dead air\n• It checks every cut before you see it\n\nSetup in short\n1. Clone the repo: git clone https://github.com/browser-use/video-use ~/Developer/video-use\n2. Link it into your agent's skills folder. For Claude Code: ln -sfn ~/Developer/video-use ~/.claude/skills/video-use\n3. Install dependencies: cd ~/Developer/video-use, then uv sync (or pip install -e .)\n4. Install ffmpeg (required), for example brew install ffmpeg. yt-dlp is optional for online sources.\n\nComment VIDEOUSE and I'll DM you the link and the full steps.\n\nhttps://github.com/browser-use/video-use\nMore: vyblyst.com\n\n#opensource #videoediting #claudecode #aitools #developers"
+    },
+    "youtube": {
+      "title": "video-use (open source): Your coding agent can edit your videos",
+      "description": "video-use is an open-source tool that lets a coding agent such as Claude Code or Codex edit your raw footage through chat. It is for people who make talking head, tutorial, travel, interview or montage videos and are comfortable using an agent with shell access.\n\nGet it: https://github.com/browser-use/video-use\nWebsite: https://video-use.com\nOn VybLyst: https://vyblyst.com/saas/video-use\n\nWhat it does\n• Subtitles burned in, your style\n• It cuts ums and dead air\n• It checks every cut before you see it\n\nHow to set it up\n1. Clone the repo: git clone https://github.com/browser-use/video-use ~/Developer/video-use\n2. Link it into your agent's skills folder. For Claude Code: ln -sfn ~/Developer/video-use ~/.claude/skills/video-use\n3. Install dependencies: cd ~/Developer/video-use, then uv sync (or pip install -e .)\n4. Install ffmpeg (required), for example brew install ffmpeg. yt-dlp is optional for online sources.\n5. Copy the env file with cp .env.example .env and add your ElevenLabs key as ELEVENLABS_API_KEY.\n6. Go to your videos folder with cd /path/to/your/videos and start your agent, for example claude.\n7. Ask: edit these into a launch video. Review the proposed strategy and approve it.\n\nYou know it worked when: Ask your agent to edit a folder of takes, approve its plan, and you should get edit/final.mp4 next to your sources.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up https://github.com/browser-use/video-use for me. First check my operating system and tell me what is already installed. Read install.md, then install the repo, wire up ffmpeg, and register the skill with the agent you are running in. The manual route is: git clone https://github.com/browser-use/video-use ~/Developer/video-use, then uv sync inside that folder. Ask me to paste my ElevenLabs API key when you need it. Read SKILL.md for daily usage and read the helpers folder, where the editing scripts live. Explain each step briefly before you run it. Verify it works by confirming ffmpeg runs and the skill is registered. Do not transcribe anything yet. Tell me it is ready and wait for me to add footage to a folder.\n\nGood to know\n• 32,923 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #videoediting #claudecode",
+      "tags": "video use, video-use github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#videoediting",
+    "#claudecode",
+    "#aitools",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about video-use. It edits video by reading it, not watching it.",
+  "links": {
+    "source": "https://github.com/browser-use/video-use",
+    "homepage": "https://video-use.com",
+    "listing": "https://vyblyst.com/saas/video-use"
+  },
+  "engagement": {
+    "keyword": "VIDEOUSE",
+    "pinned_comment": "Comment VIDEOUSE for the link. And tell me: do you edit your own videos, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's video-use: https://github.com/browser-use/video-use\nIt lets your coding agent edit raw footage through chat.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

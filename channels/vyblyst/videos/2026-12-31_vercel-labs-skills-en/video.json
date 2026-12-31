@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vercel-labs-skills-en",
+  "channel": "vyblyst",
+  "title": "Vercel skills for Claude Code: A package manager for AI agent instructions",
+  "language": "en",
+  "created": "2026-12-31T11:39:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vercel-labs-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "db35f2187e0f0ff9d6206f21235c804ccd436af4d0bf8e0fdd7623143cf5bd75",
+    "bytes": 11248720,
+    "duration_s": 39.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nskills is a command line tool for finding and installing reusable instructions for coding agents. It's for developers who use agents such as Claude Code, Codex, Cursor or OpenCode.\n\nWhat it does\n• Search for skills instead of writing everything\n• Restore project skills from one lock file\n• Try a skill without installing it\n\nSetup in short\n1. Make sure you have Node.js 22.20 or newer.\n2. Open a terminal in your project folder.\n3. Run: npx skills find, to search for skills.\n4. Run: npx skills add vercel-labs/agent-skills, and follow the interactive prompts.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/vercel-labs/skills\nMore: vyblyst.com\n\n#AIagents #ClaudeCode #Cursor #Codex #OpenSource"
+    },
+    "youtube": {
+      "title": "Vercel skills for Claude Code: A package manager for AI agent instructions",
+      "description": "skills is a command line tool for finding and installing reusable instructions for coding agents. It's for developers who use agents such as Claude Code, Codex, Cursor or OpenCode.\n\nGet it: https://github.com/vercel-labs/skills\nWebsite: https://skills.sh\nOn VybLyst: https://vyblyst.com/saas/skills-myatsg0u\n\nWhat it does\n• Search for skills instead of writing everything\n• Restore project skills from one lock file\n• Try a skill without installing it\n\nHow to set it up\n1. Make sure you have Node.js 22.20 or newer.\n2. Open a terminal in your project folder.\n3. Run: npx skills find, to search for skills.\n4. Run: npx skills add vercel-labs/agent-skills, and follow the interactive prompts.\n5. Add -g to that command if you want a user-wide install instead of a project install.\n6. Run: npx skills list, to see what is installed.\n\nYou know it worked when: Run npx skills list and you should see the skills you installed.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the skills CLI from https://github.com/vercel-labs/skills so my coding agent can use reusable instructions. First, check my operating system and confirm Node.js is version 22.20 or newer. If it isn't, explain how to upgrade and ask before changing anything. Then, in my project folder, run: npx skills add vercel-labs/agent-skills. Help me choose which skills and which agent to install for, and ask me before using a user-wide install with -g. Verify it works by running npx skills list and confirming the chosen skills appear. Explain each step briefly, in plain language.\n\nGood to know\n• 45,821 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.13.1 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #ClaudeCode #Cursor",
+      "tags": "skills, vercel-labs skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#ClaudeCode",
+    "#Cursor",
+    "#Codex",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about skills. It's basically a package manager for AI agent instructions.",
+  "links": {
+    "source": "https://github.com/vercel-labs/skills",
+    "homepage": "https://skills.sh",
+    "listing": "https://vyblyst.com/saas/skills-myatsg0u"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me: which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/vercel-labs/skills\nIt lets you find and install reusable instructions for your coding agent.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

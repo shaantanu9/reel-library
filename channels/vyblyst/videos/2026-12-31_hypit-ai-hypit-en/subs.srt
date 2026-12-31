@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,562
+Clone any viral video with your AI agent
+
+2
+00:00:03,240 --> 00:00:05,846
+You see a video blow up and wish you could remake it
+
+3
+00:00:07,660 --> 00:00:12,116
+Meet hypit: edits timed to words, not seconds
+
+4
+00:00:12,410 --> 00:00:16,223
+33K+ GitHub stars, new release in December
+
+5
+00:00:16,500 --> 00:00:18,831
+First, swap the host, captions stay put
+
+6
+00:00:19,580 --> 00:00:23,498
+Rewrite a line in any language, timing adjusts itself
+
+7
+00:00:24,000 --> 00:00:28,270
+One workflow, 100 variants, generate only what changes
+
+8
+00:00:28,420 --> 00:00:30,391
+From source to video
+
+9
+00:00:31,510 --> 00:00:35,762
+Hypit is free, models cost extra. 1 command, save this
+
+10
+00:00:35,930 --> 00:00:39,516
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,680 --> 00:00:42,995
+Comment HYPIT and I'll DM you. vyblyst.com
+

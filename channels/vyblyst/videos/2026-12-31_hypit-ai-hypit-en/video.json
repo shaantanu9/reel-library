@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hypit-ai-hypit-en",
+  "channel": "vyblyst",
+  "title": "hypit on GitHub: Clone a viral video with your AI agent",
+  "language": "en",
+  "created": "2026-12-31T11:39:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hypit-ai-hypit",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ababb9844b992f8cec7bf41a19dc1dd7fb66294f8358feda827412896622a760",
+    "bytes": 12963576,
+    "duration_s": 43.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you clone first: ad, meme or podcast?\n\nHypit gives AI agents such as Claude Code and Codex a language and system to create video. It's for developers and makers who want editable, re-runnable video workflows.\n\nWhat it does\n• Swap the host, captions stay put\n• Rewrite a line in any language, timing adjusts itself\n• One workflow, 100 variants, generate only what changes\n\nSetup in short\n1. Open a terminal and run: npx skills add hypit-ai/hypit -g\n2. Start your coding agent in an empty or existing project folder.\n3. On first use, let the agent check for the Hypit executable and help prepare it.\n4. Type /hypit and describe your video, or give the path to a reference video.\n\nComment HYPIT and I'll DM you the link and the full steps.\n\nhttps://github.com/hypit-ai/hypit\nMore: vyblyst.com\n\n#hypit #aivideo #aiagents #claudecode #videoediting"
+    },
+    "youtube": {
+      "title": "hypit on GitHub: Clone a viral video with your AI agent",
+      "description": "Hypit gives AI agents such as Claude Code and Codex a language and system to create video. It's for developers and makers who want editable, re-runnable video workflows.\n\nGet it: https://github.com/hypit-ai/hypit\nWebsite: https://hypit.ai\nOn VybLyst: https://vyblyst.com/saas/hypit\n\nWhat it does\n• Swap the host, captions stay put\n• Rewrite a line in any language, timing adjusts itself\n• One workflow, 100 variants, generate only what changes\n\nHow to set it up\n1. Open a terminal and run: npx skills add hypit-ai/hypit -g\n2. Start your coding agent in an empty or existing project folder.\n3. On first use, let the agent check for the Hypit executable and help prepare it.\n4. Type /hypit and describe your video, or give the path to a reference video.\n5. Choose a model service: HypiHub, your own API or local models. Model services may charge.\n6. Provide the credentials the video needs when the agent asks.\n7. Let the agent generate the material and build the finished video.\n\nYou know it worked when: It worked if your agent builds a finished video file that plays.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Hypit from https://github.com/hypit-ai/hypit. First check my OS and whether I can run npx, and tell me what is missing. Then install the skill with: npx skills add hypit-ai/hypit -g. Help me prepare the Hypit executable if it isn't there. Before using any paid model service, tell me and ask for my approval. Start with a short code-rendered video that needs no generation model calls, using captions and motion graphics. Verify it works by confirming that a finished video file was built and plays. Explain each step briefly, and stop to ask me if anything fails.\n\nGood to know\n• 33,885 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v0.3.8 (2026-12-07)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#hypit #aivideo #aiagents",
+      "tags": "hypit, hypit github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#hypit",
+    "#aivideo",
+    "#aiagents",
+    "#claudecode",
+    "#videoediting"
+  ],
+  "alt_text": "Vertical video with captions about hypit. Hypit times video edits to words, not seconds.",
+  "links": {
+    "source": "https://github.com/hypit-ai/hypit",
+    "homepage": "https://hypit.ai",
+    "listing": "https://vyblyst.com/saas/hypit"
+  },
+  "engagement": {
+    "keyword": "HYPIT",
+    "pinned_comment": "Comment HYPIT for the link. What would you clone first: ad, meme or podcast?",
+    "dm_reply": "Thanks! Here's Hypit: https://github.com/hypit-ai/hypit\nIt helps your AI agent turn a video into an editable workflow.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

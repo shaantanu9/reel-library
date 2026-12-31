@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-yusufkaraaslan-skill-seekers-en",
+  "channel": "vyblyst",
+  "title": "Skill Seekers skill for AI agents: Still pasting docs into Claude by hand?",
+  "language": "en",
+  "created": "2026-12-31T11:39:12+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-yusufkaraaslan-skill-seekers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "03d98adde755b71a121026402faa0ffa089c9469fc7c782368e44fd0a416f62b",
+    "bytes": 12706970,
+    "duration_s": 36.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which source would you turn into a skill: docs, repo or PDF?\n\nSkill Seekers turns documentation, repositories and files into reusable skills for AI agents. It is for developers and makers who want their agent to work from the right source material.\n\nWhat it does\n• Docs + code + PDFs → one skill\n• One build → Claude, LangChain, LlamaIndex\n• Even a video link can become a skill\n\nSetup in short\n1. Use Python 3.10 or later and create a virtual environment.\n2. Install it: python -m pip install \"skill-seekers[ui]\"\n3. To use the local web app (beta), run: skill-seekers ui. It opens on localhost port 8770.\n4. Or build a first skill from the terminal: skill-seekers create https://docs.djangoproject.com/ --name django --max-pages 10 --enhance-level 0\n\nComment SKILLSEEKERS and I'll DM you the link and the full steps.\n\nhttps://github.com/yusufkaraaslan/Skill_Seekers\nMore: vyblyst.com\n\n#ClaudeAI #AIAgents #OpenSource #Python #DevTools"
+    },
+    "youtube": {
+      "title": "Skill Seekers skill for AI agents: Still pasting docs into Claude by hand?",
+      "description": "Skill Seekers turns documentation, repositories and files into reusable skills for AI agents. It is for developers and makers who want their agent to work from the right source material.\n\nGet it: https://github.com/yusufkaraaslan/Skill_Seekers\nWebsite: https://skillseekersweb.com/\nOn VybLyst: https://vyblyst.com/saas/skill-seekers\n\nWhat it does\n• Docs + code + PDFs → one skill\n• One build → Claude, LangChain, LlamaIndex\n• Even a video link can become a skill\n\nHow to set it up\n1. Use Python 3.10 or later and create a virtual environment.\n2. Install it: python -m pip install \"skill-seekers[ui]\"\n3. To use the local web app (beta), run: skill-seekers ui. It opens on localhost port 8770.\n4. Or build a first skill from the terminal: skill-seekers create https://docs.djangoproject.com/ --name django --max-pages 10 --enhance-level 0\n5. Open output/django/SKILL.md and review the guide.\n6. Package it: skill-seekers package output/django --target claude\n7. Upload output/django.zip when you're ready. Uploading is a separate step.\n\nYou know it worked when: You see output/django/SKILL.md and output/django.zip.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Skill Seekers from https://github.com/yusufkaraaslan/Skill_Seekers and build my first AI skill. Check my OS and Python version first; it needs Python 3.10 or later. Create a virtual environment, then install it with: python -m pip install \"skill-seekers[ui]\". Read the README before running anything else. Build a small test skill with: skill-seekers create https://docs.djangoproject.com/ --name django --max-pages 10 --enhance-level 0. Then package it with: skill-seekers package output/django --target claude. Verify it works by checking that output/django/SKILL.md and output/django.zip exist. Explain each step briefly, and ask me before uploading anything.\n\nGood to know\n• 15,584 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.11.0 (2026-11-27)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeAI #AIAgents #OpenSource",
+      "tags": "skill seekers skill, skill_seekers github, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeAI",
+    "#AIAgents",
+    "#OpenSource",
+    "#Python",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about Skill Seekers. It turns a docs site into a reusable AI skill.",
+  "links": {
+    "source": "https://github.com/yusufkaraaslan/Skill_Seekers",
+    "homepage": "https://skillseekersweb.com/",
+    "listing": "https://vyblyst.com/saas/skill-seekers"
+  },
+  "engagement": {
+    "keyword": "SKILLSEEKERS",
+    "pinned_comment": "Comment SKILLSEEKERS for the link, or answer in one word: docs, repo or PDF?",
+    "dm_reply": "Thanks for commenting! Here's Skill Seekers: https://github.com/yusufkaraaslan/Skill_Seekers\nIt turns docs, repos and PDFs into reusable AI skills.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

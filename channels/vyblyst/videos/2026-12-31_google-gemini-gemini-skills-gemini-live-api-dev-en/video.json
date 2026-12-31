@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-gemini-gemini-skills-gemini-live-api-dev-en",
+  "channel": "vyblyst",
+  "title": "gemini-live-api-dev skill: Gemini voice app hitting 404? Give your agent this skill",
+  "language": "en",
+  "created": "2026-12-31T11:38:05+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-gemini-gemini-skills-gemini-live-api-dev",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d93916c4bfee4344ac0376c4d2e7cefd63eac669fba251740377f81a936bcc18",
+    "bytes": 13460368,
+    "duration_s": 39.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Building voice apps with AI: yes or no?\n\ngemini-live-api-dev is an agent skill, a text file of instructions your AI coding agent loads, from the google-gemini/gemini-skills repo. It is for developers building real-time voice and video apps with the Gemini Live API.\n\nWhat it does\n• Your agent learns to pick from 2,000+ preset voices\n• Temporary tokens keep your API key out of the browser\n• It pins v1beta, because leaving that out returns 404\n\nSetup in short\n1. Install the skill: npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev\n2. Get a paid-tier Gemini API key if you plan to use gemini-live-1 or gemini-live-duplex-1.\n3. Install the SDK: pip install -U google-genai, or npm install @google/genai.\n4. Ask your coding agent to use the gemini-live-api-dev skill and start with gemini-live-1.\n\nComment GEMINILIVEAP and I'll DM you the link and the full steps.\n\nhttps://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev\nMore: vyblyst.com\n\n#gemini #geminiapi #voiceai #aiagents #opensource"
+    },
+    "youtube": {
+      "title": "gemini-live-api-dev skill: Gemini voice app hitting 404? Give your agent this skill",
+      "description": "gemini-live-api-dev is an agent skill, a text file of instructions your AI coding agent loads, from the google-gemini/gemini-skills repo. It is for developers building real-time voice and video apps with the Gemini Live API.\n\nGet it: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev\nOn VybLyst: https://vyblyst.com/saas/gemini-skills\n\nWhat it does\n• Your agent learns to pick from 2,000+ preset voices\n• Temporary tokens keep your API key out of the browser\n• It pins v1beta, because leaving that out returns 404\n\nHow to set it up\n1. Install the skill: npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev\n2. Get a paid-tier Gemini API key if you plan to use gemini-live-1 or gemini-live-duplex-1.\n3. Install the SDK: pip install -U google-genai, or npm install @google/genai.\n4. Ask your coding agent to use the gemini-live-api-dev skill and start with gemini-live-1.\n5. Check that the code sets the API version to v1beta. Leaving it out returns 404.\n6. Check that Live Interactions calls set store to false.\n7. For browser apps, create a temporary auth token on your server and keep GEMINI_API_KEY out of the browser.\n\nYou know it worked when: Your app opens a live session without a 404 and you hear the model reply.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gemini-live-api-dev agent skill and build a small real-time voice app with it. Skill: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev. First, check my OS and whether Node.js or Python is available. Then install the skill with: npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev. Read the skill before writing any code. Use gemini-live-1 through the Live Interactions API, set the API version to v1beta, and set store to false. Remind me that this model needs a paid-tier Gemini API key. Keep the key on the server and give the browser only a temporary auth token. Verify it works by opening a session and getting a spoken reply without a 404. Explain each step briefly.\n\nGood to know\n• 8,799 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#gemini #geminiapi #voiceai",
+      "tags": "gemini live api dev skill, gemini-skills github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#gemini",
+    "#geminiapi",
+    "#voiceai",
+    "#aiagents",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about gemini-live-api-dev. It's a cheat sheet your coding agent reads.",
+  "links": {
+    "source": "https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev",
+    "listing": "https://vyblyst.com/saas/gemini-skills"
+  },
+  "engagement": {
+    "keyword": "GEMINILIVEAP",
+    "pinned_comment": "Comment GEMINILIVEAP for the link. Also: building a voice app, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev\nIt helps your coding agent build Gemini Live voice apps. More: vyblyst.com\nGot your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-coreyhaines31-marketingskills-en",
+  "channel": "vyblyst",
+  "title": "marketingskills for Claude Code: Your coding agent can do marketing",
+  "language": "en",
+  "created": "2026-12-31T11:38:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-coreyhaines31-marketingskills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "23e522a3e1d43c74afc06ee863490d7b4b596e2298465e389d1654a22dc10bda",
+    "bytes": 15968720,
+    "duration_s": 42.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where are you stuck: SEO, copy, or ads?\n\nmarketingskills is a collection of marketing skills for AI agents, covering CRO, copywriting, SEO, analytics and growth. It's built for technical marketers and founders who use coding agents.\n\nWhat it does\n• Work on getting cited in ChatGPT and Perplexity\n• Ask why your page isn't converting\n• Every skill checks your product and audience first\n\nSetup in short\n1. Use an agent that supports the Agent Skills spec, such as Claude Code, OpenAI Codex, Cursor or Windsurf.\n2. Open https://github.com/coreyhaines31/marketingskills and read its installation instructions.\n3. Add the skills to your project, following the method listed for your agent.\n4. Ask your agent to create your product marketing context with the product-marketing skill (.agents/product-marketing.md).\n\nComment MARKETINGSKI and I'll DM you the link and the full steps.\n\nhttps://github.com/coreyhaines31/marketingskills\nMore: vyblyst.com\n\n#ClaudeCode #AIagents #OpenSource #Marketing #SEO"
+    },
+    "youtube": {
+      "title": "marketingskills for Claude Code: Your coding agent can do marketing",
+      "description": "marketingskills is a collection of marketing skills for AI agents, covering CRO, copywriting, SEO, analytics and growth. It's built for technical marketers and founders who use coding agents.\n\nGet it: https://github.com/coreyhaines31/marketingskills\nWebsite: https://marketing-skills.com\nOn VybLyst: https://vyblyst.com/saas/marketingskills\n\nWhat it does\n• Work on getting cited in ChatGPT and Perplexity\n• Ask why your page isn't converting\n• Every skill checks your product and audience first\n\nHow to set it up\n1. Use an agent that supports the Agent Skills spec, such as Claude Code, OpenAI Codex, Cursor or Windsurf.\n2. Open https://github.com/coreyhaines31/marketingskills and read its installation instructions.\n3. Add the skills to your project, following the method listed for your agent.\n4. Ask your agent to create your product marketing context with the product-marketing skill (.agents/product-marketing.md).\n5. Check that the document describes your product, audience and positioning correctly.\n6. Give your agent a real task, such as asking why your landing page isn't converting.\n\nYou know it worked when: Your agent lists the new skills and uses your product marketing document when you ask a marketing question.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up marketingskills in my current project. The official repo is https://github.com/coreyhaines31/marketingskills. First, check my operating system and which coding agent I'm using. Then read the repo's README and use only the install method it documents for my setup. Do not guess commands or flags. Show me each command before you run it and explain each step briefly. After installing, use the product-marketing skill to create .agents/product-marketing.md, asking me about my product, audience and positioning. Verify it works by confirming the skills are detected, then run one small task: review my landing page copy and tell me what to change first.\n\nGood to know\n• 69,912 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.14.66 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIagents #OpenSource",
+      "tags": "marketingskills, marketingskills github, claude code seo, claude code seo skill, claude code seo audit, claude code marketing, claude code marketing skills, claude code copywriting, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIagents",
+    "#OpenSource",
+    "#Marketing",
+    "#SEO"
+  ],
+  "alt_text": "Vertical video with captions about marketingskills. It hands your AI agent a marketing playbook.",
+  "links": {
+    "source": "https://github.com/coreyhaines31/marketingskills",
+    "homepage": "https://marketing-skills.com",
+    "listing": "https://vyblyst.com/saas/marketingskills"
+  },
+  "engagement": {
+    "keyword": "MARKETINGSKI",
+    "pinned_comment": "Comment MARKETINGSKI for the link, and tell me where you're stuck: SEO, copy, or ads?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/coreyhaines31/marketingskills\nIt gives your AI agent skills for CRO, copywriting and SEO.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

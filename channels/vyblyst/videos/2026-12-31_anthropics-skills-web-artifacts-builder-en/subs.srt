@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,634
+A whole React app in one HTML file
+
+2
+00:00:03,240 --> 00:00:07,127
+You ask AI for an app and get purple gradients
+
+3
+00:00:07,990 --> 00:00:13,168
+web-artifacts-builder: React apps, and no purple gradients
+
+4
+00:00:13,410 --> 00:00:16,719
+Its repo has 200,000+ stars on GitHub
+
+5
+00:00:17,500 --> 00:00:21,630
+First: React, TypeScript and Tailwind already set up
+
+6
+00:00:21,920 --> 00:00:24,870
+Then: 40+ shadcn/ui components, already installed
+
+7
+00:00:25,340 --> 00:00:30,011
+Best part: one HTML file you can share in Claude
+
+8
+00:00:31,090 --> 00:00:36,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,476
+Comment WEBARTIFACTS for the page · vyblyst.com
+

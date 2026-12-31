@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-career-ops-hq-career-ops-en",
+  "channel": "vyblyst",
+  "title": "career-ops (open source): An AI agent that tells you which jobs to skip",
+  "language": "en",
+  "created": "2026-12-31T11:38:54+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-career-ops-hq-career-ops",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a797ea489236a93aca617bba1df6499be3a2bdf448ad6690d9afb49dc1bce6b5",
+    "bytes": 15635095,
+    "duration_s": 42.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Are you job hunting right now: yes or no?\n\ncareer-ops is an open-source AI job search agent that runs in AI CLIs such as Claude Code and Codex. It is for job seekers who want to score jobs against their CV and draft tailored applications.\n\nWhat it does\n• It tailors your CV and cover letter to the job\n• It checks the job is still open first\n• Every job scored against your CV: 1 to 5\n\nSetup in short\n1. Open a terminal on a machine where you use an AI CLI such as Claude Code or Codex.\n2. Run: npx @santifer/career-ops init\n3. Open the installed career-ops project in your AI CLI.\n4. On first launch, answer in chat: share your CV, what you want and what you refuse.\n\nComment CAREEROPS and I'll DM you the link and the full steps.\n\nhttps://github.com/career-ops-hq/career-ops\nMore: vyblyst.com\n\n#jobsearch #opensource #github #aiagents #developers"
+    },
+    "youtube": {
+      "title": "career-ops (open source): An AI agent that tells you which jobs to skip",
+      "description": "career-ops is an open-source AI job search agent that runs in AI CLIs such as Claude Code and Codex. It is for job seekers who want to score jobs against their CV and draft tailored applications.\n\nGet it: https://github.com/career-ops-hq/career-ops\nWebsite: https://career-ops.org\nOn VybLyst: https://vyblyst.com/saas/career-ops\n\nWhat it does\n• It tailors your CV and cover letter to the job\n• It checks the job is still open first\n• Every job scored against your CV: 1 to 5\n\nHow to set it up\n1. Open a terminal on a machine where you use an AI CLI such as Claude Code or Codex.\n2. Run: npx @santifer/career-ops init\n3. Open the installed career-ops project in your AI CLI.\n4. On first launch, answer in chat: share your CV, what you want and what you refuse.\n5. Paste one job you were about to apply to and read the evaluation.\n6. On your first scan, choose whether to search the career-ops Map. It sends your search filters, not your CV.\n7. Read every drafted CV and answer, then submit the application yourself.\n\nYou know it worked when: You paste a job posting and get back a score and an evaluation against your CV.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up career-ops, an open-source AI job search agent: https://github.com/career-ops-hq/career-ops. First, check my operating system and whether the tools needed to run npx are installed. Read the repo's README, then install it with: npx @santifer/career-ops init. Explain each step briefly and ask before changing anything on my system. Then guide me through the first launch, where it asks for my CV, what I want and what I refuse. Verify it works by having me paste one real job posting and confirming that I get an evaluation with a score. Never submit an application or send a message for me.\n\nGood to know\n• 91,790 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: career-ops-v2.0.0 (2026-12-16)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#jobsearch #opensource #github",
+      "tags": "career ops, career-ops github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#jobsearch",
+    "#opensource",
+    "#github",
+    "#aiagents",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about career-ops. It's an AI agent that tells you which jobs to skip.",
+  "links": {
+    "source": "https://github.com/career-ops-hq/career-ops",
+    "homepage": "https://career-ops.org",
+    "listing": "https://vyblyst.com/saas/career-ops"
+  },
+  "engagement": {
+    "keyword": "CAREEROPS",
+    "pinned_comment": "Comment CAREEROPS for the link. And tell me: job hunting right now, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's career-ops: https://github.com/career-ops-hq/career-ops\nIt scores jobs against your CV, so you can choose where to spend your effort.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

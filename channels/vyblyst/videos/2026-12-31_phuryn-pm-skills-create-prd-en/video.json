@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-phuryn-pm-skills-create-prd-en",
+  "channel": "vyblyst",
+  "title": "create-prd skill for AI agents: Still writing PRDs from a blank page?",
+  "language": "en",
+  "created": "2026-12-31T11:38:44+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-phuryn-pm-skills-create-prd",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b8d6d517bc80a605ef684f67bc93c12ea8702af8211a23e4ed5f028a4cb92334",
+    "bytes": 15640577,
+    "duration_s": 40.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write a spec before coding: yes or no?\n\ncreate-prd is an agent skill, a text file of instructions your AI coding agent loads, for writing Product Requirements Documents. It is for anyone who needs to plan a product or feature, or review an existing PRD.\n\nWhat it does\n• The shortest spec your team can decide from.\n• What users would use instead, and why they'd pick you.\n• If key facts are missing, it asks before inventing.\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add phuryn/pm-skills --skill create-prd\n3. Open your AI coding agent and ask it to write a PRD with create-prd.\n4. Describe your product or feature and share any files you have.\n\nComment CREATEPRD and I'll DM you the link and the full steps.\n\nhttps://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd\nMore: vyblyst.com\n\n#productmanagement #PRD #agentskills #claudecode #aitools"
+    },
+    "youtube": {
+      "title": "create-prd skill for AI agents: Still writing PRDs from a blank page?",
+      "description": "create-prd is an agent skill, a text file of instructions your AI coding agent loads, for writing Product Requirements Documents. It is for anyone who needs to plan a product or feature, or review an existing PRD.\n\nGet it: https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd\nOn VybLyst: https://vyblyst.com/saas/pm-skills\n\nWhat it does\n• The shortest spec your team can decide from.\n• What users would use instead, and why they'd pick you.\n• If key facts are missing, it asks before inventing.\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add phuryn/pm-skills --skill create-prd\n3. Open your AI coding agent and ask it to write a PRD with create-prd.\n4. Describe your product or feature and share any files you have.\n5. If asked, answer the questions about the problem, users and success measure.\n6. Open the saved PRD-[product-name].md file and check the assumptions.\n7. Ask for a more detailed version of any section if you need it.\n\nYou know it worked when: You get a PRD-[product-name].md file with value propositions and clearly marked assumptions.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the create-prd agent skill from https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd. First, check my operating system and whether npx is available. Then install it with: npx skills add phuryn/pm-skills --skill create-prd. Explain each step briefly and ask before changing anything else. Verify it works by confirming the skill's files are installed and that you can load it. Then use it to write a lean PRD for my feature. Ask me what the feature is. If the problem, target users or success measure is missing, ask me before writing. Do not invent facts; mark anything unproven as an assumption. Save the result as PRD-[product-name].md.\n\nGood to know\n• 29,138 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#productmanagement #PRD #agentskills",
+      "tags": "create prd skill, pm-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#productmanagement",
+    "#PRD",
+    "#agentskills",
+    "#claudecode",
+    "#aitools"
+  ],
+  "alt_text": "Vertical video with captions about create-prd. It writes the shortest spec your team can decide from.",
+  "links": {
+    "source": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd",
+    "listing": "https://vyblyst.com/saas/pm-skills"
+  },
+  "engagement": {
+    "keyword": "CREATEPRD",
+    "pinned_comment": "Comment CREATEPRD for the link, and tell me: do you write specs before coding, yes or no?",
+    "dm_reply": "Thanks! Here's create-prd: https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd\nIt helps your AI agent write a lean, decision-ready PRD.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

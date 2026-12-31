@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,302
+4 AI agents can review your diff
+
+2
+00:00:02,900 --> 00:00:05,865
+You ship, then spot the bug after merging
+
+3
+00:00:06,990 --> 00:00:10,212
+Meet Skills: it turns Codex into a review team
+
+4
+00:00:11,080 --> 00:00:14,507
+Open source, 4,000+ stars, and you're early
+
+5
+00:00:15,160 --> 00:00:18,063
+Git history becomes App Store release notes
+
+6
+00:00:18,580 --> 00:00:22,327
+Codex can launch and debug your iOS app
+
+7
+00:00:23,340 --> 00:00:27,369
+4 read-only agents hunt security risks and regressions
+
+8
+00:00:27,760 --> 00:00:29,987
+Comment SKILLS and I'll DM you the page
+

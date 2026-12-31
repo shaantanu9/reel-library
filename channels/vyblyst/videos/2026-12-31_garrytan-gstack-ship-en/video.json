@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-garrytan-gstack-ship-en",
+  "channel": "vyblyst",
+  "title": "garrytan ship skill for AI agents: Merged code can still break your site",
+  "language": "en",
+  "created": "2026-12-31T11:38:50+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-garrytan-gstack-ship",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b262be137c13b1dc298f32e998931fe5d773e4073230dcc3480840a02e8627ff",
+    "bytes": 14524543,
+    "duration_s": 37.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you recheck your live site after release?\n\nship is an agent skill from the garrytan/gstack repo that tests your change, pushes it and opens a pull request. It's for developers who use AI coding agents and can also ask it to merge, release and recheck the live site.\n\nWhat it does\n• Runs your tests and never loosens one to pass\n• Scans every commit for keys before pushing\n• After release, it rechecks your live site and logs\n\nSetup in short\n1. Open a terminal in your project.\n2. Run: npx skills add garrytan/gstack --skill ship\n3. Check that the gstack helper commands exist in ~/.claude/skills/gstack/bin, because the skill calls them.\n4. If the skill reports a stale or missing install, run ./setup or /gstack-upgrade as it suggests.\n\nComment SHIP and I'll DM you the link and the full steps.\n\nhttps://github.com/garrytan/gstack/tree/main/ship\nMore: vyblyst.com\n\n#claudecode #aiagents #agentskills #devtools #opensource"
+    },
+    "youtube": {
+      "title": "garrytan ship skill for AI agents: Merged code can still break your site",
+      "description": "ship is an agent skill from the garrytan/gstack repo that tests your change, pushes it and opens a pull request. It's for developers who use AI coding agents and can also ask it to merge, release and recheck the live site.\n\nGet it: https://github.com/garrytan/gstack/tree/main/ship\nOn VybLyst: https://vyblyst.com/saas/gstack\n\nWhat it does\n• Runs your tests and never loosens one to pass\n• Scans every commit for keys before pushing\n• After release, it rechecks your live site and logs\n\nHow to set it up\n1. Open a terminal in your project.\n2. Run: npx skills add garrytan/gstack --skill ship\n3. Check that the gstack helper commands exist in ~/.claude/skills/gstack/bin, because the skill calls them.\n4. If the skill reports a stale or missing install, run ./setup or /gstack-upgrade as it suggests.\n5. Ask your agent to ship your change. The command by itself stops once the pull request is open.\n6. If you want it merged and live, ask it to ship, release or go live, since that counts as your approval.\n\nYou know it worked when: Your agent lists the ship skill and its gstack helper commands are found.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the ship agent skill from https://github.com/garrytan/gstack/tree/main/ship. First check my operating system, shell and which AI coding agent I use. Then install it with: npx skills add garrytan/gstack --skill ship. Read its SKILL.md and check that the gstack helper commands it needs exist in ~/.claude/skills/gstack/bin. If anything is missing, tell me what the repo says to do before running it. Explain each step briefly. Verify it works by confirming your agent can see the ship skill. Do not push, merge or release anything until I ask.\n\nGood to know\n• 146,578 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#claudecode #aiagents #agentskills",
+      "tags": "ship skill, gstack github, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#aiagents",
+    "#agentskills",
+    "#devtools",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about ship. With ship, merged doesn't mean done.",
+  "links": {
+    "source": "https://github.com/garrytan/gstack/tree/main/ship",
+    "listing": "https://vyblyst.com/saas/gstack"
+  },
+  "engagement": {
+    "keyword": "SHIP",
+    "pinned_comment": "Comment SHIP for the link. Do you recheck your live site: yes or no?",
+    "dm_reply": "Thanks! Here's ship: https://github.com/garrytan/gstack/tree/main/ship\nWhy: it keeps checking after the merge, including your live site after a release.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-gh-fix-ci-en",
+  "channel": "vyblyst",
+  "title": "OpenAI gh-fix-ci skill for AI agents: Red PR check? Let your agent read the logs",
+  "language": "en",
+  "created": "2026-12-31T11:37:39+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-gh-fix-ci",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8ea8d0934c640ce5641a5eb8e26bfeb6dd1ca5c2c2bd9548e3d65315e841dc29",
+    "bytes": 13628807,
+    "duration_s": 39.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "How do you debug red checks: logs or guessing?\n\ngh-fix-ci is an agent skill that helps your AI coding agent debug failing GitHub Actions checks on a pull request. It is for developers who want a log summary and a fix plan, with code changes only after they approve.\n\nWhat it does\n• Finds failing checks on your branch's PR\n• Check name plus a short log snippet\n• Drafts a plan, changes code only after you approve\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill gh-fix-ci\n2. Sign in to the GitHub CLI: gh auth login (repo and workflow scopes are typically required).\n3. Confirm the sign-in: gh auth status\n4. Open your repo on the branch that has the pull request, or have the PR number or URL ready.\n\nComment GHFIXCI and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci\nMore: vyblyst.com\n\n#github #githubactions #cicd #devtools #aiagents"
+    },
+    "youtube": {
+      "title": "OpenAI gh-fix-ci skill for AI agents: Red PR check? Let your agent read the logs",
+      "description": "gh-fix-ci is an agent skill that helps your AI coding agent debug failing GitHub Actions checks on a pull request. It is for developers who want a log summary and a fix plan, with code changes only after they approve.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• Finds failing checks on your branch's PR\n• Check name plus a short log snippet\n• Drafts a plan, changes code only after you approve\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill gh-fix-ci\n2. Sign in to the GitHub CLI: gh auth login (repo and workflow scopes are typically required).\n3. Confirm the sign-in: gh auth status\n4. Open your repo on the branch that has the pull request, or have the PR number or URL ready.\n5. Ask your agent to debug the failing PR checks with gh-fix-ci.\n6. Read the failure summary and the fix plan, then approve it if it looks right.\n7. After the changes, re-run the relevant tests and check again with gh pr checks.\n\nYou know it worked when: It worked if your agent lists your PR's check results, and for any failing GitHub Actions check shows a log snippet or says the log is missing.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gh-fix-ci agent skill from https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci. Check my OS and what is already installed first. Install it with: npx skills add openai/skills --skill gh-fix-ci. Make sure the GitHub CLI is signed in using gh auth status, and if it is not, guide me through gh auth login with repo and workflow scopes. Then verify it works by using the skill to inspect the checks on my current branch's pull request. Show me the failing check names and log snippets, draft a fix plan, and do not change any code until I approve. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#github #githubactions #cicd",
+      "tags": "gh fix ci skill, openai skills, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#github",
+    "#githubactions",
+    "#cicd",
+    "#devtools",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about gh-fix-ci. Your AI agent reads the failure logs and asks before fixing.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "GHFIXCI",
+    "pinned_comment": "Comment GHFIXCI for the link. And one word: when a check fails, logs or guess?",
+    "dm_reply": "Thanks! Here's gh-fix-ci: https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci\nIt reads failing GitHub Actions logs and asks before fixing.\nMore: vyblyst.com\nGot your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

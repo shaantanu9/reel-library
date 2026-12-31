@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-minimax-ai-skills-frontend-dev-en",
+  "channel": "vyblyst",
+  "title": "MiniMax frontend-dev skill for AI agents: Stop shipping placeholder images",
+  "language": "en",
+  "created": "2026-12-31T11:38:12+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-minimax-ai-skills-frontend-dev",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f6d66ca8eff1e49e2e5ba164585b617bc4148cc0e2ad762779a0297692a68cbf",
+    "bytes": 9673909,
+    "duration_s": 33.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Hardest part of a landing page: images, copy, or animation?\n\nfrontend-dev is an agent skill, a set of instructions your AI coding agent loads to build web pages with design, motion, copy and media. It is for developers and makers building landing pages, product pages, marketing sites or dashboards.\n\nWhat it does\n• Real sales copy instead of lorem ipsum\n• Cinematic scroll animations, not a page that just sits\n• Images, video, voice, music via MiniMax, after you approve\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add MiniMax-AI/skills --skill frontend-dev\n3. For AI media, follow references/env-setup.md in the skill folder to set up MiniMax access.\n4. In your AI coding agent, type /frontend-dev followed by your request.\n\nComment FRONTENDDEV and I'll DM you the link and the full steps.\n\nhttps://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev\nMore: vyblyst.com\n\n#frontend #webdev #aicoding #opensource #landingpage"
+    },
+    "youtube": {
+      "title": "MiniMax frontend-dev skill for AI agents: Stop shipping placeholder images",
+      "description": "frontend-dev is an agent skill, a set of instructions your AI coding agent loads to build web pages with design, motion, copy and media. It is for developers and makers building landing pages, product pages, marketing sites or dashboards.\n\nGet it: https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev\nOn VybLyst: https://vyblyst.com/saas/minimax-ai-skills\n\nWhat it does\n• Real sales copy instead of lorem ipsum\n• Cinematic scroll animations, not a page that just sits\n• Images, video, voice, music via MiniMax, after you approve\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add MiniMax-AI/skills --skill frontend-dev\n3. For AI media, follow references/env-setup.md in the skill folder to set up MiniMax access.\n4. In your AI coding agent, type /frontend-dev followed by your request.\n5. Describe the page, for example: build a landing page for a music streaming app.\n6. Review the asset prompts and confirm before anything is generated.\n7. Check that the generated assets are saved locally in your project.\n\nYou know it worked when: It worked if your agent recognizes /frontend-dev and shows you asset prompts to confirm before generating media.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the frontend-dev agent skill from https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev. First, check my operating system and whether the tools needed to run npx are installed. Then install it with: npx skills add MiniMax-AI/skills --skill frontend-dev. Read SKILL.md and references/env-setup.md, and tell me what MiniMax access is needed for media generation, including any cost I should check. Never ask me to paste secret keys into chat. Verify it works by confirming the skill folder exists and /frontend-dev is available. Explain each step briefly, and ask before generating any media.\n\nGood to know\n• 14,038 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#frontend #webdev #aicoding",
+      "tags": "frontend dev skill, minimax-ai skills, claude code animation, claude code animation skills, claude code marketing, claude code marketing skills, claude code copywriting, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#frontend",
+    "#webdev",
+    "#aicoding",
+    "#opensource",
+    "#landingpage"
+  ],
+  "alt_text": "Vertical video with captions about frontend-dev. It bans placeholder images from your AI's pages.",
+  "links": {
+    "source": "https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev",
+    "listing": "https://vyblyst.com/saas/minimax-ai-skills"
+  },
+  "engagement": {
+    "keyword": "FRONTENDDEV",
+    "pinned_comment": "Comment FRONTENDDEV for the link, or answer: images, copy, or animation?",
+    "dm_reply": "Thanks! Here's frontend-dev: https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev\nIt helps your AI build pages with real copy, motion and media.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

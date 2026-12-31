@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,429
+Your AI agent can deploy to Netlify
+
+2
+00:00:02,900 --> 00:00:06,353
+Site built. Now how do you get it online?
+
+3
+00:00:08,320 --> 00:00:12,676
+netlify-deploy: a text file that teaches your agent to ship
+
+4
+00:00:13,410 --> 00:00:17,094
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:21,350
+First: checks your login and guides you if logged out
+
+6
+00:00:22,580 --> 00:00:25,896
+Then: spots your framework, suggests build settings
+
+7
+00:00:27,000 --> 00:00:30,680
+Existing site? Preview link first by default
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,656
+Comment NETLIFYDEPLO for the page · vyblyst.com
+

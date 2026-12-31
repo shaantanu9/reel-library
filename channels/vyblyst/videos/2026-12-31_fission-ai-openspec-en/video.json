@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-fission-ai-openspec-en",
+  "channel": "vyblyst",
+  "title": "OpenSpec (open source): Make your AI agree on a plan before it codes",
+  "language": "en",
+  "created": "2026-12-31T11:39:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-fission-ai-openspec",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "210f2a6574643919e84b27b5871b35edc6e4eac82fc7c4b17cb074a3e0bce51c",
+    "bytes": 13887533,
+    "duration_s": 44.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you plan before your AI codes: yes or no?\n\nOpenSpec is a spec-driven development framework for AI coding assistants. It is for developers who want to agree on what to build before any code is written.\n\nWhat it does\n• Works with 30+ AI coding assistants\n• Unsure? It explores your code and options with you\n• Review requirements, design and tasks before it codes\n\nSetup in short\n1. On macOS or Linux, run: curl -fsSL https://openspec.dev/cli/install.sh | sh\n2. On Windows PowerShell, run instead: irm https://openspec.dev/cli/install.ps1 | iex\n3. Prefer npm? With Node.js 22.20.0 or higher, run: npm install -g @fission-ai/openspec@latest\n4. Go to your project folder and run: openspec init\n\nComment OPENSPEC and I'll DM you the link and the full steps.\n\nhttps://github.com/Fission-AI/OpenSpec\nMore: vyblyst.com\n\n#OpenSpec #OpenSource #AICoding #SpecDrivenDevelopment #DevTools"
+    },
+    "youtube": {
+      "title": "OpenSpec (open source): Make your AI agree on a plan before it codes",
+      "description": "OpenSpec is a spec-driven development framework for AI coding assistants. It is for developers who want to agree on what to build before any code is written.\n\nGet it: https://github.com/Fission-AI/OpenSpec\nWebsite: https://openspec.dev/\nOn VybLyst: https://vyblyst.com/saas/openspec\n\nWhat it does\n• Works with 30+ AI coding assistants\n• Unsure? It explores your code and options with you\n• Review requirements, design and tasks before it codes\n\nHow to set it up\n1. On macOS or Linux, run: curl -fsSL https://openspec.dev/cli/install.sh | sh\n2. On Windows PowerShell, run instead: irm https://openspec.dev/cli/install.ps1 | iex\n3. Prefer npm? With Node.js 22.20.0 or higher, run: npm install -g @fission-ai/openspec@latest\n4. Go to your project folder and run: openspec init\n5. In your AI assistant, use /openspec-explore if unsure, or /openspec-propose with your change. Codex uses $openspec-propose.\n6. Review the proposal, specs, design and tasks in openspec/changes/.\n7. Run /openspec-apply-change to implement, then /openspec-archive-change when done.\n\nYou know it worked when: openspec init finishes and shows the right propose command for your AI tool.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up OpenSpec in my current project. Repo: https://github.com/Fission-AI/OpenSpec. First, check my operating system and shell. On macOS or Linux, use: curl -fsSL https://openspec.dev/cli/install.sh | sh. On Windows PowerShell, use: irm https://openspec.dev/cli/install.ps1 | iex. If I prefer npm, confirm Node.js is 22.20.0 or higher, then run: npm install -g @fission-ai/openspec@latest. Ask before running any install command. Then go to my project directory and run openspec init. Verify it works by confirming that init completed, the openspec setup exists, and the propose skill is available for my AI tool. Explain each step briefly, and do not write any feature code until I approve a plan.\n\nGood to know\n• 78,114 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.5.0 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#OpenSpec #OpenSource #AICoding",
+      "tags": "openspec, openspec github, spec driven development, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#OpenSpec",
+    "#OpenSource",
+    "#AICoding",
+    "#SpecDrivenDevelopment",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about OpenSpec. You and your AI agree on the plan before any code.",
+  "links": {
+    "source": "https://github.com/Fission-AI/OpenSpec",
+    "homepage": "https://openspec.dev/",
+    "listing": "https://vyblyst.com/saas/openspec"
+  },
+  "engagement": {
+    "keyword": "OPENSPEC",
+    "pinned_comment": "Comment OPENSPEC for the link, and tell me: do you plan before AI codes, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's OpenSpec: https://github.com/Fission-AI/OpenSpec\nIt helps you and your AI agree on a plan before coding.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

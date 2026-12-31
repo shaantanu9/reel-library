@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,214
+Stop writing image prompts from scratch
+
+2
+00:00:02,570 --> 00:00:05,943
+You see a stunning AI image but can't recreate it
+
+3
+00:00:06,990 --> 00:00:11,279
+awesome-gpt-image-2: image prompts as reusable code
+
+4
+00:00:11,410 --> 00:00:15,004
+Open source, 37,000+ stars on GitHub
+
+5
+00:00:15,160 --> 00:00:17,954
+Browse 500+ examples across 13 categories
+
+6
+00:00:18,580 --> 00:00:21,233
+Open one you love and copy its full prompt
+
+7
+00:00:22,340 --> 00:00:26,066
+Its agent skill helps Claude Code or Codex pick templates
+
+8
+00:00:27,090 --> 00:00:28,672
+Here's the gallery
+
+9
+00:00:29,510 --> 00:00:32,933
+One command installs it. Save this for later
+
+10
+00:00:33,600 --> 00:00:38,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,350 --> 00:00:41,945
+Comment AWESOMEGPTIM for the page · vyblyst.com
+

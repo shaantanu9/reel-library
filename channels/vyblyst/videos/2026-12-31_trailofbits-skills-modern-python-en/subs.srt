@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,786
+Still letting your AI use pip?
+
+2
+00:00:02,570 --> 00:00:06,231
+You ask AI for a Python project. Which tools does it pick?
+
+3
+00:00:07,660 --> 00:00:12,186
+modern-python: a text file that teaches your AI uv, ruff, ty
+
+4
+00:00:13,080 --> 00:00:16,720
+Its repo has 9,000+ stars on GitHub
+
+5
+00:00:17,500 --> 00:00:21,659
+New projects: pytest with an 80% coverage minimum
+
+6
+00:00:22,250 --> 00:00:25,718
+One-file scripts list their own dependencies inside
+
+7
+00:00:26,000 --> 00:00:30,474
+Ask, and your AI moves pip or Poetry projects to uv
+
+8
+00:00:31,760 --> 00:00:34,531
+Comment MODERNPYTHON and I'll DM you the page
+

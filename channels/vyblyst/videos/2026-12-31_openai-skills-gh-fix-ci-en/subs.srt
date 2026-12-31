@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,661
+Red check on your pull request?
+
+2
+00:00:02,570 --> 00:00:06,126
+You push, it fails, you start digging through logs
+
+3
+00:00:06,660 --> 00:00:11,895
+gh-fix-ci: your agent reads the logs, asks before fixing
+
+4
+00:00:12,080 --> 00:00:15,764
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:16,500 --> 00:00:20,296
+First: finds failing checks on your branch's PR
+
+6
+00:00:20,920 --> 00:00:24,026
+Then: check name plus a short log snippet
+
+7
+00:00:25,340 --> 00:00:29,172
+Drafts a plan, changes code only after you approve
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,791
+Comment GHFIXCI for the page · vyblyst.com
+

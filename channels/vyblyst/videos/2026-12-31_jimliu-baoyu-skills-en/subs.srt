@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,488
+Your coding agent can draw your diagrams
+
+2
+00:00:02,900 --> 00:00:05,852
+You finish writing, then lose the evening on visuals
+
+3
+00:00:06,320 --> 00:00:10,268
+baoyu-skills turns your coding agent into a content studio
+
+4
+00:00:10,740 --> 00:00:13,833
+MIT licensed, 28,000+ GitHub stars
+
+5
+00:00:14,160 --> 00:00:16,771
+1. Markdown becomes WeChat-ready posts
+
+6
+00:00:16,920 --> 00:00:20,177
+2. Infographics: 21 layouts, 22 styles
+
+7
+00:00:20,340 --> 00:00:23,828
+3. Type a topic, approve, get SVG diagrams
+
+8
+00:00:24,090 --> 00:00:25,239
+Here's what it looks like
+
+9
+00:00:26,180 --> 00:00:29,295
+One command installs it. Save this for later
+
+10
+00:00:29,930 --> 00:00:34,708
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:35,350 --> 00:00:38,063
+Comment BAOYUSKILLS and I'll DM you the page
+

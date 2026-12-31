@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,545
+Still rebuilding designs in React by hand?
+
+2
+00:00:02,900 --> 00:00:06,029
+Your Stitch screen looks great. Then comes the code.
+
+3
+00:00:07,660 --> 00:00:12,854
+Meet react-components: it teaches your AI agent clean React
+
+4
+00:00:13,080 --> 00:00:17,454
+Open source. The repo it's from has 19K+ stars
+
+5
+00:00:18,160 --> 00:00:22,154
+1. Pulls your design's colors, fonts and spacing
+
+6
+00:00:22,920 --> 00:00:27,145
+2. Reusable components, not one giant file
+
+7
+00:00:27,340 --> 00:00:31,692
+3. Design changed? It can update your components
+
+8
+00:00:32,090 --> 00:00:37,018
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,624
+Comment REACTCOMPONE and I'll DM you the page
+

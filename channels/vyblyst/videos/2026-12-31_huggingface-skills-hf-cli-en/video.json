@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-huggingface-skills-hf-cli-en",
+  "channel": "vyblyst",
+  "title": "Hugging Face hf-cli skill for AI agents: Teach your coding agent the Hugging Face CLI",
+  "language": "en",
+  "created": "2026-12-31T11:38:06+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-huggingface-skills-hf-cli",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0d04ddf4ecf565a25ec015906e6c42c4ebe10152a57907b21ad092ad76f738f2",
+    "bytes": 10757382,
+    "duration_s": 32.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Models, datasets or Spaces: which first?\n\nhf-cli is an agent skill: a text file of instructions that teaches an AI coding agent to use the Hugging Face hf command line. It is for developers who work with models, datasets or Spaces and have a terminal.\n\nWhat it does\n• Search models, datasets and papers from your terminal\n• Put your static site live on a Space\n• Run your training script on a Hugging Face GPU\n\nSetup in short\n1. Open a terminal where you use your AI coding agent.\n2. Add the skill: npx skills add huggingface/skills --skill hf-cli\n3. Install the hf CLI: curl -LsSf https://hf.co/cli/install.sh | bash -s\n4. Check your login: hf auth whoami\n\nComment HFCLI and I'll DM you the link and the full steps.\n\nhttps://github.com/huggingface/skills/tree/main/skills/hf-cli\nMore: vyblyst.com\n\n#HuggingFace #AIAgents #AgentSkills #OpenSource #DevTools"
+    },
+    "youtube": {
+      "title": "Hugging Face hf-cli skill for AI agents: Teach your coding agent the Hugging Face CLI",
+      "description": "hf-cli is an agent skill: a text file of instructions that teaches an AI coding agent to use the Hugging Face hf command line. It is for developers who work with models, datasets or Spaces and have a terminal.\n\nGet it: https://github.com/huggingface/skills/tree/main/skills/hf-cli\nOn VybLyst: https://vyblyst.com/saas/huggingface-skills\n\nWhat it does\n• Search models, datasets and papers from your terminal\n• Put your static site live on a Space\n• Run your training script on a Hugging Face GPU\n\nHow to set it up\n1. Open a terminal where you use your AI coding agent.\n2. Add the skill: npx skills add huggingface/skills --skill hf-cli\n3. Install the hf CLI: curl -LsSf https://hf.co/cli/install.sh | bash -s\n4. Check your login: hf auth whoami\n5. If you are logged out, run hf auth login or set HF_TOKEN.\n6. Ask your agent for a Hub task, such as searching for models.\n\nYou know it worked when: hf auth whoami shows your account, and your agent can run a model search with hf.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the hf-cli agent skill from https://github.com/huggingface/skills/tree/main/skills/hf-cli so you can work with the Hugging Face Hub from my terminal. Check my OS and shell first. Add the skill with: npx skills add huggingface/skills --skill hf-cli. If the hf command is missing, install it with: curl -LsSf https://hf.co/cli/install.sh | bash -s (tell me first if this does not suit my OS). Then run hf auth whoami. If I am logged out, ask me to run hf auth login myself, and never ask me to paste my token into chat. Verify it works by running hf --help and one model search. Explain each step briefly, and ask before uploading, deleting or starting any Job.\n\nGood to know\n• 11,596 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#HuggingFace #AIAgents #AgentSkills",
+      "tags": "hf cli skill, huggingface skills, hugging face tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#HuggingFace",
+    "#AIAgents",
+    "#AgentSkills",
+    "#OpenSource",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about hf-cli. It's a cheat sheet your AI agent reads for Hugging Face.",
+  "links": {
+    "source": "https://github.com/huggingface/skills/tree/main/skills/hf-cli",
+    "listing": "https://vyblyst.com/saas/huggingface-skills"
+  },
+  "engagement": {
+    "keyword": "HFCLI",
+    "pinned_comment": "Comment HFCLI for the link. One word: models, datasets or Spaces?",
+    "dm_reply": "Thanks for commenting! Here's hf-cli: https://github.com/huggingface/skills/tree/main/skills/hf-cli\nIt teaches your coding agent the Hugging Face command line.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

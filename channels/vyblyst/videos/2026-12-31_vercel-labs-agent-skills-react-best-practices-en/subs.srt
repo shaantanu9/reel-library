@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,318
+Your AI can now hunt slow React code
+
+2
+00:00:03,240 --> 00:00:06,564
+Your AI's React page works, but it feels slow
+
+3
+00:00:07,660 --> 00:00:12,591
+react-best-practices: Vercel's React speed playbook for your AI agent
+
+4
+00:00:12,740 --> 00:00:16,675
+Its repo has 36,000+ stars on GitHub
+
+5
+00:00:17,160 --> 00:00:22,005
+70 rules, ranked by impact, so big problems come first
+
+6
+00:00:22,250 --> 00:00:25,879
+Shrink your bundle so users download less code
+
+7
+00:00:27,000 --> 00:00:30,945
+Stop independent requests waiting in line
+
+8
+00:00:31,420 --> 00:00:36,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,180 --> 00:00:39,940
+Comment REACTBESTPRA for the page. vyblyst.com
+

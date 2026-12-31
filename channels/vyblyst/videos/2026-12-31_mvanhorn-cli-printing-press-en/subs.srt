@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,426
+No API? Build a CLI anyway.
+
+2
+00:00:02,570 --> 00:00:05,522
+Your agent needs a site with no public API.
+
+3
+00:00:06,660 --> 00:00:11,487
+CLI Printing Press: APIs and websites become command-line tools for agents
+
+4
+00:00:12,080 --> 00:00:15,770
+Still early: 5,000+ stars, open source (MIT)
+
+5
+00:00:16,500 --> 00:00:20,284
+One run = a CLI plus an MCP server
+
+6
+00:00:20,920 --> 00:00:24,521
+Synced data stays local, so you search offline
+
+7
+00:00:25,670 --> 00:00:28,985
+No spec? It learns the API from browser traffic
+
+8
+00:00:29,760 --> 00:00:32,576
+One command to install. Save this for later.
+
+9
+00:00:33,180 --> 00:00:38,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:38,930 --> 00:00:41,525
+Comment CLIPRINTINGP for the page · vyblyst.com
+

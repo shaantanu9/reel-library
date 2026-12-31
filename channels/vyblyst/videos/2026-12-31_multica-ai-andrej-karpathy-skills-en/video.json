@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-multica-ai-andrej-karpathy-skills-en",
+  "channel": "vyblyst",
+  "title": "andrej-karpathy-skills for Claude Code: One file to stop Claude Code overcomplicating things",
+  "language": "en",
+  "created": "2026-12-31T11:39:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-multica-ai-andrej-karpathy-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "72d2b0ae714f9443dca376a5e72391e5834c27845d0a6c7bfa8eed361a1b26ee",
+    "bytes": 11094333,
+    "duration_s": 36.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI overbuild? Yes or no?\n\nIt is a set of four coding guidelines in a single CLAUDE.md file, inspired by Andrej Karpathy's observations on LLM coding pitfalls. It is for developers who use Claude Code, and the repo also includes a Cursor rule.\n\nWhat it does\n• Claude is told to ask, not guess\n• Changes only what you asked for\n• 200 lines could be 50? Rewrite it.\n\nSetup in short\n1. Choose the plugin (all projects) or CLAUDE.md (one project).\n2. Plugin: inside Claude Code, run /plugin marketplace add forrestchang/andrej-karpathy-skills\n3. Then run /plugin install andrej-karpathy-skills@karpathy-skills\n4. New project instead: run curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md\n\nComment ANDREJKARPAT and I'll DM you the link and the full steps.\n\nhttps://github.com/multica-ai/andrej-karpathy-skills\nMore: vyblyst.com\n\n#ClaudeCode #AICoding #DevTools #GitHub #Programming"
+    },
+    "youtube": {
+      "title": "andrej-karpathy-skills for Claude Code: One file to stop Claude Code overcomplicating things",
+      "description": "It is a set of four coding guidelines in a single CLAUDE.md file, inspired by Andrej Karpathy's observations on LLM coding pitfalls. It is for developers who use Claude Code, and the repo also includes a Cursor rule.\n\nGet it: https://github.com/multica-ai/andrej-karpathy-skills\nOn VybLyst: https://vyblyst.com/saas/andrej-karpathy-skills\n\nWhat it does\n• Claude is told to ask, not guess\n• Changes only what you asked for\n• 200 lines could be 50? Rewrite it.\n\nHow to set it up\n1. Choose the plugin (all projects) or CLAUDE.md (one project).\n2. Plugin: inside Claude Code, run /plugin marketplace add forrestchang/andrej-karpathy-skills\n3. Then run /plugin install andrej-karpathy-skills@karpathy-skills\n4. New project instead: run curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md\n5. Existing CLAUDE.md: run echo \"\" ›› CLAUDE.md, then curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md ›› CLAUDE.md\n6. For Cursor, read CURSOR.md in the repo.\n7. Add your own project rules under a Project-Specific Guidelines section.\n\nYou know it worked when: CLAUDE.md contains the four principles, and over time your diffs show fewer unrequested changes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Karpathy-inspired coding guidelines from https://github.com/multica-ai/andrej-karpathy-skills in my current project. First check my OS and whether a CLAUDE.md file already exists. Never overwrite an existing file. If there is none, run: curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md. If one exists, back it up, then append with: echo \"\" ›› CLAUDE.md and curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md ›› CLAUDE.md. Show me the downloaded text before I rely on it. Verify it works by reading CLAUDE.md and confirming the four principles are there. Explain each step briefly.\n\nGood to know\n• 244,162 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AICoding #DevTools",
+      "tags": "andrej karpathy skills, andrej-karpathy-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AICoding",
+    "#DevTools",
+    "#GitHub",
+    "#Programming"
+  ],
+  "alt_text": "Vertical video with captions about andrej-karpathy-skills. It's one file that tells Claude to think before coding.",
+  "links": {
+    "source": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "listing": "https://vyblyst.com/saas/andrej-karpathy-skills"
+  },
+  "engagement": {
+    "keyword": "ANDREJKARPAT",
+    "pinned_comment": "Comment ANDREJKARPAT for the link. And tell us: does your AI overbuild, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/multica-ai/andrej-karpathy-skills\nOne file that nudges Claude Code toward simpler, focused changes.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

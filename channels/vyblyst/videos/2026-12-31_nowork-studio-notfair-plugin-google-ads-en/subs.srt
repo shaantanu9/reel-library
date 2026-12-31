@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,359
+Still hunting wasted ad spend by hand?
+
+2
+00:00:02,900 --> 00:00:06,432
+You're paying for clicks you never wanted
+
+3
+00:00:07,660 --> 00:00:12,109
+google-ads: a Google Ads playbook for your AI agent
+
+4
+00:00:12,410 --> 00:00:16,669
+Repo: 4,400+ stars · MIT open source
+
+5
+00:00:16,830 --> 00:00:20,196
+Help with keywords, bids and budgets
+
+6
+00:00:20,920 --> 00:00:24,793
+Clean search terms, block junk searches
+
+7
+00:00:25,340 --> 00:00:28,547
+Audits that detect wasted spend
+
+8
+00:00:29,760 --> 00:00:34,688
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:37,975
+Comment GOOGLEADS for the page · vyblyst.com
+

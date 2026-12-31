@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-sawyerhood-dev-browser-en",
+  "channel": "vyblyst",
+  "title": "dev-browser skill for Claude Code: Your coding agent can now use Chrome",
+  "language": "en",
+  "created": "2026-12-31T11:39:07+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-sawyerhood-dev-browser",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f3349c5e07961a6a4aaaf343cde362934acadabba0cfac26155f317cf662ec4a",
+    "bytes": 13826021,
+    "duration_s": 43.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Would you let AI use your Chrome?\n\ndev-browser lets coding agents control Chrome with short JavaScript scripts. It's for developers who want their agent to inspect pages, act on them and verify the result.\n\nWhat it does\n• Your agent reads pages as a readable outline\n• Tabs stay open, so no starting over\n• It can connect to your open Chrome\n\nSetup in short\n1. Check your system: macOS and glibc Linux are supported, but Windows and musl Linux are not yet.\n2. Install it: npm install -g dev-browser\n3. Only if it can't find Chrome, run: dev-browser install\n4. Read the API and examples: dev-browser --help\n\nComment DEVBROWSER and I'll DM you the link and the full steps.\n\nhttps://github.com/SawyerHood/dev-browser\nMore: vyblyst.com\n\n#devbrowser #claudecode #aiagents #opensource #typescript"
+    },
+    "youtube": {
+      "title": "dev-browser skill for Claude Code: Your coding agent can now use Chrome",
+      "description": "dev-browser lets coding agents control Chrome with short JavaScript scripts. It's for developers who want their agent to inspect pages, act on them and verify the result.\n\nGet it: https://github.com/SawyerHood/dev-browser\nOn VybLyst: https://vyblyst.com/saas/dev-browser\n\nWhat it does\n• Your agent reads pages as a readable outline\n• Tabs stay open, so no starting over\n• It can connect to your open Chrome\n\nHow to set it up\n1. Check your system: macOS and glibc Linux are supported, but Windows and musl Linux are not yet.\n2. Install it: npm install -g dev-browser\n3. Only if it can't find Chrome, run: dev-browser install\n4. Read the API and examples: dev-browser --help\n5. To add it to Claude Code as an MCP server, run: claude mcp add dev-browser -- dev-browser mcp --headless\n6. Ask your agent to open a page with dev-browser and report the page title.\n\nYou know it worked when: Your agent opens a page through dev-browser and tells you the correct page title.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up dev-browser from https://github.com/SawyerHood/dev-browser so you can control Chrome. First, check my OS: it supports macOS and glibc Linux, not Windows or musl Linux yet. If my system is supported, install it with: npm install -g dev-browser. Run dev-browser install only if it cannot find Chrome. Then read dev-browser --help before writing any script. If I use Claude Code, offer to add the MCP server with: claude mcp add dev-browser -- dev-browser mcp --headless. Ask before changing permission settings. Verify it works by opening a page and telling me its title. Explain each step briefly.\n\nGood to know\n• 6,798 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.0.0 (2026-11-03)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#devbrowser #claudecode #aiagents",
+      "tags": "dev browser skill, dev-browser github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#devbrowser",
+    "#claudecode",
+    "#aiagents",
+    "#opensource",
+    "#typescript"
+  ],
+  "alt_text": "Vertical video with captions about dev-browser. It lets your agent check its work in a real browser.",
+  "links": {
+    "source": "https://github.com/SawyerHood/dev-browser",
+    "listing": "https://vyblyst.com/saas/dev-browser"
+  },
+  "engagement": {
+    "keyword": "DEVBROWSER",
+    "pinned_comment": "Comment DEVBROWSER for the link, and tell me: would you let AI use your Chrome?",
+    "dm_reply": "Thanks for commenting! Here's dev-browser: https://github.com/SawyerHood/dev-browser\nIt lets your coding agent control Chrome and verify the result.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

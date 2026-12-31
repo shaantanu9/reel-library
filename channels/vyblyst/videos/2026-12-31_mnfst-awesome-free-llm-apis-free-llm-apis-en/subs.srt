@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,442
+Some free AI APIs need no key
+
+2
+00:00:02,900 --> 00:00:06,233
+You've opened 10 pricing tabs to test one AI idea
+
+3
+00:00:06,990 --> 00:00:12,187
+free-llm-apis: a text file that teaches your agent free AI setup
+
+4
+00:00:12,410 --> 00:00:16,011
+Its repo has 16,000+ GitHub stars
+
+5
+00:00:16,500 --> 00:00:19,270
+First, a quick test confirms your key works
+
+6
+00:00:19,920 --> 00:00:22,178
+Want speed? It points you to Groq
+
+7
+00:00:23,670 --> 00:00:26,759
+Some, like Kilo Code, need no key at all
+
+8
+00:00:27,760 --> 00:00:32,688
+Full setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:33,510 --> 00:00:36,145
+Comment FREELLMAPIS for the page · vyblyst.com
+

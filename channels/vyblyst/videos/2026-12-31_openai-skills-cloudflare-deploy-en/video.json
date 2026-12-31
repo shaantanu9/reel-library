@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-cloudflare-deploy-en",
+  "channel": "vyblyst",
+  "title": "OpenAI cloudflare-deploy skill for AI agents: Your coding agent can deploy to Cloudflare",
+  "language": "en",
+  "created": "2026-12-31T11:37:34+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-cloudflare-deploy",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "22303c56675668a14bcc35ecc9ec479d457c2ba9db6c2876213970fdb91c6ff5",
+    "bytes": 13659455,
+    "duration_s": 39.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Workers or Pages: which do you use?\n\ncloudflare-deploy is an agent skill, a set of instructions your AI coding agent loads to deploy apps and infrastructure to Cloudflare. It's for developers who want help choosing between Workers, Pages and related services.\n\nWhat it does\n• Sandbox blocks the deploy? It knows to request access\n• It checks your login before deploying\n• Say what you need, get the right product\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill cloudflare-deploy\n2. Check your Cloudflare login: npx wrangler whoami\n3. If you're not logged in, run: wrangler login (for CI/CD, set the CLOUDFLARE_API_TOKEN environment variable)\n4. Open your project in your coding agent and ask it to deploy to Cloudflare.\n\nComment CLOUDFLAREDE and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy\nMore: vyblyst.com\n\n#cloudflare #cloudflareworkers #aiagents #agentskills #webdev"
+    },
+    "youtube": {
+      "title": "OpenAI cloudflare-deploy skill for AI agents: Your coding agent can deploy to Cloudflare",
+      "description": "cloudflare-deploy is an agent skill, a set of instructions your AI coding agent loads to deploy apps and infrastructure to Cloudflare. It's for developers who want help choosing between Workers, Pages and related services.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• Sandbox blocks the deploy? It knows to request access\n• It checks your login before deploying\n• Say what you need, get the right product\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill cloudflare-deploy\n2. Check your Cloudflare login: npx wrangler whoami\n3. If you're not logged in, run: wrangler login (for CI/CD, set the CLOUDFLARE_API_TOKEN environment variable)\n4. Open your project in your coding agent and ask it to deploy to Cloudflare.\n5. Tell it what you need (code, storage, AI) so it can pick the right product.\n6. Allow a few minutes for the deployment.\n7. If a sandbox blocks the network, approve a rerun with escalated permissions.\n\nYou know it worked when: The deploy command finishes without errors and your deployed URL loads.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the cloudflare-deploy agent skill and use it to deploy my project to Cloudflare. Skill link: https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy\nFirst, check my OS and whether npx is available. Then install it with: npx skills add openai/skills --skill cloudflare-deploy\nNext, run npx wrangler whoami. If I'm not logged in, guide me through wrangler login. Look at my project, recommend Workers, Pages or another Cloudflare product, and ask me before deploying. Verify it works by checking that the deploy command succeeds and opening the deployed URL. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#cloudflare #cloudflareworkers #aiagents",
+      "tags": "cloudflare deploy skill, openai skills, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#cloudflare",
+    "#cloudflareworkers",
+    "#aiagents",
+    "#agentskills",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about cloudflare-deploy. It's a skill that teaches your coding agent which Cloudflare product fits.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "CLOUDFLAREDE",
+    "pinned_comment": "Comment CLOUDFLAREDE for the link, and tell me: Workers or Pages?",
+    "dm_reply": "Thanks! Here's cloudflare-deploy: https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy\nIt helps your agent choose a Cloudflare product and deploy.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

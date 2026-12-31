@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,118
+Your Figma link can become real code
+
+2
+00:00:02,900 --> 00:00:06,116
+You copy by eye, and the spacing looks wrong
+
+3
+00:00:07,320 --> 00:00:11,617
+figma skill: your AI reads the real design, not a guess
+
+4
+00:00:12,740 --> 00:00:16,424
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:17,160 --> 00:00:21,669
+1. Figma MCP gives your agent the design + screenshot
+
+6
+00:00:21,920 --> 00:00:25,746
+2. It reuses your buttons, colors and fonts
+
+7
+00:00:26,000 --> 00:00:28,971
+3. Before "done", it checks against Figma
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,184
+Comment FIGMA for the page · vyblyst.com
+

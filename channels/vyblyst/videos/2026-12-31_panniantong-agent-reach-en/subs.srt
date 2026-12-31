@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,377
+Still pasting Reddit threads into your AI?
+
+2
+00:00:02,900 --> 00:00:06,155
+You ask about a video. Your AI finds scraps.
+
+3
+00:00:07,320 --> 00:00:10,887
+Agent Reach gives your AI agent eyes on the internet
+
+4
+00:00:11,740 --> 00:00:15,761
+Free, open source, 100,000+ GitHub stars
+
+5
+00:00:16,160 --> 00:00:20,443
+It reads GitHub issues and PRs, comments included
+
+6
+00:00:20,580 --> 00:00:24,473
+YouTube subtitles in, key points out
+
+7
+00:00:25,340 --> 00:00:28,903
+Log in to Reddit, then ask for pros and cons
+
+8
+00:00:30,420 --> 00:00:33,790
+Save this: install with one sentence to your agent
+
+9
+00:00:34,510 --> 00:00:39,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:40,260 --> 00:00:42,938
+Comment AGENTREACH and I'll DM you the page
+

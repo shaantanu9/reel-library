@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-figma-implement-design-en",
+  "channel": "vyblyst",
+  "title": "OpenAI figma-implement-design skill for AI agents: A Figma rulebook for your AI coding agent",
+  "language": "en",
+  "created": "2026-12-31T11:37:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-figma-implement-design",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "742aa4f5f387c7d96fa8a7e2dc230d6986d7b297f9ccca47dd047f371d8d122d",
+    "bytes": 13648314,
+    "duration_s": 38.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Figma to code: what breaks first, spacing, colors or fonts?\n\nfigma-implement-design is an agent skill, a text file of instructions that tells an AI coding agent how to turn Figma designs into code. It is for developers and makers who build UI from Figma files.\n\nWhat it does\n• It pulls real layout, fonts and colors from Figma\n• It reuses your components, so fewer duplicates\n• It checks the result against your design's screenshot\n\nSetup in short\n1. Connect the Figma MCP server to your AI coding agent and check it is accessible.\n2. In your project folder, run: npx skills add openai/skills --skill figma-implement-design\n3. In Figma, copy the link to the frame or component. It should include node-id.\n4. Ask your agent: \"Implement this Figma design\" and paste the link.\n\nComment FIGMAIMPLEME and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design\nMore: vyblyst.com\n\n#figma #webdev #frontend #aicoding #agentskills"
+    },
+    "youtube": {
+      "title": "OpenAI figma-implement-design skill for AI agents: A Figma rulebook for your AI coding agent",
+      "description": "figma-implement-design is an agent skill, a text file of instructions that tells an AI coding agent how to turn Figma designs into code. It is for developers and makers who build UI from Figma files.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• It pulls real layout, fonts and colors from Figma\n• It reuses your components, so fewer duplicates\n• It checks the result against your design's screenshot\n\nHow to set it up\n1. Connect the Figma MCP server to your AI coding agent and check it is accessible.\n2. In your project folder, run: npx skills add openai/skills --skill figma-implement-design\n3. In Figma, copy the link to the frame or component. It should include node-id.\n4. Ask your agent: \"Implement this Figma design\" and paste the link.\n5. With the figma-desktop MCP, you can instead select the node in the Figma desktop app.\n6. Compare the finished UI with the Figma screenshot: layout, fonts, colors, states and assets.\n\nYou know it worked when: It worked if your agent can fetch the design context and a screenshot of your Figma node.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the figma-implement-design agent skill from https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design. First, check my OS and which AI coding agent I am using. Then check that the Figma MCP server is connected and accessible. If it is not, tell me what I need to do using its official documentation. Install the skill with: npx skills add openai/skills --skill figma-implement-design. Ask me for a Figma link containing a node-id, or, if I use figma-desktop MCP, ask me to select a node. Verify the setup by fetching the design context and a screenshot for that node. Explain each step briefly, and ask before changing any files in my project.\n\nGood to know\n• 30,926 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#figma #webdev #frontend",
+      "tags": "figma implement design skill, openai skills, claude code figma, claude code figma design, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#figma",
+    "#webdev",
+    "#frontend",
+    "#aicoding",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about figma-implement-design. It's a Figma rulebook for your AI coding agent.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "FIGMAIMPLEME",
+    "pinned_comment": "Comment FIGMAIMPLEME for the link. What breaks first: spacing, colors or fonts?",
+    "dm_reply": "Thanks! Here's figma-implement-design: https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design\nIt gives your AI agent a step-by-step way to turn Figma designs into code.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

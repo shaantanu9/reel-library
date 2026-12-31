@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,014
+Your coding agent can do marketing
+
+2
+00:00:02,570 --> 00:00:06,330
+You shipped the page. Then almost nobody signed up.
+
+3
+00:00:07,320 --> 00:00:11,190
+marketingskills: a marketing playbook for your AI agent
+
+4
+00:00:11,410 --> 00:00:15,592
+69,000+ GitHub stars and MIT licensed
+
+5
+00:00:16,160 --> 00:00:19,468
+Work on getting cited in ChatGPT and Perplexity
+
+6
+00:00:19,920 --> 00:00:23,400
+Ask why your page isn't converting
+
+7
+00:00:24,340 --> 00:00:27,544
+Every skill checks your product and audience first
+
+8
+00:00:28,760 --> 00:00:31,993
+Add it to your project. Save this for launch.
+
+9
+00:00:33,510 --> 00:00:38,322
+Setup steps + AI prompt: free on vyblyst.com
+
+10
+00:00:39,260 --> 00:00:42,185
+Comment MARKETINGSKI for the page · vyblyst.com
+

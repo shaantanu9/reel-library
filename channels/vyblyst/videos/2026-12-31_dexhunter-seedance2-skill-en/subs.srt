@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,197
+Still guessing your Seedance video prompts?
+
+2
+00:00:02,570 --> 00:00:05,297
+You hit generate, and the video ignores your idea
+
+3
+00:00:05,990 --> 00:00:10,565
+seedance2-skill: your AI agent learns to write Seedance prompts
+
+4
+00:00:10,740 --> 00:00:15,257
+Few know it yet: 4,700+ stars, MIT licensed
+
+5
+00:00:15,500 --> 00:00:17,798
+First: @ syntax links your reference files
+
+6
+00:00:18,580 --> 00:00:20,828
+Then: camera language for the shot you want
+
+7
+00:00:21,670 --> 00:00:25,888
+And: ready-made templates for ads, dramas, MVs, lessons
+
+8
+00:00:26,090 --> 00:00:28,871
+The repo: English and Chinese versions
+
+9
+00:00:29,180 --> 00:00:32,922
+One command installs it. Save for your next video
+
+10
+00:00:33,930 --> 00:00:36,834
+Comment SEEDANCE2SKI for the page. vyblyst.com
+

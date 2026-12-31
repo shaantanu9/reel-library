@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,429
+Teach your AI agent scroll animation
+
+2
+00:00:02,570 --> 00:00:05,659
+You ask for a scroll effect. Your AI starts guessing.
+
+3
+00:00:06,990 --> 00:00:11,099
+gsap-scrolltrigger: a text file that teaches your AI ScrollTrigger
+
+4
+00:00:11,740 --> 00:00:15,810
+Its repo: 20,000+ stars, MIT licensed
+
+5
+00:00:16,160 --> 00:00:20,489
+Cards animate together as they scroll into view
+
+6
+00:00:20,920 --> 00:00:24,049
+Pin a section while visitors keep scrolling
+
+7
+00:00:25,340 --> 00:00:29,162
+Scrub: your visitor's scroll drives the motion
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,768
+Comment GSAPSCROLLTR for the page · vyblyst.com
+

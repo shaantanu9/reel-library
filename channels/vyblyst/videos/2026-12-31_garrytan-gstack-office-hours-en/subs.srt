@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,476
+This AI skill refuses to write code
+
+2
+00:00:02,900 --> 00:00:07,371
+You start building before asking who needs it
+
+3
+00:00:08,660 --> 00:00:13,037
+office-hours gives you a plan, not code
+
+4
+00:00:14,080 --> 00:00:17,856
+Open source, from a repo with 146K+ stars
+
+5
+00:00:18,500 --> 00:00:23,057
+Startup mode or Builder mode, based on your goal
+
+6
+00:00:23,250 --> 00:00:26,449
+2–3 approaches, and you approve before it moves on
+
+7
+00:00:27,670 --> 00:00:31,608
+Homework plus a dated kill-or-continue test
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,451
+Comment OFFICEHOURS for the page · vyblyst.com
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-googleworkspace-cli-gws-calendar-en",
+  "channel": "vyblyst",
+  "title": "gws-calendar skill for AI agents: Let your AI agent handle Google Calendar",
+  "language": "en",
+  "created": "2026-12-31T11:38:30+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-googleworkspace-cli-gws-calendar",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ff334ffe9910bbd505471438b1d8f614bc9aed7405ab14e98c8fbfd586deeaec",
+    "bytes": 10071477,
+    "duration_s": 33.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Scheduling or meetings: which wastes more time?\n\ngws-calendar is an agent skill that tells an AI coding agent how to manage Google Calendar through the gws command line tool. It's for developers and makers who want their agent to check agendas and create events.\n\nWhat it does\n• See what's next across all your calendars\n• Check who's busy before you pick a time\n• One line of text becomes a new event\n\nSetup in short\n1. Make sure the gws command line tool is installed, using the instructions in the googleworkspace/cli repo.\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-calendar\n3. Read ../gws-shared/SKILL.md for sign-in, global flags and security rules.\n4. If that shared file is missing, run: gws generate-skills\n\nComment GWSCALENDAR and I'll DM you the link and the full steps.\n\nhttps://github.com/googleworkspace/cli/tree/main/skills/gws-calendar\nMore: vyblyst.com\n\n#AIAgents #GoogleCalendar #OpenSource #DevTools #Automation"
+    },
+    "youtube": {
+      "title": "gws-calendar skill for AI agents: Let your AI agent handle Google Calendar",
+      "description": "gws-calendar is an agent skill that tells an AI coding agent how to manage Google Calendar through the gws command line tool. It's for developers and makers who want their agent to check agendas and create events.\n\nGet it: https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar\nOn VybLyst: https://vyblyst.com/saas/googleworkspace-cli\n\nWhat it does\n• See what's next across all your calendars\n• Check who's busy before you pick a time\n• One line of text becomes a new event\n\nHow to set it up\n1. Make sure the gws command line tool is installed, using the instructions in the googleworkspace/cli repo.\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-calendar\n3. Read ../gws-shared/SKILL.md for sign-in, global flags and security rules.\n4. If that shared file is missing, run: gws generate-skills\n5. Browse the calendar commands: gws calendar --help\n6. After signing in, see your upcoming events: gws calendar +agenda\n7. Before calling an API method, inspect its parameters with gws schema.\n\nYou know it worked when: It worked if gws calendar +agenda shows your upcoming events without a sign-in error.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gws-calendar agent skill so you can work with my Google Calendar. The skill is here: https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar\nFirst, check my operating system and whether the gws command is already installed. If it isn't, follow the official instructions in the googleworkspace/cli repo. Then add the skill with: npx skills add googleworkspace/cli --skill gws-calendar\nRead the shared gws-shared SKILL.md for sign-in and security rules. If it is missing, run gws generate-skills. Guide me through sign-in without asking me to paste secrets into this chat. Verify it works by running gws calendar +agenda. Explain each step briefly, and ask me before creating, changing or deleting anything in my calendar.\n\nGood to know\n• 32,985 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #GoogleCalendar #OpenSource",
+      "tags": "gws calendar skill, googleworkspace cli, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#GoogleCalendar",
+    "#OpenSource",
+    "#DevTools",
+    "#Automation"
+  ],
+  "alt_text": "Vertical video with captions about gws-calendar. It's a text file that teaches AI agents to run Google Calendar.",
+  "links": {
+    "source": "https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar",
+    "listing": "https://vyblyst.com/saas/googleworkspace-cli"
+  },
+  "engagement": {
+    "keyword": "GWSCALENDAR",
+    "pinned_comment": "Comment GWSCALENDAR for the link, or tell us: scheduling or meetings, which wastes more time?",
+    "dm_reply": "Thanks for commenting! Here's gws-calendar: https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar\nIt teaches your AI agent to work with Google Calendar.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

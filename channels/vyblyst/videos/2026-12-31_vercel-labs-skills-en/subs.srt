@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,712
+Stop re-typing instructions to your AI agent
+
+2
+00:00:02,900 --> 00:00:06,763
+You explain the same rules. Then again tomorrow.
+
+3
+00:00:07,660 --> 00:00:11,197
+skills: a package manager for AI agent instructions
+
+4
+00:00:11,410 --> 00:00:14,707
+Open source, MIT, 45,000+ stars
+
+5
+00:00:15,160 --> 00:00:18,697
+First: search for skills instead of writing everything
+
+6
+00:00:18,920 --> 00:00:21,655
+Then: restore project skills from one lock file
+
+7
+00:00:22,340 --> 00:00:24,908
+And try a skill without installing it
+
+8
+00:00:26,090 --> 00:00:30,012
+One npx command. Save this for later.
+
+9
+00:00:30,510 --> 00:00:35,438
+Setup steps + AI prompt: free on vyblyst.com
+
+10
+00:00:36,260 --> 00:00:38,487
+Comment SKILLS and I'll DM you the page
+

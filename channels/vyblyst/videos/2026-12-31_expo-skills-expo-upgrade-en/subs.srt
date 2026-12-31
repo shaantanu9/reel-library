@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,949
+Still upgrading Expo by hand?
+
+2
+00:00:02,240 --> 00:00:05,358
+You bump the SDK and your build breaks
+
+3
+00:00:05,990 --> 00:00:09,647
+expo-upgrade: an upgrade guide your AI agent reads
+
+4
+00:00:10,410 --> 00:00:14,499
+MIT licensed. Repo has 4,500+ stars
+
+5
+00:00:14,830 --> 00:00:18,359
+1. A clear path off expo-av
+
+6
+00:00:19,250 --> 00:00:22,737
+2. Run diagnostics and clear old caches
+
+7
+00:00:23,340 --> 00:00:28,139
+3. On SDK 55 or older? Skip 56
+
+8
+00:00:28,420 --> 00:00:31,037
+Comment EXPOUPGRADE for the page
+

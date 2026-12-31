@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,087
+Your coding agent can now use Chrome
+
+2
+00:00:02,900 --> 00:00:06,309
+You change code, then click around to check it
+
+3
+00:00:07,320 --> 00:00:11,165
+dev-browser: your agent checks its work in a real browser
+
+4
+00:00:12,410 --> 00:00:15,934
+Open source, MIT, 6,798 stars on GitHub
+
+5
+00:00:17,160 --> 00:00:20,686
+Your agent reads pages as a readable outline
+
+6
+00:00:21,250 --> 00:00:24,354
+Tabs stay open, so no starting over
+
+7
+00:00:25,340 --> 00:00:28,122
+It can connect to your open Chrome
+
+8
+00:00:29,760 --> 00:00:33,238
+One command on Mac or Linux. Save this
+
+9
+00:00:34,180 --> 00:00:39,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,930 --> 00:00:42,396
+Comment DEVBROWSER for the page · vyblyst.com
+

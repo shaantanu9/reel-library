@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-composiohq-composio-en",
+  "channel": "vyblyst",
+  "title": "Composio (open source): Connect your AI agent to 2000+ apps",
+  "language": "en",
+  "created": "2026-12-31T11:39:07+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-composiohq-composio",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "63463fa8ce357699a2c5f0132e7277be7578fac1f8caa3c5abb44e45fd2672d3",
+    "bytes": 11604577,
+    "duration_s": 37.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which app should your agent use first?\n\nComposio is an integration layer that gives AI agents app toolkits, authentication and per-user sessions. It's for developers building agents in TypeScript or Python.\n\nWhat it does\n• Fits your stack: TypeScript or Python\n• Claude or Cursor? Connect with one MCP link\n• It finds the right tool when needed\n\nSetup in short\n1. Check your version: the TypeScript SDK is tested on Node 22+, and the Python SDK supports Python 3.11+.\n2. Get a COMPOSIO_API_KEY from the Composio dashboard.\n3. Install for TypeScript: npm install @composio/core @composio/openai-agents @openai/agents\n4. Or install for Python: pip install composio composio-openai-agents openai-agents\n\nComment COMPOSIO and I'll DM you the link and the full steps.\n\nhttps://github.com/ComposioHQ/composio\nMore: vyblyst.com\n\n#AIAgents #OpenSource #MCP #TypeScript #Python"
+    },
+    "youtube": {
+      "title": "Composio (open source): Connect your AI agent to 2000+ apps",
+      "description": "Composio is an integration layer that gives AI agents app toolkits, authentication and per-user sessions. It's for developers building agents in TypeScript or Python.\n\nGet it: https://github.com/ComposioHQ/composio\nWebsite: https://docs.composio.dev\nOn VybLyst: https://vyblyst.com/saas/composio\n\nWhat it does\n• Fits your stack: TypeScript or Python\n• Claude or Cursor? Connect with one MCP link\n• It finds the right tool when needed\n\nHow to set it up\n1. Check your version: the TypeScript SDK is tested on Node 22+, and the Python SDK supports Python 3.11+.\n2. Get a COMPOSIO_API_KEY from the Composio dashboard.\n3. Install for TypeScript: npm install @composio/core @composio/openai-agents @openai/agents\n4. Or install for Python: pip install composio composio-openai-agents openai-agents\n5. Create a session for a user, get its tools and pass them to your agent, as shown in the README quickstart.\n6. Run the sample request: \"Summarize my emails from today\".\n7. Optional CLI: curl -fsSL https://composio.dev/install | sh, then open a new terminal and run composio login.\n\nYou know it worked when: It worked if the sample agent runs and returns an email summary, after you connect your email account if asked.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Composio from https://github.com/ComposioHQ/composio so my AI agent can use my apps. First check my OS and my Node or Python version (Node 22+ or Python 3.11+). Ask whether I want TypeScript or Python. For TypeScript use: npm install @composio/core @composio/openai-agents @openai/agents. For Python use: pip install composio composio-openai-agents openai-agents. Tell me where to get my COMPOSIO_API_KEY and any other key the example needs, and keep keys out of the code. Build the README quickstart example. Verify it works by running it and showing the output. Explain each step briefly.\n\nGood to know\n• 31,828 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: @composio/cli@0.6.10 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #OpenSource #MCP",
+      "tags": "composio, composio github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#OpenSource",
+    "#MCP",
+    "#TypeScript",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about Composio. Composio plugs your AI agent into over two thousand apps.",
+  "links": {
+    "source": "https://github.com/ComposioHQ/composio",
+    "homepage": "https://docs.composio.dev",
+    "listing": "https://vyblyst.com/saas/composio"
+  },
+  "engagement": {
+    "keyword": "COMPOSIO",
+    "pinned_comment": "Comment COMPOSIO for the link, and tell me in one word: which app should your agent use first?",
+    "dm_reply": "Thanks! Here's Composio: https://github.com/ComposioHQ/composio\nIt connects your AI agent to 2000+ apps and handles authentication.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

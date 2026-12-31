@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,392
+Teach your AI native app navigation
+
+2
+00:00:02,570 --> 00:00:05,404
+You ask for a popup. AI hand-builds one.
+
+3
+00:00:06,660 --> 00:00:11,287
+Meet expo-router: a skill that teaches your AI native navigation
+
+4
+00:00:11,410 --> 00:00:15,610
+Its repo: open source, 4,500+ stars
+
+5
+00:00:16,160 --> 00:00:19,504
+1. A search bar right in the header
+
+6
+00:00:20,920 --> 00:00:24,331
+2. Native modals over custom-built ones
+
+7
+00:00:24,670 --> 00:00:28,220
+3. Links with previews and long-press menus
+
+8
+00:00:28,420 --> 00:00:30,906
+Comment EXPOROUTER and I'll DM you the page
+

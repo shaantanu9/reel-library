@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-trailofbits-skills-audit-context-building-en",
+  "channel": "vyblyst",
+  "title": "Trail of Bits audit-context-building skill for AI agents: Understand the code before you hunt bugs",
+  "language": "en",
+  "created": "2026-12-31T11:38:52+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-trailofbits-skills-audit-context-building",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ec7e641512f9a7a6492bc77caeac52b9351c3bb4a47a9e5704bc578f93783c1c",
+    "bytes": 11395049,
+    "duration_s": 34.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you audit unfamiliar code: yes or no?\n\naudit-context-building is an agent skill that helps an AI coding agent understand a codebase before anyone looks for bugs. It is for people starting an audit, threat model or architecture review on unfamiliar code.\n\nWhat it does\n• One subagent per function keeps your main chat lean\n• You get a dossier: cross-function rules and open questions\n• It flags assumptions that nothing enforces\n\nSetup in short\n1. Open your project in your AI coding agent's environment.\n2. In a terminal, run: npx skills add trailofbits/skills --skill audit-context-building\n3. Start your agent in the codebase you want to understand.\n4. For a codebase or several functions, run /audit-context-building:audit-context. If the command is missing, check the plugin folder in the repo, since a skill-only install may not include it.\n\nComment AUDITCONTEXT and I'll DM you the link and the full steps.\n\nhttps://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building\nMore: vyblyst.com\n\n#AgentSkills #CodeAudit #AppSec #AIAgents #OpenSource"
+    },
+    "youtube": {
+      "title": "Trail of Bits audit-context-building skill for AI agents: Understand the code before you hunt bugs",
+      "description": "audit-context-building is an agent skill that helps an AI coding agent understand a codebase before anyone looks for bugs. It is for people starting an audit, threat model or architecture review on unfamiliar code.\n\nGet it: https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building\nOn VybLyst: https://vyblyst.com/saas/trailofbits-skills\n\nWhat it does\n• One subagent per function keeps your main chat lean\n• You get a dossier: cross-function rules and open questions\n• It flags assumptions that nothing enforces\n\nHow to set it up\n1. Open your project in your AI coding agent's environment.\n2. In a terminal, run: npx skills add trailofbits/skills --skill audit-context-building\n3. Start your agent in the codebase you want to understand.\n4. For a codebase or several functions, run /audit-context-building:audit-context. If the command is missing, check the plugin folder in the repo, since a skill-only install may not include it.\n5. For a single function, ask the agent to dispatch audit-context-building:function-analyzer on it.\n6. Read audit-context/DOSSIER.md, then the files in audit-context/functions/ when you need detail.\n7. Check assumptions marked 'nothing found' and the open questions before you start hunting bugs.\n\nYou know it worked when: It worked if you see audit-context/DOSSIER.md and per-function files under audit-context/functions/.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the audit-context-building agent skill from https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building. First check my OS and which coding agent I use. Then install it with: npx skills add trailofbits/skills --skill audit-context-building. Read the installed instructions and tell me whether the /audit-context-building:audit-context command and the function-analyzer agent are available. If they are not, check the plugin folder in the repo and tell me what is missing. Verify it works by analyzing a small part of my code and showing me the files written under audit-context/. Do not hunt for bugs or suggest fixes yet. Explain each step briefly.\n\nGood to know\n• 9,237 stars on GitHub on 2026-12-31 (the whole repo)\n• License: CC-BY-SA-4.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AgentSkills #CodeAudit #AppSec",
+      "tags": "audit context building skill, trailofbits skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AgentSkills",
+    "#CodeAudit",
+    "#AppSec",
+    "#AIAgents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about audit-context-building. It builds understanding, not verdicts.",
+  "links": {
+    "source": "https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building",
+    "listing": "https://vyblyst.com/saas/trailofbits-skills"
+  },
+  "engagement": {
+    "keyword": "AUDITCONTEXT",
+    "pinned_comment": "Comment AUDITCONTEXT for the link. Quick one: do you audit unfamiliar code, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building\nIt maps what your code assumes before bug hunting starts.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

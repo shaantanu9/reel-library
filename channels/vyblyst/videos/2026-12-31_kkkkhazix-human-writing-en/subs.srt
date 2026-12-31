@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,394
+AI Chinese reads like nobody wrote it
+
+2
+00:00:02,900 --> 00:00:06,483
+Your AI draft flows, but nobody is speaking
+
+3
+00:00:06,990 --> 00:00:11,171
+human-writing: AI Chinese that sounds like one specific person
+
+4
+00:00:11,410 --> 00:00:15,284
+Still early: 5,000+ stars, MIT, updated November
+
+5
+00:00:15,500 --> 00:00:18,442
+Send your agent the link. It installs the skill.
+
+6
+00:00:19,580 --> 00:00:23,233
+A final pass cuts repetition and AI phrasing
+
+7
+00:00:23,670 --> 00:00:27,465
+It researches or asks. No invented experiences.
+
+8
+00:00:27,760 --> 00:00:28,484
+Here it is on GitHub
+
+9
+00:00:29,180 --> 00:00:32,513
+Get it from GitHub Releases. Save this for later.
+
+10
+00:00:33,260 --> 00:00:38,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,020 --> 00:00:41,775
+Comment HUMANWRITING for the page · vyblyst.com
+

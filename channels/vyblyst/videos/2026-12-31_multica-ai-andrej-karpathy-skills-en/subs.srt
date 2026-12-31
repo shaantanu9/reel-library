@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,880
+Claude Code overcomplicating your code?
+
+2
+00:00:02,240 --> 00:00:05,389
+You ask for a small fix, get a bloated rewrite
+
+3
+00:00:06,660 --> 00:00:11,032
+andrej-karpathy-skills: one file that says think before coding
+
+4
+00:00:11,410 --> 00:00:14,349
+Over 240K stars on GitHub
+
+5
+00:00:15,160 --> 00:00:18,277
+Claude is told to ask, not guess
+
+6
+00:00:19,250 --> 00:00:22,738
+Changes only what you asked for
+
+7
+00:00:23,340 --> 00:00:26,286
+200 lines could be 50? Rewrite it.
+
+8
+00:00:27,760 --> 00:00:31,178
+Claude Code plugin. Save this for your next project
+
+9
+00:00:32,510 --> 00:00:35,399
+Comment ANDREJKARPAT for the page · vyblyst.com
+

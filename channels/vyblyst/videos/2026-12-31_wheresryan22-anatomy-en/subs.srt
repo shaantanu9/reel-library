@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,699
+Claude explains ideas by building machines
+
+2
+00:00:02,900 --> 00:00:05,866
+Boxes and arrows, and eyes still glaze over
+
+3
+00:00:06,660 --> 00:00:10,459
+Anatomy turns a cache key into a lock
+
+4
+00:00:11,410 --> 00:00:15,022
+Free, open source, 33,000+ GitHub stars
+
+5
+00:00:15,160 --> 00:00:18,452
+You keep the source: HTML, SVG or React
+
+6
+00:00:18,580 --> 00:00:21,351
+It checks its own work, joint by joint
+
+7
+00:00:23,000 --> 00:00:25,825
+The machine moves under your pointer
+
+8
+00:00:27,090 --> 00:00:30,098
+A rocket engine that comes apart
+
+9
+00:00:30,840 --> 00:00:34,047
+One command installs it. Save this.
+
+10
+00:00:34,600 --> 00:00:39,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,350 --> 00:00:42,825
+Comment ANATOMY and I'll DM the page
+

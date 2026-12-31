@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-algorithmic-art-en",
+  "channel": "vyblyst",
+  "title": "Anthropic algorithmic-art skill for AI agents: Your coding agent can make generative art",
+  "language": "en",
+  "created": "2026-12-31T11:37:11+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-algorithmic-art",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2047fc8a6e38ae392e4bd3486bf3c06ea78a080361da47f321fb496a69f233a4",
+    "bytes": 13807004,
+    "duration_s": 37.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Particles, waves, or trees: which one?\n\nalgorithmic-art is an agent skill that guides an AI coding agent to create generative art with p5.js and seeded randomness. It is for developers and makers who want to explore art through code.\n\nWhat it does\n• It writes an art philosophy to guide the code\n• P5.js art with controls to tweak it\n• Seeds help you bring favorites back\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill algorithmic-art\n3. Open your coding agent in that project.\n4. Ask it to use algorithmic-art, for example to create a flow field or particle system.\n\nComment ALGORITHMICA and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/algorithmic-art\nMore: vyblyst.com\n\n#generativeart #creativecoding #p5js #aiagents #agentskills"
+    },
+    "youtube": {
+      "title": "Anthropic algorithmic-art skill for AI agents: Your coding agent can make generative art",
+      "description": "algorithmic-art is an agent skill that guides an AI coding agent to create generative art with p5.js and seeded randomness. It is for developers and makers who want to explore art through code.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/algorithmic-art\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• It writes an art philosophy to guide the code\n• P5.js art with controls to tweak it\n• Seeds help you bring favorites back\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill algorithmic-art\n3. Open your coding agent in that project.\n4. Ask it to use algorithmic-art, for example to create a flow field or particle system.\n5. Let it write the algorithmic philosophy (.md file) first.\n6. Let it build the p5.js art (.html and .js files).\n7. Open the HTML file in your browser, then try the seed and parameter controls.\n\nYou know it worked when: The HTML file shows your artwork in the browser, and returning to the same seed with the same settings brings back the same image.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the algorithmic-art agent skill for me from https://github.com/anthropics/skills/tree/main/skills/algorithmic-art. First, check my OS and whether npx works. Then install it with: npx skills add anthropics/skills --skill algorithmic-art. Read the installed skill instructions and follow them to create one original flow field artwork: write the algorithmic philosophy first, then build the p5.js viewer using the skill's template. Do not copy any existing artist's work. Verify it works by opening the HTML file, checking that the art renders and that the same seed recreates the same image. Explain each step briefly.\n\nGood to know\n• 213,827 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#generativeart #creativecoding #p5js",
+      "tags": "algorithmic art skill, anthropics skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#generativeart",
+    "#creativecoding",
+    "#p5js",
+    "#aiagents",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about algorithmic-art. Same seed, same artwork.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "ALGORITHMICA",
+    "pinned_comment": "Comment ALGORITHMICA for the link, and tell me: particles, waves, or trees?",
+    "dm_reply": "Thanks! Here it is: https://github.com/anthropics/skills/tree/main/skills/algorithmic-art\nIt guides your agent to make seeded p5.js art you can tweak.\nMore: vyblyst.com\nHave your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

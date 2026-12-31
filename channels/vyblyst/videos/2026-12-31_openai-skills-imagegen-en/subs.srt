@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,440
+Your coding agent can make the images too
+
+2
+00:00:03,240 --> 00:00:06,683
+Page built. Hero image? Still an empty box.
+
+3
+00:00:07,990 --> 00:00:12,860
+imagegen knows when to generate pictures, and when not to
+
+4
+00:00:13,410 --> 00:00:17,094
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:21,573
+Ask for variants, get a separate generation for each
+
+6
+00:00:22,580 --> 00:00:26,369
+Swap backgrounds, remove objects, make transparent cutouts
+
+7
+00:00:27,000 --> 00:00:31,200
+Default Codex mode needs no OpenAI API key
+
+8
+00:00:31,420 --> 00:00:36,198
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,380
+Comment IMAGEGEN for the page · vyblyst.com
+

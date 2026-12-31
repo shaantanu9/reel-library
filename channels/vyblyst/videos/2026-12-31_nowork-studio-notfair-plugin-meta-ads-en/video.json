@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-nowork-studio-notfair-plugin-meta-ads-en",
+  "channel": "vyblyst",
+  "title": "meta-ads skill for AI agents: ROAS dropping? Let your coding agent diagnose it",
+  "language": "en",
+  "created": "2026-12-31T11:38:33+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-nowork-studio-notfair-plugin-meta-ads",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8af022bac54d4904187be42f027fba244acc64865563dae296609ce3415338ab",
+    "bytes": 11241200,
+    "duration_s": 35.17,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which ad metric stresses you most?\n\nmeta-ads is an agent skill for managing and diagnosing Meta (Facebook and Instagram) ads, from the nowork-studio/notfair-plugin repo. It is for people who run ads and use an AI coding agent.\n\nWhat it does\n• Help with campaigns, ad sets, ads and budgets\n• Dig into ROAS, CPM, frequency and learning phase\n• The big one: creative fatigue and audience overlap\n\nSetup in short\n1. Open your terminal in the project where you use your AI coding agent.\n2. Run: npx skills add nowork-studio/notfair-plugin --skill meta-ads\n3. Open your AI coding agent and ask it to use the meta-ads skill.\n4. Have it confirm it can read meta-ads/manage/WORKFLOW.md, the workflow the skill depends on.\n\nComment METAADS and I'll DM you the link and the full steps.\n\nhttps://github.com/nowork-studio/notfair-plugin/tree/main/skills/meta-ads\nMore: vyblyst.com\n\n#MetaAds #FacebookAds #InstagramAds #ClaudeCode #AIAgents"
+    },
+    "youtube": {
+      "title": "meta-ads skill for AI agents: ROAS dropping? Let your coding agent diagnose it",
+      "description": "meta-ads is an agent skill for managing and diagnosing Meta (Facebook and Instagram) ads, from the nowork-studio/notfair-plugin repo. It is for people who run ads and use an AI coding agent.\n\nGet it: https://github.com/nowork-studio/notfair-plugin/tree/main/skills/meta-ads\nOn VybLyst: https://vyblyst.com/saas/notfair-plugin\n\nWhat it does\n• Help with campaigns, ad sets, ads and budgets\n• Dig into ROAS, CPM, frequency and learning phase\n• The big one: creative fatigue and audience overlap\n\nHow to set it up\n1. Open your terminal in the project where you use your AI coding agent.\n2. Run: npx skills add nowork-studio/notfair-plugin --skill meta-ads\n3. Open your AI coding agent and ask it to use the meta-ads skill.\n4. Have it confirm it can read meta-ads/manage/WORKFLOW.md, the workflow the skill depends on.\n5. If it reports a packaging error, stop and check the repo. Don't swap in a similarly named skill.\n6. Ask about your ROAS, creative fatigue or audience overlap, and follow the workflow.\n\nYou know it worked when: Your agent loads meta-ads, reads WORKFLOW.md without a packaging error, and follows it when you ask about your ads.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the meta-ads agent skill from https://github.com/nowork-studio/notfair-plugin/tree/main/skills/meta-ads. First, check my operating system and whether npx is available. Then install it with: npx skills add nowork-studio/notfair-plugin --skill meta-ads. Verify it works by confirming the skill loads and that you can read its canonical workflow file, meta-ads/manage/WORKFLOW.md, completely. If you can't read it, stop and report the packaging error. Don't use a similarly named skill instead. Tell me what account access the workflow needs before connecting anything, and ask me before changing any campaign or budget. Explain each step briefly. Once it works, help me diagnose my ROAS, creative fatigue and audience overlap.\n\nGood to know\n• 4,464 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#MetaAds #FacebookAds #InstagramAds",
+      "tags": "meta ads skill, notfair-plugin github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#MetaAds",
+    "#FacebookAds",
+    "#InstagramAds",
+    "#ClaudeCode",
+    "#AIAgents"
+  ],
+  "alt_text": "Vertical video with captions about meta-ads. Your coding agent can diagnose your Facebook and Instagram ads.",
+  "links": {
+    "source": "https://github.com/nowork-studio/notfair-plugin/tree/main/skills/meta-ads",
+    "listing": "https://vyblyst.com/saas/notfair-plugin"
+  },
+  "engagement": {
+    "keyword": "METAADS",
+    "pinned_comment": "Comment METAADS for the link, and tell me: which ad metric stresses you most?",
+    "dm_reply": "Thanks for commenting! Here's the meta-ads skill: https://github.com/nowork-studio/notfair-plugin/tree/main/skills/meta-ads\nIt helps your AI agent diagnose ROAS, creative fatigue and audience overlap.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

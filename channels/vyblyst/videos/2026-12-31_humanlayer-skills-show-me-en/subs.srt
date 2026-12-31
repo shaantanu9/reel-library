@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,469
+Drowning in your AI agent's text walls?
+
+2
+00:00:02,900 --> 00:00:06,610
+You ask how code works and get paragraphs you reread
+
+3
+00:00:07,660 --> 00:00:11,823
+show-me makes your agent draw the answer, not write essays
+
+4
+00:00:13,080 --> 00:00:17,306
+Free, MIT licensed, repo has 6,100+ stars
+
+5
+00:00:17,500 --> 00:00:20,732
+See what runs in what order as a call tree
+
+6
+00:00:22,250 --> 00:00:25,776
+Changes as diffs: spot what's added or removed
+
+7
+00:00:27,000 --> 00:00:31,084
+Dense idea? It builds an HTML page and opens it
+
+8
+00:00:32,420 --> 00:00:37,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,180 --> 00:00:40,366
+Comment SHOWME and I'll DM you the page
+

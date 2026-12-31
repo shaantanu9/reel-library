@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,908
+Vague prompts give you vague screens
+
+2
+00:00:02,570 --> 00:00:06,221
+You type "make me a login page"... so generic
+
+3
+00:00:07,660 --> 00:00:11,991
+enhance-prompt: rough idea → design brief for Stitch
+
+4
+00:00:12,740 --> 00:00:17,114
+Open source. Its repo has 19K+ stars
+
+5
+00:00:17,830 --> 00:00:22,052
+"button" → primary call-to-action button
+
+6
+00:00:22,250 --> 00:00:26,704
+Numbered sections: see the layout before generating
+
+7
+00:00:27,670 --> 00:00:31,511
+Have a DESIGN.md? Your colors and fonts go in
+
+8
+00:00:33,420 --> 00:00:38,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:39,180 --> 00:00:41,895
+Comment ENHANCEPROMP for the page · vyblyst.com
+

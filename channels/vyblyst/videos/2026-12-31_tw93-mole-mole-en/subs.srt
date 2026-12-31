@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,287
+Never let AI delete your files blind
+
+2
+00:00:02,900 --> 00:00:06,183
+Disk full, but letting AI delete things feels risky
+
+3
+00:00:06,990 --> 00:00:11,131
+Meet mole: preview first, delete later
+
+4
+00:00:11,740 --> 00:00:15,846
+Its repo: 79,000+ stars, open source
+
+5
+00:00:16,160 --> 00:00:19,235
+First, find what's eating your disk
+
+6
+00:00:20,250 --> 00:00:22,633
+Then rank cleanup by regret, not size
+
+7
+00:00:23,340 --> 00:00:27,328
+See what's deleted forever and what goes to Trash
+
+8
+00:00:28,420 --> 00:00:33,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:34,180 --> 00:00:36,295
+Comment MOLE and I'll DM you the page
+

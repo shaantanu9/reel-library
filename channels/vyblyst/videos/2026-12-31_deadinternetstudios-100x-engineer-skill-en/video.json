@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-deadinternetstudios-100x-engineer-skill-en",
+  "channel": "vyblyst",
+  "title": "100x ENGINEER SKILL for Claude Code: Your agent says it works. Did anyone check?",
+  "language": "en",
+  "created": "2026-12-31T11:39:03+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-deadinternetstudios-100x-engineer-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f04c6e186ff9d2615765bfbeb75abfd5128a30bba46a1e7ffae775ed6b0d9b4a",
+    "bytes": 15957718,
+    "duration_s": 42.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What's still unfinished: app, site or bot?\n\n100x ENGINEER SKILL is an open-source skill and CLI that helps your coding agent finish and check the app you started. It's for developers and makers using Claude Code, Codex and other agents that load SKILL.md files.\n\nWhat it does\n• Agent says it's fixed? This runs the check\n• Half-built app? It builds the missing pieces\n• Your rules become checks: one booking per slot\n\nSetup in short\n1. Make sure you have Node 22+, Git and an agent that loads SKILL.md files.\n2. Open the repo and follow the pinned install guide. Check the release's SHA-256 and stop on any error.\n3. Run `100x install`, or `100x install --also claude` for Claude Code.\n4. Run `100x doctor` to check the files.\n\nComment 100XENGINEER and I'll DM you the link and the full steps.\n\nhttps://github.com/DeadInternetStudios/100x-engineer-skill\nMore: vyblyst.com\n\n#coding #aiagents #claudecode #codex #opensource"
+    },
+    "youtube": {
+      "title": "100x ENGINEER SKILL for Claude Code: Your agent says it works. Did anyone check?",
+      "description": "100x ENGINEER SKILL is an open-source skill and CLI that helps your coding agent finish and check the app you started. It's for developers and makers using Claude Code, Codex and other agents that load SKILL.md files.\n\nGet it: https://github.com/DeadInternetStudios/100x-engineer-skill\nOn VybLyst: https://vyblyst.com/saas/100x-engineer-skill\n\nWhat it does\n• Agent says it's fixed? This runs the check\n• Half-built app? It builds the missing pieces\n• Your rules become checks: one booking per slot\n\nHow to set it up\n1. Make sure you have Node 22+, Git and an agent that loads SKILL.md files.\n2. Open the repo and follow the pinned install guide. Check the release's SHA-256 and stop on any error.\n3. Run `100x install`, or `100x install --also claude` for Claude Code.\n4. Run `100x doctor` to check the files.\n5. Start a new agent session.\n6. Send `/100x-setup` in Claude Code or `$100x-setup` in Codex, on its own.\n7. Choose who builds and who reviews, then check that your choices were saved.\n\nYou know it worked when: `100x doctor` passes, a new session finds the setup command, and your saved choices match what you picked.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up 100x ENGINEER SKILL from https://github.com/DeadInternetStudios/100x-engineer-skill. First check my OS, that I have Node 22+ and Git, and that my agent loads SKILL.md files. Read the README and follow its pinned install guide. Verify the release's SHA-256 and stop on any error. Then run `100x install` (use `100x install --also claude` if I use Claude Code). Explain what files it will create before running it. Verify it works by running `100x doctor`, then have me open a new session and send `/100x-setup` (or `$100x-setup` in Codex) on its own. Explain each step briefly.\n\nGood to know\n• 12,647 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.2.1 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#coding #aiagents #claudecode",
+      "tags": "100x engineer skill, 100x-engineer-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#coding",
+    "#aiagents",
+    "#claudecode",
+    "#codex",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about 100x ENGINEER SKILL. Your agent says it's fixed. This runs the check and shows you.",
+  "links": {
+    "source": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "listing": "https://vyblyst.com/saas/100x-engineer-skill"
+  },
+  "engagement": {
+    "keyword": "100XENGINEER",
+    "pinned_comment": "Comment 100XENGINEER for the link. What's unfinished: app, site or bot?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/DeadInternetStudios/100x-engineer-skill\nIt helps your coding agent finish your app and check the work.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

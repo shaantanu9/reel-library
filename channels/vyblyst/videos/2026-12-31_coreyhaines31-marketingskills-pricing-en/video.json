@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-coreyhaines31-marketingskills-pricing-en",
+  "channel": "vyblyst",
+  "title": "coreyhaines31 pricing skill for AI agents: Still guessing what to charge?",
+  "language": "en",
+  "created": "2026-12-31T11:38:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-coreyhaines31-marketingskills-pricing",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d9d6c4eff47d47452cd16e2d7bc0d1ae256ba3ad0883215775159761b4ffed93",
+    "bytes": 12412827,
+    "duration_s": 38.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "How do you charge: flat, seat, or usage?\n\nPricing is an agent skill, a text file of instructions your AI coding agent loads, from the coreyhaines31/marketingskills repo. It is for people deciding what to charge, how to package plans, or whether to raise prices.\n\nWhat it does\n• Choose what to charge for, like seats or usage.\n• Audit your page. Can AI agents read it?\n• Raise prices by testing new customers first.\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add coreyhaines31/marketingskills --skill pricing\n3. If you have product marketing notes, keep them in .agents/product-marketing.md so the skill reads them first.\n4. Open your AI coding agent and ask it to help with your pricing using the pricing skill.\n\nComment PRICING and I'll DM you the link and the full steps.\n\nhttps://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing\nMore: vyblyst.com\n\n#saas #pricing #indiehackers #aiagents #claudecode"
+    },
+    "youtube": {
+      "title": "coreyhaines31 pricing skill for AI agents: Still guessing what to charge?",
+      "description": "Pricing is an agent skill, a text file of instructions your AI coding agent loads, from the coreyhaines31/marketingskills repo. It is for people deciding what to charge, how to package plans, or whether to raise prices.\n\nGet it: https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing\nOn VybLyst: https://vyblyst.com/saas/marketingskills\n\nWhat it does\n• Choose what to charge for, like seats or usage.\n• Audit your page. Can AI agents read it?\n• Raise prices by testing new customers first.\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add coreyhaines31/marketingskills --skill pricing\n3. If you have product marketing notes, keep them in .agents/product-marketing.md so the skill reads them first.\n4. Open your AI coding agent and ask it to help with your pricing using the pricing skill.\n5. Answer its questions about your product, current pricing, target market and goals.\n6. Ask for a value metric, tiers and a starting price to test.\n\nYou know it worked when: It worked if your agent asks about your product, current pricing and target market before recommending a price.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the \"pricing\" agent skill from https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing. First, check my operating system and whether I can run npx. Then install it in this project with: npx skills add coreyhaines31/marketingskills --skill pricing. Verify it works by confirming the skill files are installed and that you can read its instructions. Next, check for .agents/product-marketing.md. Then use the skill to help me price my product: ask me about my product type, current pricing, target market, competitors and goals. Recommend a value metric, tiers and a price to test, with reasons. Explain each step briefly, and ask before changing any of my existing files.\n\nGood to know\n• 69,913 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#saas #pricing #indiehackers",
+      "tags": "pricing skill, marketingskills github, claude code marketing, claude code marketing skills, claude code copywriting, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#saas",
+    "#pricing",
+    "#indiehackers",
+    "#aiagents",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about pricing. Ultra-cheap prices can create false traction.",
+  "links": {
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+    "listing": "https://vyblyst.com/saas/marketingskills"
+  },
+  "engagement": {
+    "keyword": "PRICING",
+    "pinned_comment": "Comment PRICING for the link, and tell me: flat, seat, or usage?",
+    "dm_reply": "Thanks! Pricing skill: https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing\nWhy: it helps you price with reasons.\nSetup: npx skills add coreyhaines31/marketingskills --skill pricing\nPrompt: \"Use the pricing skill. Ask about my product, then suggest pricing.\"\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,895
+Still hand-building notebooks for every experiment?
+
+2
+00:00:02,570 --> 00:00:05,927
+Your old notebook makes no sense top to bottom
+
+3
+00:00:07,320 --> 00:00:12,462
+jupyter-notebook: AI builds from templates, not hand-written JSON
+
+4
+00:00:12,740 --> 00:00:16,241
+Its repo has 30,000+ GitHub stars
+
+5
+00:00:16,830 --> 00:00:19,934
+Rough notes or scripts become a structured notebook
+
+6
+00:00:20,580 --> 00:00:23,918
+Messy old notebooks get easier to skim and reproduce
+
+7
+00:00:24,670 --> 00:00:28,218
+Runs top to bottom when it can, or says so
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,696
+Comment JUPYTERNOTEB and I'll DM you
+

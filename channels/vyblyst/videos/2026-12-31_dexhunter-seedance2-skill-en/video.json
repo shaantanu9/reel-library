@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-dexhunter-seedance2-skill-en",
+  "channel": "vyblyst",
+  "title": "seedance2-skill for Claude Code: Still guessing your Seedance video prompts?",
+  "language": "en",
+  "created": "2026-12-31T11:39:38+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-dexhunter-seedance2-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a4b4dca5a5bf176807359579f048c51149fd8f12446228dbd5f8a0e8954b9bd8",
+    "bytes": 11932776,
+    "duration_s": 37.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you make: ads, drama, or MVs?\n\nseedance2-skill is a set of agent skills for writing video generation prompts for Jimeng Seedance 2.0, ByteDance's video model. It is for people who use Claude Code, Cursor, Cline or other compatible agents.\n\nWhat it does\n• @ syntax links your reference files\n• Camera language for the shot you want\n• Ready-made templates for ads, dramas, MVs, lessons\n\nSetup in short\n1. Open https://github.com/dexhunter/seedance2-skill.\n2. Quick route: run npx skills add dexhunter/seedance2-skill.\n3. Manual route (recommended by the README): clone or download the repository and open its folder in a terminal.\n4. Manual route: run mkdir -p ~/.claude/skills.\n\nComment SEEDANCE2SKI and I'll DM you the link and the full steps.\n\nhttps://github.com/dexhunter/seedance2-skill\nMore: vyblyst.com\n\n#seedance #seedance2 #aivideo #videoprompts #claudecode"
+    },
+    "youtube": {
+      "title": "seedance2-skill for Claude Code: Still guessing your Seedance video prompts?",
+      "description": "seedance2-skill is a set of agent skills for writing video generation prompts for Jimeng Seedance 2.0, ByteDance's video model. It is for people who use Claude Code, Cursor, Cline or other compatible agents.\n\nGet it: https://github.com/dexhunter/seedance2-skill\nWebsite: https://seedance2.help\nOn VybLyst: https://vyblyst.com/saas/seedance2-skill\n\nWhat it does\n• @ syntax links your reference files\n• Camera language for the shot you want\n• Ready-made templates for ads, dramas, MVs, lessons\n\nHow to set it up\n1. Open https://github.com/dexhunter/seedance2-skill.\n2. Quick route: run npx skills add dexhunter/seedance2-skill.\n3. Manual route (recommended by the README): clone or download the repository and open its folder in a terminal.\n4. Manual route: run mkdir -p ~/.claude/skills.\n5. For English, run cp SKILL.md ~/.claude/skills/seedance-prompt-en.md.\n6. For Chinese, run cp zh/SKILL.md ~/.claude/skills/seedance-prompt-zh.md.\n7. Ask your AI agent to help you write a Seedance 2.0 video prompt.\n\nYou know it worked when: Your agent detects the skill and uses it when you ask for a Seedance 2.0 video prompt.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the seedance2-skill from https://github.com/dexhunter/seedance2-skill. First, check my OS and which AI agent I use. Read the README and the skill file before installing, and tell me what they do. Then install it with: npx skills add dexhunter/seedance2-skill. If that does not work for my setup, clone the repository and copy SKILL.md into my agent's skills folder, following the README. Ask before overwriting any file. Verify it works by confirming the skill is detected, then writing one sample Seedance 2.0 prompt for a short product ad. Explain each step briefly.\n\nGood to know\n• 4,731 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#seedance #seedance2 #aivideo",
+      "tags": "seedance2 skill, seedance2-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#seedance",
+    "#seedance2",
+    "#aivideo",
+    "#videoprompts",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about seedance2-skill. It teaches your AI agent to write Seedance video prompts.",
+  "links": {
+    "source": "https://github.com/dexhunter/seedance2-skill",
+    "homepage": "https://seedance2.help",
+    "listing": "https://vyblyst.com/saas/seedance2-skill"
+  },
+  "engagement": {
+    "keyword": "SEEDANCE2SKI",
+    "pinned_comment": "Comment SEEDANCE2SKI for the link, and tell us: ads, drama, or MVs?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/dexhunter/seedance2-skill\nIt helps your AI agent write better-structured Seedance 2.0 prompts.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

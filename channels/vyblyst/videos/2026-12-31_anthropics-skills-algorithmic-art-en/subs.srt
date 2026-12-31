@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,491
+Your coding agent can make generative art
+
+2
+00:00:02,900 --> 00:00:06,455
+Great random sketch. Refresh. Gone forever.
+
+3
+00:00:07,320 --> 00:00:11,773
+Meet algorithmic-art: same seed, same artwork
+
+4
+00:00:12,080 --> 00:00:15,389
+Its repo has 200,000+ stars on GitHub
+
+5
+00:00:16,160 --> 00:00:19,962
+First, it writes an art philosophy to guide the code
+
+6
+00:00:20,580 --> 00:00:23,777
+Then: p5.js art with controls to tweak it
+
+7
+00:00:25,000 --> 00:00:27,980
+And seeds help you bring favorites back
+
+8
+00:00:28,760 --> 00:00:33,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:34,510 --> 00:00:37,301
+Comment ALGORITHMICA for the page · vyblyst.com
+

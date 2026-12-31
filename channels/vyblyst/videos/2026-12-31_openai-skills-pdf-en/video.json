@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-pdf-en",
+  "channel": "vyblyst",
+  "title": "OpenAI pdf skill for AI agents: Make your AI look at the PDF it builds",
+  "language": "en",
+  "created": "2026-12-31T11:37:49+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-pdf",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "63e56352a1a89bbdac92b7fec341f4ec9a580dfa9313fb604171e0ab4a735ffd",
+    "bytes": 12915856,
+    "duration_s": 39.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever had an AI-made PDF with broken layout? YES or NO\n\npdf is an agent skill, a text file of instructions for an AI coding agent, for reading, creating and reviewing PDFs. It is for people who need the layout to look right, not just the text.\n\nWhat it does\n• New PDFs built with code using reportlab\n• Quick text checks, not trusted for layout\n• It re-renders to check alignment, spacing, legibility\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill pdf\n2. Install the Python packages: uv pip install reportlab pdfplumber pypdf\n3. If uv is unavailable, run: python3 -m pip install reportlab pdfplumber pypdf\n4. Install Poppler. On macOS: brew install poppler\n\nComment PDF and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/pdf\nMore: vyblyst.com\n\n#AIagents #PDF #Python #DevTools #AgentSkills"
+    },
+    "youtube": {
+      "title": "OpenAI pdf skill for AI agents: Make your AI look at the PDF it builds",
+      "description": "pdf is an agent skill, a text file of instructions for an AI coding agent, for reading, creating and reviewing PDFs. It is for people who need the layout to look right, not just the text.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/pdf\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• New PDFs built with code using reportlab\n• Quick text checks, not trusted for layout\n• It re-renders to check alignment, spacing, legibility\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill pdf\n2. Install the Python packages: uv pip install reportlab pdfplumber pypdf\n3. If uv is unavailable, run: python3 -m pip install reportlab pdfplumber pypdf\n4. Install Poppler. On macOS: brew install poppler\n5. On Ubuntu or Debian: sudo apt-get install -y poppler-utils\n6. Ask your agent to create or review a PDF using the pdf skill.\n7. Have it render the pages to PNG and inspect them before you accept the file.\n\nYou know it worked when: A test PDF renders to PNG and your agent reports no clipped text, overlaps or unreadable characters.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the pdf agent skill for me. Source: https://github.com/openai/skills/tree/main/skills/.curated/pdf. First check my operating system and whether Python, uv and Poppler are already available. Install the skill with: npx skills add openai/skills --skill pdf. Then install reportlab, pdfplumber and pypdf with uv, or with python3 -m pip if uv is missing. Install Poppler using the right command for my OS, and ask me before anything that needs sudo. Verify it works by creating a one-page test PDF, rendering it to PNG with pdftoppm, and inspecting the image for clipped or overlapping text. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #PDF #Python",
+      "tags": "pdf skill, openai skills, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#PDF",
+    "#Python",
+    "#DevTools",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about pdf. It makes your AI look at the page, not just the code.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/pdf",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "PDF",
+    "pinned_comment": "Comment PDF for the link. Ever had a broken AI-made PDF: yes or no?",
+    "dm_reply": "Thanks! Here's the pdf skill: https://github.com/openai/skills/tree/main/skills/.curated/pdf\nIt has your agent render pages and check the layout before delivery.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

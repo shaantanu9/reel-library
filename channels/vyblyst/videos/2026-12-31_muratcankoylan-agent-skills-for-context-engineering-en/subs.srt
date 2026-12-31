@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,633
+Your coding agent can debug other agents
+
+2
+00:00:02,900 --> 00:00:05,810
+Agent breaks. Tweak prompt. Rerun. Hope.
+
+3
+00:00:06,660 --> 00:00:10,558
+Agent Skills for Context Engineering: debug runs, not just prompts
+
+4
+00:00:11,410 --> 00:00:15,358
+18,000+ stars · MIT · early to version 3
+
+5
+00:00:15,500 --> 00:00:18,791
+First: pick your blocker, open the matching skill
+
+6
+00:00:19,580 --> 00:00:23,422
+Then: replay offline. One missing passage changes the decision
+
+7
+00:00:24,000 --> 00:00:28,187
+And after a crash: check what already went out before retrying
+
+8
+00:00:29,420 --> 00:00:32,738
+Get the preview on GitHub. Save this for later
+
+9
+00:00:33,840 --> 00:00:38,768
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,600 --> 00:00:42,317
+Comment AGENTSKILLSF for the page · vyblyst.com
+

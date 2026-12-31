@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,075
+Your browser can run AI models
+
+2
+00:00:02,570 --> 00:00:06,204
+You want one AI feature. Suddenly: a Python server?
+
+3
+00:00:06,990 --> 00:00:10,922
+transformers-js skill: AI in JavaScript, no Python server
+
+4
+00:00:11,410 --> 00:00:15,469
+Open source, from a repo with 11,000+ GitHub stars
+
+5
+00:00:15,830 --> 00:00:19,667
+First: translate or analyze text in JavaScript
+
+6
+00:00:19,920 --> 00:00:23,373
+Then: sort images and detect objects inside them
+
+7
+00:00:24,340 --> 00:00:27,458
+And: speech to text, right in the browser
+
+8
+00:00:28,420 --> 00:00:31,081
+Comment TRANSFORMERS and I'll DM you the page
+

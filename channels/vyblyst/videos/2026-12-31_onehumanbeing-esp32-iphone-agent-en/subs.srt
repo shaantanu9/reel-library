@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:03,157
+A $7 board lets AI control your iPhone
+
+2
+00:00:03,570 --> 00:00:07,398
+You want AI on your iPhone, but most agents need a Mac
+
+3
+00:00:08,320 --> 00:00:12,323
+The board is your AI's eyes and hands
+
+4
+00:00:12,740 --> 00:00:16,882
+Open source with 6,600+ stars on GitHub
+
+5
+00:00:17,500 --> 00:00:19,133
+First: it works on Android too
+
+6
+00:00:19,920 --> 00:00:23,859
+Lightning iPhones can use Bluetooth (board powered separately)
+
+7
+00:00:24,000 --> 00:00:26,749
+Type a goal. No computer needed.
+
+8
+00:00:27,760 --> 00:00:28,909
+Here's what it looks like
+
+9
+00:00:29,840 --> 00:00:32,546
+Flash the board from your browser. Save this.
+
+10
+00:00:33,600 --> 00:00:38,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,350 --> 00:00:42,185
+Comment ESP32IPHONEA for the page · vyblyst.com
+

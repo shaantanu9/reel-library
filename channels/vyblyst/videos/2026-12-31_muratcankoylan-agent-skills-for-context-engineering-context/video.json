@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-muratcankoylan-agent-skills-for-context-engineering-context",
+  "channel": "vyblyst",
+  "title": "context-compression skill for AI agents: \"Tests green\" isn't a handoff",
+  "language": "en",
+  "created": "2026-12-31T11:39:04+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-muratcankoylan-agent-skills-for-context-engineering-context-compressio",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48f887bf17579dba22b71992cf5d4ae990d5aefb330e66194d946b5fe9b43186",
+    "bytes": 15661046,
+    "duration_s": 38.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has your agent ever forgotten a correction? YES or NO\n\ncontext-compression is an agent skill, a text file of instructions that helps an AI coding agent turn a long conversation into a useful checkpoint. It's for developers whose long sessions lose decisions, corrections or open risks.\n\nWhat it does\n• Summarize after finished work, not mid-task\n• Keep decisions and corrections across compactions\n• Mark unknowns, so agents check before retrying\n\nSetup in short\n1. Open a terminal in your project.\n2. Run: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill context-compression\n3. Open your AI coding agent and ask it to use the context-compression skill.\n4. Before compacting, ask for a checkpoint with the goal, scope, acceptance test and your corrections.\n\nComment CONTEXTCOMPR and I'll DM you the link and the full steps.\n\nhttps://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression\nMore: vyblyst.com\n\n#AIAgents #ContextEngineering #ClaudeCode #Cursor #DevTools"
+    },
+    "youtube": {
+      "title": "context-compression skill for AI agents: \"Tests green\" isn't a handoff",
+      "description": "context-compression is an agent skill, a text file of instructions that helps an AI coding agent turn a long conversation into a useful checkpoint. It's for developers whose long sessions lose decisions, corrections or open risks.\n\nGet it: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression\nOn VybLyst: https://vyblyst.com/saas/agent-skills-for-context-engineering\n\nWhat it does\n• Summarize after finished work, not mid-task\n• Keep decisions and corrections across compactions\n• Mark unknowns, so agents check before retrying\n\nHow to set it up\n1. Open a terminal in your project.\n2. Run: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill context-compression\n3. Open your AI coding agent and ask it to use the context-compression skill.\n4. Before compacting, ask for a checkpoint with the goal, scope, acceptance test and your corrections.\n5. Check that file changes, test results and unresolved actions are recorded with exact identifiers.\n6. Remove any credentials from the note.\n7. Give the note to a fresh session and ask what it would verify, repeat or still treat as unknown.\n\nYou know it worked when: A fresh session reads the checkpoint and correctly states your goal, your corrections and what still needs checking.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the context-compression agent skill from https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression. First check my operating system and which AI coding agent I use. Then install it with: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill context-compression. Explain each step briefly and ask before changing anything. Verify it works by using the skill to write a checkpoint of our current work, including the goal, scope, acceptance test, my corrections, file changes, check results and open risks. Exclude credentials. Then show me how to test that checkpoint in a fresh session by asking what it trusts, what it would repeat and what is still unknown.\n\nGood to know\n• 18,597 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ContextEngineering #ClaudeCode",
+      "tags": "context compression skill, agent-skills-for-context-engineering github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ContextEngineering",
+    "#ClaudeCode",
+    "#Cursor",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about context-compression. \"Tests green\" isn't a handoff.",
+  "links": {
+    "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression",
+    "listing": "https://vyblyst.com/saas/agent-skills-for-context-engineering"
+  },
+  "engagement": {
+    "keyword": "CONTEXTCOMPR",
+    "pinned_comment": "Comment CONTEXTCOMPR for the link. Has your agent ever forgotten a correction: yes or no?",
+    "dm_reply": "Thanks! Here's context-compression: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression\nIt helps your agent keep decisions and corrections when long chats get summarized.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

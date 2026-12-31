@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-zarazhangrui-follow-builders-en",
+  "channel": "vyblyst",
+  "title": "follow-builders skill for Claude Code: Follow AI builders, not influencers",
+  "language": "en",
+  "created": "2026-12-31T11:39:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-zarazhangrui-follow-builders",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4fa92d8a00580630a060294ee25db57a51c97bab787d77b76cc9036a2b010c78",
+    "bytes": 14613324,
+    "duration_s": 42.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where do you get AI news: X or podcasts?\n\nfollow-builders is an agent skill that delivers daily or weekly summaries of AI builders' X posts, AI podcasts and official AI company blogs. It is for people who use OpenClaw, Claude Code or a similar AI agent and want updates from people who build.\n\nWhat it does\n• Full articles from Anthropic Engineering and Claude blogs\n• New AI podcast episodes, already summarized\n• Key posts from 26 hand-picked AI builders\n\nSetup in short\n1. Have an AI agent ready, such as Claude Code or OpenClaw, and an internet connection.\n2. For Claude Code, run: git clone https://github.com/zarazhangrui/follow-builders.git ~/.claude/skills/follow-builders (for OpenClaw, clone into ~/skills/follow-builders).\n3. Install the script dependencies: cd ~/.claude/skills/follow-builders/scripts && npm install (adjust the path for OpenClaw).\n4. In your agent, say \"set up follow builders\" or invoke /follow-builders.\n\nComment FOLLOWBUILDE and I'll DM you the link and the full steps.\n\nhttps://github.com/zarazhangrui/follow-builders\nMore: vyblyst.com\n\n#AI #AIBuilders #ClaudeCode #OpenClaw #GitHub"
+    },
+    "youtube": {
+      "title": "follow-builders skill for Claude Code: Follow AI builders, not influencers",
+      "description": "follow-builders is an agent skill that delivers daily or weekly summaries of AI builders' X posts, AI podcasts and official AI company blogs. It is for people who use OpenClaw, Claude Code or a similar AI agent and want updates from people who build.\n\nGet it: https://github.com/zarazhangrui/follow-builders\nOn VybLyst: https://vyblyst.com/saas/follow-builders\n\nWhat it does\n• Full articles from Anthropic Engineering and Claude blogs\n• New AI podcast episodes, already summarized\n• Key posts from 26 hand-picked AI builders\n\nHow to set it up\n1. Have an AI agent ready, such as Claude Code or OpenClaw, and an internet connection.\n2. For Claude Code, run: git clone https://github.com/zarazhangrui/follow-builders.git ~/.claude/skills/follow-builders (for OpenClaw, clone into ~/skills/follow-builders).\n3. Install the script dependencies: cd ~/.claude/skills/follow-builders/scripts && npm install (adjust the path for OpenClaw).\n4. In your agent, say \"set up follow builders\" or invoke /follow-builders.\n5. Choose daily or weekly, the delivery time and your language.\n6. Choose delivery by Telegram, email or in-chat.\n7. Read your first digest, which arrives right after setup.\n\nYou know it worked when: Your first digest appears right after setup, with summaries and links to the original content.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up follow-builders from https://github.com/zarazhangrui/follow-builders, an agent skill that sends me AI builder digests. First, check my OS, which agent I use, and whether git and npm are available. For Claude Code, run: git clone https://github.com/zarazhangrui/follow-builders.git ~/.claude/skills/follow-builders and then cd ~/.claude/skills/follow-builders/scripts && npm install. For OpenClaw, use ~/skills/follow-builders instead. Then start setup with \"set up follow builders\" and ask me for frequency, time, language and delivery method. Verify it works by confirming my first digest arrives with links to original content. Explain each step briefly.\n\nGood to know\n• 7,363 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AI #AIBuilders #ClaudeCode",
+      "tags": "follow builders skill, follow-builders github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AI",
+    "#AIBuilders",
+    "#ClaudeCode",
+    "#OpenClaw",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about follow-builders. Follow builders, not influencers.",
+  "links": {
+    "source": "https://github.com/zarazhangrui/follow-builders",
+    "listing": "https://vyblyst.com/saas/follow-builders"
+  },
+  "engagement": {
+    "keyword": "FOLLOWBUILDE",
+    "pinned_comment": "Comment FOLLOWBUILDE for the link, and tell me: X or podcasts?",
+    "dm_reply": "Thanks! Here it is: https://github.com/zarazhangrui/follow-builders\nIt turns AI builders' posts, podcasts and blogs into one digest.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

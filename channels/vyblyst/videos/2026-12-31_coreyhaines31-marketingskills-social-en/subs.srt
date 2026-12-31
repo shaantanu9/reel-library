@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,244
+Shipped something cool, but can't write the post?
+
+2
+00:00:03,240 --> 00:00:06,455
+You finish the feature, open X, and stare at the empty box.
+
+3
+00:00:07,660 --> 00:00:11,427
+Meet social: an agent skill that turns your commits into post drafts.
+
+4
+00:00:12,080 --> 00:00:15,771
+Open source, from a repo with 69,000+ stars
+
+5
+00:00:16,160 --> 00:00:19,619
+First: threads, carousels, and short video scripts
+
+6
+00:00:20,250 --> 00:00:23,449
+Then: drafts that steer clear of AI-sounding lines
+
+7
+00:00:24,340 --> 00:00:28,972
+After you ship, it asks what changed, then drafts X and Reddit posts
+
+8
+00:00:30,090 --> 00:00:35,018
+Full setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,143
+Comment SOCIAL and I'll DM you the page
+

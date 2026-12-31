@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,194
+Your AI just got put on a PIP
+
+2
+00:00:03,240 --> 00:00:05,846
+Your agent fails twice, then says you fix it
+
+3
+00:00:06,990 --> 00:00:10,383
+Meet pua: a performance improvement plan for your AI
+
+4
+00:00:11,080 --> 00:00:14,550
+20,000+ GitHub stars, September release
+
+5
+00:00:15,160 --> 00:00:18,244
+Fails twice? It tries a different approach
+
+6
+00:00:18,920 --> 00:00:21,130
+Evidence first, then "done"
+
+7
+00:00:22,000 --> 00:00:24,627
+One bug fixed, then it hunts for more
+
+8
+00:00:26,420 --> 00:00:28,707
+A real case: a stubborn server bug
+
+9
+00:00:29,510 --> 00:00:32,893
+One command to install. Save this for later
+
+10
+00:00:34,600 --> 00:00:39,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,350 --> 00:00:42,809
+Comment PUA and I'll DM you the page
+

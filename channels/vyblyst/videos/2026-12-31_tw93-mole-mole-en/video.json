@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-tw93-mole-mole-en",
+  "channel": "vyblyst",
+  "title": "mole skill for AI agents: Never let AI delete your files blind",
+  "language": "en",
+  "created": "2026-12-31T11:39:02+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-tw93-mole-mole",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "311db9135279881ad7ef012a27828cff71ead1adb2601a5d89d32834a9d8abe3",
+    "bytes": 13029238,
+    "duration_s": 36.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Is your disk almost full? Yes or no?\n\nmole is an agent skill that guides an AI coding agent in using the Mole CLI to check disk usage, preview cleanup and read system health. It is for people on macOS, Windows or Linux who want to approve removals before they happen.\n\nWhat it does\n• Find what's eating your disk\n• Rank cleanup by regret, not size\n• See what's deleted forever and what goes to Trash\n\nSetup in short\n1. Install the skill: npx skills add tw93/Mole --skill mole\n2. Ask your agent to run mo --version to identify your edition.\n3. If mo is missing, let the agent offer the install command for your OS, and agree only if you want it.\n4. Ask: \"What is using my disk?\"\n\nComment MOLE and I'll DM you the link and the full steps.\n\nhttps://github.com/tw93/Mole/tree/main/skills/mole\nMore: vyblyst.com\n\n#opensource #github #aiagents #agentskills #devtools"
+    },
+    "youtube": {
+      "title": "mole skill for AI agents: Never let AI delete your files blind",
+      "description": "mole is an agent skill that guides an AI coding agent in using the Mole CLI to check disk usage, preview cleanup and read system health. It is for people on macOS, Windows or Linux who want to approve removals before they happen.\n\nGet it: https://github.com/tw93/Mole/tree/main/skills/mole\nOn VybLyst: https://vyblyst.com/saas/mole\n\nWhat it does\n• Find what's eating your disk\n• Rank cleanup by regret, not size\n• See what's deleted forever and what goes to Trash\n\nHow to set it up\n1. Install the skill: npx skills add tw93/Mole --skill mole\n2. Ask your agent to run mo --version to identify your edition.\n3. If mo is missing, let the agent offer the install command for your OS, and agree only if you want it.\n4. Ask: \"What is using my disk?\"\n5. To free space, ask for a preview (mo clean --dry-run) and read what would be removed.\n6. Approve only after checking the preview.\n7. Run app uninstalls, interactive lists and admin steps yourself in your own terminal.\n\nYou know it worked when: mo --version names your OS, and your agent can summarise your disk usage without removing anything.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the mole agent skill from https://github.com/tw93/Mole/tree/main/skills/mole. First, check which OS I am on. Then install the skill with: npx skills add tw93/Mole --skill mole. Read the skill and the reference file for my OS. Run mo --version. If mo is missing, show me the install command from that reference and wait for my approval. Verify the setup by running a read-only disk check with mo analyze --json and summarising the result. Do not remove anything. If I later ask for cleanup, run a dry run first and wait for my consent. Never use sudo. Explain each step briefly.\n\nGood to know\n• 79,510 stars on GitHub on 2026-12-31 (the whole repo)\n• License: GPL-3.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #aiagents",
+      "tags": "mole skill, mole github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#aiagents",
+    "#agentskills",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about mole. Preview first, delete later.",
+  "links": {
+    "source": "https://github.com/tw93/Mole/tree/main/skills/mole",
+    "listing": "https://vyblyst.com/saas/mole"
+  },
+  "engagement": {
+    "keyword": "MOLE",
+    "pinned_comment": "Comment MOLE for the link, and tell me: is your disk almost full, yes or no?",
+    "dm_reply": "Thanks! Here's mole: https://github.com/tw93/Mole/tree/main/skills/mole\nIt has your AI preview cleanup and ask before removing anything.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

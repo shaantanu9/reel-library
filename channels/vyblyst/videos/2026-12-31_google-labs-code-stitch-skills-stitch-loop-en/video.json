@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-labs-code-stitch-skills-stitch-loop-en",
+  "channel": "vyblyst",
+  "title": "stitch-loop skill for AI agents: Your coding agent can write its next task",
+  "language": "en",
+  "created": "2026-12-31T11:38:26+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-labs-code-stitch-skills-stitch-loop",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f2bd3f4615a3fc47830f43cd009a9aa57abf03f4e4ee72820af6b269676ee941",
+    "bytes": 14234187,
+    "duration_s": 39.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you build first: portfolio, shop or blog?\n\nstitch-loop is an agent skill that has your AI coding agent build a website page by page with Stitch, passing the next task along in a file. It's for developers and makers who have access to the Stitch MCP Server.\n\nWhat it does\n• 1. Creates a page in Stitch and adds it to your site\n• 2. One design file, one visual style\n• 3. It writes the next task for the next run\n\nSetup in short\n1. Install the skill: npx skills add google-labs-code/stitch-skills --skill stitch-loop\n2. Give your coding agent access to the Stitch MCP Server.\n3. Create .stitch/SITE.md with your site vision, sitemap and roadmap.\n4. Create .stitch/DESIGN.md, using the design-md skill if needed.\n\nComment STITCHLOOP and I'll DM you the link and the full steps.\n\nhttps://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/stitch-loop\nMore: vyblyst.com\n\n#aiagents #webdev #opensource #vibecoding #frontend"
+    },
+    "youtube": {
+      "title": "stitch-loop skill for AI agents: Your coding agent can write its next task",
+      "description": "stitch-loop is an agent skill that has your AI coding agent build a website page by page with Stitch, passing the next task along in a file. It's for developers and makers who have access to the Stitch MCP Server.\n\nGet it: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/stitch-loop\nOn VybLyst: https://vyblyst.com/saas/stitch-skills\n\nWhat it does\n• 1. Creates a page in Stitch and adds it to your site\n• 2. One design file, one visual style\n• 3. It writes the next task for the next run\n\nHow to set it up\n1. Install the skill: npx skills add google-labs-code/stitch-skills --skill stitch-loop\n2. Give your coding agent access to the Stitch MCP Server.\n3. Create .stitch/SITE.md with your site vision, sitemap and roadmap.\n4. Create .stitch/DESIGN.md, using the design-md skill if needed.\n5. Write your first task in .stitch/next-prompt.md, with the page name, description, design system and page structure.\n6. Ask your agent to run the stitch-loop skill.\n7. Review the new page in site/public, then run the agent again for the next one.\n\nYou know it worked when: A new HTML page appears in site/public and .stitch/next-prompt.md contains the next page's task.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the stitch-loop agent skill from https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/stitch-loop. Check my OS and tools first. Install it with: npx skills add google-labs-code/stitch-skills --skill stitch-loop. Confirm I have access to the Stitch MCP Server, and tell me what to do if I don't. Ask me what website I want, then create .stitch/SITE.md, .stitch/DESIGN.md (use the design-md skill if needed) and .stitch/next-prompt.md. Run one loop iteration. Verify it works by checking that the new page is in site/public and next-prompt.md holds a new task. Explain each step briefly.\n\nGood to know\n• 19,202 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #webdev #opensource",
+      "tags": "stitch loop skill, stitch-skills github, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#webdev",
+    "#opensource",
+    "#vibecoding",
+    "#frontend"
+  ],
+  "alt_text": "Vertical video with captions about stitch-loop. Your agent passes itself a baton and builds your site.",
+  "links": {
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/stitch-loop",
+    "listing": "https://vyblyst.com/saas/stitch-skills"
+  },
+  "engagement": {
+    "keyword": "STITCHLOOP",
+    "pinned_comment": "Comment STITCHLOOP for the link. And tell me in one word: what would you build first?",
+    "dm_reply": "Thanks for commenting! Here's stitch-loop: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/stitch-loop\nWhy: your agent writes its own next page task.\nMore: vyblyst.com\nGot an open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

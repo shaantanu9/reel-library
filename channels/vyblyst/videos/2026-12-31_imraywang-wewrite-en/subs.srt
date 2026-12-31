@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,304
+One sentence drafts your WeChat article
+
+2
+00:00:02,570 --> 00:00:05,858
+Topic, sources, writing, then fighting the formatting
+
+3
+00:00:06,990 --> 00:00:11,876
+wewrite: an AI skill that won't invent your experiences
+
+4
+00:00:12,080 --> 00:00:16,308
+You're early: 3,900+ stars, MIT open source, July release
+
+5
+00:00:16,500 --> 00:00:19,760
+Preview it in 18 WeChat themes, with dark mode
+
+6
+00:00:20,250 --> 00:00:23,454
+Turn it into a Xiaohongshu post or Douyin script
+
+7
+00:00:24,340 --> 00:00:27,508
+Teach it your edits, so drafts sound like you
+
+8
+00:00:29,090 --> 00:00:32,891
+Ask your AI agent to install it. Save this
+
+9
+00:00:33,840 --> 00:00:36,161
+Comment WEWRITE and I'll DM you the page
+

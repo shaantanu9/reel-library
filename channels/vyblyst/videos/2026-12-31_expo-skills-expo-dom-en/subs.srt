@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,532
+Still rewriting web components for your phone app?
+
+2
+00:00:03,240 --> 00:00:07,129
+Perfect web chart library. Your native screen can't use it.
+
+3
+00:00:08,320 --> 00:00:12,715
+expo-dom: add 'use dom' and web code runs in a webview
+
+4
+00:00:13,740 --> 00:00:17,696
+Its repo: 4,500+ stars, MIT licence
+
+5
+00:00:18,160 --> 00:00:21,171
+1. Hot reload while you develop
+
+6
+00:00:21,580 --> 00:00:25,235
+2. Web code can trigger native actions
+
+7
+00:00:26,340 --> 00:00:30,250
+3. Use Recharts in your app, unmodified
+
+8
+00:00:30,420 --> 00:00:32,914
+Comment EXPODOM and I'll DM you the page
+

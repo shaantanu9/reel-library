@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-netlify-deploy-en",
+  "channel": "vyblyst",
+  "title": "OpenAI netlify-deploy skill for AI agents: Your AI agent can deploy to Netlify",
+  "language": "en",
+  "created": "2026-12-31T11:37:46+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-netlify-deploy",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e3efd89d98bd3a17d614c4267f076f2e27146e95073f05cb652bb1e6d0c79a31",
+    "bytes": 13556897,
+    "duration_s": 41.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Preview or production: which do you deploy first?\n\nnetlify-deploy is an agent skill, a set of instructions your AI coding agent loads to deploy web projects with the Netlify CLI. It's for developers and makers who want help with preview and production deploys.\n\nWhat it does\n• Checks your login and guides you if logged out\n• Spots your framework, suggests build settings\n• Existing site? Preview link first by default\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill netlify-deploy\n2. Open your web project folder in your AI coding agent and have your Netlify account ready.\n3. Ask the agent to deploy your site to Netlify.\n4. Check your login with npx netlify status. If you're logged out, run npx netlify login and finish in the browser.\n\nComment NETLIFYDEPLO and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy\nMore: vyblyst.com\n\n#netlify #aiagents #webdev #developers #codingtools"
+    },
+    "youtube": {
+      "title": "OpenAI netlify-deploy skill for AI agents: Your AI agent can deploy to Netlify",
+      "description": "netlify-deploy is an agent skill, a set of instructions your AI coding agent loads to deploy web projects with the Netlify CLI. It's for developers and makers who want help with preview and production deploys.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• Checks your login and guides you if logged out\n• Spots your framework, suggests build settings\n• Existing site? Preview link first by default\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill netlify-deploy\n2. Open your web project folder in your AI coding agent and have your Netlify account ready.\n3. Ask the agent to deploy your site to Netlify.\n4. Check your login with npx netlify status. If you're logged out, run npx netlify login and finish in the browser.\n5. If the project isn't linked, link it to an existing site with npx netlify link, or create one with npx netlify init.\n6. Install your project dependencies, for example with npm install.\n7. Make a preview deploy with npx netlify deploy and test the URL.\n8. When you're happy, go live with npx netlify deploy --prod.\n\nYou know it worked when: The CLI returns a deploy URL, and your site loads when you open it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me deploy the web project in this folder to Netlify using the netlify-deploy agent skill: https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy\nFirst, check my operating system and whether npx is available. Then install the skill with: npx skills add openai/skills --skill netlify-deploy\nCheck my login with npx netlify status, and guide me through npx netlify login if needed. Link my existing site or help me create one. Detect my framework, confirm the build command and publish directory with me, and install dependencies. Make a preview deploy first, and ask me before any production deploy. Never commit secrets to Git. Verify it works by giving me the deploy URL and having me open it. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#netlify #aiagents #webdev",
+      "tags": "netlify deploy skill, openai skills, claude code deploy, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#netlify",
+    "#aiagents",
+    "#webdev",
+    "#developers",
+    "#codingtools"
+  ],
+  "alt_text": "Vertical video with captions about netlify-deploy. It's a text file that teaches your coding agent to deploy to Netlify.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "NETLIFYDEPLO",
+    "pinned_comment": "Comment NETLIFYDEPLO for the link. And tell me: preview or production first?",
+    "dm_reply": "Thanks! Here's netlify-deploy: https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy\nIt guides your AI agent through Netlify preview and production deploys.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

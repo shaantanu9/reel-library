@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,235
+Your coding agent can review your UI
+
+2
+00:00:02,900 --> 00:00:06,033
+You finish a screen. What did you miss?
+
+3
+00:00:06,990 --> 00:00:11,694
+web-design-guidelines: your agent becomes a UI reviewer
+
+4
+00:00:12,080 --> 00:00:15,408
+Its repo has 36,000+ stars on GitHub
+
+5
+00:00:15,830 --> 00:00:19,467
+First: the rules come bundled with the skill
+
+6
+00:00:20,580 --> 00:00:24,001
+Then ask: "review my UI" or "check accessibility"
+
+7
+00:00:24,670 --> 00:00:27,855
+And findings point to the exact file and line
+
+8
+00:00:29,420 --> 00:00:32,210
+Comment WEBDESIGNGUI and I'll DM you the page
+

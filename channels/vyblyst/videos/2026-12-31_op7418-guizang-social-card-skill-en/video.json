@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-op7418-guizang-social-card-skill-en",
+  "channel": "vyblyst",
+  "title": "guizang-social-card-skill for Claude Code: Claude Code can design your carousels",
+  "language": "en",
+  "created": "2026-12-31T11:39:34+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-op7418-guizang-social-card-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5c3c67e5e7a598aaf7920c4ef7dd2fb9581d205f07fc48a05a14f3917df418a1",
+    "bytes": 12528690,
+    "duration_s": 33.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which style would you pick: Editorial or Swiss?\n\nIt is a Claude Code / Codex skill that turns articles, copy, screenshots and photos into Xiaohongshu carousels and WeChat cover pairs. It is for creators and makers who use an AI agent that can read files and run shell commands.\n\nWhat it does\n• 28 layouts, so you never start blank\n• A checker catches overflow and tiny text\n• Your video becomes a Live Photo card\n\nSetup in short\n1. Open an agent that can read and write files and run shell commands, such as Claude Code or Codex.\n2. Run: npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill\n3. Or, for Claude Code, run: git clone https://github.com/op7418/guizang-social-card-skill.git ~/.claude/skills/guizang-social-card-skill\n4. Check that the installed skill folder contains SKILL.md, assets/ and references/.\n\nComment GUIZANGSOCIA and I'll DM you the link and the full steps.\n\nhttps://github.com/op7418/guizang-social-card-skill\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AIAgents #OpenSource #ContentCreator"
+    },
+    "youtube": {
+      "title": "guizang-social-card-skill for Claude Code: Claude Code can design your carousels",
+      "description": "It is a Claude Code / Codex skill that turns articles, copy, screenshots and photos into Xiaohongshu carousels and WeChat cover pairs. It is for creators and makers who use an AI agent that can read files and run shell commands.\n\nGet it: https://github.com/op7418/guizang-social-card-skill\nOn VybLyst: https://vyblyst.com/saas/guizang-social-card-skill\n\nWhat it does\n• 28 layouts, so you never start blank\n• A checker catches overflow and tiny text\n• Your video becomes a Live Photo card\n\nHow to set it up\n1. Open an agent that can read and write files and run shell commands, such as Claude Code or Codex.\n2. Run: npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill\n3. Or, for Claude Code, run: git clone https://github.com/op7418/guizang-social-card-skill.git ~/.claude/skills/guizang-social-card-skill\n4. Check that the installed skill folder contains SKILL.md, assets/ and references/.\n5. In the skill folder, run: npm install\n6. Ask your agent: make a Swiss-style Xiaohongshu carousel from this article, 5 cards, IKB blue. Then paste your article.\n7. To render again, run node scripts/render.mjs with your task folder path. PNGs are saved in output/.\n\nYou know it worked when: It worked if SKILL.md, assets/ and references/ exist and a test PNG appears in the output/ folder.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the guizang-social-card-skill for me from https://github.com/op7418/guizang-social-card-skill. First check my operating system, shell, and whether Node, npm and git are available. Install it with: npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill. If that does not work, clone the repo into my agent's skills folder (for Claude Code: ~/.claude/skills/guizang-social-card-skill). Then run npm install inside the skill folder. Verify it works by checking that SKILL.md, assets/ and references/ exist, then render a small test card from a short sample text and show me the PNG. Explain each step briefly, and ask me before changing anything outside the skill and test folders.\n\nGood to know\n• 8,720 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AIAgents",
+      "tags": "guizang social card skill, guizang-social-card-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AIAgents",
+    "#OpenSource",
+    "#ContentCreator"
+  ],
+  "alt_text": "Vertical video with captions about guizang-social-card-skill. It turns one article into a magazine-style carousel.",
+  "links": {
+    "source": "https://github.com/op7418/guizang-social-card-skill",
+    "listing": "https://vyblyst.com/saas/guizang-social-card-skill"
+  },
+  "engagement": {
+    "keyword": "GUIZANGSOCIA",
+    "pinned_comment": "Comment GUIZANGSOCIA for the link, and tell me: Editorial or Swiss?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/op7418/guizang-social-card-skill\nIt helps your AI agent turn articles into designed image cards.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

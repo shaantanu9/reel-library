@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-xlsx-en",
+  "channel": "vyblyst",
+  "title": "Anthropic xlsx skill for AI agents: Your AI agent can write real Excel formulas",
+  "language": "en",
+  "created": "2026-12-31T11:37:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-xlsx",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "42c9192cba5438a0fc2ee4ffe0f348a2249b9d2e0c6e7e1d39c37aa48c214e75",
+    "bytes": 10121537,
+    "duration_s": 33.57,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Excel or Google Sheets: which do you use?\n\nxlsx is an agent skill, a set of instructions your AI coding agent loads to create, edit and analyze spreadsheets. It's for developers and makers who want spreadsheet files with working formulas.\n\nWhat it does\n• Keep your macros when editing .xlsm files\n• Matches your style, old formulas untouched\n• Recalculates, then fixes errors before delivery\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill xlsx\n3. Make sure LibreOffice is available, because the skill uses it to recalculate formulas.\n4. If an import fails or the markitdown command is missing, pip install the missing package: openpyxl, pandas or markitdown.\n\nComment XLSX and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/xlsx\nMore: vyblyst.com\n\n#excel #aiagents #agentskills #spreadsheets #python"
+    },
+    "youtube": {
+      "title": "Anthropic xlsx skill for AI agents: Your AI agent can write real Excel formulas",
+      "description": "xlsx is an agent skill, a set of instructions your AI coding agent loads to create, edit and analyze spreadsheets. It's for developers and makers who want spreadsheet files with working formulas.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/xlsx\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Keep your macros when editing .xlsm files\n• Matches your style, old formulas untouched\n• Recalculates, then fixes errors before delivery\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill xlsx\n3. Make sure LibreOffice is available, because the skill uses it to recalculate formulas.\n4. If an import fails or the markitdown command is missing, pip install the missing package: openpyxl, pandas or markitdown.\n5. Ask your agent for a spreadsheet task and name the file or the output you want.\n6. For files with formulas, check that the agent runs scripts/recalc.py and reports the result.\n\nYou know it worked when: The recalc result shows status success with zero errors, and your test total updates after you change an input and recalculate.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the xlsx agent skill from https://github.com/anthropics/skills/tree/main/skills/xlsx for this project. First check my OS and which tools are already installed. Then install the skill with: npx skills add anthropics/skills --skill xlsx. Check that openpyxl, pandas, markitdown and LibreOffice are available, and ask me before installing anything missing. Verify it works by creating a small test workbook with a SUM formula, running the skill's scripts/recalc.py on it, and showing me the JSON result. Then change one input, recalculate, and confirm the total updates. Explain each step briefly.\n\nGood to know\n• 213,824 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#excel #aiagents #agentskills",
+      "tags": "xlsx skill, anthropics skills, claude code excel, claude code google sheets, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#excel",
+    "#aiagents",
+    "#agentskills",
+    "#spreadsheets",
+    "#python"
+  ],
+  "alt_text": "Vertical video with captions about xlsx. It writes real formulas, not typed-in answers.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "XLSX",
+    "pinned_comment": "Comment XLSX for the link. And tell me: Excel or Google Sheets?",
+    "dm_reply": "Thanks for commenting! Here's the xlsx skill: https://github.com/anthropics/skills/tree/main/skills/xlsx\nIt guides your AI agent to use real formulas and recalculate them.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

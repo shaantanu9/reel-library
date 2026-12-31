@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-qingyuna-answer-me-with-html-answer-me-with-html-en",
+  "channel": "vyblyst",
+  "title": "answer-me-with-html skill for AI agents: Stop reading AI walls of text",
+  "language": "en",
+  "created": "2026-12-31T11:38:57+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-qingyuna-answer-me-with-html-answer-me-with-html",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c67fa5a776929f6ec2259e4e384d9e4f4ca95b8f459d46bd091695d6a8ba1592",
+    "bytes": 14858271,
+    "duration_s": 40.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Text or diagrams: which do you prefer?\n\nanswer-me-with-html is an agent skill that turns hard answers into one readable, offline HTML page. It is for developers and makers who use AI coding agents and want explanations they can see.\n\nWhat it does\n• Options and trade-offs on one page\n• Request flows become diagrams you can follow\n• AI writes a short draft. The tool builds the page.\n\nSetup in short\n1. Check that Node.js 20 or newer is installed: node --version\n2. Install the skill: npx skills add QingYunA/answer-me-with-html --skill answer-me-with-html\n3. Open your AI coding agent.\n4. Ask a question that needs a picture, such as \"Draw how a request flows through this project.\"\n\nComment ANSWERMEWITH and I'll DM you the link and the full steps.\n\nhttps://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html\nMore: vyblyst.com\n\n#ClaudeCode #AIAgents #AgentSkills #OpenSource #DevTools"
+    },
+    "youtube": {
+      "title": "answer-me-with-html skill for AI agents: Stop reading AI walls of text",
+      "description": "answer-me-with-html is an agent skill that turns hard answers into one readable, offline HTML page. It is for developers and makers who use AI coding agents and want explanations they can see.\n\nGet it: https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html\nOn VybLyst: https://vyblyst.com/saas/answer-me-with-html\n\nWhat it does\n• Options and trade-offs on one page\n• Request flows become diagrams you can follow\n• AI writes a short draft. The tool builds the page.\n\nHow to set it up\n1. Check that Node.js 20 or newer is installed: node --version\n2. Install the skill: npx skills add QingYunA/answer-me-with-html --skill answer-me-with-html\n3. Open your AI coding agent.\n4. Ask a question that needs a picture, such as \"Draw how a request flows through this project.\"\n5. Open the page link at the end of the reply.\n6. To change settings, ask your agent to change the answer-me-with-html settings.\n\nYou know it worked when: Your agent's reply ends with a link to an HTML page that opens and shows your answer.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the answer-me-with-html agent skill for me so my hard questions get answered as one readable, offline HTML page. The repo is https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html. First check my OS and run node --version, because it needs Node.js 20 or newer. If Node is missing or older, show me the install command and wait for my approval. Then install with: npx skills add QingYunA/answer-me-with-html --skill answer-me-with-html. Read the installed SKILL.md. Verify it works by making a small page that compares two options, and give me the page path. Explain each step briefly.\n\nGood to know\n• 7,231 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIAgents #AgentSkills",
+      "tags": "answer me with html skill, answer-me-with-html github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIAgents",
+    "#AgentSkills",
+    "#OpenSource",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about answer-me-with-html. Your AI agent can answer with a visual page, not a text wall.",
+  "links": {
+    "source": "https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html",
+    "listing": "https://vyblyst.com/saas/answer-me-with-html"
+  },
+  "engagement": {
+    "keyword": "ANSWERMEWITH",
+    "pinned_comment": "Comment ANSWERMEWITH for the link, or just tell us: text or diagrams?",
+    "dm_reply": "Thanks! Here it is: https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html\nIt turns hard AI answers into one readable page.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

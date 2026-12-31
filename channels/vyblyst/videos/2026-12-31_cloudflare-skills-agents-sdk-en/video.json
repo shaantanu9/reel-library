@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-cloudflare-skills-agents-sdk-en",
+  "channel": "vyblyst",
+  "title": "agents-sdk skill for AI agents: Your AI's Cloudflare knowledge may be outdated",
+  "language": "en",
+  "created": "2026-12-31T11:38:13+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-cloudflare-skills-agents-sdk",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "825ffe967a0f6810eb1134fc13354ac6dc0dc936e834aa2e09662e67717a9db0",
+    "bytes": 10707159,
+    "duration_s": 35.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Are you building AI agents: yes or no?\n\nagents-sdk is an agent skill: a set of text instructions your AI coding agent loads to build, debug, or review Cloudflare Agents SDK apps. It's for developers building agents on Cloudflare.\n\nWhat it does\n• Each agent class: own binding + migration\n• Never edit old migrations. Add new tags\n• ExperimentalDecorators breaks @callable. Your AI gets warned\n\nSetup in short\n1. In your project, install the skill: npx skills add cloudflare/skills --skill agents-sdk\n2. Check whether the SDK is already installed: npm ls agents\n3. If it is missing, run: npm install agents\n4. For chat agents, run: npm install agents @cloudflare/ai-chat ai @ai-sdk/react\n\nComment AGENTSSDK and I'll DM you the link and the full steps.\n\nhttps://github.com/cloudflare/skills/tree/main/skills/agents-sdk\nMore: vyblyst.com\n\n#cloudflare #aiagents #agentskills #opensource #developers"
+    },
+    "youtube": {
+      "title": "agents-sdk skill for AI agents: Your AI's Cloudflare knowledge may be outdated",
+      "description": "agents-sdk is an agent skill: a set of text instructions your AI coding agent loads to build, debug, or review Cloudflare Agents SDK apps. It's for developers building agents on Cloudflare.\n\nGet it: https://github.com/cloudflare/skills/tree/main/skills/agents-sdk\nOn VybLyst: https://vyblyst.com/saas/cloudflare-skills\n\nWhat it does\n• Each agent class: own binding + migration\n• Never edit old migrations. Add new tags\n• ExperimentalDecorators breaks @callable. Your AI gets warned\n\nHow to set it up\n1. In your project, install the skill: npx skills add cloudflare/skills --skill agents-sdk\n2. Check whether the SDK is already installed: npm ls agents\n3. If it is missing, run: npm install agents\n4. For chat agents, run: npm install agents @cloudflare/ai-chat ai @ai-sdk/react\n5. In your Wrangler config, add the nodejs_compat flag, plus a Durable Object binding and migration entry for each agent class.\n6. Don't enable experimentalDecorators in tsconfig, and add new migration tags instead of editing old ones.\n7. Ask your coding agent to build or review your agent using the agents-sdk skill and the current Cloudflare docs.\n\nYou know it worked when: Your coding agent can see the agents-sdk skill, and npm ls agents shows the agents package.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the agents-sdk skill and use it in my project. Skill link: https://github.com/cloudflare/skills/tree/main/skills/agents-sdk. First, check my operating system and whether Node and npm are available. Then install the skill with: npx skills add cloudflare/skills --skill agents-sdk. Read the skill and prefer the current docs at https://developers.cloudflare.com/agents/index.md over your memory. Run npm ls agents, and install the package with npm install agents if it is missing. Review my Wrangler config for nodejs_compat and a Durable Object binding and migration for each agent class. Never edit old migrations, and don't enable experimentalDecorators. Ask before changing existing files. Verify it works by confirming the skill is loaded and npm ls agents shows the package. Explain each step briefly.\n\nGood to know\n• 3,826 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#cloudflare #aiagents #agentskills",
+      "tags": "agents sdk skill, cloudflare skills, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#cloudflare",
+    "#aiagents",
+    "#agentskills",
+    "#opensource",
+    "#developers"
+  ],
+  "alt_text": "Vertical video with captions about agents-sdk. It tells your AI to trust the docs over its memory.",
+  "links": {
+    "source": "https://github.com/cloudflare/skills/tree/main/skills/agents-sdk",
+    "listing": "https://vyblyst.com/saas/cloudflare-skills"
+  },
+  "engagement": {
+    "keyword": "AGENTSSDK",
+    "pinned_comment": "Comment AGENTSSDK for the link. Also, are you building AI agents: yes or no?",
+    "dm_reply": "Thanks! Here's agents-sdk: https://github.com/cloudflare/skills/tree/main/skills/agents-sdk\nIt points your coding AI to current Cloudflare Agents docs.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

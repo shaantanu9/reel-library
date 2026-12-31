@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-muratcankoylan-agent-skills-for-context-engineering-en",
+  "channel": "vyblyst",
+  "title": "Agent-Skills-for-Context-Engineering skill for Claude Code: Your coding agent can debug other agents",
+  "language": "en",
+  "created": "2026-12-31T11:39:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-muratcankoylan-agent-skills-for-context-engineering",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e1b1d6893f98cb564b841ef2e69a5194dbad61ebbdb744f80a5c12902eb6a71b",
+    "bytes": 17522099,
+    "duration_s": 42.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What breaks your agent: memory, tools, retries?\n\nIt is a collection of skills for coding agents that build and debug other agents. It is for developers who work with agent harnesses, context, memory, tools and retries.\n\nWhat it does\n• Pick your blocker, open the matching skill\n• Replay offline. One missing passage changes the decision\n• After a crash: check what already went out before retrying\n\nSetup in short\n1. Open https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering and download the 3.0 preview (v3.0.0-rc.4).\n2. Extract it into a new, empty folder.\n3. Claude Code: run /plugin marketplace add muratcankoylan/Agent-Skills-for-Context-Engineering#v3.0.0-rc.4\n4. Then run /plugin install context-engineering@context-engineering-marketplace\n\nComment AGENTSKILLSF and I'll DM you the link and the full steps.\n\nhttps://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering\nMore: vyblyst.com\n\n#AIAgents #ContextEngineering #ClaudeCode #Codex #OpenSource"
+    },
+    "youtube": {
+      "title": "Agent-Skills-for-Context-Engineering skill for Claude Code: Your coding agent can debug other agents",
+      "description": "It is a collection of skills for coding agents that build and debug other agents. It is for developers who work with agent harnesses, context, memory, tools and retries.\n\nGet it: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering\nOn VybLyst: https://vyblyst.com/saas/agent-skills-for-context-engineering\n\nWhat it does\n• Pick your blocker, open the matching skill\n• Replay offline. One missing passage changes the decision\n• After a crash: check what already went out before retrying\n\nHow to set it up\n1. Open https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering and download the 3.0 preview (v3.0.0-rc.4).\n2. Extract it into a new, empty folder.\n3. Claude Code: run /plugin marketplace add muratcankoylan/Agent-Skills-for-Context-Engineering#v3.0.0-rc.4\n4. Then run /plugin install context-engineering@context-engineering-marketplace\n5. Codex: copy the skills/runtime-continuity folder into your project's .agents/skills/ folder, without overwriting an existing one.\n6. Start a new session and ask the agent to use runtime-continuity on a timeout with a missing receipt.\n7. Optional: with Python 3.10 or later, run python3 replay.py from the extracted folder.\n\nYou know it worked when: In a new session, the agent uses runtime-continuity and checks for a matching receipt before suggesting a retry.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Agent Skills for Context Engineering from https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering (preview v3.0.0-rc.4). First check my OS and which coding agent I use. For Claude Code, give me these commands to run: /plugin marketplace add muratcankoylan/Agent-Skills-for-Context-Engineering#v3.0.0-rc.4 then /plugin install context-engineering@context-engineering-marketplace. For Codex, copy skills/runtime-continuity from the extracted preview into my project's .agents/skills/ folder, and stop if it already exists. For other tools, follow the repo's installation guide. Verify it works by using runtime-continuity on a timeout with a missing receipt, in a new session, with no real external sends. Explain each step briefly.\n\nGood to know\n• 18,597 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.0.0-rc.4 (2026-12-24)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ContextEngineering #ClaudeCode",
+      "tags": "agent skills for context engineering skill, agent-skills-for-context-engineering github, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ContextEngineering",
+    "#ClaudeCode",
+    "#Codex",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about Agent-Skills-for-Context-Engineering. Debug the run, not just the prompt.",
+  "links": {
+    "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "listing": "https://vyblyst.com/saas/agent-skills-for-context-engineering"
+  },
+  "engagement": {
+    "keyword": "AGENTSKILLSF",
+    "pinned_comment": "Comment AGENTSKILLSF for the link, and tell me: what breaks your agent most, memory, tools or retries?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering\nIt helps your coding agent debug other agents from a failed run.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

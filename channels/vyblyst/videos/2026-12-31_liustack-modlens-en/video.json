@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-liustack-modlens-en",
+  "channel": "vyblyst",
+  "title": "modlens skill for Claude Code: Give your text-only model sight",
+  "language": "en",
+  "created": "2026-12-31T11:39:29+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-liustack-modlens",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "aae243f4d82b23b2c820c3b18f139df96b953e647b2e455c627b5e1a97096cfa",
+    "bytes": 14039114,
+    "duration_s": 37.93,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which model are you coding with?\n\nModLens is an open-source vision plugin and skill that lets text-only models read pasted images. It is for people coding with DeepSeek Harness, Claude Code, Codex, Pi or OpenCode.\n\nWhat it does\n• It stays light: no hooks, no local proxy\n• It can reuse your Claude Code or Codex login, after asking\n• It returns text and layout, so answers quote real details\n\nSetup in short\n1. On DeepSeek Harness, run: npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modlens@3.28.1\n2. On other harnesses, run: npx -y skills add liustack/modlens --skill modlens --global\n3. Restart your harness.\n4. Ask your AI to configure modlens and run its health check.\n\nComment MODLENS and I'll DM you the link and the full steps.\n\nhttps://github.com/liustack/modlens\nMore: vyblyst.com\n\n#opensource #deepseek #claudecode #codex #aicoding"
+    },
+    "youtube": {
+      "title": "modlens skill for Claude Code: Give your text-only model sight",
+      "description": "ModLens is an open-source vision plugin and skill that lets text-only models read pasted images. It is for people coding with DeepSeek Harness, Claude Code, Codex, Pi or OpenCode.\n\nGet it: https://github.com/liustack/modlens\nWebsite: https://liustack.dev/tools/modlens\nOn VybLyst: https://vyblyst.com/saas/modlens\n\nWhat it does\n• It stays light: no hooks, no local proxy\n• It can reuse your Claude Code or Codex login, after asking\n• It returns text and layout, so answers quote real details\n\nHow to set it up\n1. On DeepSeek Harness, run: npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modlens@3.28.1\n2. On other harnesses, run: npx -y skills add liustack/modlens --skill modlens --global\n3. Restart your harness.\n4. Ask your AI to configure modlens and run its health check.\n5. Approve reusing an existing login only if you want to.\n6. If the health check comes back empty, create a free Gemini API key in Google AI Studio and have your AI configure it.\n7. Paste an image into the chat and ask a question about it.\n\nYou know it worked when: Paste a screenshot and ask what it says; the answer should quote the real text in it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ModLens from https://github.com/liustack/modlens so my text-only coding model can read images. First check my OS and ask which harness I use. Follow https://github.com/liustack/modlens/blob/main/INSTALL.md. For DeepSeek Harness, use: npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modlens@3.28.1. For other harnesses, use: npx -y skills add liustack/modlens --skill modlens --global. Ask me before reusing any existing login. Run the health check. If it finds no engine, guide me through a free Gemini API key. Verify it works by having me paste a screenshot and checking that you can quote its text. Explain each step briefly.\n\nGood to know\n• 5,246 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.28.1 (2026-12-08)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #deepseek #claudecode",
+      "tags": "modlens skill, modlens github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#deepseek",
+    "#claudecode",
+    "#codex",
+    "#aicoding"
+  ],
+  "alt_text": "Vertical video with captions about modlens. ModLens gives text-only models sight: just paste the image.",
+  "links": {
+    "source": "https://github.com/liustack/modlens",
+    "homepage": "https://liustack.dev/tools/modlens",
+    "listing": "https://vyblyst.com/saas/modlens"
+  },
+  "engagement": {
+    "keyword": "MODLENS",
+    "pinned_comment": "Comment MODLENS for the link, and tell me: which model do you code with?",
+    "dm_reply": "Thanks for commenting! Here's ModLens: https://github.com/liustack/modlens\nIt lets text-only coding agents read pasted images.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

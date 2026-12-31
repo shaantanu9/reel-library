@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-leonxlnx-taste-skill-en",
+  "channel": "vyblyst",
+  "title": "taste-skill for AI agents: Give your coding agent some taste",
+  "language": "en",
+  "created": "2026-12-31T11:38:59+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-leonxlnx-taste-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "49197baba6f98ede8b7b2b2825d0b49eb1d655133d8ac1e907e9614dffe64127",
+    "bytes": 14670495,
+    "duration_s": 42.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What will you build next? One word 👇\n\ntaste-skill is an agent skill that helps your coding agent design and build websites, portfolios and dashboards. It is for developers and makers who want art direction and a browser check instead of generic AI pages.\n\nWhat it does\n• Crops that keep your subject in frame\n• Compare 8 title placements with your words\n• It checks the result in a browser\n\nSetup in short\n1. Have Node 22+ and Chrome, Edge or Chromium ready for the scripts.\n2. Open your project folder in a terminal.\n3. Run: npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"\n4. Choose your coding agent when asked.\n\nComment TASTESKILL and I'll DM you the link and the full steps.\n\nhttps://github.com/Leonxlnx/taste-skill\nMore: vyblyst.com\n\n#webdesign #claudecode #cursor #codex #aiagents"
+    },
+    "youtube": {
+      "title": "taste-skill for AI agents: Give your coding agent some taste",
+      "description": "taste-skill is an agent skill that helps your coding agent design and build websites, portfolios and dashboards. It is for developers and makers who want art direction and a browser check instead of generic AI pages.\n\nGet it: https://github.com/Leonxlnx/taste-skill\nWebsite: https://tasteskill.dev\nOn VybLyst: https://vyblyst.com/saas/taste-skill\n\nWhat it does\n• Crops that keep your subject in frame\n• Compare 8 title placements with your words\n• It checks the result in a browser\n\nHow to set it up\n1. Have Node 22+ and Chrome, Edge or Chromium ready for the scripts.\n2. Open your project folder in a terminal.\n3. Run: npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"\n4. Choose your coding agent when asked.\n5. Give the agent a brief and your assets, such as photos or a poster.\n6. Ask it to use Taste Skill to build the page and check the result in a browser.\n7. Review the page yourself on desktop and phone sizes.\n\nYou know it worked when: Your agent finds the design-taste-frontend skill and checks the page it builds in a browser.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up taste-skill from https://github.com/Leonxlnx/taste-skill in my project. First, check my operating system, that Node 22 or newer is installed, and that Chrome, Edge or Chromium is available. Then run this from my project folder: npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\" and pick the option for the coding agent I am using. Verify it works by confirming the skill's SKILL.md is installed where my agent can read it. Explain each step briefly and ask before changing anything else. When that is done, ask me for a short brief and my assets, then use Taste Skill to build the page and check the result in a browser.\n\nGood to know\n• 135,465 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.6.0 (2026-12-17)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#webdesign #claudecode #cursor",
+      "tags": "taste skill, taste-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#webdesign",
+    "#claudecode",
+    "#cursor",
+    "#codex",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about taste-skill. It's like an art director for your coding agent.",
+  "links": {
+    "source": "https://github.com/Leonxlnx/taste-skill",
+    "homepage": "https://tasteskill.dev",
+    "listing": "https://vyblyst.com/saas/taste-skill"
+  },
+  "engagement": {
+    "keyword": "TASTESKILL",
+    "pinned_comment": "Comment TASTESKILL for the link, and tell me in one word: what will you build next?",
+    "dm_reply": "Thanks for commenting! Here's taste-skill: https://github.com/Leonxlnx/taste-skill\nIt gives your coding agent art direction and a browser check.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

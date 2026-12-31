@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-helloianneo-ian-xiaohei-illustrations-en",
+  "channel": "vyblyst",
+  "title": "Ian Xiaohei Illustrations skill for AI agents: A tiny doodle that draws your article's idea",
+  "language": "en",
+  "created": "2026-12-31T11:39:32+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-helloianneo-ian-xiaohei-illustrations",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fa2029b2571f08dcd8ac985cabf39c0b49af006edd1bf7c59cfb7ad4c8f03f6a",
+    "bytes": 13352802,
+    "duration_s": 41.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write in Chinese: yes or no?\n\nIt is a Codex skill that guides an AI agent to make 16:9 hand-drawn illustrations for Chinese articles. It suits writers and creators who want to turn abstract ideas into concrete visual metaphors.\n\nWhat it does\n• Get a shot list of 4-8 images\n• Get wide hand-drawn art with short Chinese notes\n• The little black character acts out the idea\n\nSetup in short\n1. Clone the repo: git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git\n2. Enter the folder: cd ian-xiaohei-illustrations\n3. Create the skills folder: mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"\n4. Copy the skill: cp -R ./ian-xiaohei-illustrations \"${CODEX_HOME:-$HOME/.codex}/skills/\"\n\nComment IANXIAOHEIIL and I'll DM you the link and the full steps.\n\nhttps://github.com/helloianneo/ian-xiaohei-illustrations\nMore: vyblyst.com\n\n#opensource #github #codex #aiagents #illustration"
+    },
+    "youtube": {
+      "title": "Ian Xiaohei Illustrations skill for AI agents: A tiny doodle that draws your article's idea",
+      "description": "It is a Codex skill that guides an AI agent to make 16:9 hand-drawn illustrations for Chinese articles. It suits writers and creators who want to turn abstract ideas into concrete visual metaphors.\n\nGet it: https://github.com/helloianneo/ian-xiaohei-illustrations\nWebsite: https://www.ianneo.xyz\nOn VybLyst: https://vyblyst.com/saas/ian-xiaohei-illustrations\n\nWhat it does\n• Get a shot list of 4-8 images\n• Get wide hand-drawn art with short Chinese notes\n• The little black character acts out the idea\n\nHow to set it up\n1. Clone the repo: git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git\n2. Enter the folder: cd ian-xiaohei-illustrations\n3. Create the skills folder: mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"\n4. Copy the skill: cp -R ./ian-xiaohei-illustrations \"${CODEX_HOME:-$HOME/.codex}/skills/\"\n5. In Codex, call $ian-xiaohei-illustrations and paste your Chinese article.\n6. Ask for a shot list first, without generating images.\n7. Generate the images, then check them for Chinese typos and stray titles.\n\nYou know it worked when: It worked if Codex recognizes $ian-xiaohei-illustrations and returns a shot list for your article.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Ian Xiaohei Illustrations skill for Codex from https://github.com/helloianneo/ian-xiaohei-illustrations. First check my OS and shell, and adapt the commands if needed. Read the README before running anything. Then run: git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git, cd ian-xiaohei-illustrations, mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\", and cp -R ./ian-xiaohei-illustrations \"${CODEX_HOME:-$HOME/.codex}/skills/\". Do not overwrite an existing skill without asking me. Verify it works by confirming SKILL.md exists in the copied folder. Then show me how to call $ian-xiaohei-illustrations in Codex to plan a shot list for one Chinese article, without generating images yet. Explain each step briefly.\n\nGood to know\n• 13,708 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.0.0 (2026-05-27)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #codex",
+      "tags": "ian xiaohei illustrations skill, ian-xiaohei-illustrations github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#codex",
+    "#aiagents",
+    "#illustration"
+  ],
+  "alt_text": "Vertical video with captions about Ian Xiaohei Illustrations. It doesn't decorate your article. It draws the idea.",
+  "links": {
+    "source": "https://github.com/helloianneo/ian-xiaohei-illustrations",
+    "homepage": "https://www.ianneo.xyz",
+    "listing": "https://vyblyst.com/saas/ian-xiaohei-illustrations"
+  },
+  "engagement": {
+    "keyword": "IANXIAOHEIIL",
+    "pinned_comment": "Comment IANXIAOHEIIL for the link, and tell us: do you write in Chinese, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/helloianneo/ian-xiaohei-illustrations\nIt turns a key idea from your Chinese article into a hand-drawn image.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

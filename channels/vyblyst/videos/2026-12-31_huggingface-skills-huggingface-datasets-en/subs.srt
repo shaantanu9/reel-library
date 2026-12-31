@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,228
+Downloading a whole dataset just to peek?
+
+2
+00:00:02,900 --> 00:00:06,076
+Huge download... and it's the wrong data
+
+3
+00:00:07,320 --> 00:00:12,827
+A skill: your agent flips through datasets like spreadsheets
+
+4
+00:00:13,080 --> 00:00:18,230
+Source repo: 11,000+ stars, Apache-2.0
+
+5
+00:00:18,500 --> 00:00:22,232
+Check size and column stats early
+
+6
+00:00:22,580 --> 00:00:26,315
+Search and filter rows for the examples you need
+
+7
+00:00:27,340 --> 00:00:31,915
+Upload Claude Code sessions privately, browse every tool call
+
+8
+00:00:33,090 --> 00:00:38,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,840 --> 00:00:41,376
+Comment HUGGINGFACED for the page · vyblyst.com
+

@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,236
+Your AI is building from chat history
+
+2
+00:00:02,900 --> 00:00:05,937
+You ask for one feature. AI builds something else.
+
+3
+00:00:06,990 --> 00:00:10,251
+Meet OpenSpec: you and your AI agree before code
+
+4
+00:00:11,080 --> 00:00:15,286
+MIT license · 78K+ stars · fresh v2.5.0 release
+
+5
+00:00:15,500 --> 00:00:18,386
+Works with 30+ AI coding assistants
+
+6
+00:00:18,580 --> 00:00:21,779
+Unsure? It explores your code and options with you
+
+7
+00:00:23,000 --> 00:00:26,622
+Review requirements, design and tasks before it codes
+
+8
+00:00:27,420 --> 00:00:30,107
+A dark mode request becomes a real plan
+
+9
+00:00:30,840 --> 00:00:34,401
+One command to install. Save this for your next project.
+
+10
+00:00:35,260 --> 00:00:40,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:41,020 --> 00:00:43,715
+Comment OPENSPEC for the page · vyblyst.com
+

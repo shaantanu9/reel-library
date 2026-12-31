@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,634
+Still guessing what to charge?
+
+2
+00:00:02,240 --> 00:00:05,773
+You finish building, then pick a random number.
+
+3
+00:00:06,990 --> 00:00:11,594
+Meet pricing: ultra-cheap prices can create false traction.
+
+4
+00:00:11,740 --> 00:00:16,207
+Open source. Its repo has 69,000+ stars.
+
+5
+00:00:16,830 --> 00:00:20,409
+First: choose what to charge for, like seats or usage.
+
+6
+00:00:21,580 --> 00:00:25,853
+Then: audit your page. Can AI agents read it?
+
+7
+00:00:26,670 --> 00:00:30,818
+And raise prices by testing new customers first.
+
+8
+00:00:32,090 --> 00:00:37,865
+Comment PRICING for setup steps + AI prompt. vyblyst.com
+

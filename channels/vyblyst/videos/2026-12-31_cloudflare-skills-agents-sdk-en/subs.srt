@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,681
+Your AI's Cloudflare knowledge may be outdated
+
+2
+00:00:02,900 --> 00:00:06,852
+Your AI writes confident code that breaks
+
+3
+00:00:07,660 --> 00:00:12,619
+agents-sdk: your AI trusts docs over memory
+
+4
+00:00:12,740 --> 00:00:16,953
+Open source. Repo has 3,800+ stars
+
+5
+00:00:17,830 --> 00:00:22,599
+Each agent class: own binding + migration
+
+6
+00:00:22,920 --> 00:00:26,508
+Never edit old migrations. Add new tags
+
+7
+00:00:27,000 --> 00:00:32,268
+experimentalDecorators breaks @callable. Your AI gets warned
+
+8
+00:00:32,420 --> 00:00:34,884
+Comment AGENTSSDK for the page
+

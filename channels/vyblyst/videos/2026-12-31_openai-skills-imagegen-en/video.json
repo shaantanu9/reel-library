@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-imagegen-en",
+  "channel": "vyblyst",
+  "title": "OpenAI imagegen skill for AI agents: Image generation skill for your coding agent",
+  "language": "en",
+  "created": "2026-12-31T11:37:42+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-imagegen",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4f3cc3886402420305702ba60402c43016a691304911b3c6d634c38375b88af6",
+    "bytes": 13864954,
+    "duration_s": 39.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you need more: photos or mockups?\n\nimagegen is an agent skill that guides an AI coding agent in generating and editing bitmap images. It's for developers and makers who need photos, mockups, sprites or illustrations in their projects.\n\nWhat it does\n• Ask for variants, get a separate generation for each\n• Swap backgrounds, remove objects, make transparent cutouts\n• Default Codex mode needs no OpenAI API key\n\nSetup in short\n1. Open a terminal in your project.\n2. Run: npx skills add openai/skills --skill imagegen\n3. Open your agent. The default mode described by the skill uses Codex's built-in image_gen tool.\n4. Ask for an image and say what it is for, such as a website hero.\n\nComment IMAGEGEN and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.system/imagegen\nMore: vyblyst.com\n\n#codex #openai #aiagents #agentskills #imagegeneration"
+    },
+    "youtube": {
+      "title": "OpenAI imagegen skill for AI agents: Image generation skill for your coding agent",
+      "description": "imagegen is an agent skill that guides an AI coding agent in generating and editing bitmap images. It's for developers and makers who need photos, mockups, sprites or illustrations in their projects.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.system/imagegen\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• Ask for variants, get a separate generation for each\n• Swap backgrounds, remove objects, make transparent cutouts\n• Default Codex mode needs no OpenAI API key\n\nHow to set it up\n1. Open a terminal in your project.\n2. Run: npx skills add openai/skills --skill imagegen\n3. Open your agent. The default mode described by the skill uses Codex's built-in image_gen tool.\n4. Ask for an image and say what it is for, such as a website hero.\n5. To edit a local image in Codex, ask it to view the file first, then describe the change.\n6. Ask it to save the final image into your project.\n7. Use the CLI fallback only if you want it. It requires OPENAI_API_KEY and you must ask for it explicitly.\n\nYou know it worked when: A new image appears in your project and the agent tells you its saved path.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the imagegen agent skill from https://github.com/openai/skills/tree/main/skills/.system/imagegen. First, check my operating system and which coding agent I am using. Then install it with: npx skills add openai/skills --skill imagegen. The skill's default mode uses Codex's built-in image_gen tool, so tell me clearly if that tool is not available here. Do not switch to the CLI fallback unless I explicitly ask; it requires OPENAI_API_KEY. Verify it works by generating one simple website hero image, saving it into my project without overwriting any file, and reporting the saved path. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codex #openai #aiagents",
+      "tags": "imagegen skill, openai skills, claude code image generation, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codex",
+    "#openai",
+    "#aiagents",
+    "#agentskills",
+    "#imagegeneration"
+  ],
+  "alt_text": "Vertical video with captions about imagegen. It knows when to generate a picture, and when not to.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.system/imagegen",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "IMAGEGEN",
+    "pinned_comment": "Comment IMAGEGEN for the link, and tell me in one word: photos or mockups?",
+    "dm_reply": "Thanks for commenting! Here's imagegen: https://github.com/openai/skills/tree/main/skills/.system/imagegen\nIt helps your agent generate and edit images while you build.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

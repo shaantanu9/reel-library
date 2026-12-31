@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-huggingface-skills-en",
+  "channel": "vyblyst",
+  "title": "Hugging Face skills for Claude Code: Your coding agent can train AI models",
+  "language": "en",
+  "created": "2026-12-31T11:38:10+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-huggingface-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fc2f9df2003d2140ee3ca29ee12ec184b9c462296fdd58b179d80e996b7044d6",
+    "bytes": 12734351,
+    "duration_s": 40.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nHugging Face Skills are folders of instructions, scripts and resources for AI and ML tasks such as dataset creation, model training and evaluation. They are for developers who use coding agents like Claude Code, Codex, Gemini CLI or Cursor.\n\nWhat it does\n• Works with Claude Code, Codex, Gemini CLI, Cursor\n• Search models, launch Spaces, run jobs\n• Will it fit your GPU? Check without downloading\n\nSetup in short\n1. In Claude Code, run: /plugin marketplace add huggingface/skills\n2. Install the starter skill: /plugin install hf-cli@huggingface-skills\n3. Add another skill with the hf CLI, for example: hf skills add hf-mem\n4. In Codex, copy or symlink a folder from the repo's skills/ directory into $HOME/.agents/skills\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/huggingface/skills\nMore: vyblyst.com\n\n#HuggingFace #AIAgents #ClaudeCode #Codex #Cursor"
+    },
+    "youtube": {
+      "title": "Hugging Face skills for Claude Code: Your coding agent can train AI models",
+      "description": "Hugging Face Skills are folders of instructions, scripts and resources for AI and ML tasks such as dataset creation, model training and evaluation. They are for developers who use coding agents like Claude Code, Codex, Gemini CLI or Cursor.\n\nGet it: https://github.com/huggingface/skills\nWebsite: https://huggingface.co\nOn VybLyst: https://vyblyst.com/saas/huggingface-skills\n\nWhat it does\n• Works with Claude Code, Codex, Gemini CLI, Cursor\n• Search models, launch Spaces, run jobs\n• Will it fit your GPU? Check without downloading\n\nHow to set it up\n1. In Claude Code, run: /plugin marketplace add huggingface/skills\n2. Install the starter skill: /plugin install hf-cli@huggingface-skills\n3. Add another skill with the hf CLI, for example: hf skills add hf-mem\n4. In Codex, copy or symlink a folder from the repo's skills/ directory into $HOME/.agents/skills\n5. In Gemini CLI, run: gemini extensions install https://github.com/huggingface/skills.git --consent\n6. In Cursor, install from the repository URL using the Cursor plugin flow\n7. Ask your agent: Use the hf-mem skill to estimate the GPU memory needed for a 70B model run.\n\nYou know it worked when: Your agent loads the skill and returns a GPU memory estimate without downloading the model.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Hugging Face Skills from https://github.com/huggingface/skills. First, check my OS and which coding agent I use: Claude Code, Codex, Gemini CLI or Cursor. Read the README and follow only the steps for my agent. For Claude Code, the commands are /plugin marketplace add huggingface/skills and then /plugin install hf-cli@huggingface-skills. Tell me which commands I must type myself. Check that the hf command works, then add the hf-mem skill. Explain each step briefly and ask before changing my files. Verify it works by using hf-mem to estimate the GPU memory for a model I choose.\n\nGood to know\n• 11,596 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#HuggingFace #AIAgents #ClaudeCode",
+      "tags": "skills, huggingface skills, hugging face tutorial, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#HuggingFace",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor"
+  ],
+  "alt_text": "Vertical video with captions about skills. They're how-to folders your coding agent reads and follows.",
+  "links": {
+    "source": "https://github.com/huggingface/skills",
+    "homepage": "https://huggingface.co",
+    "listing": "https://vyblyst.com/saas/huggingface-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me in one word: which coding agent do you use?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/huggingface/skills\nIt gives your coding agent how-to instructions for Hugging Face tasks.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

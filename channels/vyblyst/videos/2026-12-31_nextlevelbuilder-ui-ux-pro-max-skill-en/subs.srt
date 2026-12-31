@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:01,633
+Still guessing your app's colors?
+
+2
+00:00:02,240 --> 00:00:05,048
+You ask AI for a page, then keep fixing colors.
+
+3
+00:00:05,990 --> 00:00:10,594
+UI UX Pro Max: a design rulebook for your AI assistant
+
+4
+00:00:10,740 --> 00:00:14,159
+Open source, 170,000+ stars on GitHub
+
+5
+00:00:14,500 --> 00:00:18,052
+74 font pairings with Google Fonts imports
+
+6
+00:00:18,250 --> 00:00:20,981
+80 searchable styles, from glassmorphism to brutalism
+
+7
+00:00:21,340 --> 00:00:25,264
+One request: colors, fonts, layout and mistakes to avoid
+
+8
+00:00:25,760 --> 00:00:26,909
+Here's what it looks like
+
+9
+00:00:27,840 --> 00:00:31,419
+One command to install. Save this for later.
+
+10
+00:00:32,260 --> 00:00:37,038
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:37,680 --> 00:00:40,491
+Comment UIUXPROMAXSK and I'll DM you the page
+

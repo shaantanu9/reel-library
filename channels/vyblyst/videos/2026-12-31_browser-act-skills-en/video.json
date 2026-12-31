@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-browser-act-skills-en",
+  "channel": "vyblyst",
+  "title": "browser-act skills for Claude Code: A browser your AI agent can ask for help with",
+  "language": "en",
+  "created": "2026-12-31T11:39:09+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-browser-act-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "35beb64e801eecca4eaf3157b51b08eb6569135cca79b6c5a03b679733a4f465",
+    "bytes": 11435487,
+    "duration_s": 35.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where does your agent get stuck: CAPTCHA or login?\n\nBrowserAct Skills is a browser automation CLI that AI agents can use to open pages, click, type and extract data. It's for developers and makers who use agents such as Claude Code, Cursor or Codex.\n\nWhat it does\n• Avoid many blocks before they happen\n• Your agent can solve CAPTCHAs automatically\n• Stuck? Take over from your phone with one link\n\nSetup in short\n1. Open an agent that can run shell commands and load Skills, on Windows, macOS or Linux.\n2. Tell it: Install browser-act. Skill source: https://github.com/browser-act/skills/tree/main/browser-act . Verify it works after installation.\n3. Have the agent run: browser-act get-skills core --skill-version 2.0.2\n4. Try a page: browser-act stealth-extract https://example.com (needs a free login).\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/browser-act/skills\nMore: vyblyst.com\n\n#AIAgents #ClaudeCode #Codex #Cursor #BrowserAutomation"
+    },
+    "youtube": {
+      "title": "browser-act skills for Claude Code: A browser your AI agent can ask for help with",
+      "description": "BrowserAct Skills is a browser automation CLI that AI agents can use to open pages, click, type and extract data. It's for developers and makers who use agents such as Claude Code, Cursor or Codex.\n\nGet it: https://github.com/browser-act/skills\nWebsite: https://www.browseract.com/?co-from=github\nOn VybLyst: https://vyblyst.com/saas/skills-myb51mbw\n\nWhat it does\n• Avoid many blocks before they happen\n• Your agent can solve CAPTCHAs automatically\n• Stuck? Take over from your phone with one link\n\nHow to set it up\n1. Open an agent that can run shell commands and load Skills, on Windows, macOS or Linux.\n2. Tell it: Install browser-act. Skill source: https://github.com/browser-act/skills/tree/main/browser-act . Verify it works after installation.\n3. Have the agent run: browser-act get-skills core --skill-version 2.0.2\n4. Try a page: browser-act stealth-extract https://example.com (needs a free login).\n5. Open a session: browser-act --session my-task browser open https://example.com\n6. List clickable elements: browser-act --session my-task state\n7. Click or type using the listed index, for example: browser-act --session my-task click 3\n\nYou know it worked when: Your agent opens https://example.com and returns an indexed list of page elements.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up BrowserAct Skills from https://github.com/browser-act/skills. First check my OS and confirm you can run shell commands and load Skills. Then do this: Install browser-act. Skill source: https://github.com/browser-act/skills/tree/main/browser-act . Verify it works after installation. Follow the repo's instructions and don't invent commands or flags. Ask for my approval before sensitive actions such as creating or deleting browsers, importing a profile or changing proxies. Tell me before anything needs a login or payment. Verify it works by running get-skills and opening https://example.com in a test session. Explain each step briefly. Only automate sites and accounts I'm allowed to use.\n\nGood to know\n• 6,511 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ClaudeCode #Codex",
+      "tags": "skills, browser-act skills, claude code playwright, claude code testing, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#BrowserAutomation"
+  ],
+  "alt_text": "Vertical video with captions about skills. It's a browser for AI agents that can ask you for help.",
+  "links": {
+    "source": "https://github.com/browser-act/skills",
+    "homepage": "https://www.browseract.com/?co-from=github",
+    "listing": "https://vyblyst.com/saas/skills-myb51mbw"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link. Also, where does your agent get stuck: CAPTCHA or login?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/browser-act/skills\nIt gives your AI agent a real browser and lets you take over when it's stuck.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

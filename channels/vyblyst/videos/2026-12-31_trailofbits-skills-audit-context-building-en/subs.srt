@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,434
+Hunting bugs in code you don't understand?
+
+2
+00:00:02,900 --> 00:00:06,979
+You spot something odd. Does it even matter?
+
+3
+00:00:07,660 --> 00:00:11,737
+audit-context-building: understanding, not verdicts
+
+4
+00:00:12,410 --> 00:00:16,517
+Open source, from a repo with 9.2K stars
+
+5
+00:00:17,160 --> 00:00:21,295
+One subagent per function keeps your main chat lean
+
+6
+00:00:21,920 --> 00:00:25,522
+You get a dossier: cross-function rules and open questions
+
+7
+00:00:26,000 --> 00:00:30,036
+It flags assumptions that nothing enforces
+
+8
+00:00:30,760 --> 00:00:33,575
+Comment AUDITCONTEXT and I'll DM you the page
+

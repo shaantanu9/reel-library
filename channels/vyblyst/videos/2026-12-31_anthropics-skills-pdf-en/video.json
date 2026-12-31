@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-pdf-en",
+  "channel": "vyblyst",
+  "title": "Anthropic pdf skill for AI agents: Still copying PDF tables by hand?",
+  "language": "en",
+  "created": "2026-12-31T11:37:10+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-pdf",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4b35c6a8349885bf48d21e1bf91d0af5457fc04a5acba9c07c5f224a4d98c43a",
+    "bytes": 9931499,
+    "duration_s": 34.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Tables, forms or scans: your PDF headache?\n\npdf is an agent skill: instructions your AI coding agent loads to work with PDF files. It's for developers and makers who need to extract, create, merge, split, OCR or fill PDFs.\n\nWhat it does\n• Merge, split and rotate pages\n• Scans become searchable text with OCR\n• Best part: PDF tables straight into Excel\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add anthropics/skills --skill pdf\n3. Open your AI coding agent in that project.\n4. Let the agent check for the Python libraries your task needs, such as pypdf, pdfplumber or reportlab.\n\nComment PDF and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/pdf\nMore: vyblyst.com\n\n#AIagents #AgentSkills #PDF #Python #DeveloperTools"
+    },
+    "youtube": {
+      "title": "Anthropic pdf skill for AI agents: Still copying PDF tables by hand?",
+      "description": "pdf is an agent skill: instructions your AI coding agent loads to work with PDF files. It's for developers and makers who need to extract, create, merge, split, OCR or fill PDFs.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/pdf\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Merge, split and rotate pages\n• Scans become searchable text with OCR\n• Best part: PDF tables straight into Excel\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add anthropics/skills --skill pdf\n3. Open your AI coding agent in that project.\n4. Let the agent check for the Python libraries your task needs, such as pypdf, pdfplumber or reportlab.\n5. For scanned PDFs, have it set up pytesseract and pdf2image (pip install pytesseract pdf2image) and check their system requirements.\n6. Ask for a task on a copy of a file, for example: extract the tables from this PDF into Excel.\n\nYou know it worked when: Your agent creates a test PDF and reads the same text back from it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the pdf agent skill from https://github.com/anthropics/skills/tree/main/skills/pdf so you can work with my PDF files. First, check my operating system and whether npx and Python are available. Then install the skill with: npx skills add anthropics/skills --skill pdf. Read its instructions, and tell me which Python libraries or command-line tools my task needs before installing them. Verify it works by creating a small test PDF, extracting its text, and showing me the result. Do not overwrite any of my existing files. Explain each step briefly, and stop to ask me if something fails.\n\nGood to know\n• 213,827 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #AgentSkills #PDF",
+      "tags": "pdf skill, anthropics skills, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#AgentSkills",
+    "#PDF",
+    "#Python",
+    "#DeveloperTools"
+  ],
+  "alt_text": "Vertical video with captions about pdf. It's a text file that teaches your AI agent to handle PDFs.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "PDF",
+    "pinned_comment": "Comment PDF for the link, and tell me in one word: tables, forms or scans?",
+    "dm_reply": "Thanks for commenting! Here's the pdf skill: https://github.com/anthropics/skills/tree/main/skills/pdf\nIt gives your AI agent a guide for tables, forms, scans and more.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

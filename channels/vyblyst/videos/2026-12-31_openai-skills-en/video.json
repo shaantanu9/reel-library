@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-en",
+  "channel": "vyblyst",
+  "title": "OpenAI skills for AI agents: 30,000+ stars, now deprecated: openai/skills",
+  "language": "en",
+  "created": "2026-12-31T11:37:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4e5c9405c7a79815b0051cbd771c13bba65f970c715d065c46a8b16d9788edea",
+    "bytes": 11171067,
+    "duration_s": 37.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you use Codex? YES or NO 👇\n\nSkills is a catalog of Agent Skills for Codex: folders of instructions, scripts and resources for specific tasks. It is deprecated, so for current skill and plugin examples use the OpenAI Plugins repository.\n\nWhat it does\n• An agent skill is just a folder.\n• Latest Codex auto-installs the system skills.\n• Add a curated skill by name, inside Codex.\n\nSetup in short\n1. Note that this repo is deprecated; check the OpenAI Plugins repository for current examples.\n2. Open the latest version of Codex. Skills in .system are installed automatically.\n3. To add a curated skill, type this inside Codex: $skill-installer gh-address-comments\n4. For an experimental skill, type: $skill-installer install the create-plan skill from the .experimental folder\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills\nMore: vyblyst.com\n\n#codex #openai #aiagents #agentskills #devtools"
+    },
+    "youtube": {
+      "title": "OpenAI skills for AI agents: 30,000+ stars, now deprecated: openai/skills",
+      "description": "Skills is a catalog of Agent Skills for Codex: folders of instructions, scripts and resources for specific tasks. It is deprecated, so for current skill and plugin examples use the OpenAI Plugins repository.\n\nGet it: https://github.com/openai/skills\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• An agent skill is just a folder.\n• Latest Codex auto-installs the system skills.\n• Add a curated skill by name, inside Codex.\n\nHow to set it up\n1. Note that this repo is deprecated; check the OpenAI Plugins repository for current examples.\n2. Open the latest version of Codex. Skills in .system are installed automatically.\n3. To add a curated skill, type this inside Codex: $skill-installer gh-address-comments\n4. For an experimental skill, type: $skill-installer install the create-plan skill from the .experimental folder\n5. Restart Codex to pick up new skills.\n6. Read the LICENSE.txt file inside each skill's directory before you reuse it.\n\nYou know it worked when: After restarting, Codex picks up the gh-address-comments skill.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up a Codex skill from https://github.com/openai/skills. First, check my OS and whether I have the latest Codex. Tell me that this repository is deprecated, and point me to the OpenAI Plugins repository for current examples. If I still want this catalog, guide me to type this inside Codex, not in my shell: $skill-installer gh-address-comments. Before installing, show me what the skill does and its LICENSE.txt. Then remind me to restart Codex. Verify it works by checking that Codex picks up the new skill. Explain each step briefly and ask before changing anything.\n\nGood to know\n• 30,932 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codex #openai #aiagents",
+      "tags": "skills, openai skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codex",
+    "#openai",
+    "#aiagents",
+    "#agentskills",
+    "#devtools"
+  ],
+  "alt_text": "Vertical video with captions about skills. An agent skill is just a folder of instructions your AI can use.",
+  "links": {
+    "source": "https://github.com/openai/skills",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link. And tell me: do you use Codex, yes or no?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/openai/skills\nIt shows how Codex skills are packaged. Note: it's deprecated, so use OpenAI Plugins for current examples.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,082
+Still scrolling X for AI news?
+
+2
+00:00:02,570 --> 00:00:05,408
+One update turns into endless hot takes
+
+3
+00:00:06,660 --> 00:00:11,217
+follow-builders: follow builders, not influencers
+
+4
+00:00:11,410 --> 00:00:15,273
+Still early: 7,000+ GitHub stars
+
+5
+00:00:16,160 --> 00:00:20,300
+Full articles from Anthropic Engineering and Claude blogs
+
+6
+00:00:20,580 --> 00:00:23,807
+New AI podcast episodes, already summarized
+
+7
+00:00:24,340 --> 00:00:28,525
+Key posts from 26 hand-picked AI builders
+
+8
+00:00:29,090 --> 00:00:32,644
+Save this. Install, then say "set up follow builders"
+
+9
+00:00:33,510 --> 00:00:38,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,260 --> 00:00:41,942
+Comment FOLLOWBUILDE for the page · vyblyst.com
+

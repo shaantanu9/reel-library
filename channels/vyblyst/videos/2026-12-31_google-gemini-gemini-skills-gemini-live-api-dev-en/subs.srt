@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,416
+Gemini voice app throwing 404 errors?
+
+2
+00:00:02,570 --> 00:00:05,717
+Your AI wrote the code. You hit run. Nothing connects.
+
+3
+00:00:06,660 --> 00:00:11,034
+gemini-live-api-dev: a cheat sheet your coding agent reads
+
+4
+00:00:11,410 --> 00:00:14,966
+Source repo: 8,000+ stars, open source (Apache-2.0)
+
+5
+00:00:15,830 --> 00:00:19,807
+Your agent learns to pick from 2,000+ preset voices
+
+6
+00:00:20,580 --> 00:00:25,087
+Temporary tokens keep your API key out of the browser
+
+7
+00:00:25,340 --> 00:00:30,252
+It pins v1beta, because leaving that out returns 404
+
+8
+00:00:30,420 --> 00:00:35,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,180 --> 00:00:38,847
+Comment GEMINILIVEAP for the page · vyblyst.com
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,412
+Stop drawing architecture diagrams by hand
+
+2
+00:00:02,570 --> 00:00:05,886
+You explain your system, and they're still lost
+
+3
+00:00:06,990 --> 00:00:11,601
+Meet archify: your coding agent draws interactive diagrams
+
+4
+00:00:11,740 --> 00:00:15,618
+Open source. Its repo has 100K+ stars
+
+5
+00:00:16,160 --> 00:00:19,904
+Export as image, SVG or video
+
+6
+00:00:20,580 --> 00:00:24,484
+Paste Mermaid, get a freshly drawn diagram
+
+7
+00:00:25,340 --> 00:00:28,299
+It reads your code and draws where things fail
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:40,637
+Comment ARCHIFY. Claim your project free on vyblyst.com
+

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-blader-humanizer-en",
+  "channel": "vyblyst",
+  "title": "Humanizer skill for AI agents: Make your AI-sounding drafts read like you",
+  "language": "en",
+  "created": "2026-12-31T11:39:26+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-blader-humanizer",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a22c2e9996ffab3198f337f6b8e52b0c620f14209741d7707f5536a18363c5b8",
+    "bytes": 15358771,
+    "duration_s": 43.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Email or LinkedIn post: which sounds most like AI? One word.\n\nHumanizer is an agent skill that rewrites AI-sounding English prose so it reads like you wrote it. It's for people who draft emails, posts, docs or messages with AI tools.\n\nWhat it does\n• Paste your draft and say \"Humanize this\"\n• Cuts filler, leaves good drafts alone\n• Add a writing sample and it matches your voice\n\nSetup in short\n1. In a terminal, run: npx skills add blader/humanizer\n2. No terminal? Open SKILL.md in the repo, copy the prompt into your chat, and paste your draft underneath.\n3. In your agent, type \"Humanize this:\" followed by your draft.\n4. To match your voice, ask \"Humanize this in my voice\" and add two or three paragraphs of your own writing in the same genre.\n\nComment HUMANIZER and I'll DM you the link and the full steps.\n\nhttps://github.com/blader/humanizer\nMore: vyblyst.com\n\n#AIwriting #ClaudeCode #Codex #Cursor #OpenSource"
+    },
+    "youtube": {
+      "title": "Humanizer skill for AI agents: Make your AI-sounding drafts read like you",
+      "description": "Humanizer is an agent skill that rewrites AI-sounding English prose so it reads like you wrote it. It's for people who draft emails, posts, docs or messages with AI tools.\n\nGet it: https://github.com/blader/humanizer\nWebsite: https://skills.sh/blader/humanizer\nOn VybLyst: https://vyblyst.com/saas/humanizer\n\nWhat it does\n• Paste your draft and say \"Humanize this\"\n• Cuts filler, leaves good drafts alone\n• Add a writing sample and it matches your voice\n\nHow to set it up\n1. In a terminal, run: npx skills add blader/humanizer\n2. No terminal? Open SKILL.md in the repo, copy the prompt into your chat, and paste your draft underneath.\n3. In your agent, type \"Humanize this:\" followed by your draft.\n4. To match your voice, ask \"Humanize this in my voice\" and add two or three paragraphs of your own writing in the same genre.\n5. To see what changed, ask \"Humanize this and show the edits.\"\n6. Check any new details before you publish, or ask it to use only the facts you supplied.\n\nYou know it worked when: It worked if your agent returns a plainer rewrite of the test text without the \"It's not just X, it's Y\" staging.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Humanizer, an agent skill that rewrites AI-sounding English prose. Repo: https://github.com/blader/humanizer\n\nFirst, check my operating system and which agent I'm using. Read the repo's README before running anything. The general install command is:\nnpx skills add blader/humanizer\nIf the README gives a specific method for my agent, use that one. If I can't use a terminal, guide me through copying SKILL.md into my chat or agent.\n\nVerify it works by asking the skill to humanize this: \"We're excited to announce Undo Send. It's not just a 10-second delay, it's a smarter way to catch typos.\" Show me the edits.\n\nExplain each step briefly and ask before changing anything else.\n\nGood to know\n• 86,118 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v5.0.2 (2026-12-19)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIwriting #ClaudeCode #Codex",
+      "tags": "humanizer skill, humanizer github, ai humanizer, ai humanizer free, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIwriting",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about Humanizer. It checks English drafts for twenty-six patterns that sound like AI.",
+  "links": {
+    "source": "https://github.com/blader/humanizer",
+    "homepage": "https://skills.sh/blader/humanizer",
+    "listing": "https://vyblyst.com/saas/humanizer"
+  },
+  "engagement": {
+    "keyword": "HUMANIZER",
+    "pinned_comment": "Comment HUMANIZER for the link. Also, one word: which sounds most like AI, emails or posts?",
+    "dm_reply": "Thanks! Here's Humanizer: https://github.com/blader/humanizer\nIt rewrites AI-sounding English so it reads like you wrote it.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

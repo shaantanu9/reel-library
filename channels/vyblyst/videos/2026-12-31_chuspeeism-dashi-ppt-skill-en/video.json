@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-chuspeeism-dashi-ppt-skill-en",
+  "channel": "vyblyst",
+  "title": "dashi-ppt-skill for Claude Code: AI slides you can actually edit",
+  "language": "en",
+  "created": "2026-12-31T11:39:39+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-chuspeeism-dashi-ppt-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "801bb547398c64f67678f55b0842e9aa252450862f37bf4998936ffc1c370e8c",
+    "bytes": 11264604,
+    "duration_s": 33.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still edit slides by hand? Yes or no?\n\ndashi-ppt-skill is an AI-agent skill that creates presentations you can edit in your browser and export to HTML, PDF or PPTX. It suits people who need structured decks, such as reports, pitches and training material, and want to keep editing them.\n\nWhat it does\n• Preview 12 visual themes and pick one\n• Use sliders to change layouts and colors\n• Export real PowerPoint with editable text\n\nSetup in short\n1. Install Node.js 20 or newer with npm. For PPTX or PDF export, also have Chrome, Chromium or Edge.\n2. Run: npx dashi-ppt-skill@latest (the same command updates it).\n3. Open a local AI agent that can read files and run commands, such as Claude Code or Codex.\n4. Give it your document and ask for a presentation, with the topic, audience, page count and key conclusion.\n\nComment DASHIPPTSKIL and I'll DM you the link and the full steps.\n\nhttps://github.com/chuspeeism/dashi-ppt-skill\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #powerpoint #presentation"
+    },
+    "youtube": {
+      "title": "dashi-ppt-skill for Claude Code: AI slides you can actually edit",
+      "description": "dashi-ppt-skill is an AI-agent skill that creates presentations you can edit in your browser and export to HTML, PDF or PPTX. It suits people who need structured decks, such as reports, pitches and training material, and want to keep editing them.\n\nGet it: https://github.com/chuspeeism/dashi-ppt-skill\nOn VybLyst: https://vyblyst.com/saas/dashi-ppt-skill\n\nWhat it does\n• Preview 12 visual themes and pick one\n• Use sliders to change layouts and colors\n• Export real PowerPoint with editable text\n\nHow to set it up\n1. Install Node.js 20 or newer with npm. For PPTX or PDF export, also have Chrome, Chromium or Edge.\n2. Run: npx dashi-ppt-skill@latest (the same command updates it).\n3. Open a local AI agent that can read files and run commands, such as Claude Code or Codex.\n4. Give it your document and ask for a presentation, with the topic, audience, page count and key conclusion.\n5. Pick one of the 12 theme previews and say whether you need images or video.\n6. In the browser, click text to edit it, and use the control panel to change layouts and colors.\n7. Export as an offline HTML package, PDF or editable PPTX.\n\nYou know it worked when: It worked if the test deck opens in your browser, you can click and edit text, and the exported PPTX opens with editable text.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the dashi-ppt-skill from https://github.com/chuspeeism/dashi-ppt-skill. First check my operating system, and confirm I have Node.js 20 or newer and npm. Also check for Chrome, Chromium or Edge, which PPTX and PDF export need. Then install the skill with: npx dashi-ppt-skill@latest. Read its SKILL.md and follow it. Verify it works by creating a short test presentation, opening it in the browser, and exporting it to PPTX. Explain each step briefly, and ask me before changing anything else on my system.\n\nGood to know\n• 12,165 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n• Latest release: readme-assets-v1 (2026-07-07)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+      "tags": "dashi ppt skill, dashi-ppt-skill github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#powerpoint",
+    "#presentation"
+  ],
+  "alt_text": "Vertical video with captions about dashi-ppt-skill. Every slide comes with its own control panel.",
+  "links": {
+    "source": "https://github.com/chuspeeism/dashi-ppt-skill",
+    "listing": "https://vyblyst.com/saas/dashi-ppt-skill"
+  },
+  "engagement": {
+    "keyword": "DASHIPPTSKIL",
+    "pinned_comment": "Comment DASHIPPTSKIL for the link. Do you still edit slides by hand: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/chuspeeism/dashi-ppt-skill\nWhy try it: your AI agent builds decks you can edit in the browser and export to PPTX.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

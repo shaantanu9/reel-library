@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,711
+Your AI keeps building the same generic page?
+
+2
+00:00:03,240 --> 00:00:05,928
+You ask for a website and get one anyone could own
+
+3
+00:00:07,320 --> 00:00:10,674
+taste-skill: an art director for your coding agent
+
+4
+00:00:11,740 --> 00:00:15,334
+100,000+ stars · MIT · updated December
+
+5
+00:00:15,830 --> 00:00:19,198
+First: crops that keep your subject in frame
+
+6
+00:00:20,580 --> 00:00:24,526
+Then: compare 8 title placements with your words
+
+7
+00:00:25,000 --> 00:00:27,966
+And it checks the result in a browser
+
+8
+00:00:29,760 --> 00:00:32,702
+One command installs it. Save this for later
+
+9
+00:00:33,510 --> 00:00:38,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,260 --> 00:00:41,687
+Comment TASTESKILL for the page · vyblyst.com
+

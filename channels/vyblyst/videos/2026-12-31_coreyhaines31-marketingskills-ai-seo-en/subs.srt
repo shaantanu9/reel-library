@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:01,954
+Why does AI cite your competitor?
+
+2
+00:00:02,570 --> 00:00:06,138
+You ask ChatGPT, and your product isn't there
+
+3
+00:00:06,990 --> 00:00:12,095
+ai-seo: SEO gets you ranked. AI SEO gets you cited.
+
+4
+00:00:12,410 --> 00:00:16,681
+Its free, open-source repo has 69,000+ stars
+
+5
+00:00:16,830 --> 00:00:20,859
+First, check who AI cites for your key questions
+
+6
+00:00:21,920 --> 00:00:25,490
+Then, turn pages into quotable answers
+
+7
+00:00:26,670 --> 00:00:30,819
+And catch rules that block AI crawlers
+
+8
+00:00:31,090 --> 00:00:33,403
+Comment AISEO and I'll DM you the page
+

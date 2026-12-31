@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-tanweai-pua-en",
+  "channel": "vyblyst",
+  "title": "pua skill for Claude Code: Your AI just got put on a PIP",
+  "language": "en",
+  "created": "2026-12-31T11:39:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-tanweai-pua",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c1852bccda56d147cf98f75276e2ef660d9f255c51f6eccb8d69ab4cf4032139",
+    "bytes": 15363240,
+    "duration_s": 43.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI give up early? Yes or no?\n\npua is a skill plugin that pushes AI coding agents to keep trying, verify their work and take initiative. It's for developers who use tools such as Claude Code, Codex CLI or Cursor.\n\nWhat it does\n• Fails twice? It tries a different approach\n• Evidence first, then \"done\"\n• One bug fixed, then it hunts for more\n\nSetup in short\n1. Pick your tool. The README lists Claude Code, Codex CLI, Cursor, Kiro, VSCode and others.\n2. For the English version through Vercel Skills CLI, run: npx skills add tanweai/pua --skill pua-en\n3. Or, in Claude Code, run: claude plugin marketplace add tanweai/pua\n4. Then run: claude plugin install pua@pua-skills\n\nComment PUA and I'll DM you the link and the full steps.\n\nhttps://github.com/tanweai/pua\nMore: vyblyst.com\n\n#AIcoding #ClaudeCode #Codex #Cursor #AIagents"
+    },
+    "youtube": {
+      "title": "pua skill for Claude Code: Your AI just got put on a PIP",
+      "description": "pua is a skill plugin that pushes AI coding agents to keep trying, verify their work and take initiative. It's for developers who use tools such as Claude Code, Codex CLI or Cursor.\n\nGet it: https://github.com/tanweai/pua\nWebsite: https://openpua.ai/\nOn VybLyst: https://vyblyst.com/saas/pua\n\nWhat it does\n• Fails twice? It tries a different approach\n• Evidence first, then \"done\"\n• One bug fixed, then it hunts for more\n\nHow to set it up\n1. Pick your tool. The README lists Claude Code, Codex CLI, Cursor, Kiro, VSCode and others.\n2. For the English version through Vercel Skills CLI, run: npx skills add tanweai/pua --skill pua-en\n3. Or, in Claude Code, run: claude plugin marketplace add tanweai/pua\n4. Then run: claude plugin install pua@pua-skills\n5. If your current session doesn't pick up the skill, restart your AI tool.\n6. To activate it manually, type /pua in the conversation.\n7. To update in Claude Code, run claude plugin marketplace update first, then update the plugin.\n\nYou know it worked when: The skill shows up in your AI tool and responds when you trigger it manually.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the pua skill from https://github.com/tanweai/pua for my AI coding tool. Check my OS first, and ask which tool I use. Read the README and skill files, and tell me what they will change before installing. For the English version with Vercel Skills CLI, the command is: npx skills add tanweai/pua --skill pua-en. For the Claude Code plugin, the commands are: claude plugin marketplace add tanweai/pua, then claude plugin install pua@pua-skills. Use only one method. Verify it works by confirming the skill is listed and having me trigger it manually (the README says to type /pua). Explain each step briefly.\n\nGood to know\n• 20,031 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: v3.5.1 (2026-09-09)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIcoding #ClaudeCode #Codex",
+      "tags": "pua skill, pua github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIcoding",
+    "#ClaudeCode",
+    "#Codex",
+    "#Cursor",
+    "#AIagents"
+  ],
+  "alt_text": "Vertical video with captions about pua. It puts your AI on a performance improvement plan.",
+  "links": {
+    "source": "https://github.com/tanweai/pua",
+    "homepage": "https://openpua.ai/",
+    "listing": "https://vyblyst.com/saas/pua"
+  },
+  "engagement": {
+    "keyword": "PUA",
+    "pinned_comment": "Comment PUA for the link, and tell me: does your AI give up early, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's pua: https://github.com/tanweai/pua\nIt pushes your coding agent to try new approaches and show evidence.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

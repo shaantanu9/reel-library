@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,752
+Is your AI writing outdated Gemini code?
+
+2
+00:00:02,900 --> 00:00:06,284
+You ask for a Gemini app. Your agent picks an old model.
+
+3
+00:00:07,660 --> 00:00:12,889
+gemini-api-dev tells your AI its Gemini knowledge is outdated
+
+4
+00:00:13,080 --> 00:00:16,952
+Its home repo: 8,000+ stars, Apache-2.0
+
+5
+00:00:17,830 --> 00:00:22,084
+Text, images, video, music in Python and TypeScript
+
+6
+00:00:22,250 --> 00:00:25,323
+Your agent reads the matching docs before coding
+
+7
+00:00:26,670 --> 00:00:30,705
+Deprecated model? It swaps in a current one and tells you
+
+8
+00:00:32,420 --> 00:00:35,310
+Comment GEMINIAPIDEV for the page. vyblyst.com
+

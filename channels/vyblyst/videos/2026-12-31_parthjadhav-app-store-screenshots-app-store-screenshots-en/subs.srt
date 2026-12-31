@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,396
+Still making App Store screenshots by hand?
+
+2
+00:00:02,900 --> 00:00:07,158
+App ready. Now the store wants many screenshot sizes.
+
+3
+00:00:07,990 --> 00:00:13,167
+Screenshots are ads, not documentation.
+
+4
+00:00:13,740 --> 00:00:17,763
+Open source. Its repo has 8,000+ stars.
+
+5
+00:00:18,830 --> 00:00:22,917
+Drag to reorder. Edit headlines right on the preview.
+
+6
+00:00:23,580 --> 00:00:27,202
+One phone mockup, across two screens.
+
+7
+00:00:28,000 --> 00:00:32,765
+One click: every device, store sizes, one zip.
+
+8
+00:00:33,090 --> 00:00:38,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,840 --> 00:00:41,468
+Comment APPSTORESCRE for the page · vyblyst.com
+

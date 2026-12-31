@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,869
+Still cutting every um by hand?
+
+2
+00:00:02,570 --> 00:00:05,694
+One quick video. Your whole evening editing it.
+
+3
+00:00:06,660 --> 00:00:11,198
+video-use: your agent edits by reading, not watching
+
+4
+00:00:11,740 --> 00:00:15,452
+Open source, MIT, 32,000+ GitHub stars
+
+5
+00:00:15,830 --> 00:00:18,704
+First: subtitles burned in, your style
+
+6
+00:00:19,250 --> 00:00:21,960
+Then: it cuts ums and dead air
+
+7
+00:00:23,340 --> 00:00:25,644
+And it checks every cut before you see it
+
+8
+00:00:27,090 --> 00:00:28,956
+Drop footage in a folder, then chat
+
+9
+00:00:29,840 --> 00:00:33,025
+Paste one setup prompt into your agent. Save this.
+
+10
+00:00:33,930 --> 00:00:36,416
+Comment VIDEOUSE for the page. vyblyst.com
+

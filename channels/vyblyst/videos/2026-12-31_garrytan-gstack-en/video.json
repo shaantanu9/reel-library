@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-garrytan-gstack-en",
+  "channel": "vyblyst",
+  "title": "gstack (open source): Review your agent's code before you trust it",
+  "language": "en",
+  "created": "2026-12-31T11:38:50+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-garrytan-gstack",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3ef361c57f2d21bdd9d61107d12fa334139ff20fd4aef85ea5cf5a40fb17936e",
+    "bytes": 14764922,
+    "duration_s": 40.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you review every line your agent writes? Yes or no?\n\ngstack is a set of commands for your coding agent that question ideas, review changes and open pull requests saying what was checked. It's for people who build with Claude Code, Codex CLI or another coding agent.\n\nWhat it does\n• It questions your idea before you build\n• Your pull request explains how to undo it\n• In their demo, it caught a planted bug tests missed\n\nSetup in short\n1. Check you have Git and Bun v1.4.2 or newer. Windows also needs Node.js and has only basic support.\n2. Open Claude Code, Codex CLI or Capy.\n3. Say: Install gstack from https://github.com/garrytan/gstack\n4. Read what setup tells you. In Claude Code it adds two hooks, and it explains the usage counting, which you can turn off.\n\nComment GSTACK and I'll DM you the link and the full steps.\n\nhttps://github.com/garrytan/gstack\nMore: vyblyst.com\n\n#ClaudeCode #CodexCLI #AIagents #CodeReview #DevTools"
+    },
+    "youtube": {
+      "title": "gstack (open source): Review your agent's code before you trust it",
+      "description": "gstack is a set of commands for your coding agent that question ideas, review changes and open pull requests saying what was checked. It's for people who build with Claude Code, Codex CLI or another coding agent.\n\nGet it: https://github.com/garrytan/gstack\nOn VybLyst: https://vyblyst.com/saas/gstack\n\nWhat it does\n• It questions your idea before you build\n• Your pull request explains how to undo it\n• In their demo, it caught a planted bug tests missed\n\nHow to set it up\n1. Check you have Git and Bun v1.4.2 or newer. Windows also needs Node.js and has only basic support.\n2. Open Claude Code, Codex CLI or Capy.\n3. Say: Install gstack from https://github.com/garrytan/gstack\n4. Read what setup tells you. In Claude Code it adds two hooks, and it explains the usage counting, which you can turn off.\n5. Go to a branch with changes you haven't pushed.\n6. Run /review. In Codex CLI, type $review.\n7. If something fails in Claude Code, run ~/.claude/skills/gstack/bin/gstack-doctor.\n\nYou know it worked when: Running /review on your branch returns a pre-landing review of your changes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up gstack from https://github.com/garrytan/gstack. First, check my operating system, which coding agent I use, and whether Git and Bun v1.4.2 or newer are installed (Windows also needs Node.js). Read the README before running anything. If I use Claude Code, run: git clone --branch stable --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && GSTACK_UPDATE_CHANNEL=stable ./setup. For Codex CLI or Capy, use the README's command for that tool instead. Tell me what setup will change, including hooks and telemetry, and ask before you continue. Explain each step briefly. Verify it works by running gstack-doctor where available, then help me run /review on a branch with unpushed changes.\n\nGood to know\n• 146,578 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.116.2.0 (2026-12-29)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #CodexCLI #AIagents",
+      "tags": "gstack, gstack github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#CodexCLI",
+    "#AIagents",
+    "#CodeReview",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about gstack. Your agent's pull requests now say what was checked.",
+  "links": {
+    "source": "https://github.com/garrytan/gstack",
+    "listing": "https://vyblyst.com/saas/gstack"
+  },
+  "engagement": {
+    "keyword": "GSTACK",
+    "pinned_comment": "Comment GSTACK for the link. Do you review all agent code: yes or no?",
+    "dm_reply": "Thanks! Here's gstack: https://github.com/garrytan/gstack\nIt helps you question ideas, review changes and see what was checked in pull requests.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

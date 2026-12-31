@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,585
+Your coding agent can deploy to Cloudflare
+
+2
+00:00:02,900 --> 00:00:07,239
+You built the app. Then: Workers, Pages, or what?
+
+3
+00:00:07,990 --> 00:00:12,562
+cloudflare-deploy teaches your agent which product fits
+
+4
+00:00:12,740 --> 00:00:16,424
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:17,160 --> 00:00:21,223
+Sandbox blocks the deploy? It knows to request access
+
+6
+00:00:21,920 --> 00:00:24,788
+It checks your login before deploying
+
+7
+00:00:25,670 --> 00:00:29,402
+Say what you need, get the right product
+
+8
+00:00:31,090 --> 00:00:36,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,326
+Comment CLOUDFLAREDE and I'll DM you the page
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-tt-a1i-archify-archify-en",
+  "channel": "vyblyst",
+  "title": "archify skill for AI agents: Stop drawing architecture diagrams by hand",
+  "language": "en",
+  "created": "2026-12-31T11:38:57+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-tt-a1i-archify-archify",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "0dcbc859cf62e925f771b678caa23339d819fd202c74fafd8d93f18d2530a212",
+    "bytes": 15679496,
+    "duration_s": 41.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you diagram first? One word.\n\narchify is an agent skill that turns requirements, Mermaid or code into interactive HTML diagrams. It's for developers and makers who use AI coding agents and need to explain how something works.\n\nWhat it does\n• Export as image, SVG or video\n• Paste Mermaid, get a freshly drawn diagram\n• It reads your code and draws where things fail\n\nSetup in short\n1. Make sure Node.js is installed, so the npx and node commands work.\n2. Open a terminal in your project folder.\n3. Run: npx skills add tt-a1i/archify --skill archify\n4. Open your AI coding agent in the same project.\n\nComment ARCHIFY and I'll DM you the link and the full steps.\n\nhttps://github.com/tt-a1i/archify/tree/main/archify\nMore: vyblyst.com\n\n#archify #opensource #developertools #aiagents #claudecode"
+    },
+    "youtube": {
+      "title": "archify skill for AI agents: Stop drawing architecture diagrams by hand",
+      "description": "archify is an agent skill that turns requirements, Mermaid or code into interactive HTML diagrams. It's for developers and makers who use AI coding agents and need to explain how something works.\n\nGet it: https://github.com/tt-a1i/archify/tree/main/archify\nOn VybLyst: https://vyblyst.com/saas/archify\n\nWhat it does\n• Export as image, SVG or video\n• Paste Mermaid, get a freshly drawn diagram\n• It reads your code and draws where things fail\n\nHow to set it up\n1. Make sure Node.js is installed, so the npx and node commands work.\n2. Open a terminal in your project folder.\n3. Run: npx skills add tt-a1i/archify --skill archify\n4. Open your AI coding agent in the same project.\n5. Ask it: \"Use archify to draw the architecture of this repo, including the main failure path.\"\n6. Let the agent finish its finalize checks. A non-zero exit is not a success.\n7. Open the generated HTML file, by default in a new folder under .archify/.\n\nYou know it worked when: The finalize step passes and you can open the HTML diagram in your browser.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the archify agent skill and make my first diagram. The skill is here: https://github.com/tt-a1i/archify/tree/main/archify. First check my OS and confirm that Node.js and npx are available. Then install it with: npx skills add tt-a1i/archify --skill archify. Read the installed skill instructions before doing anything else. Next, use it to draw an architecture diagram of the repository I have open, based on the real code, showing the main components, the key guard or failure path and the outcome. Run its finalize step and fix any failed checks. Verify it works by confirming that finalize passes and giving me the path to the HTML file. Explain each step briefly, and ask before installing anything else.\n\nGood to know\n• 115,904 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#archify #opensource #developertools",
+      "tags": "archify skill, archify github, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#archify",
+    "#opensource",
+    "#developertools",
+    "#aiagents",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about archify. My coding agent can read the code and draw where things fail.",
+  "links": {
+    "source": "https://github.com/tt-a1i/archify/tree/main/archify",
+    "listing": "https://vyblyst.com/saas/archify"
+  },
+  "engagement": {
+    "keyword": "ARCHIFY",
+    "pinned_comment": "Comment ARCHIFY for the link, and tell me in one word what you'd diagram first.",
+    "dm_reply": "Thanks for commenting! Here's archify: https://github.com/tt-a1i/archify/tree/main/archify\nIt lets your coding agent draw interactive diagrams from code, plans or Mermaid.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,422
+Still pasting rows into Sheets by hand?
+
+2
+00:00:02,900 --> 00:00:06,557
+Copy, open, find the empty row, paste, repeat.
+
+3
+00:00:07,660 --> 00:00:11,300
+gws-sheets: a text file that teaches your AI agent Google Sheets
+
+4
+00:00:12,080 --> 00:00:16,258
+Its repo: 32,000+ stars, Apache-2.0 licensed
+
+5
+00:00:16,500 --> 00:00:19,512
+First, your agent reads values from your spreadsheet
+
+6
+00:00:20,250 --> 00:00:22,746
+Then it adds a new row, so you skip pasting
+
+7
+00:00:24,670 --> 00:00:29,613
+Batch edits: one invalid request, nothing changes
+
+8
+00:00:29,760 --> 00:00:32,573
+Comment GWSSHEETS for the page · vyblyst.com
+

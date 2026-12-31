@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-kkkkhazix-khazix-skills-aihot-en",
+  "channel": "vyblyst",
+  "title": "aihot skill for AI agents: Let your coding agent check today's AI news",
+  "language": "en",
+  "created": "2026-12-31T11:38:56+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-kkkkhazix-khazix-skills-aihot",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f7bcff67431fc4cb80f232de2d1b30867ad5000fe29ff3b30fad04e252935a05",
+    "bytes": 13779391,
+    "duration_s": 40.37,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you follow Chinese AI news? Yes or no 👇\n\naihot is an agent skill that lets your AI coding agent fetch Chinese AI news, hot topics and daily briefs from AIHOT through anonymous, read-only requests. It's for developers and makers who want dated answers with source links; external commercial use needs AIHOT's written permission (https://aihot.news/terms).\n\nWhat it does\n• No API key: anonymous, read-only requests\n• Nothing found? It's told to say so\n• Today, this week, or one company, with source links\n\nSetup in short\n1. Open a terminal.\n2. Run: npx skills add KKKKhazix/khazix-skills --skill aihot\n3. Open your AI coding agent and make sure the aihot skill is loaded.\n4. Ask: What happened in AI today?\n\nComment AIHOT and I'll DM you the link and the full steps.\n\nhttps://github.com/KKKKhazix/khazix-skills/tree/main/aihot\nMore: vyblyst.com\n\n#AIagents #ClaudeCode #Codex #AInews #AgentSkills"
+    },
+    "youtube": {
+      "title": "aihot skill for AI agents: Let your coding agent check today's AI news",
+      "description": "aihot is an agent skill that lets your AI coding agent fetch Chinese AI news, hot topics and daily briefs from AIHOT through anonymous, read-only requests. It's for developers and makers who want dated answers with source links; external commercial use needs AIHOT's written permission (https://aihot.news/terms).\n\nGet it: https://github.com/KKKKhazix/khazix-skills/tree/main/aihot\nOn VybLyst: https://vyblyst.com/saas/khazix-skills\n\nWhat it does\n• No API key: anonymous, read-only requests\n• Nothing found? It's told to say so\n• Today, this week, or one company, with source links\n\nHow to set it up\n1. Open a terminal.\n2. Run: npx skills add KKKKhazix/khazix-skills --skill aihot\n3. Open your AI coding agent and make sure the aihot skill is loaded.\n4. Ask: What happened in AI today?\n5. Check that the answer comes from aihot.news and keeps dates and source links.\n6. Follow up about one company, the past week, or the daily brief.\n\nYou know it worked when: Ask what happened in AI today: you should get a dated answer from AIHOT with original-source links.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the aihot agent skill for me so you can answer questions about current AI news. Source: https://github.com/KKKKhazix/khazix-skills/tree/main/aihot. First check my OS and whether npx and curl are available. Then read the skill's instructions and service terms (https://aihot.news/terms) and tell me if my intended use needs permission. Ask me before running: npx skills add KKKKhazix/khazix-skills --skill aihot. Verify it works by loading the skill and asking for today's AI highlights from https://aihot.news/api/v1/agent/latest, using curl with --compressed (curl.exe on Windows). Show me the dates and original source links. Do not ask for API keys, cookies or files. Explain each step briefly.\n\nGood to know\n• 24,985 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #ClaudeCode #Codex",
+      "tags": "aihot skill, khazix-skills github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#ClaudeCode",
+    "#Codex",
+    "#AInews",
+    "#AgentSkills"
+  ],
+  "alt_text": "Vertical video with captions about aihot. It pulls live AI news instead of answering from memory.",
+  "links": {
+    "source": "https://github.com/KKKKhazix/khazix-skills/tree/main/aihot",
+    "listing": "https://vyblyst.com/saas/khazix-skills"
+  },
+  "engagement": {
+    "keyword": "AIHOT",
+    "pinned_comment": "Comment AIHOT for the link. And tell me: do you follow Chinese AI news, yes or no?",
+    "dm_reply": "Thanks! Here's aihot: https://github.com/KKKKhazix/khazix-skills/tree/main/aihot\nIt lets your agent fetch live Chinese AI news with source links.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

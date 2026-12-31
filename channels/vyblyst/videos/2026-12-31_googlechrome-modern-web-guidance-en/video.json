@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-googlechrome-modern-web-guidance-en",
+  "channel": "vyblyst",
+  "title": "Modern Web Guidance skill for AI agents: Your AI often writes outdated web code",
+  "language": "en",
+  "created": "2026-12-31T11:39:04+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-googlechrome-modern-web-guidance",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2aa9568c7fac0b1667916d1c7b2d4dd28d6972bf579934ff5818620e4e51fa63",
+    "bytes": 12378078,
+    "duration_s": 41.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which coding agent do you use?\n\nModern Web Guidance is a set of skills that give coding agents web platform expertise, best practices and browser compatibility data. It's for developers and makers who build websites with AI agents.\n\nWhat it does\n• Popups using built-in browser tools\n• Lightweight fallbacks, not heavy polyfills\n• It can scan your code for outdated patterns\n\nSetup in short\n1. Check that you have Node.js 22 or later by running: node --version\n2. Open a terminal and run: npx modern-web-guidance@latest install\n3. Follow the interactive wizard to finish the installation.\n4. Test a search: npx modern-web-guidance@latest search \"animate a dialog modal backdrop\"\n\nComment MODERNWEBGUI and I'll DM you the link and the full steps.\n\nhttps://github.com/GoogleChrome/modern-web-guidance\nMore: vyblyst.com\n\n#webdev #frontend #aicoding #javascript #css"
+    },
+    "youtube": {
+      "title": "Modern Web Guidance skill for AI agents: Your AI often writes outdated web code",
+      "description": "Modern Web Guidance is a set of skills that give coding agents web platform expertise, best practices and browser compatibility data. It's for developers and makers who build websites with AI agents.\n\nGet it: https://github.com/GoogleChrome/modern-web-guidance\nWebsite: https://goo.gle/modern-web-guidance\nOn VybLyst: https://vyblyst.com/saas/modern-web-guidance\n\nWhat it does\n• Popups using built-in browser tools\n• Lightweight fallbacks, not heavy polyfills\n• It can scan your code for outdated patterns\n\nHow to set it up\n1. Check that you have Node.js 22 or later by running: node --version\n2. Open a terminal and run: npx modern-web-guidance@latest install\n3. Follow the interactive wizard to finish the installation.\n4. Test a search: npx modern-web-guidance@latest search \"animate a dialog modal backdrop\"\n5. Open a guide by ID: npx modern-web-guidance@latest retrieve \"animate-to-from-top-layer\"\n6. From your project folder, scan for legacy patterns: npx modern-web-guidance@latest legacy-scan .\n\nYou know it worked when: It worked if the search command returns relevant guides for your query.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Modern Web Guidance from https://github.com/GoogleChrome/modern-web-guidance so my coding agent follows modern web best practices. First, check my operating system and confirm I have Node.js 22 or later. Then read the README and install it with: npx modern-web-guidance@latest install. Guide me through the interactive wizard. Verify it works by running: npx modern-web-guidance@latest search \"animate a dialog modal backdrop\" and showing me the results. Then run npx modern-web-guidance@latest legacy-scan . in my project and summarize the findings. Explain each step briefly, and ask me before changing any of my code.\n\nGood to know\n• 32,104 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: v1.0.5 (2026-12-14)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#webdev #frontend #aicoding",
+      "tags": "modern web guidance skill, modern-web-guidance github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#webdev",
+    "#frontend",
+    "#aicoding",
+    "#javascript",
+    "#css"
+  ],
+  "alt_text": "Vertical video with captions about Modern Web Guidance. Chrome, Edge, Firefox and MDN teams help teach your coding agent.",
+  "links": {
+    "source": "https://github.com/GoogleChrome/modern-web-guidance",
+    "homepage": "https://goo.gle/modern-web-guidance",
+    "listing": "https://vyblyst.com/saas/modern-web-guidance"
+  },
+  "engagement": {
+    "keyword": "MODERNWEBGUI",
+    "pinned_comment": "Comment MODERNWEBGUI for the link. Which coding agent do you use?",
+    "dm_reply": "Thanks for commenting! Here it is: https://github.com/GoogleChrome/modern-web-guidance\nIt helps your coding agent follow modern web practices.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,547
+One photo becomes editable 3D code
+
+2
+00:00:02,900 --> 00:00:05,747
+You need a 3D prop, but have one picture
+
+3
+00:00:07,660 --> 00:00:11,512
+Meet img2threejs: your AI agent sculpts it in code
+
+4
+00:00:11,740 --> 00:00:15,653
+Free, open source, 24,000+ GitHub stars
+
+5
+00:00:15,830 --> 00:00:19,697
+1. Builds in stages, checks against your photo
+
+6
+00:00:20,250 --> 00:00:22,537
+2. Notes what it guessed, like the hidden back
+
+7
+00:00:24,000 --> 00:00:26,809
+3. Pivots and sockets, ready to animate
+
+8
+00:00:28,090 --> 00:00:31,529
+Save this, then paste its install prompt into your agent
+
+9
+00:00:32,180 --> 00:00:37,108
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:37,930 --> 00:00:40,784
+Comment IMG2THREEJS and I'll DM you the page
+

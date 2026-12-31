@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-gemini-gemini-skills-gemini-api-dev-en",
+  "channel": "vyblyst",
+  "title": "Google Gemini gemini-api-dev skill for AI agents: Is your AI writing outdated Gemini code?",
+  "language": "en",
+  "created": "2026-12-31T11:38:02+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-gemini-gemini-skills-gemini-api-dev",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f6a20bbad9c1cdf122320d366e63a886b7cc46c7c1b26b7f765162769b586aba",
+    "bytes": 12020649,
+    "duration_s": 35.9,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which language do you build in: Python or TypeScript?\n\ngemini-api-dev is an agent skill: a text file of instructions your AI coding agent loads, with current Gemini models, SDKs and rules. It's for developers who write Python or TypeScript code that calls the Gemini API.\n\nWhat it does\n• Text, images, video, music in Python and TypeScript\n• Your agent reads the matching docs before coding\n• Deprecated model? It swaps in a current one and tells you\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add google-gemini/gemini-skills --skill gemini-api-dev\n3. For Python, run: pip install -U google-genai\n4. For JavaScript or TypeScript, run: npm install @google/genai\n\nComment GEMINIAPIDEV and I'll DM you the link and the full steps.\n\nhttps://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev\nMore: vyblyst.com\n\n#GeminiAPI #AICoding #AgentSkills #OpenSource #Python"
+    },
+    "youtube": {
+      "title": "Google Gemini gemini-api-dev skill for AI agents: Is your AI writing outdated Gemini code?",
+      "description": "gemini-api-dev is an agent skill: a text file of instructions your AI coding agent loads, with current Gemini models, SDKs and rules. It's for developers who write Python or TypeScript code that calls the Gemini API.\n\nGet it: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev\nOn VybLyst: https://vyblyst.com/saas/gemini-skills\n\nWhat it does\n• Text, images, video, music in Python and TypeScript\n• Your agent reads the matching docs before coding\n• Deprecated model? It swaps in a current one and tells you\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add google-gemini/gemini-skills --skill gemini-api-dev\n3. For Python, run: pip install -U google-genai\n4. For JavaScript or TypeScript, run: npm install @google/genai\n5. Open your AI coding agent and ask it to use the gemini-api-dev skill.\n6. Give it a small Gemini task and check which model and SDK it picks.\n\nYou know it worked when: Your agent names a current model such as gemini-helium and uses google-genai or @google/genai, not a legacy SDK.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gemini-api-dev agent skill in this project. Source: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev. First, check my OS, whether npx is available, and whether this project uses Python or TypeScript. Then run: npx skills add google-gemini/gemini-skills --skill gemini-api-dev. Install the matching SDK: pip install -U google-genai for Python, or npm install @google/genai for TypeScript. Ask me before changing existing code. Verify it works by loading the skill and telling me which current Gemini model and SDK you would use for a simple text generation task. Explain each step briefly.\n\nGood to know\n• 8,799 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#GeminiAPI #AICoding #AgentSkills",
+      "tags": "gemini api dev skill, gemini-skills github, gemini api tutorial, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#GeminiAPI",
+    "#AICoding",
+    "#AgentSkills",
+    "#OpenSource",
+    "#Python"
+  ],
+  "alt_text": "Vertical video with captions about gemini-api-dev. It tells your AI that its Gemini knowledge is outdated.",
+  "links": {
+    "source": "https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev",
+    "listing": "https://vyblyst.com/saas/gemini-skills"
+  },
+  "engagement": {
+    "keyword": "GEMINIAPIDEV",
+    "pinned_comment": "Comment GEMINIAPIDEV for the link, and tell me: Python or TypeScript?",
+    "dm_reply": "Thanks! Here's gemini-api-dev: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev\nIt gives your coding agent current Gemini models and SDK rules.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

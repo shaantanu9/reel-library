@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,239
+Stop writing agent skills from scratch
+
+2
+00:00:02,570 --> 00:00:05,952
+You know the task, but the file is blank
+
+3
+00:00:07,320 --> 00:00:12,447
+template: a skill is just a text file of instructions
+
+4
+00:00:13,080 --> 00:00:16,949
+Its repo has 200,000+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:20,938
+First, describe your skill in the placeholder
+
+6
+00:00:21,920 --> 00:00:25,214
+Then add your instructions under the marked heading
+
+7
+00:00:26,000 --> 00:00:29,280
+Best part: it reminds you to say when Claude should use it
+
+8
+00:00:30,760 --> 00:00:35,688
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:38,854
+Comment TEMPLATE and I'll DM you the page
+

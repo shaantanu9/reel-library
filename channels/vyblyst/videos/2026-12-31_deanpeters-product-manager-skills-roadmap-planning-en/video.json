@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-deanpeters-product-manager-skills-roadmap-planning-en",
+  "channel": "vyblyst",
+  "title": "roadmap-planning skill for AI agents: Turn a pile of requests into a roadmap",
+  "language": "en",
+  "created": "2026-12-31T11:38:42+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-deanpeters-product-manager-skills-roadmap-planning",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "dbb013c3fb17661301203debb2bd5959d66a184180ee4010ebd7471188f2917f",
+    "bytes": 15309039,
+    "duration_s": 40.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Roadmap or feature list: which do you have?\n\nroadmap-planning is an agent skill, a text file of instructions that your AI coding agent loads. It helps product managers turn strategy and feature requests into a sequenced roadmap that teams can execute.\n\nWhat it does\n• Each idea becomes a bet with a success metric\n• Score bets on impact and effort, not loudness\n• Sorts them into Now, Next, Later, dependencies mapped\n\nSetup in short\n1. Open a terminal in the project where you use your AI agent.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill roadmap-planning\n3. Open your agent and ask it to use the roadmap-planning skill.\n4. Give it your product, planning horizon, OKRs, candidate initiatives and team capacity, if you have them.\n\nComment ROADMAPPLANN and I'll DM you the link and the full steps.\n\nhttps://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning\nMore: vyblyst.com\n\n#productmanagement #roadmap #aiagents #claudeskills #productmanager"
+    },
+    "youtube": {
+      "title": "roadmap-planning skill for AI agents: Turn a pile of requests into a roadmap",
+      "description": "roadmap-planning is an agent skill, a text file of instructions that your AI coding agent loads. It helps product managers turn strategy and feature requests into a sequenced roadmap that teams can execute.\n\nGet it: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning\nOn VybLyst: https://vyblyst.com/saas/product-manager-skills\n\nWhat it does\n• Each idea becomes a bet with a success metric\n• Score bets on impact and effort, not loudness\n• Sorts them into Now, Next, Later, dependencies mapped\n\nHow to set it up\n1. Open a terminal in the project where you use your AI agent.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill roadmap-planning\n3. Open your agent and ask it to use the roadmap-planning skill.\n4. Give it your product, planning horizon, OKRs, candidate initiatives and team capacity, if you have them.\n5. Pick a mode: Guided, Context dump or Best guess.\n6. Work through inputs, epics, prioritization and sequencing, then check the assumptions with your team.\n\nYou know it worked when: It worked if your agent loads roadmap-planning and offers Guided, Context dump and Best guess modes.\n\nPaste this prompt into your AI agent and it helps you set it up\nSet up the roadmap-planning agent skill for me. Source: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning\nFirst, check my OS and whether I have what I need to run npx. Ask before installing anything. Then run: npx skills add deanpeters/Product-Manager-Skills --skill roadmap-planning\nVerify it works by confirming the skill's files are installed where my agent can load them, then start the skill and show me its first response. Explain each step briefly. After that, help me plan a two-quarter roadmap: ask for my product, OKRs, candidate initiatives and team capacity, one question at a time.\n\nGood to know\n• 8,510 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#productmanagement #roadmap #aiagents",
+      "tags": "roadmap planning skill, product-manager-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#productmanagement",
+    "#roadmap",
+    "#aiagents",
+    "#claudeskills",
+    "#productmanager"
+  ],
+  "alt_text": "Vertical video with captions about roadmap-planning. A roadmap should show why, not just what.",
+  "links": {
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning",
+    "listing": "https://vyblyst.com/saas/product-manager-skills"
+  },
+  "engagement": {
+    "keyword": "ROADMAPPLANN",
+    "pinned_comment": "Comment ROADMAPPLANN for the link. And tell us: roadmap or feature list?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning\nIt helps turn scattered requests into a sequenced, outcome-driven roadmap.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

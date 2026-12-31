@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,469
+Your AI agent can work inside Obsidian
+
+2
+00:00:02,900 --> 00:00:06,290
+You ask AI for a note, then fix the links
+
+3
+00:00:07,320 --> 00:00:11,616
+obsidian-skills: Obsidian itself teaches your AI
+
+4
+00:00:11,740 --> 00:00:15,639
+Open source, 60,000+ stars, December release
+
+5
+00:00:16,160 --> 00:00:20,121
+First: Canvas boards with groups and connected cards
+
+6
+00:00:20,580 --> 00:00:23,746
+Then: Bases with views, filters and formulas
+
+7
+00:00:24,340 --> 00:00:27,975
+And: web pages to clean Markdown, saving tokens
+
+8
+00:00:28,760 --> 00:00:31,873
+Plugin or one command. Save this for later.
+
+9
+00:00:33,510 --> 00:00:36,266
+Comment OBSIDIANSKIL for the page (vyblyst.com)
+

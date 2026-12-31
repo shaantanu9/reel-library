@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-deanpeters-product-manager-skills-epic-hypothesis-en",
+  "channel": "vyblyst",
+  "title": "epic-hypothesis skill for AI agents: Turn your big feature idea into a testable bet",
+  "language": "en",
+  "created": "2026-12-31T11:38:40+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-deanpeters-product-manager-skills-epic-hypothesis",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b5ee0eccdb464c7c62cb3bec4031e8024a5a16ef0a7a67f3a7070c65e63d02c6",
+    "bytes": 15143265,
+    "duration_s": 41.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever built a feature nobody used? Yes or no?\n\nepic-hypothesis is an agent skill that frames an epic as a testable if-then hypothesis with a target user, expected outcome and validation method. It is for people defining a major initiative before roadmap, discovery or delivery planning.\n\nWhat it does\n• One if-then line: action, user, outcome\n• Define success with numbers and a deadline\n• Test it cheaply before you build\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill epic-hypothesis\n3. Open your AI coding agent and ask it: Frame as an epic hypothesis: adding usage-based alerts so account admins catch overages before invoice shock.\n4. Swap in your own initiative. One sentence is enough.\n\nComment EPICHYPOTHES and I'll DM you the link and the full steps.\n\nhttps://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis\nMore: vyblyst.com\n\n#ProductManagement #AIAgents #ClaudeSkills #BuildInPublic #IndieHackers"
+    },
+    "youtube": {
+      "title": "epic-hypothesis skill for AI agents: Turn your big feature idea into a testable bet",
+      "description": "epic-hypothesis is an agent skill that frames an epic as a testable if-then hypothesis with a target user, expected outcome and validation method. It is for people defining a major initiative before roadmap, discovery or delivery planning.\n\nGet it: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis\nOn VybLyst: https://vyblyst.com/saas/product-manager-skills\n\nWhat it does\n• One if-then line: action, user, outcome\n• Define success with numbers and a deadline\n• Test it cheaply before you build\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill epic-hypothesis\n3. Open your AI coding agent and ask it: Frame as an epic hypothesis: adding usage-based alerts so account admins catch overages before invoice shock.\n4. Swap in your own initiative. One sentence is enough.\n5. Answer any questions about the target user, outcome and how you might measure it.\n6. Check the if-then line, the cheap experiments and the validation measures with their timeframe.\n7. Run the experiments, then proceed, pivot, kill the idea or test more.\n\nYou know it worked when: It worked if your agent returns an if-then hypothesis with experiments, success measures and a timeframe.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the epic-hypothesis agent skill from https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis. First, check my OS and whether npx is available. Then install it with: npx skills add deanpeters/Product-Manager-Skills --skill epic-hypothesis. Verify it works by confirming the skill files are installed and loaded, then run it on an initiative I give you. Ask me for the initiative and target user if I have not provided them. Produce an if-then hypothesis, a few cheap experiments, and measurable validation criteria with a timeframe. Explain each step briefly as you go.\n\nGood to know\n• 8,510 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ProductManagement #AIAgents #ClaudeSkills",
+      "tags": "epic hypothesis skill, product-manager-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ProductManagement",
+    "#AIAgents",
+    "#ClaudeSkills",
+    "#BuildInPublic",
+    "#IndieHackers"
+  ],
+  "alt_text": "Vertical video with captions about epic-hypothesis. An epic is a bet, not a promise.",
+  "links": {
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis",
+    "listing": "https://vyblyst.com/saas/product-manager-skills"
+  },
+  "engagement": {
+    "keyword": "EPICHYPOTHES",
+    "pinned_comment": "Comment EPICHYPOTHES for the link. Ever built a feature nobody used: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's epic-hypothesis: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis\nIt helps you test a big idea before building it.\nMore: vyblyst.com\nGot your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

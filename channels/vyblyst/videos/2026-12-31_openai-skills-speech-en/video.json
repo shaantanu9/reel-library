@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-speech-en",
+  "channel": "vyblyst",
+  "title": "OpenAI speech skill for AI agents: Your coding agent can do voiceovers",
+  "language": "en",
+  "created": "2026-12-31T11:37:51+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-speech",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6eec9299761d6ed2f79bc37c5727e15c0af680fbb306e3ea0079211b9ee437c3",
+    "bytes": 14230935,
+    "duration_s": 39.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you narrate first: demo, tutorial or IVR?\n\nSpeech is an agent skill that helps your AI coding agent turn text into spoken audio with OpenAI's Audio API. It's for developers and makers who need narration, demo voiceovers, phone prompts or accessibility reads.\n\nWhat it does\n• You direct the tone, pacing and emphasis\n• Built-in voices: Cedar, or brighter Marin\n• Many lines in, many audio files out\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill speech\n2. Install the Python package: uv pip install openai (or python3 -m pip install openai).\n3. Create an API key at https://platform.openai.com/api-keys\n4. Set it as the OPENAI_API_KEY environment variable on your computer. Don't paste it into chat.\n\nComment SPEECH and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/speech\nMore: vyblyst.com\n\n#AIAgents #TextToSpeech #OpenAI #Voiceover #DevTools"
+    },
+    "youtube": {
+      "title": "OpenAI speech skill for AI agents: Your coding agent can do voiceovers",
+      "description": "Speech is an agent skill that helps your AI coding agent turn text into spoken audio with OpenAI's Audio API. It's for developers and makers who need narration, demo voiceovers, phone prompts or accessibility reads.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/speech\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• You direct the tone, pacing and emphasis\n• Built-in voices: Cedar, or brighter Marin\n• Many lines in, many audio files out\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill speech\n2. Install the Python package: uv pip install openai (or python3 -m pip install openai).\n3. Create an API key at https://platform.openai.com/api-keys\n4. Set it as the OPENAI_API_KEY environment variable on your computer. Don't paste it into chat.\n5. Ask your agent to generate one short clip, giving the exact text, voice and format.\n6. Listen for clarity, pacing and pronunciation, then change one thing at a time.\n7. For many lines, ask for a batch run.\n\nYou know it worked when: You have a new audio file that plays your exact test sentence clearly.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the speech agent skill from https://github.com/openai/skills/tree/main/skills/.curated/speech. First check my OS, shell, Node and Python setup. Install the skill with: npx skills add openai/skills --skill speech. Install the openai Python package with uv pip install openai, or python3 -m pip install openai if uv is missing. Tell me how to create an API key at https://platform.openai.com/api-keys and set OPENAI_API_KEY locally. Never ask me to paste the key in chat. Then verify it works by generating one short test clip with the skill's bundled CLI, and tell me where the file is saved. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #TextToSpeech #OpenAI",
+      "tags": "speech skill, openai skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#TextToSpeech",
+    "#OpenAI",
+    "#Voiceover",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about speech. You type the script, your coding agent makes the voice.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/speech",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "SPEECH",
+    "pinned_comment": "Comment SPEECH for the link. And one word: what would you narrate first, demo or tutorial?",
+    "dm_reply": "Thanks! Here's the speech skill: https://github.com/openai/skills/tree/main/skills/.curated/speech\nIt lets your coding agent turn text into voiceovers (needs an OpenAI API key).\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

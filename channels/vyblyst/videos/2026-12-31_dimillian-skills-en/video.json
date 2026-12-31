@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-dimillian-skills-en",
+  "channel": "vyblyst",
+  "title": "Dimillian Skills for AI agents: 4 AI agents that review your diff",
+  "language": "en",
+  "created": "2026-12-31T11:39:18+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-dimillian-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "678f2bc536eb04402fb63ed033800c82d48d21463ac25b308141d7d48bc3869c",
+    "bytes": 8489892,
+    "duration_s": 30.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Review swarm or bug hunt: which first?\n\nSkills is a collection of 16 reusable Codex skills for Apple platforms, GitHub workflows, refactoring, code review, bug hunts and React performance. It is for developers who want help with recurring engineering tasks.\n\nWhat it does\n• Git history becomes App Store release notes\n• Codex can launch and debug your iOS app\n• 4 read-only agents hunt security risks and regressions\n\nSetup in short\n1. Open https://github.com/Dimillian/Skills.\n2. Download or clone the repository.\n3. Pick the skill folders you need, such as review-swarm or bug-hunt-swarm.\n4. Place those folders under $CODEX_HOME/skills.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/Dimillian/Skills\nMore: vyblyst.com\n\n#Codex #AIAgents #iOSDev #SwiftUI #CodeReview"
+    },
+    "youtube": {
+      "title": "Dimillian Skills for AI agents: 4 AI agents that review your diff",
+      "description": "Skills is a collection of 16 reusable Codex skills for Apple platforms, GitHub workflows, refactoring, code review, bug hunts and React performance. It is for developers who want help with recurring engineering tasks.\n\nGet it: https://github.com/Dimillian/Skills\nOn VybLyst: https://vyblyst.com/saas/skills-myb5lz5u\n\nWhat it does\n• Git history becomes App Store release notes\n• Codex can launch and debug your iOS app\n• 4 read-only agents hunt security risks and regressions\n\nHow to set it up\n1. Open https://github.com/Dimillian/Skills.\n2. Download or clone the repository.\n3. Pick the skill folders you need, such as review-swarm or bug-hunt-swarm.\n4. Place those folders under $CODEX_HOME/skills.\n5. Read the SKILL.md file in each folder for triggers and examples.\n6. Check any tools a skill uses, such as the gh CLI for GitHub or XcodeBuildMCP for iOS debugging.\n7. In Codex, ask it to use a skill on your project.\n\nYou know it worked when: Codex finds the skill and follows its SKILL.md workflow when you ask for it.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Codex skills from https://github.com/Dimillian/Skills. First, check my OS and where $CODEX_HOME points. Get the repository, then show me the available skill folders and ask which ones I want. Read each chosen SKILL.md and tell me about any required tools before installing anything. Place the chosen folders under $CODEX_HOME/skills without overwriting existing skills unless I approve. Verify it works by confirming each folder has its SKILL.md and that Codex can find the skill, then suggest a small test task. Explain each step briefly.\n\nGood to know\n• 4,082 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Codex #AIAgents #iOSDev",
+      "tags": "skills, dimillian skills, claude code security, claude code security review, claude code react, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Codex",
+    "#AIAgents",
+    "#iOSDev",
+    "#SwiftUI",
+    "#CodeReview"
+  ],
+  "alt_text": "Vertical video with captions about Skills. It turns Codex into a review team.",
+  "links": {
+    "source": "https://github.com/Dimillian/Skills",
+    "listing": "https://vyblyst.com/saas/skills-myb5lz5u"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me: review swarm or bug hunt first?",
+    "dm_reply": "Thanks! Here it is: https://github.com/Dimillian/Skills\nIt has 16 reusable Codex skills, including a four-agent diff review.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

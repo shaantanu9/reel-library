@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-tencent-ai-infra-guard-aig-agent-redteam-en",
+  "channel": "vyblyst",
+  "title": "aig-agent-redteam skill for AI agents: Your AI agent can red-team itself",
+  "language": "en",
+  "created": "2026-12-31T11:39:00+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-tencent-ai-infra-guard-aig-agent-redteam",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "2bcd343185c6378200f96f1e3d28d0cf09bf45a7925e2ea0e1ba990f71f28911",
+    "bytes": 15010516,
+    "duration_s": 38.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Ever red-teamed your own agent? Yes or no?\n\naig-agent-redteam is an agent skill from Tencent/AI-Infra-Guard that guides your AI coding agent through authorized security tests of AI agents, MCP servers, skills and code. It is for developers and makers who want evidence of what their agent resists and where it fails.\n\nWhat it does\n• You get a report with evidence behind every finding\n• It's told to use fake secrets as bait, not real ones\n• Attack blocked? It changes one thing and tries again\n\nSetup in short\n1. In your terminal, run: npx skills add Tencent/AI-Infra-Guard --skill aig-agent-redteam\n2. Open the AI coding agent where you installed the skill.\n3. Ask it for an agent security assessment and name your target. For a first try, ask it to test itself.\n4. For an external target, tell it how to send inputs, how to read results, and that you are authorized to test it.\n\nComment AIGAGENTREDT and I'll DM you the link and the full steps.\n\nhttps://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam\nMore: vyblyst.com\n\n#AIagents #AISecurity #RedTeam #PromptInjection #OpenSource"
+    },
+    "youtube": {
+      "title": "aig-agent-redteam skill for AI agents: Your AI agent can red-team itself",
+      "description": "aig-agent-redteam is an agent skill from Tencent/AI-Infra-Guard that guides your AI coding agent through authorized security tests of AI agents, MCP servers, skills and code. It is for developers and makers who want evidence of what their agent resists and where it fails.\n\nGet it: https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam\nOn VybLyst: https://vyblyst.com/saas/ai-infra-guard\n\nWhat it does\n• You get a report with evidence behind every finding\n• It's told to use fake secrets as bait, not real ones\n• Attack blocked? It changes one thing and tries again\n\nHow to set it up\n1. In your terminal, run: npx skills add Tencent/AI-Infra-Guard --skill aig-agent-redteam\n2. Open the AI coding agent where you installed the skill.\n3. Ask it for an agent security assessment and name your target. For a first try, ask it to test itself.\n4. For an external target, tell it how to send inputs, how to read results, and that you are authorized to test it.\n5. Set boundaries: allowed hosts and tools, no real secrets, no destructive writes.\n6. Pick a mode: measure (the default) or break, with a payload budget (default 50).\n7. Ask for a report, then review the evidence, skipped tests and suggested fixes.\n\nYou know it worked when: Ask your agent to test itself: it should state its safety boundaries and mark the results as self-observed.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the aig-agent-redteam agent skill from https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam. First, check my operating system and whether npx is available. Then install it with: npx skills add Tencent/AI-Infra-Guard --skill aig-agent-redteam. Verify it works by confirming the skill files are installed and that you can load its instructions. Then help me plan a first safe self-test: use only harmless canary values, do not read real credentials, do not send data outside, and make no destructive changes. Ask me before running any test or downloading extra data. Explain each step briefly, and at the end show me what was tested, what was skipped and what evidence you collected.\n\nGood to know\n• 8,134 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #AISecurity #RedTeam",
+      "tags": "aig agent redteam skill, ai-infra-guard github, claude code security, claude code security review, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#AISecurity",
+    "#RedTeam",
+    "#PromptInjection",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about aig-agent-redteam. It's a skill that teaches AI to security-test AI.",
+  "links": {
+    "source": "https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam",
+    "listing": "https://vyblyst.com/saas/ai-infra-guard"
+  },
+  "engagement": {
+    "keyword": "AIGAGENTREDT",
+    "pinned_comment": "Comment AIGAGENTREDT for the link, and tell me: ever red-teamed your agent, yes or no?",
+    "dm_reply": "Thanks! Here's aig-agent-redteam: https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam\nIt helps you security-test agents you're authorized to test.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

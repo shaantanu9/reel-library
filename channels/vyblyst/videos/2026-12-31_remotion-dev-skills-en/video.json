@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-remotion-dev-skills-en",
+  "channel": "vyblyst",
+  "title": "remotion-dev skills for Claude Code: Your coding agent can make videos",
+  "language": "en",
+  "created": "2026-12-31T11:38:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-remotion-dev-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5fbac47527252ebe91c2145b300fcf422ff2fc63d24487b44c43e031880993a2",
+    "bytes": 10243483,
+    "duration_s": 36.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Promo, captions, or maps: which would you make first?\n\nThese are the official Remotion Agent Skills, which give AI agents best practices for working in Remotion projects. They are for developers and makers who want to create videos with an agent such as Claude Code or Codex.\n\nWhat it does\n• Ask it to add captions to your video\n• Animated map routes with a following camera\n• One sentence starts a record store promo\n\nSetup in short\n1. In an existing Remotion project, run: npx remotion skills add\n2. If Remotion is not installed in your project, run: npx skills add remotion-dev/skills\n3. Starting a new project? Run: npx create-video@latest --skills\n4. Open your AI agent and describe your video, for example: /remotion-create Make a promo video for a record store.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/remotion-dev/skills\nMore: vyblyst.com\n\n#Remotion #AIAgents #ClaudeCode #VideoEditing #DevTools"
+    },
+    "youtube": {
+      "title": "remotion-dev skills for Claude Code: Your coding agent can make videos",
+      "description": "These are the official Remotion Agent Skills, which give AI agents best practices for working in Remotion projects. They are for developers and makers who want to create videos with an agent such as Claude Code or Codex.\n\nGet it: https://github.com/remotion-dev/skills\nOn VybLyst: https://vyblyst.com/saas/skills-myb375rk\n\nWhat it does\n• Ask it to add captions to your video\n• Animated map routes with a following camera\n• One sentence starts a record store promo\n\nHow to set it up\n1. In an existing Remotion project, run: npx remotion skills add\n2. If Remotion is not installed in your project, run: npx skills add remotion-dev/skills\n3. Starting a new project? Run: npx create-video@latest --skills\n4. Open your AI agent and describe your video, for example: /remotion-create Make a promo video for a record store.\n5. Type /remotion-studio to launch the Studio and preview your video.\n6. Type /remotion-render to render the video.\n7. Use /remotion-license to find Remotion's license terms.\n\nYou know it worked when: It worked if your agent recognizes /remotion-create and /remotion-studio opens a preview of your video.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the official Remotion Agent Skills from https://github.com/remotion-dev/skills. First, check my OS and whether my current folder is already a Remotion project. If it is, run `npx remotion skills add`. If Remotion is not installed in the project, run `npx skills add remotion-dev/skills`. If I want a brand new project, run `npx create-video@latest --skills`. Explain each step briefly before you run it. Verify it works by confirming the Remotion skills are installed and available, such as /remotion-create and /remotion-studio. Then ask me what video I want to make, help me preview it in the Studio, and point me to the Remotion license terms.\n\nGood to know\n• 10,669 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Remotion #AIAgents #ClaudeCode",
+      "tags": "skills, remotion-dev skills, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Remotion",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#VideoEditing",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about skills. Your video becomes code your agent can write.",
+  "links": {
+    "source": "https://github.com/remotion-dev/skills",
+    "listing": "https://vyblyst.com/saas/skills-myb375rk"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, or answer: promo, captions, or maps?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/remotion-dev/skills\nIt teaches your coding agent best practices for making videos with Remotion.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

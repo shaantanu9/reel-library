@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vincentwei1021-video-shotcraft-en",
+  "channel": "vyblyst",
+  "title": "video-shotcraft skill for Claude Code: Claude Code can make your product video",
+  "language": "en",
+  "created": "2026-12-31T11:39:38+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vincentwei1021-video-shotcraft",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "35b163b3b34ef44e29db2cbcca0b6ec7443bdac4d576459bdb174391092d404a",
+    "bytes": 15275637,
+    "duration_s": 41.4,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Launching next: app or website?\n\nvideo-shotcraft is a skill for Claude Code and Codex that builds editable product promo videos with Remotion from your own screenshots and copy. It is for developers and makers who want a launch video for their product.\n\nWhat it does\n• Sound design and cuts on the beat\n• It captures your real pages\n• Keep editing in a CapCut-style browser editor\n\nSetup in short\n1. Set up Claude Code or Codex, plus Node.js with npm, and ffmpeg with ffprobe.\n2. Install the skill: npx skills add Vincentwei1021/video-shotcraft\n3. Ask your agent: Use video-shotcraft to make a promo for my product.\n4. Say whether you want the Ink Press template, then let the agent capture your pages and build the film.\n\nComment VIDEOSHOTCRA and I'll DM you the link and the full steps.\n\nhttps://github.com/Vincentwei1021/video-shotcraft\nMore: vyblyst.com\n\n#claudecode #codex #remotion #productvideo #motiondesign"
+    },
+    "youtube": {
+      "title": "video-shotcraft skill for Claude Code: Claude Code can make your product video",
+      "description": "video-shotcraft is a skill for Claude Code and Codex that builds editable product promo videos with Remotion from your own screenshots and copy. It is for developers and makers who want a launch video for their product.\n\nGet it: https://github.com/Vincentwei1021/video-shotcraft\nWebsite: https://vincentwei1021.github.io/video-shotcraft/\nOn VybLyst: https://vyblyst.com/saas/video-shotcraft\n\nWhat it does\n• Sound design and cuts on the beat\n• It captures your real pages\n• Keep editing in a CapCut-style browser editor\n\nHow to set it up\n1. Set up Claude Code or Codex, plus Node.js with npm, and ffmpeg with ffprobe.\n2. Install the skill: npx skills add Vincentwei1021/video-shotcraft\n3. Ask your agent: Use video-shotcraft to make a promo for my product.\n4. Say whether you want the Ink Press template, then let the agent capture your pages and build the film.\n5. Optional: browse the Gallery at https://vincentwei1021.github.io/video-shotcraft/ and name the shot cards you want.\n6. Edit copy, colours and timing in the Motion Workbench that opens in your browser, then export.\n7. Before publishing, check the audio credits and whether your company needs a paid Remotion license.\n\nYou know it worked when: It worked when you get a finished MP4 of your product and the Motion Workbench opens in your browser.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up video-shotcraft so you can make a promo video for my product. Repo: https://github.com/Vincentwei1021/video-shotcraft. First check my OS and whether Node.js, npm, ffmpeg and ffprobe are installed, and tell me what is missing before changing anything. Then install the skill with: npx skills add Vincentwei1021/video-shotcraft. Read its SKILL.md and follow it. Verify it works by confirming the skill is found and that a test frame renders from the bundled template. Then ask me for my product's URL, copy and logo, and whether I want the Ink Press template. Explain each step briefly, and remind me to check the audio credits and Remotion's license before I publish.\n\nGood to know\n• 30,022 stars on GitHub on 2026-12-31\n• License: Apache-2.0\n• Latest release: showcase-media (2026-09-01)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#claudecode #codex #remotion",
+      "tags": "video shotcraft skill, video-shotcraft github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#claudecode",
+    "#codex",
+    "#remotion",
+    "#productvideo",
+    "#motiondesign"
+  ],
+  "alt_text": "Vertical video with captions about video-shotcraft. It's not a video generator. Code draws every frame.",
+  "links": {
+    "source": "https://github.com/Vincentwei1021/video-shotcraft",
+    "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
+    "listing": "https://vyblyst.com/saas/video-shotcraft"
+  },
+  "engagement": {
+    "keyword": "VIDEOSHOTCRA",
+    "pinned_comment": "Comment VIDEOSHOTCRA for the link, and tell me what you're launching: app or website?",
+    "dm_reply": "Thanks! Here's video-shotcraft: https://github.com/Vincentwei1021/video-shotcraft\nIt turns your real pages into an editable promo with Claude Code or Codex.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

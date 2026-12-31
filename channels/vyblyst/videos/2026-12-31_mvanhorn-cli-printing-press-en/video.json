@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mvanhorn-cli-printing-press-en",
+  "channel": "vyblyst",
+  "title": "CLI Printing Press skill for Claude Code: No API? Build a CLI anyway",
+  "language": "en",
+  "created": "2026-12-31T11:39:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mvanhorn-cli-printing-press",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f53e1dc12f14dfe353a6fc7fa7cf81227151ad33a63b0d99bdc6679681a913ae",
+    "bytes": 16531197,
+    "duration_s": 42.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which site needs a CLI?\n\nCLI Printing Press is an open-source generator that builds a Go CLI, a Claude Code skill and an MCP server from an API or website. It's for developers and makers who want their AI agents to work with those services.\n\nWhat it does\n• One run = a CLI plus an MCP server\n• Synced data stays local, so you search offline\n• No spec? It learns the API from browser traffic\n\nSetup in short\n1. Install Go 1.26.12 or newer, Node/npm, and Claude Code (or another skills-supported agent).\n2. Run: curl -fsSL https://raw.githubusercontent.com/mvanhorn/cli-printing-press/main/scripts/install.sh | bash\n3. Restart or reload your agent session so the new skills load.\n4. Check the install with: cli-printing-press --version\n\nComment CLIPRINTINGP and I'll DM you the link and the full steps.\n\nhttps://github.com/mvanhorn/cli-printing-press\nMore: vyblyst.com\n\n#aiagents #cli #opensource #golang #claudecode"
+    },
+    "youtube": {
+      "title": "CLI Printing Press skill for Claude Code: No API? Build a CLI anyway",
+      "description": "CLI Printing Press is an open-source generator that builds a Go CLI, a Claude Code skill and an MCP server from an API or website. It's for developers and makers who want their AI agents to work with those services.\n\nGet it: https://github.com/mvanhorn/cli-printing-press\nOn VybLyst: https://vyblyst.com/saas/cli-printing-press\n\nWhat it does\n• One run = a CLI plus an MCP server\n• Synced data stays local, so you search offline\n• No spec? It learns the API from browser traffic\n\nHow to set it up\n1. Install Go 1.26.12 or newer, Node/npm, and Claude Code (or another skills-supported agent).\n2. Run: curl -fsSL https://raw.githubusercontent.com/mvanhorn/cli-printing-press/main/scripts/install.sh | bash\n3. Restart or reload your agent session so the new skills load.\n4. Check the install with: cli-printing-press --version\n5. If it fails, check that $GOPATH/bin is on your PATH.\n6. Start Claude Code by running: claude\n7. Inside Claude Code, print a CLI, for example: /printing-press Notion\n\nYou know it worked when: It worked if cli-printing-press --version prints a version and /printing-press is available after restarting your agent.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up CLI Printing Press from https://github.com/mvanhorn/cli-printing-press. First, check my operating system and whether I have Go 1.26.12 or newer, Node/npm, and Claude Code or another skills-supported agent. Tell me what is missing before changing anything. Then install it with: curl -fsSL https://raw.githubusercontent.com/mvanhorn/cli-printing-press/main/scripts/install.sh | bash . If I use Codex, follow the README's Codex install option instead. Verify it works by running cli-printing-press --version. If that fails, check that $GOPATH/bin is on my PATH. Then remind me to restart my agent session, and show me how to run /printing-press with an API name or website. Explain each step briefly and ask before doing anything risky.\n\nGood to know\n• 5,170 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v4.36.2 (2026-12-04)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#aiagents #cli #opensource",
+      "tags": "cli printing press skill, cli-printing-press github, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#aiagents",
+    "#cli",
+    "#opensource",
+    "#golang",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about CLI Printing Press. It turns websites into command-line tools for AI agents.",
+  "links": {
+    "source": "https://github.com/mvanhorn/cli-printing-press",
+    "listing": "https://vyblyst.com/saas/cli-printing-press"
+  },
+  "engagement": {
+    "keyword": "CLIPRINTINGP",
+    "pinned_comment": "Comment CLIPRINTINGP for the link, and tell me: which site needs a CLI?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/mvanhorn/cli-printing-press\nIt builds agent-ready CLIs from APIs or websites.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

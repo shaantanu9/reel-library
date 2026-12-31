@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-en",
+  "channel": "vyblyst",
+  "title": "Anthropic Skills for Claude Code: Stop re-explaining tasks to Claude",
+  "language": "en",
+  "created": "2026-12-31T11:39:13+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "77173d1196e5390a17c86ab64d900ed03a03788fb3a2e1fcb7a75321db524045",
+    "bytes": 13823511,
+    "duration_s": 35.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Docs, code, or design: which would you teach Claude first?\n\nSkills is Anthropic's public repository of example Agent Skills: folders of instructions, scripts and resources that Claude loads for specialized tasks. It is for developers and makers who want Claude to handle tasks in a repeatable way.\n\nWhat it does\n• Build your own from a template, starting with one file.\n• Add ready-made examples to Claude Code as plugins.\n• Best: study the skills behind Claude's document features.\n\nSetup in short\n1. Open Claude Code and run: /plugin marketplace add anthropics/skills\n2. Install the examples: /plugin install example-skills@anthropic-agent-skills\n3. Install the document skills: /plugin install document-skills@anthropic-agent-skills\n4. Use a skill by mentioning it, for example: ask Claude Code to use the PDF skill on your file.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills\nMore: vyblyst.com\n\n#Claude #ClaudeCode #AgentSkills #Anthropic #GitHub"
+    },
+    "youtube": {
+      "title": "Anthropic Skills for Claude Code: Stop re-explaining tasks to Claude",
+      "description": "Skills is Anthropic's public repository of example Agent Skills: folders of instructions, scripts and resources that Claude loads for specialized tasks. It is for developers and makers who want Claude to handle tasks in a repeatable way.\n\nGet it: https://github.com/anthropics/skills\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Build your own from a template, starting with one file.\n• Add ready-made examples to Claude Code as plugins.\n• Best: study the skills behind Claude's document features.\n\nHow to set it up\n1. Open Claude Code and run: /plugin marketplace add anthropics/skills\n2. Install the examples: /plugin install example-skills@anthropic-agent-skills\n3. Install the document skills: /plugin install document-skills@anthropic-agent-skills\n4. Use a skill by mentioning it, for example: ask Claude Code to use the PDF skill on your file.\n5. To make your own, start from the template folder and edit its SKILL.md file.\n6. Fill in the name and description, then add your instructions, examples and guidelines.\n7. Test your skill thoroughly before relying on it for important work.\n\nYou know it worked when: Claude Code uses the PDF skill and lists the form fields from your PDF.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Anthropic's Skills repository: https://github.com/anthropics/skills. First, check my OS and confirm that Claude Code is installed. Then guide me through these Claude Code commands: /plugin marketplace add anthropics/skills, then /plugin install document-skills@anthropic-agent-skills and /plugin install example-skills@anthropic-agent-skills. Verify it works by using the PDF skill to extract the form fields from a PDF I choose. After that, help me create one small skill of my own from the repo's template, with a SKILL.md containing a name and description. Explain each step briefly and wait for me before moving on.\n\nGood to know\n• 213,769 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Claude #ClaudeCode #AgentSkills",
+      "tags": "skills, anthropics skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Claude",
+    "#ClaudeCode",
+    "#AgentSkills",
+    "#Anthropic",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about Skills. A Claude skill is just a folder with instructions.",
+  "links": {
+    "source": "https://github.com/anthropics/skills",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link. Docs, code, or design: which first?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/anthropics/skills It shows how Claude skills are built, with real examples and a template. More: vyblyst.com Compare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,400
+React animations still running after unmount?
+
+2
+00:00:02,570 --> 00:00:06,263
+Your AI writes a slick animation, then forgets the cleanup
+
+3
+00:00:07,320 --> 00:00:11,567
+gsap-react: a cheat sheet your AI reads before animating React
+
+4
+00:00:11,740 --> 00:00:16,337
+Official GSAP, MIT, from a repo with 20,000+ stars
+
+5
+00:00:16,500 --> 00:00:19,989
+1. Keeps animation code off your Next.js server render
+
+6
+00:00:20,580 --> 00:00:23,966
+2. Selectors stay inside one component
+
+7
+00:00:24,670 --> 00:00:28,557
+3. useGSAP cleans up automatically on unmount
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,944
+Comment GSAPREACT and I'll DM you the page
+

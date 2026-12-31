@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-expo-skills-expo-router-en",
+  "channel": "vyblyst",
+  "title": "expo-router skill for AI agents: Teach your AI agent native Expo navigation",
+  "language": "en",
+  "created": "2026-12-31T11:38:18+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-expo-skills-expo-router",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "bde122fa9a098b4f87f33c183009e6a19e448e0e29eb4e6273c36e9d1848a44a",
+    "bytes": 9809290,
+    "duration_s": 31.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Modals or tabs: which trips up your AI more?\n\nexpo-router is an agent skill: written instructions your AI coding agent loads about navigation and routing in Expo Router. It's for developers building Expo apps with an AI agent.\n\nWhat it does\n• 1. A search bar right in the header\n• 2. Native modals over custom-built ones\n• 3. Links with previews and long-press menus\n\nSetup in short\n1. Open a terminal in your Expo project.\n2. Run: npx skills add expo/skills --skill expo-router\n3. Open your AI coding agent in the same project.\n4. Ask it to use the expo-router skill for a navigation task, such as adding a header search bar.\n\nComment EXPOROUTER and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router\nMore: vyblyst.com\n\n#expo #reactnative #exporouter #aiagents #mobiledev"
+    },
+    "youtube": {
+      "title": "expo-router skill for AI agents: Teach your AI agent native Expo navigation",
+      "description": "expo-router is an agent skill: written instructions your AI coding agent loads about navigation and routing in Expo Router. It's for developers building Expo apps with an AI agent.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• 1. A search bar right in the header\n• 2. Native modals over custom-built ones\n• 3. Links with previews and long-press menus\n\nHow to set it up\n1. Open a terminal in your Expo project.\n2. Run: npx skills add expo/skills --skill expo-router\n3. Open your AI coding agent in the same project.\n4. Ask it to use the expo-router skill for a navigation task, such as adding a header search bar.\n5. Check that route files stay in the app directory and use kebab-case names.\n6. Run your app and try the new navigation.\n\nYou know it worked when: Your agent can read the expo-router skill and refers to its rules when you ask for a navigation change.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the expo-router agent skill in my Expo project. The skill is here: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router. First, check my OS and confirm that this folder is an Expo project. Then run this install command: npx skills add expo/skills --skill expo-router. Verify it works by confirming the skill files were installed and that you can read them. Then suggest one small navigation improvement based on the skill, such as a header search bar or a native modal, and ask me before changing code. Explain each step briefly.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #exporouter",
+      "tags": "expo router skill, expo skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#expo",
+    "#reactnative",
+    "#exporouter",
+    "#aiagents",
+    "#mobiledev"
+  ],
+  "alt_text": "Vertical video with captions about expo-router. It's a skill that teaches your AI native app navigation.",
+  "links": {
+    "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router",
+    "listing": "https://vyblyst.com/saas/expo-skills"
+  },
+  "engagement": {
+    "keyword": "EXPOROUTER",
+    "pinned_comment": "Comment EXPOROUTER for the link. Also, one word: modals or tabs, which trips up your AI?",
+    "dm_reply": "Thanks for commenting! Here's the expo-router skill: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router\nIt guides your AI agent on Expo navigation.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

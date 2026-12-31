@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,327
+Your AI agent can answer your Gmail
+
+2
+00:00:02,900 --> 00:00:06,536
+You open Gmail for one thing, then drown in unread
+
+3
+00:00:06,990 --> 00:00:10,569
+gws-gmail: a text file that teaches your AI agent Gmail
+
+4
+00:00:11,410 --> 00:00:15,374
+Open source. Its home repo has 32,000+ GitHub stars
+
+5
+00:00:15,500 --> 00:00:19,439
+Reply or reply-all, threading handled automatically
+
+6
+00:00:19,580 --> 00:00:22,035
+It can watch for new emails and stream them
+
+7
+00:00:24,000 --> 00:00:27,721
+Unread mail summed up: sender, subject, date
+
+8
+00:00:28,760 --> 00:00:33,688
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:34,510 --> 00:00:37,465
+Comment GWSGMAIL and I'll DM you the page
+

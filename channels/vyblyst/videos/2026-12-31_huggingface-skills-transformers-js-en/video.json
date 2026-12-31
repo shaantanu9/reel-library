@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-huggingface-skills-transformers-js-en",
+  "channel": "vyblyst",
+  "title": "transformers-js skill: Run AI models in your browser with this agent skill",
+  "language": "en",
+  "created": "2026-12-31T11:38:11+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-huggingface-skills-transformers-js",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "518fd8c991bf71e484229bf953e807dd296b989921b13ae2f0da6066c7aa0f74",
+    "bytes": 9514323,
+    "duration_s": 31.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Text, images or speech: which first?\n\ntransformers-js is an agent skill: instructions your AI coding agent loads to work with the Transformers.js library. It is for JavaScript and TypeScript developers who want to run ML models in the browser or on Node.js, Bun or Deno.\n\nWhat it does\n• Translate or analyze text in JavaScript\n• Sort images and detect objects inside them\n• Speech to text, right in the browser\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Add the skill: npx skills add huggingface/skills --skill transformers-js\n3. Install the library: npm install @huggingface/transformers\n4. Ask your coding agent to build a small sentiment analysis example using the pipeline API.\n\nComment TRANSFORMERS and I'll DM you the link and the full steps.\n\nhttps://github.com/huggingface/skills/tree/main/skills/transformers-js\nMore: vyblyst.com\n\n#javascript #webdev #machinelearning #huggingface #opensource"
+    },
+    "youtube": {
+      "title": "transformers-js skill: Run AI models in your browser with this agent skill",
+      "description": "transformers-js is an agent skill: instructions your AI coding agent loads to work with the Transformers.js library. It is for JavaScript and TypeScript developers who want to run ML models in the browser or on Node.js, Bun or Deno.\n\nGet it: https://github.com/huggingface/skills/tree/main/skills/transformers-js\nOn VybLyst: https://vyblyst.com/saas/huggingface-skills\n\nWhat it does\n• Translate or analyze text in JavaScript\n• Sort images and detect objects inside them\n• Speech to text, right in the browser\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Add the skill: npx skills add huggingface/skills --skill transformers-js\n3. Install the library: npm install @huggingface/transformers\n4. Ask your coding agent to build a small sentiment analysis example using the pipeline API.\n5. Run it with a test sentence such as 'I love transformers!'.\n6. Call pipe.dispose() when you finish, to free memory.\n7. Optional: ask the agent to use device: 'webgpu' to run on the GPU.\n\nYou know it worked when: Your script prints a label such as POSITIVE with a score for your test sentence.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the transformers-js agent skill from https://github.com/huggingface/skills/tree/main/skills/transformers-js. First check my OS and whether Node.js and npm are available. Then install the skill with: npx skills add huggingface/skills --skill transformers-js. Install the library with: npm install @huggingface/transformers. Read the skill's instructions, then build a small sentiment analysis script using the pipeline API, and dispose of the pipeline when done. Verify it works by running it on the sentence 'I love transformers!' and showing me the label and score. Explain each step briefly, and ask before changing existing files.\n\nGood to know\n• 11,596 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#javascript #webdev #machinelearning",
+      "tags": "transformers js skill, huggingface skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#javascript",
+    "#webdev",
+    "#machinelearning",
+    "#huggingface",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about transformers-js. AI in JavaScript, no Python server.",
+  "links": {
+    "source": "https://github.com/huggingface/skills/tree/main/skills/transformers-js",
+    "listing": "https://vyblyst.com/saas/huggingface-skills"
+  },
+  "engagement": {
+    "keyword": "TRANSFORMERS",
+    "pinned_comment": "Comment TRANSFORMERS for the link. What would you try first: text, images or speech?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/huggingface/skills/tree/main/skills/transformers-js\nIt guides your coding agent to run ML models in JavaScript, no Python server.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

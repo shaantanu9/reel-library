@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,857
+Your AI can borrow methods from bestselling books
+
+2
+00:00:03,240 --> 00:00:06,348
+You ask AI for advice and get something vague
+
+3
+00:00:06,990 --> 00:00:10,932
+Meet Skills: a bookshelf your AI actually uses
+
+4
+00:00:11,410 --> 00:00:15,565
+Few know it yet: open source, 4,800+ stars
+
+5
+00:00:16,160 --> 00:00:19,298
+Practical interface advice from Refactoring UI
+
+6
+00:00:19,920 --> 00:00:23,828
+Learn why customers buy with Jobs to Be Done
+
+7
+00:00:24,670 --> 00:00:28,720
+Guided app building that remembers where you stopped
+
+8
+00:00:29,420 --> 00:00:32,576
+One command installs it. Save this for later.
+
+9
+00:00:33,840 --> 00:00:38,768
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:39,600 --> 00:00:41,827
+Comment SKILLS for the page · vyblyst.com
+

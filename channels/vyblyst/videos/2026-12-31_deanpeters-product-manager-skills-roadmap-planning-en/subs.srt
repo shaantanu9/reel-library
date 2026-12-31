@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,877
+Roadmap just a pile of requests?
+
+2
+00:00:02,570 --> 00:00:06,976
+Sales wants one thing, your boss another. You're stuck defending it.
+
+3
+00:00:07,990 --> 00:00:12,628
+Meet roadmap-planning: your roadmap shows why, not just what.
+
+4
+00:00:13,080 --> 00:00:17,173
+Its repo has 8,500+ GitHub stars
+
+5
+00:00:17,830 --> 00:00:21,243
+First, each idea becomes a bet with a success metric
+
+6
+00:00:22,250 --> 00:00:25,302
+Then score bets on impact and effort, not loudness
+
+7
+00:00:26,340 --> 00:00:29,916
+And sorts them into Now, Next, Later, dependencies mapped
+
+8
+00:00:31,090 --> 00:00:36,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,428
+Comment ROADMAPPLANN and I'll DM you the page
+

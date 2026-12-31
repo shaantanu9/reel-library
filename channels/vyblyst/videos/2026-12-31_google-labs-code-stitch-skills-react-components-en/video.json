@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-labs-code-stitch-skills-react-components-en",
+  "channel": "vyblyst",
+  "title": "react-components skill for AI agents: Turn Stitch designs into React components with your AI agent",
+  "language": "en",
+  "created": "2026-12-31T11:38:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-labs-code-stitch-skills-react-components",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "7571ad7c156a9b6f72b8bb76eb14332f9dd935103f74e0b2740e42573fc1b0e3",
+    "bytes": 15591793,
+    "duration_s": 41.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you still hand-code your designs? Yes or no?\n\nreact-components is an agent skill that converts Stitch designs into modular Vite and React components, or syncs existing ones with the latest designs. It is for developers who design in Stitch and build with an AI coding agent.\n\nWhat it does\n• 1. Pulls your design's colors, fonts and spacing\n• 2. Reusable components, not one giant file\n• 3. Design changed? It can update your components\n\nSetup in short\n1. Install the skill: npx skills add google-labs-code/stitch-skills --skill react-components\n2. Make sure your AI coding agent has the Stitch MCP server connected.\n3. Ask your agent to convert your Stitch project to React, and give it the project ID.\n4. If design files already exist locally, choose whether to refresh or reuse them.\n\nComment REACTCOMPONE and I'll DM you the link and the full steps.\n\nhttps://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/react-components\nMore: vyblyst.com\n\n#reactjs #webdev #aiagents #opensource #typescript"
+    },
+    "youtube": {
+      "title": "react-components skill for AI agents: Turn Stitch designs into React components with your AI agent",
+      "description": "react-components is an agent skill that converts Stitch designs into modular Vite and React components, or syncs existing ones with the latest designs. It is for developers who design in Stitch and build with an AI coding agent.\n\nGet it: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/react-components\nOn VybLyst: https://vyblyst.com/saas/stitch-skills\n\nWhat it does\n• 1. Pulls your design's colors, fonts and spacing\n• 2. Reusable components, not one giant file\n• 3. Design changed? It can update your components\n\nHow to set it up\n1. Install the skill: npx skills add google-labs-code/stitch-skills --skill react-components\n2. Make sure your AI coding agent has the Stitch MCP server connected.\n3. Ask your agent to convert your Stitch project to React, and give it the project ID.\n4. If design files already exist locally, choose whether to refresh or reuse them.\n5. Let the agent fetch the screens, extract the style tokens and build the components.\n6. If node_modules is missing, let it run npm install.\n7. Approve the optional checks: npm run validate on each component and page file, then tsc --noEmit.\n8. Approve npm run dev when you want to see the result.\n\nYou know it worked when: Your screens exist as separate React components, validation passes and tsc --noEmit shows no errors.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the react-components agent skill from https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/react-components. First, check my OS and whether Node and npx are available. Then install it with: npx skills add google-labs-code/stitch-skills --skill react-components. Read the skill's instructions and follow every mandatory step. Confirm that the Stitch MCP server is connected, and if it is not, tell me what is missing. Ask me for my Stitch project ID. Ask before overwriting or re-downloading existing design files, and before running validation or a dev server. Verify it works by running the skill's validation on each component and page, then tsc --noEmit. Explain each step briefly as you go.\n\nGood to know\n• 19,202 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #webdev #aiagents",
+      "tags": "react components skill, stitch-skills github, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactjs",
+    "#webdev",
+    "#aiagents",
+    "#opensource",
+    "#typescript"
+  ],
+  "alt_text": "Vertical video with captions about react-components. It's a skill that teaches your AI agent clean React from Stitch designs.",
+  "links": {
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/react-components",
+    "listing": "https://vyblyst.com/saas/stitch-skills"
+  },
+  "engagement": {
+    "keyword": "REACTCOMPONE",
+    "pinned_comment": "Comment REACTCOMPONE for the link. Do you still hand-code designs: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/react-components\nIt helps your AI agent turn Stitch designs into modular React components.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

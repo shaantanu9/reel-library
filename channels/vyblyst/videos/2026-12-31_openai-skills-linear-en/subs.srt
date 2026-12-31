@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,145
+Still updating Linear tickets by hand?
+
+2
+00:00:02,570 --> 00:00:05,940
+You fix the bug. Your ticket still says nothing.
+
+3
+00:00:06,990 --> 00:00:10,689
+Meet linear: run Linear by just asking your AI agent
+
+4
+00:00:11,740 --> 00:00:15,424
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:16,160 --> 00:00:20,159
+First: urgent bugs ranked by user impact
+
+6
+00:00:21,580 --> 00:00:25,334
+Then: spot who's overloaded and rebalance the work
+
+7
+00:00:26,670 --> 00:00:30,700
+And: your stale issues get status updates
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,010
+Comment LINEAR and I'll DM you the page
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-agricidaniel-claude-seo-en",
+  "channel": "vyblyst",
+  "title": "claude-seo skill for Claude Code: Still doing SEO audits by hand?",
+  "language": "en",
+  "created": "2026-12-31T11:38:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-agricidaniel-claude-seo",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "171ffb0a3e0e7be35944a31a0c9a322b985dc6ab864dd3caa1b0833b62002164",
+    "bytes": 16905794,
+    "duration_s": 43.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which matters more to you: Google or AI?\n\nclaude-seo is a free, open-source SEO audit plugin for Claude Code. It's for site owners, SEO teams, agencies and freelancers who want a prioritized action plan for a website.\n\nWhat it does\n• 1. Finds, checks and writes schema markup\n• 2. A fix list, most important first\n• 3. Will ChatGPT and Perplexity cite your pages?\n\nSetup in short\n1. Check that you have Claude Code 1.0.33 or newer.\n2. Inside Claude Code, run: /plugin marketplace add AgriciDaniel/claude-seo\n3. Then run: /plugin install claude-seo@agricidaniel-claude-seo\n4. Run /seo setup to prepare its Python environment and headless browser.\n\nComment CLAUDESEO and I'll DM you the link and the full steps.\n\nhttps://github.com/AgriciDaniel/claude-seo\nMore: vyblyst.com\n\n#SEO #ClaudeCode #OpenSource #AISearch #GitHub"
+    },
+    "youtube": {
+      "title": "claude-seo skill for Claude Code: Still doing SEO audits by hand?",
+      "description": "claude-seo is a free, open-source SEO audit plugin for Claude Code. It's for site owners, SEO teams, agencies and freelancers who want a prioritized action plan for a website.\n\nGet it: https://github.com/AgriciDaniel/claude-seo\nOn VybLyst: https://vyblyst.com/saas/claude-seo\n\nWhat it does\n• 1. Finds, checks and writes schema markup\n• 2. A fix list, most important first\n• 3. Will ChatGPT and Perplexity cite your pages?\n\nHow to set it up\n1. Check that you have Claude Code 1.0.33 or newer.\n2. Inside Claude Code, run: /plugin marketplace add AgriciDaniel/claude-seo\n3. Then run: /plugin install claude-seo@agricidaniel-claude-seo\n4. Run /seo setup to prepare its Python environment and headless browser.\n5. Run /seo doctor to check that everything is ready.\n6. Run /seo audit [url] with your website address.\n7. Read the action plan and start with the top-priority fixes.\n\nYou know it worked when: /seo doctor shows the runtime is ready, and /seo audit [url] returns a prioritized action plan.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up claude-seo, the SEO audit plugin for Claude Code, from https://github.com/AgriciDaniel/claude-seo. First, check my operating system and confirm my Claude Code version is 1.0.33 or newer. Then guide me through these commands inside Claude Code, one at a time: /plugin marketplace add AgriciDaniel/claude-seo, then /plugin install claude-seo@agricidaniel-claude-seo, then /seo setup. If I need to type a command myself, tell me and wait. Explain each step briefly, and stop if anything fails. Verify it works by having me run /seo doctor. Finally, ask for my website address and help me run /seo audit on it, then explain the top three fixes in plain words.\n\nGood to know\n• 37,356 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v3.0.1 (2026-12-24)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#SEO #ClaudeCode #OpenSource",
+      "tags": "claude seo skill, claude-seo github, claude code seo, claude code seo skill, claude code seo audit, claude code excel, claude code google sheets, claude code pdf skill, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#SEO",
+    "#ClaudeCode",
+    "#OpenSource",
+    "#AISearch",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about claude-seo. It's like an SEO team inside Claude Code.",
+  "links": {
+    "source": "https://github.com/AgriciDaniel/claude-seo",
+    "listing": "https://vyblyst.com/saas/claude-seo"
+  },
+  "engagement": {
+    "keyword": "CLAUDESEO",
+    "pinned_comment": "Comment CLAUDESEO for the link, and tell me in one word: Google or AI?",
+    "dm_reply": "Thanks! Here's claude-seo: https://github.com/AgriciDaniel/claude-seo\nIt's a free SEO audit plugin for Claude Code that gives you a prioritized fix list.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

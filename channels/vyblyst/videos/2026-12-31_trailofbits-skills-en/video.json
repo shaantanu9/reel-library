@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-trailofbits-skills-en",
+  "channel": "vyblyst",
+  "title": "Trail of Bits skills for Claude Code: Your coding agent can hunt bugs",
+  "language": "en",
+  "created": "2026-12-31T11:38:52+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-trailofbits-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fdd43659854352aa424ca24755be3eb2204f7faf7a2d1e078860592a3cdf5146",
+    "bytes": 12448776,
+    "duration_s": 41.33,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "One word: what bug scares you most?\n\nskills is a marketplace of Trail of Bits skills and plugins for AI-assisted security analysis, testing and development. It's for developers and security researchers who use Claude Code, Codex or a ChatGPT workspace.\n\nWhat it does\n• Flags risky packages in npm, PyPI and Go\n• Double-checks bugs to weed out false alarms\n• Find one bug, then hunt its twins\n\nSetup in short\n1. In Claude Code, run: /plugin marketplace add trailofbits/skills\n2. Run /plugin menu to browse and install plugins.\n3. Using Codex instead? Run: codex plugin marketplace add trailofbits/skills\n4. In Codex, run codex plugin list to see what is available.\n\nComment SKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/trailofbits/skills\nMore: vyblyst.com\n\n#opensource #cybersecurity #appsec #claudecode #codex"
+    },
+    "youtube": {
+      "title": "Trail of Bits skills for Claude Code: Your coding agent can hunt bugs",
+      "description": "skills is a marketplace of Trail of Bits skills and plugins for AI-assisted security analysis, testing and development. It's for developers and security researchers who use Claude Code, Codex or a ChatGPT workspace.\n\nGet it: https://github.com/trailofbits/skills\nOn VybLyst: https://vyblyst.com/saas/trailofbits-skills\n\nWhat it does\n• Flags risky packages in npm, PyPI and Go\n• Double-checks bugs to weed out false alarms\n• Find one bug, then hunt its twins\n\nHow to set it up\n1. In Claude Code, run: /plugin marketplace add trailofbits/skills\n2. Run /plugin menu to browse and install plugins.\n3. Using Codex instead? Run: codex plugin marketplace add trailofbits/skills\n4. In Codex, run codex plugin list to see what is available.\n5. In Codex, install one with codex plugin add, using the plugin name followed by @trailofbits.\n6. For a ChatGPT workspace, import using the repository's .claude-plugin/marketplace.json.\n7. Start with a plugin that fits your work, such as supply-chain-risk-auditor or variant-analysis.\n\nYou know it worked when: The trailofbits marketplace is listed and your chosen plugin shows as installed.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Trail of Bits skills marketplace from https://github.com/trailofbits/skills. First, check my OS and whether I use Claude Code or Codex. Read the README before doing anything. For Claude Code, the install command is /plugin marketplace add trailofbits/skills, followed by /plugin menu. For Codex, it is codex plugin marketplace add trailofbits/skills, followed by codex plugin list. Tell me which commands I need to type myself. Ask what I want to audit, then recommend one or two plugins from the README. Verify it works by confirming the marketplace and chosen plugin appear as installed. Explain each step briefly and ask before changing anything.\n\nGood to know\n• 9,237 stars on GitHub on 2026-12-31\n• License: CC-BY-SA-4.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #cybersecurity #appsec",
+      "tags": "skills, trailofbits skills, claude code security, claude code security review, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#cybersecurity",
+    "#appsec",
+    "#claudecode",
+    "#codex"
+  ],
+  "alt_text": "Vertical video with captions about skills. It's a security audit playbook for your AI agent.",
+  "links": {
+    "source": "https://github.com/trailofbits/skills",
+    "listing": "https://vyblyst.com/saas/trailofbits-skills"
+  },
+  "engagement": {
+    "keyword": "SKILLS",
+    "pinned_comment": "Comment SKILLS for the link, and tell me in one word: what bug scares you most?",
+    "dm_reply": "Thanks for commenting! Here's skills: https://github.com/trailofbits/skills\nIt gives your AI agent security audit workflows from Trail of Bits.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

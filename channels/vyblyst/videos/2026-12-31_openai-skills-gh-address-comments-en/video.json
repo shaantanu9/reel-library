@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-gh-address-comments-en",
+  "channel": "vyblyst",
+  "title": "OpenAI gh-address-comments skill for AI agents: Pick a number, your AI agent fixes that PR comment",
+  "language": "en",
+  "created": "2026-12-31T11:37:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-gh-address-comments",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "24331edf858383a3776cf50c84322bbdd63e4ee8efe1c6938631bc193091dc69",
+    "bytes": 13640486,
+    "duration_s": 39.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you fix PR comments by hand: yes or no?\n\ngh-address-comments is an agent skill, a text file of instructions that an AI coding agent loads, with a script that fetches PR comments. It is for developers who want help addressing review and issue comments on the open GitHub PR for their current branch.\n\nWhat it does\n• Grabs every comment and thread on your branch's PR\n• Numbers them and sums up each fix\n• You choose which comments get fixed\n\nSetup in short\n1. Install the skill: npx skills add openai/skills --skill gh-address-comments\n2. Make sure the GitHub CLI (gh) is available, then run: gh auth login\n3. Run gh auth status and check that you are logged in with repo and workflow scopes.\n4. Open your project on a branch that has an open pull request.\n\nComment GHADDRESSCOM and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments\nMore: vyblyst.com\n\n#github #codereview #pullrequest #aicoding #agentskills"
+    },
+    "youtube": {
+      "title": "OpenAI gh-address-comments skill for AI agents: Pick a number, your AI agent fixes that PR comment",
+      "description": "gh-address-comments is an agent skill, a text file of instructions that an AI coding agent loads, with a script that fetches PR comments. It is for developers who want help addressing review and issue comments on the open GitHub PR for their current branch.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• Grabs every comment and thread on your branch's PR\n• Numbers them and sums up each fix\n• You choose which comments get fixed\n\nHow to set it up\n1. Install the skill: npx skills add openai/skills --skill gh-address-comments\n2. Make sure the GitHub CLI (gh) is available, then run: gh auth login\n3. Run gh auth status and check that you are logged in with repo and workflow scopes.\n4. Open your project on a branch that has an open pull request.\n5. Ask your AI coding agent to use gh-address-comments on the current PR.\n6. Read the numbered list of comments and the summary of each fix.\n7. Tell the agent which numbers to address.\n8. If gh hits auth or rate issues, run gh auth login again and retry.\n\nYou know it worked when: It worked if your agent shows a numbered list of your PR's comments and asks which ones to fix.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gh-address-comments agent skill from https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments. First check my OS and whether the GitHub CLI (gh) is available. Install the skill with: npx skills add openai/skills --skill gh-address-comments. Then help me log in with gh auth login and verify it works by running gh auth status, including repo and workflow scopes. Next, on my current branch with an open pull request, use the skill to fetch all comments and review threads, number them, and summarize the fix each one needs. Ask me which numbers to address before changing any code. Explain each step briefly.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#github #codereview #pullrequest",
+      "tags": "gh address comments skill, openai skills, claude code code review, claude code code review github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#github",
+    "#codereview",
+    "#pullrequest",
+    "#aicoding",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about gh-address-comments. You pick comment numbers, and your AI agent fixes them.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "GHADDRESSCOM",
+    "pinned_comment": "Comment GHADDRESSCOM for the link, and tell me: do you fix PR comments by hand, yes or no?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments\nIt lists your PR comments so you choose what gets fixed.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

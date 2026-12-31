@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-coreyhaines31-marketingskills-ai-seo-en",
+  "channel": "vyblyst",
+  "title": "ai-seo skill for AI agents: Why does AI cite your competitor?",
+  "language": "en",
+  "created": "2026-12-31T11:38:33+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-coreyhaines31-marketingskills-ai-seo",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "c1bec6aa0e5ce688797096eb84c3356988fc796c263c6226ea1c4c63d2e38086",
+    "bytes": 10993763,
+    "duration_s": 34.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does AI mention your product yet? Yes or no?\n\nai-seo is an agent skill, a text file of instructions your AI coding agent loads, for getting content cited in AI answers. It's for founders, makers and marketers who want to show up in tools like ChatGPT, Perplexity and Google AI Overviews.\n\nWhat it does\n• Check who AI cites for your key questions\n• Turn pages into quotable answers\n• Catch rules that block AI crawlers\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add coreyhaines31/marketingskills --skill ai-seo\n3. Open your AI coding agent in the same project.\n4. If you have .agents/product-marketing.md, keep it there so the skill can read your product context.\n\nComment AISEO and I'll DM you the link and the full steps.\n\nhttps://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo\nMore: vyblyst.com\n\n#AISEO #SEO #AIAgents #ClaudeCode #Cursor"
+    },
+    "youtube": {
+      "title": "ai-seo skill for AI agents: Why does AI cite your competitor?",
+      "description": "ai-seo is an agent skill, a text file of instructions your AI coding agent loads, for getting content cited in AI answers. It's for founders, makers and marketers who want to show up in tools like ChatGPT, Perplexity and Google AI Overviews.\n\nGet it: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo\nOn VybLyst: https://vyblyst.com/saas/marketingskills\n\nWhat it does\n• Check who AI cites for your key questions\n• Turn pages into quotable answers\n• Catch rules that block AI crawlers\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add coreyhaines31/marketingskills --skill ai-seo\n3. Open your AI coding agent in the same project.\n4. If you have .agents/product-marketing.md, keep it there so the skill can read your product context.\n5. Ask your agent to run an AI visibility audit with the ai-seo skill.\n6. Give it your website, competitors and the queries that matter most to your business.\n7. Ask it to check AI crawler access with the bundled check-ai-crawlers.mjs script and the --probe option.\n8. Review the findings, then improve your priority pages first.\n\nYou know it worked when: Your agent can read the ai-seo instructions and returns an audit plan with queries to test and page checks.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the ai-seo agent skill from https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo. Check my OS and whether npx is available first. Then install it with: npx skills add coreyhaines31/marketingskills --skill ai-seo. Verify it works by confirming the skill files are installed and that you can read its instructions. Next, read my product marketing context if it exists, and ask me for my website, competitors and most important queries. Run an AI visibility audit: check content extractability and AI crawler access, and tell me which queries I should test in ChatGPT, Perplexity and Google AI Overviews. Don't claim results you couldn't check. Explain each step briefly, and ask before changing any files.\n\nGood to know\n• 69,905 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AISEO #SEO #AIAgents",
+      "tags": "ai seo skill, marketingskills github, claude code seo, claude code seo skill, claude code seo audit, claude code marketing, claude code marketing skills, claude code copywriting, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AISEO",
+    "#SEO",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Cursor"
+  ],
+  "alt_text": "Vertical video with captions about ai-seo. SEO gets you ranked. AI SEO gets you cited.",
+  "links": {
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+    "listing": "https://vyblyst.com/saas/marketingskills"
+  },
+  "engagement": {
+    "keyword": "AISEO",
+    "pinned_comment": "Comment AISEO for the link. And tell me: does AI mention your product yet, yes or no?",
+    "dm_reply": "Thanks! Here's ai-seo: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo\nIt helps your AI agent work on getting your content cited in AI answers.\nMore: vyblyst.com\nGot an open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

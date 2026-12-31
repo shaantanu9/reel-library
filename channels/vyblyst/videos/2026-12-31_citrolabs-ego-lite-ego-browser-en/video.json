@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-citrolabs-ego-lite-ego-browser-en",
+  "channel": "vyblyst",
+  "title": "ego-browser skill for AI agents: Let your coding agent browse with your logins",
+  "language": "en",
+  "created": "2026-12-31T11:39:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-citrolabs-ego-lite-ego-browser",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "9f245913a39ab02a89bc8cc3a536a02b0e63a2faf5d8cd5baaab74134e0f1af4",
+    "bytes": 14222229,
+    "duration_s": 39.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where does your agent get stuck: login, forms or testing?\n\nego-browser is a skill that connects coding agents to the ego lite browser for reading pages, filling forms, taking screenshots and testing web apps. It is for developers who want their agent to work on sites where they are already logged in.\n\nWhat it does\n• Read pages, grab data, take screenshots\n• Fill forms and test your web app\n• Separate agent Spaces, on sites you're signed into\n\nSetup in short\n1. Add the skill: npx skills add citrolabs/ego-lite --skill ego-browser\n2. Install the ego lite browser app for macOS or Windows, using the install reference in the skill folder.\n3. Before a browser task, have your agent run: ego-browser skill\n4. Check that the output ends with [ego-browser:skill] end of guide, then have the agent follow it.\n\nComment EGOBROWSER and I'll DM you the link and the full steps.\n\nhttps://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser\nMore: vyblyst.com\n\n#AIAgents #ClaudeCode #Codex #BrowserAutomation #OpenSource"
+    },
+    "youtube": {
+      "title": "ego-browser skill for AI agents: Let your coding agent browse with your logins",
+      "description": "ego-browser is a skill that connects coding agents to the ego lite browser for reading pages, filling forms, taking screenshots and testing web apps. It is for developers who want their agent to work on sites where they are already logged in.\n\nGet it: https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser\nOn VybLyst: https://vyblyst.com/saas/ego-lite\n\nWhat it does\n• Read pages, grab data, take screenshots\n• Fill forms and test your web app\n• Separate agent Spaces, on sites you're signed into\n\nHow to set it up\n1. Add the skill: npx skills add citrolabs/ego-lite --skill ego-browser\n2. Install the ego lite browser app for macOS or Windows, using the install reference in the skill folder.\n3. Before a browser task, have your agent run: ego-browser skill\n4. Check that the output ends with [ego-browser:skill] end of guide, then have the agent follow it.\n5. Ask your agent to open a page and take a screenshot.\n6. Run ego-browser skill again after ego-browser upgrade or after the conversation is compacted.\n\nYou know it worked when: It worked if ego-browser skill prints a guide ending in [ego-browser:skill] end of guide and your agent returns a screenshot.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the ego-browser skill from https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser so you can browse websites and test my web app. First, check my operating system. Then add the skill with: npx skills add citrolabs/ego-lite --skill ego-browser. The skill needs the ego lite browser app, so if the ego-browser command is not found, follow the install reference in the skill folder for my system. Next, run: ego-browser skill, read the whole output, and follow it. Verify it works by opening a web page I choose and taking a screenshot. Ask me before clearing any cookies, cache or storage. Explain each step briefly as you go.\n\nGood to know\n• 30,650 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIAgents #ClaudeCode #Codex",
+      "tags": "ego browser skill, ego-lite github, claude code playwright, claude code testing, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIAgents",
+    "#ClaudeCode",
+    "#Codex",
+    "#BrowserAutomation",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about ego-browser. It lets your coding agent browse with the logins you already have.",
+  "links": {
+    "source": "https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser",
+    "listing": "https://vyblyst.com/saas/ego-lite"
+  },
+  "engagement": {
+    "keyword": "EGOBROWSER",
+    "pinned_comment": "Comment EGOBROWSER for the link, and add one word: where does your agent get stuck?",
+    "dm_reply": "Thanks! Here's ego-browser: https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser\nIt lets your coding agent browse with your existing logins (needs the ego lite app).\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

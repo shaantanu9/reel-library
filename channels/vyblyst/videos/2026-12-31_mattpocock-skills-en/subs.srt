@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:01,911
+Your agent built the wrong thing again?
+
+2
+00:00:02,900 --> 00:00:05,077
+You explain a feature and get something else
+
+3
+00:00:05,990 --> 00:00:09,227
+Matt Pocock's skills: your agent interviews you first
+
+4
+00:00:09,410 --> 00:00:12,453
+Free, MIT, 360,000+ GitHub stars
+
+5
+00:00:12,830 --> 00:00:15,579
+First: a failing test, then the fix
+
+6
+00:00:16,580 --> 00:00:19,044
+Hard bugs get a strict loop, not guesses
+
+7
+00:00:20,000 --> 00:00:23,296
+A shared glossary, so your agent rambles less
+
+8
+00:00:24,090 --> 00:00:26,224
+Straight from his .agents folder
+
+9
+00:00:26,840 --> 00:00:29,728
+Claude Code: one command. Save this.
+
+10
+00:00:30,600 --> 00:00:36,705
+Comment SKILLS for steps + AI prompt. vyblyst.com
+

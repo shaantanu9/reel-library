@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,369
+Still rebuilding Figma designs by hand?
+
+2
+00:00:02,570 --> 00:00:06,160
+You ask AI to copy it. The spacing is wrong.
+
+3
+00:00:07,320 --> 00:00:11,461
+figma-implement-design: a Figma rulebook for your AI agent
+
+4
+00:00:11,740 --> 00:00:15,424
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:16,160 --> 00:00:20,331
+First: it pulls real layout, fonts and colors from Figma
+
+6
+00:00:20,580 --> 00:00:24,412
+Then: it reuses your components, so fewer duplicates
+
+7
+00:00:24,670 --> 00:00:28,431
+And: it checks the result against your design's screenshot
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,840
+Comment FIGMAIMPLEME for the page · vyblyst.com
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-phuryn-pm-skills-market-sizing-en",
+  "channel": "vyblyst",
+  "title": "market-sizing skill for AI agents: Size your market twice with one agent skill",
+  "language": "en",
+  "created": "2026-12-31T11:38:47+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-phuryn-pm-skills-market-sizing",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e470030f30005043e153486d7fc284f656ce25a1e886730082f930a8ca18c568",
+    "bytes": 15676175,
+    "duration_s": 41.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Is your idea B2B or B2C?\n\nmarket-sizing is an agent skill, a text file of instructions that an AI coding agent loads, for estimating TAM, SAM and SOM. It's for founders, product managers and makers who are sizing an opportunity or preparing an investor pitch.\n\nWhat it does\n• Someone asks: how big is this market?\n• TAM, SAM, SOM, projected 2-3 years ahead\n• Web research with cited sources\n• Each key assumption gets a confidence level\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add phuryn/pm-skills --skill market-sizing\n3. Open your AI coding agent and ask it to use the market-sizing skill.\n4. Name your product, geography, industry and customer type.\n\nComment MARKETSIZING and I'll DM you the link and the full steps.\n\nhttps://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing\nMore: vyblyst.com\n\n#startup #productmanagement #marketsizing #aiagents #claudecode"
+    },
+    "youtube": {
+      "title": "market-sizing skill for AI agents: Size your market twice with one agent skill",
+      "description": "market-sizing is an agent skill, a text file of instructions that an AI coding agent loads, for estimating TAM, SAM and SOM. It's for founders, product managers and makers who are sizing an opportunity or preparing an investor pitch.\n\nGet it: https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing\nOn VybLyst: https://vyblyst.com/saas/pm-skills\n\nWhat it does\n• Someone asks: how big is this market?\n• TAM, SAM, SOM, projected 2-3 years ahead\n• Web research with cited sources\n• Each key assumption gets a confidence level\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add phuryn/pm-skills --skill market-sizing\n3. Open your AI coding agent and ask it to use the market-sizing skill.\n4. Name your product, geography, industry and customer type.\n5. Share any market research, financial data or competitor information you have.\n6. Review the TAM, SAM and SOM estimates and the summary table.\n7. Check the cited sources and test the low-confidence assumptions.\n\nYou know it worked when: It worked if your agent returns TAM, SAM and SOM with both estimation approaches, sources and a list of assumptions.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the market-sizing agent skill from this repo: https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing . First, check my operating system and whether npx is available. Then install it with: npx skills add phuryn/pm-skills --skill market-sizing . Verify it works by confirming the skill is installed and that you can load it. Next, ask me for my product, geography, industry and customer type, plus any research I have. Then estimate TAM, SAM and SOM using both top-down and bottom-up methods, cite your sources, label estimates separately from data, and list key assumptions with confidence levels. Explain each step briefly as you go.\n\nGood to know\n• 29,138 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#startup #productmanagement #marketsizing",
+      "tags": "market sizing skill, pm-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#startup",
+    "#productmanagement",
+    "#marketsizing",
+    "#aiagents",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about market-sizing. It sizes your market twice, so one number checks the other.",
+  "links": {
+    "source": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing",
+    "listing": "https://vyblyst.com/saas/pm-skills"
+  },
+  "engagement": {
+    "keyword": "MARKETSIZING",
+    "pinned_comment": "Comment MARKETSIZING for the link. Also, is your idea B2B or B2C?",
+    "dm_reply": "Thanks for commenting! Here's market-sizing: https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing\nIt estimates TAM, SAM and SOM two ways, so you can cross-check your numbers.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

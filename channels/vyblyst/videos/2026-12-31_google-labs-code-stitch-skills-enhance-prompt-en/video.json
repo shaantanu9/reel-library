@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-labs-code-stitch-skills-enhance-prompt-en",
+  "channel": "vyblyst",
+  "title": "enhance-prompt skill for AI agents: Turn a vague UI idea into a real design brief",
+  "language": "en",
+  "created": "2026-12-31T11:38:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-labs-code-stitch-skills-enhance-prompt",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "a510abfdb2dcd08e6ce3f67d61e9a4bfbd6d87cbbe87685ba2e7ad985f80a2f1",
+    "bytes": 14778512,
+    "duration_s": 42.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Web or mobile: what are you building?\n\nenhance-prompt is an agent skill that turns rough UI ideas into structured, Stitch-optimized prompts. It's for developers and makers who generate UI with Stitch.\n\nWhat it does\n• \"button\" → primary call-to-action button\n• Numbered sections: see the layout before generating\n• Have a DESIGN.md? Your colors and fonts go in\n\nSetup in short\n1. Open your project folder in a terminal.\n2. Run: npx skills add google-labs-code/stitch-skills --skill enhance-prompt\n3. Optional: keep a DESIGN.md file in the project so your colors, typography and component styles are included.\n4. Ask your AI coding agent to enhance a rough idea, such as \"make me a login page\".\n\nComment ENHANCEPROMP and I'll DM you the link and the full steps.\n\nhttps://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt\nMore: vyblyst.com\n\n#UIDesign #UXDesign #AIagents #OpenSource #PromptEngineering"
+    },
+    "youtube": {
+      "title": "enhance-prompt skill for AI agents: Turn a vague UI idea into a real design brief",
+      "description": "enhance-prompt is an agent skill that turns rough UI ideas into structured, Stitch-optimized prompts. It's for developers and makers who generate UI with Stitch.\n\nGet it: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt\nOn VybLyst: https://vyblyst.com/saas/stitch-skills\n\nWhat it does\n• \"button\" → primary call-to-action button\n• Numbered sections: see the layout before generating\n• Have a DESIGN.md? Your colors and fonts go in\n\nHow to set it up\n1. Open your project folder in a terminal.\n2. Run: npx skills add google-labs-code/stitch-skills --skill enhance-prompt\n3. Optional: keep a DESIGN.md file in the project so your colors, typography and component styles are included.\n4. Ask your AI coding agent to enhance a rough idea, such as \"make me a login page\".\n5. Copy the enhanced prompt into Stitch, or ask the agent to save it to next-prompt.md.\n\nYou know it worked when: Ask it to enhance \"make me a login page\": you should get a design system block and numbered page sections.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the enhance-prompt agent skill from https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt. First check my operating system and whether npx is available. Then install it with: npx skills add google-labs-code/stitch-skills --skill enhance-prompt. Look for a DESIGN.md file in my project and tell me whether you found one. Verify the setup works by enhancing the rough idea \"make me a login page\" and showing me the result, which should include a design system section and a numbered page structure. Explain each step briefly, and ask before changing any of my existing files.\n\nGood to know\n• 19,202 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#UIDesign #UXDesign #AIagents",
+      "tags": "enhance prompt skill, stitch-skills github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#UIDesign",
+    "#UXDesign",
+    "#AIagents",
+    "#OpenSource",
+    "#PromptEngineering"
+  ],
+  "alt_text": "Vertical video with captions about enhance-prompt. It turns a vague idea into a design brief.",
+  "links": {
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt",
+    "listing": "https://vyblyst.com/saas/stitch-skills"
+  },
+  "engagement": {
+    "keyword": "ENHANCEPROMP",
+    "pinned_comment": "Comment ENHANCEPROMP for the link, and tell me: web or mobile?",
+    "dm_reply": "Thanks! Here's enhance-prompt: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt\nIt turns rough UI ideas into structured Stitch prompts.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

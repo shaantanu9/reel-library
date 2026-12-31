@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:01,998
+One sentence. Your repo, mapped.
+
+2
+00:00:02,240 --> 00:00:05,296
+New codebase. What connects to what?
+
+3
+00:00:06,660 --> 00:00:09,814
+Archify turns your repo into a map you can click
+
+4
+00:00:11,080 --> 00:00:14,942
+Free, open source, 100,000+ GitHub stars
+
+5
+00:00:15,160 --> 00:00:18,180
+1. Edit the diagram yourself, even offline
+
+6
+00:00:18,580 --> 00:00:21,275
+2. Turn it into a story video
+
+7
+00:00:23,000 --> 00:00:26,678
+3. Find cycles and hotspots, linked to code
+
+8
+00:00:27,420 --> 00:00:28,569
+Here's what it looks like
+
+9
+00:00:29,510 --> 00:00:33,442
+Paste one line to your agent. Save this.
+
+10
+00:00:34,600 --> 00:00:39,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,350 --> 00:00:42,866
+Comment ARCHIFY for the page · vyblyst.com
+

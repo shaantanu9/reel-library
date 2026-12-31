@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,399
+Still writing PRDs from Slack threads?
+
+2
+00:00:02,570 --> 00:00:06,020
+Notes everywhere. Engineers asking what to build.
+
+3
+00:00:06,660 --> 00:00:11,761
+prd-development builds your PRD and flags the guesses
+
+4
+00:00:12,410 --> 00:00:15,861
+You're early: the source repo has 8,500+ stars
+
+5
+00:00:16,830 --> 00:00:19,984
+10 sections, including what you're NOT building
+
+6
+00:00:20,580 --> 00:00:23,741
+Paste your notes. It skips what's answered.
+
+7
+00:00:24,670 --> 00:00:28,036
+One sentence in, a draft with labeled assumptions
+
+8
+00:00:28,420 --> 00:00:33,348
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:34,180 --> 00:00:37,121
+Comment PRDDEVELOPME for the page · vyblyst.com
+

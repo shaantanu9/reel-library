@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-wheresryan22-anatomy-en",
+  "channel": "vyblyst",
+  "title": "anatomy skill for Claude Code: Claude explains ideas by building working machines",
+  "language": "en",
+  "created": "2026-12-31T11:39:30+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-wheresryan22-anatomy",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "94603e4280248b8a59bc73f6ae927ee6bdb1fcd2ddbc42cdc4c144311cadffce",
+    "bytes": 14143930,
+    "duration_s": 43.43,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which would you turn into a machine: cache, queue or API?\n\nAnatomy is an agent skill that explains a technical idea as an interactive isometric machine. It is for developers and makers who write docs, blog posts, landing pages or explainers.\n\nWhat it does\n• You keep the source: HTML, SVG or React\n• It checks its own work, joint by joint\n• The machine moves under your pointer\n\nSetup in short\n1. Check your Node.js version. The README says version 1.7.1 of the skills CLI asks for Node 22.20 or later.\n2. Run: npx skills add wheresryan22/anatomy -g\n3. Pick your agent when asked: Claude Code, Antigravity, OpenCode, Codex or MiniMax Code.\n4. In Claude Code, run: /anatomy explain how a token bucket rate limiter works, interactive (in Codex, type $anatomy instead of /anatomy).\n\nComment ANATOMY and I'll DM you the link and the full steps.\n\nhttps://github.com/wheresryan22/anatomy\nMore: vyblyst.com\n\n#ClaudeCode #AgentSkills #OpenSource #SVG #WebGL"
+    },
+    "youtube": {
+      "title": "anatomy skill for Claude Code: Claude explains ideas by building working machines",
+      "description": "Anatomy is an agent skill that explains a technical idea as an interactive isometric machine. It is for developers and makers who write docs, blog posts, landing pages or explainers.\n\nGet it: https://github.com/wheresryan22/anatomy\nWebsite: https://skills.wheresryan.sh/anatomy\nOn VybLyst: https://vyblyst.com/saas/anatomy\n\nWhat it does\n• You keep the source: HTML, SVG or React\n• It checks its own work, joint by joint\n• The machine moves under your pointer\n\nHow to set it up\n1. Check your Node.js version. The README says version 1.7.1 of the skills CLI asks for Node 22.20 or later.\n2. Run: npx skills add wheresryan22/anatomy -g\n3. Pick your agent when asked: Claude Code, Antigravity, OpenCode, Codex or MiniMax Code.\n4. In Claude Code, run: /anatomy explain how a token bucket rate limiter works, interactive (in Codex, type $anatomy instead of /anatomy).\n5. If Claude Code does not show the skill because the skills folder is new, run /reload-skills.\n6. Open the HTML page it builds, then hover over the figure.\n\nYou know it worked when: You open the generated page and see an isometric machine that responds to your pointer.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Anatomy agent skill from https://github.com/wheresryan22/anatomy. First, check my operating system, my Node.js version (the README says skills CLI 1.7.1 asks for 22.20 or later) and which coding agent I use. Then install it with: npx skills add wheresryan22/anatomy -g (add -a with my agent's name, such as claude-code or codex, to skip the question). Next, help me run my first figure: /anatomy explain how a token bucket rate limiter works, interactive (use $anatomy in Codex). Verify it works by confirming the skill is listed and that a page was built that I can open in my browser. If the browser checks are blocked, follow the README's advice. Explain each step briefly and ask before changing any config.\n\nGood to know\n• 33,562 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.1.0 (2026-10-12)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AgentSkills #OpenSource",
+      "tags": "anatomy skill, anatomy github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AgentSkills",
+    "#OpenSource",
+    "#SVG",
+    "#WebGL"
+  ],
+  "alt_text": "Vertical video with captions about anatomy. It turns a cache key into a working lock.",
+  "links": {
+    "source": "https://github.com/wheresryan22/anatomy",
+    "homepage": "https://skills.wheresryan.sh/anatomy",
+    "listing": "https://vyblyst.com/saas/anatomy"
+  },
+  "engagement": {
+    "keyword": "ANATOMY",
+    "pinned_comment": "Comment ANATOMY for the link, and tell me in one word: which idea should become a machine?",
+    "dm_reply": "Thanks for commenting! Here's Anatomy: https://github.com/wheresryan22/anatomy\nIt explains a technical idea as a working, interactive machine.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

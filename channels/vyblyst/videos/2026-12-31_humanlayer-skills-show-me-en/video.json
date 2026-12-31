@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-humanlayer-skills-show-me-en",
+  "channel": "vyblyst",
+  "title": "show-me skill for AI agents: Make your AI agent show you, not just tell you",
+  "language": "en",
+  "created": "2026-12-31T11:39:23+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-humanlayer-skills-show-me",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "5968a613fd3c7a51aeba840689754d75c696085de118bc303e683e4c56a712e0",
+    "bytes": 12563777,
+    "duration_s": 40.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Diagrams or pseudocode: which do you prefer?\n\nshow-me is an agent skill, a text file of instructions that helps your AI coding agent explain things with diagrams, code sketches, diffs and HTML pages. It's for developers and makers who want to understand code without reading long explanations.\n\nWhat it does\n• See what runs in what order as a call tree\n• Changes as diffs: spot what's added or removed\n• Dense idea? It builds an HTML page and opens it\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add humanlayer/skills --skill show-me\n3. Follow any prompts the installer shows.\n4. Start your AI coding agent in that project.\n\nComment SHOWME and I'll DM you the link and the full steps.\n\nhttps://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me\nMore: vyblyst.com\n\n#opensource #aiagents #aicoding #developers #coding"
+    },
+    "youtube": {
+      "title": "show-me skill for AI agents: Make your AI agent show you, not just tell you",
+      "description": "show-me is an agent skill, a text file of instructions that helps your AI coding agent explain things with diagrams, code sketches, diffs and HTML pages. It's for developers and makers who want to understand code without reading long explanations.\n\nGet it: https://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me\nOn VybLyst: https://vyblyst.com/saas/humanlayer-skills\n\nWhat it does\n• See what runs in what order as a call tree\n• Changes as diffs: spot what's added or removed\n• Dense idea? It builds an HTML page and opens it\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add humanlayer/skills --skill show-me\n3. Follow any prompts the installer shows.\n4. Start your AI coding agent in that project.\n5. Ask: \"Use the show-me skill to explain how this feature works.\"\n6. For a change, ask it to show the difference as a diff.\n7. For a dense topic, ask for a focused HTML page.\n\nYou know it worked when: You ask about your code and the agent answers with a short visual, such as a call tree, diagram or diff.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the show-me agent skill from https://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me. First, check my operating system and whether npx is available. Then install it with: npx skills add humanlayer/skills --skill show-me. If the installer asks which agent or location to use, ask me before choosing. Verify it works by confirming the skill file was installed, then use it to explain one small flow in my current project as a call tree or diagram. Explain each step briefly, and stop to tell me if anything fails.\n\nGood to know\n• 6,196 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #aicoding",
+      "tags": "show me skill, humanlayer skills, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#aicoding",
+    "#developers",
+    "#coding"
+  ],
+  "alt_text": "Vertical video with captions about show-me. It makes your agent draw the answer, not write an essay.",
+  "links": {
+    "source": "https://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me",
+    "listing": "https://vyblyst.com/saas/humanlayer-skills"
+  },
+  "engagement": {
+    "keyword": "SHOWME",
+    "pinned_comment": "Comment SHOWME for the link. And tell me in one word: diagrams or pseudocode?",
+    "dm_reply": "Thanks for commenting! Here's show-me: https://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me\nIt helps your agent explain code visually instead of in long text.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

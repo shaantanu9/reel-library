@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-garrytan-gstack-plan-ceo-review-en",
+  "channel": "vyblyst",
+  "title": "plan-ceo-review skill for AI agents: Is your AI building the wrong thing?",
+  "language": "en",
+  "created": "2026-12-31T11:38:49+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-garrytan-gstack-plan-ceo-review",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "b1569cc68865c2ba6ed9401484f594f9379374b616b764c890720b8e05144525",
+    "bytes": 15690564,
+    "duration_s": 40.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has your AI ever built the wrong thing? Yes or no?\n\nplan-ceo-review is an agent skill in the garrytan/gstack repo that checks whether a plan is the right thing to build, and changes it if it isn't. It's for developers and makers who plan work with AI coding agents.\n\nWhat it does\n• Ask it to think bigger: up to 3 bolder versions\n• It finds what already does the job\n• It checks who loses something that works today\n\nSetup in short\n1. Open your project where you use your AI coding agent.\n2. Run: npx skills add garrytan/gstack --skill plan-ceo-review\n3. If the skill reports a missing or stale install, run ./setup from gstack or use /gstack-upgrade.\n4. Write your plan, or give the agent your request so it writes the plan first.\n\nComment PLANCEOREVIE and I'll DM you the link and the full steps.\n\nhttps://github.com/garrytan/gstack/tree/main/plan-ceo-review\nMore: vyblyst.com\n\n#ClaudeCode #AIAgents #AgentSkills #Codex #OpenSource"
+    },
+    "youtube": {
+      "title": "plan-ceo-review skill for AI agents: Is your AI building the wrong thing?",
+      "description": "plan-ceo-review is an agent skill in the garrytan/gstack repo that checks whether a plan is the right thing to build, and changes it if it isn't. It's for developers and makers who plan work with AI coding agents.\n\nGet it: https://github.com/garrytan/gstack/tree/main/plan-ceo-review\nOn VybLyst: https://vyblyst.com/saas/gstack\n\nWhat it does\n• Ask it to think bigger: up to 3 bolder versions\n• It finds what already does the job\n• It checks who loses something that works today\n\nHow to set it up\n1. Open your project where you use your AI coding agent.\n2. Run: npx skills add garrytan/gstack --skill plan-ceo-review\n3. If the skill reports a missing or stale install, run ./setup from gstack or use /gstack-upgrade.\n4. Write your plan, or give the agent your request so it writes the plan first.\n5. Ask the agent to run plan-ceo-review on that plan. Say \"think bigger\" if you want expanded options.\n6. Read what it would build and why, then answer its questions.\n\nYou know it worked when: It works when your agent tells you what it would build, where that differs from your request, and why, without writing the code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the plan-ceo-review agent skill from https://github.com/garrytan/gstack/tree/main/plan-ceo-review. First check my OS and which AI coding agent I use. Then install it with: npx skills add garrytan/gstack --skill plan-ceo-review. Read the installed skill file before running it, and tell me what scripts it runs. If it reports a missing or stale gstack install, explain how to run ./setup or /gstack-upgrade and ask me before doing it. Verify it works by reviewing a small plan of mine without building anything. Explain each step briefly.\n\nGood to know\n• 146,579 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AIAgents #AgentSkills",
+      "tags": "plan ceo review skill, gstack github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AIAgents",
+    "#AgentSkills",
+    "#Codex",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about plan-ceo-review. It asks if you should build it at all.",
+  "links": {
+    "source": "https://github.com/garrytan/gstack/tree/main/plan-ceo-review",
+    "listing": "https://vyblyst.com/saas/gstack"
+  },
+  "engagement": {
+    "keyword": "PLANCEOREVIE",
+    "pinned_comment": "Comment PLANCEOREVIE for the link. And tell me: has your AI built the wrong thing, yes or no?",
+    "dm_reply": "Thanks! Here it is: https://github.com/garrytan/gstack/tree/main/plan-ceo-review\nIt checks your plan is worth building before any code.\nMore: vyblyst.com\nGot an open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

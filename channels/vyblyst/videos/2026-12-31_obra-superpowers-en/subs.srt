@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,337
+Your AI agent starts coding too soon?
+
+2
+00:00:02,900 --> 00:00:05,958
+You ask for one feature. It builds something you never meant.
+
+3
+00:00:07,320 --> 00:00:10,540
+Meet Superpowers: your agent asks before it codes.
+
+4
+00:00:11,080 --> 00:00:15,251
+Free, MIT licensed, 340,000+ GitHub stars
+
+5
+00:00:15,500 --> 00:00:18,845
+First: small tasks with exact file paths
+
+6
+00:00:19,920 --> 00:00:23,065
+Then: a failing test before the code
+
+7
+00:00:24,000 --> 00:00:27,733
+And: a couple of hours of reviewed work, on plan
+
+8
+00:00:29,090 --> 00:00:32,490
+Claude Code: one command. Save this for your next build.
+
+9
+00:00:33,510 --> 00:00:39,993
+Comment SUPERPOWERS for setup steps + AI prompt. vyblyst.com
+

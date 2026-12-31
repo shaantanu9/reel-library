@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mvanhorn-last30days-skill-en",
+  "channel": "vyblyst",
+  "title": "last30days-skill for Claude Code: Google aggregates editors. This searches people.",
+  "language": "en",
+  "created": "2026-12-31T11:38:58+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mvanhorn-last30days-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "675508e1e7360307e92a14db9fa83c12a5e6232fa3c391a171fe1ecbfda6d3a4",
+    "bytes": 15685590,
+    "duration_s": 42.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What topic would you search first?\n\nlast30days is an AI agent skill that researches a topic across Reddit, Hacker News, Polymarket, GitHub and other sources, then writes one brief. It is for developers, makers and anyone preparing for a meeting or tracking a fast-moving topic.\n\nWhat it does\n• Ask what's exploding, get ranked rising topics\n• Before a meeting, see their last month\n• Job listings can hint at unannounced projects\n\nSetup in short\n1. In Claude Code, run: /plugin marketplace add mvanhorn/last30days-skill\n2. Then run: /plugin install last30days\n3. For Codex, Cursor, Copilot, Gemini CLI or other Agent Skills hosts, run this instead: npx skills add mvanhorn/last30days-skill -g\n4. Run /last30days followed by your topic.\n\nComment LAST30DAYSSK and I'll DM you the link and the full steps.\n\nhttps://github.com/mvanhorn/last30days-skill\nMore: vyblyst.com\n\n#AIagents #OpenSource #GitHub #ClaudeCode #Codex"
+    },
+    "youtube": {
+      "title": "last30days-skill for Claude Code: Google aggregates editors. This searches people.",
+      "description": "last30days is an AI agent skill that researches a topic across Reddit, Hacker News, Polymarket, GitHub and other sources, then writes one brief. It is for developers, makers and anyone preparing for a meeting or tracking a fast-moving topic.\n\nGet it: https://github.com/mvanhorn/last30days-skill\nOn VybLyst: https://vyblyst.com/saas/last30days-skill\n\nWhat it does\n• Ask what's exploding, get ranked rising topics\n• Before a meeting, see their last month\n• Job listings can hint at unannounced projects\n\nHow to set it up\n1. In Claude Code, run: /plugin marketplace add mvanhorn/last30days-skill\n2. Then run: /plugin install last30days\n3. For Codex, Cursor, Copilot, Gemini CLI or other Agent Skills hosts, run this instead: npx skills add mvanhorn/last30days-skill -g\n4. Run /last30days followed by your topic.\n5. Follow the setup wizard to unlock more sources such as X, YouTube and TikTok.\n6. Add keys or opt in only for the extra sources you want.\n\nYou know it worked when: Running /last30days with a topic returns a brief built from recent sources such as Reddit and Hacker News.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the last30days skill from https://github.com/mvanhorn/last30days-skill. First, check my operating system and which AI coding tool I am using. Read the repo's install instructions before running anything. If I use Claude Code, the commands are /plugin marketplace add mvanhorn/last30days-skill and then /plugin install last30days. For Codex, Cursor or another Agent Skills host, use npx skills add mvanhorn/last30days-skill -g. Explain each step briefly and ask me before adding any API key, browser session or paid service. Verify it works by running /last30days on a topic I choose and showing me the brief it returns.\n\nGood to know\n• 89,028 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v5.1.2 (2026-12-21)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #OpenSource #GitHub",
+      "tags": "last30days skill, last30days-skill github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#OpenSource",
+    "#GitHub",
+    "#ClaudeCode",
+    "#Codex"
+  ],
+  "alt_text": "Vertical video with captions about last30days-skill. Google aggregates editors. This searches people.",
+  "links": {
+    "source": "https://github.com/mvanhorn/last30days-skill",
+    "listing": "https://vyblyst.com/saas/last30days-skill"
+  },
+  "engagement": {
+    "keyword": "LAST30DAYSSK",
+    "pinned_comment": "Comment LAST30DAYSSK for the link, and tell me in one word: what topic would you search first?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/mvanhorn/last30days-skill\nIt researches what people said about a topic in the last 30 days.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

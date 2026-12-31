@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,360
+Still copying PDF tables by hand?
+
+2
+00:00:02,570 --> 00:00:06,188
+You copy a table and the columns turn into mush
+
+3
+00:00:07,660 --> 00:00:12,723
+A text file that teaches your AI agent to handle PDFs
+
+4
+00:00:13,080 --> 00:00:16,949
+Its repo has 200K+ stars on GitHub
+
+5
+00:00:17,830 --> 00:00:21,256
+First: merge, split and rotate pages
+
+6
+00:00:21,920 --> 00:00:25,784
+Then: scans become searchable text with OCR
+
+7
+00:00:26,000 --> 00:00:29,627
+Best part: PDF tables straight into Excel
+
+8
+00:00:31,090 --> 00:00:33,653
+Comment PDF for the page · vyblyst.com
+

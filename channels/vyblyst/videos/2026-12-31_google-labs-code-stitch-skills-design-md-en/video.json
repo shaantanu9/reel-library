@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-labs-code-stitch-skills-design-md-en",
+  "channel": "vyblyst",
+  "title": "design-md skill for AI agents: Turn your Stitch screens into a DESIGN.md",
+  "language": "en",
+  "created": "2026-12-31T11:38:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-labs-code-stitch-skills-design-md",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "81f7529c62eb503af3a157300c556ce95567fbd132346b851e24ba6f5a8b2a0c",
+    "bytes": 15313903,
+    "duration_s": 41.0,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What breaks first in your AI screens: colors, fonts or spacing?\n\ndesign-md is an agent skill that analyzes a Stitch project and writes its design system into a DESIGN.md file. It is for people who design screens in Stitch and want new screens to match the existing style.\n\nWhat it does\n• Fonts, corners and shadows, written in plain words.\n• Every key color gets a name, hex code and job.\n• Prompt Stitch with it for matching screens.\n\nSetup in short\n1. Make sure you have access to the Stitch MCP Server.\n2. Have a Stitch project with at least one designed screen.\n3. Install the skill: npx skills add google-labs-code/stitch-skills --skill design-md\n4. Read the Stitch Effective Prompting Guide: https://stitch.withgoogle.com/docs/learn/prompting/\n\nComment DESIGNMD and I'll DM you the link and the full steps.\n\nhttps://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md\nMore: vyblyst.com\n\n#AIagents #AgentSkills #UIDesign #DesignSystems #WebDev"
+    },
+    "youtube": {
+      "title": "design-md skill for AI agents: Turn your Stitch screens into a DESIGN.md",
+      "description": "design-md is an agent skill that analyzes a Stitch project and writes its design system into a DESIGN.md file. It is for people who design screens in Stitch and want new screens to match the existing style.\n\nGet it: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md\nOn VybLyst: https://vyblyst.com/saas/stitch-skills\n\nWhat it does\n• Fonts, corners and shadows, written in plain words.\n• Every key color gets a name, hex code and job.\n• Prompt Stitch with it for matching screens.\n\nHow to set it up\n1. Make sure you have access to the Stitch MCP Server.\n2. Have a Stitch project with at least one designed screen.\n3. Install the skill: npx skills add google-labs-code/stitch-skills --skill design-md\n4. Read the Stitch Effective Prompting Guide: https://stitch.withgoogle.com/docs/learn/prompting/\n5. Ask your agent to use the Stitch MCP Server to get your project, by name.\n6. Ask it to retrieve a screen's code, image and screen details.\n7. Ask it to create DESIGN.md in your project directory, then check the hex codes.\n\nYou know it worked when: A DESIGN.md file appears in your project, with your colors and their hex codes, fonts, component styles and layout rules.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the design-md agent skill from https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md. First check my operating system and whether I can run npx. Then install it with: npx skills add google-labs-code/stitch-skills --skill design-md. Check that I have access to the Stitch MCP Server and a Stitch project with at least one designed screen; if not, tell me what is missing. Ask me for the project name, then use the skill to analyze it and create DESIGN.md in my project directory. Verify it works by confirming the file exists and has sections for theme, colors with hex codes, typography, components and layout. Explain each step briefly.\n\nGood to know\n• 19,202 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #AgentSkills #UIDesign",
+      "tags": "design md skill, stitch-skills github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#AgentSkills",
+    "#UIDesign",
+    "#DesignSystems",
+    "#WebDev"
+  ],
+  "alt_text": "Vertical video with captions about design-md. It turns your Stitch screens into a rulebook for your prompts.",
+  "links": {
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md",
+    "listing": "https://vyblyst.com/saas/stitch-skills"
+  },
+  "engagement": {
+    "keyword": "DESIGNMD",
+    "pinned_comment": "Comment DESIGNMD for the link. And tell me in one word: what breaks first, colors, fonts or spacing?",
+    "dm_reply": "Thanks! Here's design-md: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/design-md\nIt writes your Stitch design system into one DESIGN.md.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

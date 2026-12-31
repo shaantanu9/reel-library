@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,426
+Broken tables in your AI-made PDF?
+
+2
+00:00:02,570 --> 00:00:06,123
+You open the agent's PDF and text is cut off.
+
+3
+00:00:07,660 --> 00:00:11,488
+pdf skill: your AI looks at the page, not just code.
+
+4
+00:00:12,740 --> 00:00:17,035
+From openai/skills: a repo with 30,000+ stars
+
+5
+00:00:17,160 --> 00:00:20,614
+First: new PDFs built with code using reportlab
+
+6
+00:00:20,920 --> 00:00:24,354
+Then: quick text checks, not trusted for layout
+
+7
+00:00:25,670 --> 00:00:30,172
+And it re-renders to check alignment, spacing, legibility
+
+8
+00:00:30,760 --> 00:00:35,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:39,073
+Comment PDF and I'll DM you the page
+

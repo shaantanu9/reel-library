@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-imraywang-wewrite-en",
+  "channel": "vyblyst",
+  "title": "wewrite skill for Claude Code: One sentence drafts your WeChat article",
+  "language": "en",
+  "created": "2026-12-31T11:39:28+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-imraywang-wewrite",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "363997b5cd5d757d1c2c573bf98d1be32835fa59f9b1608c4c7f571ba0f07f49",
+    "bytes": 13407194,
+    "duration_s": 36.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Hardest part: topics, writing, or formatting?\n\nwewrite is an open-source AI agent skill for WeChat Official Account content, from topic picking and writing to review, layout and draft publishing. It's for creators who use agents like Claude Code, Codex, OpenClaw or Hermes.\n\nWhat it does\n• Preview it in 18 WeChat themes, with dark mode\n• Turn it into a Xiaohongshu post or Douyin script\n• Teach it your edits, so drafts sound like you\n\nSetup in short\n1. Clone it: git clone --depth 1 https://github.com/imraywang/wewrite.git ~/wewrite\n2. Install it: cd ~/wewrite && bash install.sh\n3. Check your setup: wewrite diagnose\n4. Optional, for publishing or images: cp config.example.yaml ~/.wewrite/config.yaml, then add your WeChat appid/secret or image API key.\n\nComment WEWRITE and I'll DM you the link and the full steps.\n\nhttps://github.com/imraywang/wewrite\nMore: vyblyst.com\n\n#opensource #github #aiagents #claudecode #wechat"
+    },
+    "youtube": {
+      "title": "wewrite skill for Claude Code: One sentence drafts your WeChat article",
+      "description": "wewrite is an open-source AI agent skill for WeChat Official Account content, from topic picking and writing to review, layout and draft publishing. It's for creators who use agents like Claude Code, Codex, OpenClaw or Hermes.\n\nGet it: https://github.com/imraywang/wewrite\nOn VybLyst: https://vyblyst.com/saas/wewrite\n\nWhat it does\n• Preview it in 18 WeChat themes, with dark mode\n• Turn it into a Xiaohongshu post or Douyin script\n• Teach it your edits, so drafts sound like you\n\nHow to set it up\n1. Clone it: git clone --depth 1 https://github.com/imraywang/wewrite.git ~/wewrite\n2. Install it: cd ~/wewrite && bash install.sh\n3. Check your setup: wewrite diagnose\n4. Optional, for publishing or images: cp config.example.yaml ~/.wewrite/config.yaml, then add your WeChat appid/secret or image API key.\n5. In your agent, say: 写一篇公众号文章 (write a WeChat article).\n6. Edit the draft, then say: 学习我的修改 (learn my edits).\n7. To send it to your WeChat drafts, say: 推到公众号草稿箱\n\nYou know it worked when: wewrite diagnose runs, and asking your agent for 写一篇公众号文章 returns a reviewed local draft.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up wewrite, an agent skill for writing WeChat Official Account articles, from https://github.com/imraywang/wewrite. First check my operating system, shell, and which AI agent I use, and tell me if anything is missing. Then read the README and install it with: git clone --depth 1 https://github.com/imraywang/wewrite.git ~/wewrite, followed by cd ~/wewrite && bash install.sh. Review install.sh before running it and tell me what it will change. Verify it works by running wewrite diagnose. Do not ask for API keys or WeChat credentials unless I want images or publishing, and never publish anything without my permission. Explain each step briefly, then help me write my first article.\n\nGood to know\n• 3,972 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v4.2.0 (2026-07-16)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #github #aiagents",
+      "tags": "wewrite skill, wewrite github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#github",
+    "#aiagents",
+    "#claudecode",
+    "#wechat"
+  ],
+  "alt_text": "Vertical video with captions about wewrite. It's an AI writing skill that won't invent your life experiences.",
+  "links": {
+    "source": "https://github.com/imraywang/wewrite",
+    "listing": "https://vyblyst.com/saas/wewrite"
+  },
+  "engagement": {
+    "keyword": "WEWRITE",
+    "pinned_comment": "Comment WEWRITE for the link, and tell me your hardest part: topics, writing, or formatting?",
+    "dm_reply": "Thanks for commenting! Here's wewrite: https://github.com/imraywang/wewrite\nIt takes a WeChat article from topic to reviewed draft with your AI agent.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

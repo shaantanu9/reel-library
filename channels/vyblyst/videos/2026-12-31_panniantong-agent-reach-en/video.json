@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-panniantong-agent-reach-en",
+  "channel": "vyblyst",
+  "title": "Agent-Reach (open source): Give your AI agent eyes on the internet",
+  "language": "en",
+  "created": "2026-12-31T11:39:22+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-panniantong-agent-reach",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48842d296d3bf9755850d65705c868974c1d65ddcac752e51f21664e1dd9088f",
+    "bytes": 15755713,
+    "duration_s": 43.53,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which site should your AI read first?\n\nAgent Reach is a free, open-source tool that helps your AI agent search and read sites like GitHub, YouTube, Reddit and Bilibili. It's for people using agents such as Claude Code, Codex or Cursor on their own computer.\n\nWhat it does\n• It reads GitHub issues and PRs, comments included\n• YouTube subtitles in, key points out\n• Log in to Reddit, then ask for pros and cons\n\nSetup in short\n1. Open an agent that can run commands on your computer, such as Claude Code, Codex or Cursor, and allow command execution.\n2. Send it: Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md\n3. If uv is missing, let the agent install it. Don't install the PyPI package named agent-reach, which is a different project.\n4. Choose any optional channels you want, such as Reddit. Use a spare account for sites that need login.\n\nComment AGENTREACH and I'll DM you the link and the full steps.\n\nhttps://github.com/Panniantong/Agent-Reach\nMore: vyblyst.com\n\n#AIagents #OpenSource #ClaudeCode #Cursor #DevTools"
+    },
+    "youtube": {
+      "title": "Agent-Reach (open source): Give your AI agent eyes on the internet",
+      "description": "Agent Reach is a free, open-source tool that helps your AI agent search and read sites like GitHub, YouTube, Reddit and Bilibili. It's for people using agents such as Claude Code, Codex or Cursor on their own computer.\n\nGet it: https://github.com/Panniantong/Agent-Reach\nWebsite: https://agent-reach.ai\nOn VybLyst: https://vyblyst.com/saas/agent-reach\n\nWhat it does\n• It reads GitHub issues and PRs, comments included\n• YouTube subtitles in, key points out\n• Log in to Reddit, then ask for pros and cons\n\nHow to set it up\n1. Open an agent that can run commands on your computer, such as Claude Code, Codex or Cursor, and allow command execution.\n2. Send it: Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md\n3. If uv is missing, let the agent install it. Don't install the PyPI package named agent-reach, which is a different project.\n4. Choose any optional channels you want, such as Reddit. Use a spare account for sites that need login.\n5. For audio transcription, run agent-reach configure groq-key in your own terminal. Never paste keys into chat.\n6. Ask your agent to check Agent Reach status and confirm which channels work.\n\nYou know it worked when: Your agent reports which channels are ready and can read a public GitHub repo for you.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me install Agent Reach from https://github.com/Panniantong/Agent-Reach on my computer. Check my OS first, and whether uv is installed. Read and follow https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md. The release install command is: uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip. Do not install the PyPI package called agent-reach, because it is an unrelated project. Explain each step briefly. Ask me before adding optional channels or using any login, and never ask for my password or keys in chat. Verify it works by running agent-reach channels and reading one public GitHub repo, then tell me which channels are ready.\n\nGood to know\n• 131,232 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.6.3 (2026-12-22)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #OpenSource #ClaudeCode",
+      "tags": "agent reach, agent-reach github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#OpenSource",
+    "#ClaudeCode",
+    "#Cursor",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about Agent-Reach. It gives your AI agent eyes on the internet.",
+  "links": {
+    "source": "https://github.com/Panniantong/Agent-Reach",
+    "homepage": "https://agent-reach.ai",
+    "listing": "https://vyblyst.com/saas/agent-reach"
+  },
+  "engagement": {
+    "keyword": "AGENTREACH",
+    "pinned_comment": "Comment AGENTREACH for the link, and tell me: which site should your AI read first?",
+    "dm_reply": "Thanks! Here's Agent Reach: https://github.com/Panniantong/Agent-Reach\nIt helps your AI agent search and read sites like GitHub, YouTube and Reddit.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

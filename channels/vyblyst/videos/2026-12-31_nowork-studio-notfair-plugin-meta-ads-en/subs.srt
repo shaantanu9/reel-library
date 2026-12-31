@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,075
+ROAS dropping and you can't tell why?
+
+2
+00:00:02,900 --> 00:00:07,749
+Staring at Ads Manager, guessing: tired creative or overlapping audiences?
+
+3
+00:00:07,990 --> 00:00:13,030
+Meet meta-ads: your coding agent can diagnose your Meta ads
+
+4
+00:00:13,410 --> 00:00:18,080
+Its repo: 4,000+ stars, MIT license
+
+5
+00:00:19,160 --> 00:00:22,853
+First: help with campaigns, ad sets, ads and budgets
+
+6
+00:00:23,580 --> 00:00:27,391
+Then dig into ROAS, CPM, frequency and learning phase
+
+7
+00:00:28,000 --> 00:00:31,813
+The big one: creative fatigue and audience overlap
+
+8
+00:00:32,090 --> 00:00:34,582
+Comment METAADS and I'll DM you the page
+

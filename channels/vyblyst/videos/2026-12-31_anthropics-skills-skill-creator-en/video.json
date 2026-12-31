@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-skill-creator-en",
+  "channel": "vyblyst",
+  "title": "Anthropic skill-creator skill for AI agents: Does your AI skill actually work?",
+  "language": "en",
+  "created": "2026-12-31T11:37:32+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-skill-creator",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fba802b0e0ef08afe01575e19f9ffcc1a27a9d1e4c6ba75ca4d86b7be19b5ec2",
+    "bytes": 14567586,
+    "duration_s": 38.47,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Built an agent skill yet: yes or no?\n\nskill-creator is an agent skill, a set of instructions your AI coding agent loads, for creating and improving other skills. It is for anyone who wants to draft a skill, test it and see whether it helps.\n\nWhat it does\n• It asks what you want, then helps you draft it\n• It tunes the description for more accurate triggering\n• You compare results with and without your skill\n\nSetup in short\n1. In your terminal, run: npx skills add anthropics/skills --skill skill-creator\n2. Open your AI coding agent and say: \"I want to make a skill for X\" (or share a draft you already have).\n3. Answer its questions about what the skill does, when it should trigger and what output you expect.\n4. Review the draft and the 2-3 test prompts it suggests.\n\nComment SKILLCREATOR and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/skill-creator\nMore: vyblyst.com\n\n#AgentSkills #ClaudeCode #AIagents #DevTools #GitHub"
+    },
+    "youtube": {
+      "title": "Anthropic skill-creator skill for AI agents: Does your AI skill actually work?",
+      "description": "skill-creator is an agent skill, a set of instructions your AI coding agent loads, for creating and improving other skills. It is for anyone who wants to draft a skill, test it and see whether it helps.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/skill-creator\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• It asks what you want, then helps you draft it\n• It tunes the description for more accurate triggering\n• You compare results with and without your skill\n\nHow to set it up\n1. In your terminal, run: npx skills add anthropics/skills --skill skill-creator\n2. Open your AI coding agent and say: \"I want to make a skill for X\" (or share a draft you already have).\n3. Answer its questions about what the skill does, when it should trigger and what output you expect.\n4. Review the draft and the 2-3 test prompts it suggests.\n5. Let it run the tests, then check the results and the metrics.\n6. Give feedback, let it rewrite the skill and repeat until you're satisfied.\n7. Optionally, ask it to improve the skill's description so it triggers more accurately.\n\nYou know it worked when: Your agent loads skill-creator and starts asking what you want your new skill to do.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the skill-creator agent skill from https://github.com/anthropics/skills/tree/main/skills/skill-creator. First, check my operating system and whether npx is available. Then install it with: npx skills add anthropics/skills --skill skill-creator. Explain each step briefly before you run it, and ask me before installing anything else. Verify it works by confirming that the skill-creator folder contains a SKILL.md file and that you can load it. Then use it to help me make my first skill: ask what I want it to do, when it should trigger and what output I expect. Draft it, suggest two or three test prompts, and help me compare results with and without the skill.\n\nGood to know\n• 213,768 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AgentSkills #ClaudeCode #AIagents",
+      "tags": "skill creator skill, anthropics skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#AIagents",
+    "#DevTools",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about skill-creator. It tests your skill against no skill at all.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "SKILLCREATOR",
+    "pinned_comment": "Comment SKILLCREATOR for the link. Built a skill yet: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's skill-creator: https://github.com/anthropics/skills/tree/main/skills/skill-creator\nIt helps you draft, test and improve agent skills.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-garrytan-gstack-office-hours-en",
+  "channel": "vyblyst",
+  "title": "office-hours skill for AI agents: The AI skill that refuses to write code",
+  "language": "en",
+  "created": "2026-12-31T11:38:48+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-garrytan-gstack-office-hours",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "be6788ee57142efa15fd1befbc1b8fc14b5ceb4cb2e384924cd90bde75db82cb",
+    "bytes": 14575867,
+    "duration_s": 41.07,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you validate before you build? Yes or no?\n\noffice-hours is an agent skill from the gstack repo that questions your idea before any code is written. It's for founders and makers who want a design doc or a one-page decision memo first.\n\nWhat it does\n• Startup mode or Builder mode, based on your goal\n• 2–3 approaches, and you approve before it moves on\n• Homework plus a dated kill-or-continue test\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add garrytan/gstack --skill office-hours\n3. Open your coding agent and ask it to use the office-hours skill on your idea.\n4. If it reports a missing script or stale install, run ./setup or /gstack-upgrade, as the skill advises.\n\nComment OFFICEHOURS and I'll DM you the link and the full steps.\n\nhttps://github.com/garrytan/gstack/tree/main/office-hours\nMore: vyblyst.com\n\n#opensource #aiagents #claudecode #agentskills #startups"
+    },
+    "youtube": {
+      "title": "office-hours skill for AI agents: The AI skill that refuses to write code",
+      "description": "office-hours is an agent skill from the gstack repo that questions your idea before any code is written. It's for founders and makers who want a design doc or a one-page decision memo first.\n\nGet it: https://github.com/garrytan/gstack/tree/main/office-hours\nOn VybLyst: https://vyblyst.com/saas/gstack\n\nWhat it does\n• Startup mode or Builder mode, based on your goal\n• 2–3 approaches, and you approve before it moves on\n• Homework plus a dated kill-or-continue test\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add garrytan/gstack --skill office-hours\n3. Open your coding agent and ask it to use the office-hours skill on your idea.\n4. If it reports a missing script or stale install, run ./setup or /gstack-upgrade, as the skill advises.\n5. Tell it your goal, such as startup, hackathon, open source or learning.\n6. Answer its questions one at a time.\n7. Compare the approaches it presents and approve one.\n\nYou know it worked when: It worked if the agent asks about your goal and questions your idea without writing any code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the office-hours agent skill from https://github.com/garrytan/gstack/tree/main/office-hours. First check my OS and which AI coding agent I use, and tell me about any compatibility concerns. Then install it with: npx skills add garrytan/gstack --skill office-hours. Read the installed skill files and check that the paths and scripts they reference exist. If something is missing, explain how to fix it using the repo's own instructions and ask me before running it. Verify it works by starting office-hours on a test idea and confirming it asks about my goal without writing code. Explain each step briefly.\n\nGood to know\n• 146,579 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #aiagents #claudecode",
+      "tags": "office hours skill, gstack github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#aiagents",
+    "#claudecode",
+    "#agentskills",
+    "#startups"
+  ],
+  "alt_text": "Vertical video with captions about office-hours. It's an AI skill that questions your idea and never writes code.",
+  "links": {
+    "source": "https://github.com/garrytan/gstack/tree/main/office-hours",
+    "listing": "https://vyblyst.com/saas/gstack"
+  },
+  "engagement": {
+    "keyword": "OFFICEHOURS",
+    "pinned_comment": "Comment OFFICEHOURS for the link. And tell me: do you validate before building, yes or no?",
+    "dm_reply": "Thanks! Here's office-hours: https://github.com/garrytan/gstack/tree/main/office-hours\nIt questions your idea before any code gets written.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

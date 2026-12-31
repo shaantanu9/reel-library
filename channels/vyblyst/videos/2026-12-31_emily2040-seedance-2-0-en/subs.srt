@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,544
+AI video forgets whatever you don't repeat
+
+2
+00:00:02,900 --> 00:00:05,848
+Shot 2, and your character's jacket suddenly changes
+
+3
+00:00:05,990 --> 00:00:10,604
+Seedance Skill OS: your idea → shot-by-shot director's prompt
+
+4
+00:00:10,740 --> 00:00:13,761
+Still early: 8,000+ stars, free MIT-licensed skill
+
+5
+00:00:14,500 --> 00:00:16,833
+First, plan shots before paying for a take
+
+6
+00:00:17,920 --> 00:00:19,671
+Then continue from a clip you like
+
+7
+00:00:20,670 --> 00:00:24,081
+Every shot restates light, people and positions
+
+8
+00:00:24,420 --> 00:00:25,902
+Here's what the page looks like
+
+9
+00:00:26,840 --> 00:00:29,656
+Save this. Install steps are in the repo
+
+10
+00:00:30,600 --> 00:00:35,528
+Setup steps + ready-to-paste AI prompt, free on vyblyst.com
+
+11
+00:00:36,350 --> 00:00:40,396
+Comment SEEDANCE20 for the page. Video generation costs extra
+

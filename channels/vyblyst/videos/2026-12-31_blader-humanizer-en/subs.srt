@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,432
+Sounds like ChatGPT wrote your message?
+
+2
+00:00:02,570 --> 00:00:05,956
+You reread it: nobody talks like this.
+
+3
+00:00:06,660 --> 00:00:11,199
+Humanizer checks English drafts for 26 AI-sounding patterns
+
+4
+00:00:11,410 --> 00:00:16,008
+Free, MIT, 86K+ stars, updated December 2026
+
+5
+00:00:16,160 --> 00:00:19,581
+Paste your draft and say "Humanize this"
+
+6
+00:00:20,250 --> 00:00:22,862
+Cuts filler, leaves good drafts alone
+
+7
+00:00:24,340 --> 00:00:27,398
+Add a writing sample and it matches your voice
+
+8
+00:00:28,420 --> 00:00:29,843
+Here's the before and after
+
+9
+00:00:30,510 --> 00:00:34,062
+One command installs it. Save this for your next email
+
+10
+00:00:34,600 --> 00:00:39,153
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,020 --> 00:00:42,685
+Comment HUMANIZER and I'll DM you the page
+

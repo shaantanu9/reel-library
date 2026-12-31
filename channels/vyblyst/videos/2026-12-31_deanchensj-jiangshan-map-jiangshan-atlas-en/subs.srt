@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,703
+Your AI agent can now map ancient poems
+
+2
+00:00:03,240 --> 00:00:06,063
+You read an old Chinese poem and wonder: where was this?
+
+3
+00:00:07,320 --> 00:00:10,987
+Meet jiangshan-atlas: it turns a Chinese poem into a map pin
+
+4
+00:00:11,740 --> 00:00:15,643
+Open source. Its home repo has 11,000+ stars
+
+5
+00:00:16,160 --> 00:00:19,234
+See who ruled a place then, and its province today
+
+6
+00:00:20,580 --> 00:00:23,727
+Trace poet Su Shi's exile, stop by stop
+
+7
+00:00:25,000 --> 00:00:28,933
+Where did Li Bai and Du Fu meet? Both lives, one map
+
+8
+00:00:30,760 --> 00:00:35,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:39,295
+Comment JIANGSHANATL for the page · vyblyst.com
+

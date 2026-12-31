@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-hugohe3-ppt-master-en",
+  "channel": "vyblyst",
+  "title": "ppt-master (open source): Turn a PDF into an editable PowerPoint",
+  "language": "en",
+  "created": "2026-12-31T11:39:40+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-hugohe3-ppt-master",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "fedbba228b86532efe8f9ab9fa1ff76b65f761b1598232a592707ba22d27b59d",
+    "bytes": 16032525,
+    "duration_s": 43.77,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you make decks for? One word 👇\n\nPPT Master is an open-source workflow that runs inside an AI agent tool and turns documents or topics into native, editable PowerPoint decks. It's for anyone who makes presentations and wants to keep editing them in PowerPoint.\n\nWhat it does\n• Speaker notes become audio narration\n• Use your own PowerPoint template\n• Data-backed charts you can edit in PowerPoint\n\nSetup in short\n1. Install Python 3.10 to 3.14. On Windows, check \"Add to PATH\" during install.\n2. Choose an AI tool that can run agent workflows.\n3. Download the project from https://github.com/hugohe3/ppt-master.\n4. In the project folder, run: pip install -r requirements.txt\n\nComment PPTMASTER and I'll DM you the link and the full steps.\n\nhttps://github.com/hugohe3/ppt-master\nMore: vyblyst.com\n\n#PowerPoint #AItools #OpenSource #Python #AIagents"
+    },
+    "youtube": {
+      "title": "ppt-master (open source): Turn a PDF into an editable PowerPoint",
+      "description": "PPT Master is an open-source workflow that runs inside an AI agent tool and turns documents or topics into native, editable PowerPoint decks. It's for anyone who makes presentations and wants to keep editing them in PowerPoint.\n\nGet it: https://github.com/hugohe3/ppt-master\nWebsite: https://hugohe3.github.io/ppt-master-examples/\nOn VybLyst: https://vyblyst.com/saas/ppt-master\n\nWhat it does\n• Speaker notes become audio narration\n• Use your own PowerPoint template\n• Data-backed charts you can edit in PowerPoint\n\nHow to set it up\n1. Install Python 3.10 to 3.14. On Windows, check \"Add to PATH\" during install.\n2. Choose an AI tool that can run agent workflows.\n3. Download the project from https://github.com/hugohe3/ppt-master.\n4. In the project folder, run: pip install -r requirements.txt\n5. Open the project in your AI tool and add your source file.\n6. Ask in chat: \"make a deck from this PDF\". Quick Mode runs by default.\n7. Open the exported .pptx from the exports/ folder in PowerPoint.\n\nYou know it worked when: A .pptx appears in exports/, and you can click and edit its text and shapes in PowerPoint.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up PPT Master from https://github.com/hugohe3/ppt-master so I can turn my documents into editable PowerPoint decks. First, check my operating system and whether I have Python 3.10 to 3.14. Read the repository README and follow its setup instructions. Help me download the project, then run pip install -r requirements.txt inside the project folder. Explain each step briefly and ask before changing system settings. Then help me make a short test deck from a file I provide. Verify it works by confirming a .pptx appears in the exports/ folder and that I can edit its text and shapes in PowerPoint.\n\nGood to know\n• 87,800 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v8.4.1 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#PowerPoint #AItools #OpenSource",
+      "tags": "ppt master, ppt-master github, ai powerpoint, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#PowerPoint",
+    "#AItools",
+    "#OpenSource",
+    "#Python",
+    "#AIagents"
+  ],
+  "alt_text": "Vertical video with captions about ppt-master. It builds actual PowerPoint shapes, not flat pictures of slides.",
+  "links": {
+    "source": "https://github.com/hugohe3/ppt-master",
+    "homepage": "https://hugohe3.github.io/ppt-master-examples/",
+    "listing": "https://vyblyst.com/saas/ppt-master"
+  },
+  "engagement": {
+    "keyword": "PPTMASTER",
+    "pinned_comment": "Comment PPTMASTER for the link, and tell me in one word: what are your decks for?",
+    "dm_reply": "Thanks for commenting! Repo: https://github.com/hugohe3/ppt-master\nIt turns documents or topics into editable PowerPoint decks.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,367
+Still shipping pages with placeholder images?
+
+2
+00:00:02,570 --> 00:00:06,615
+Your AI builds the page, then leaves gray boxes and lorem ipsum
+
+3
+00:00:07,320 --> 00:00:11,880
+frontend-dev: a skill that bans placeholder images from AI pages
+
+4
+00:00:12,080 --> 00:00:16,276
+Its repo has 14,000+ stars, MIT licensed
+
+5
+00:00:16,500 --> 00:00:20,240
+First: real sales copy instead of lorem ipsum
+
+6
+00:00:20,580 --> 00:00:24,423
+Then: cinematic scroll animations, not a page that just sits
+
+7
+00:00:25,340 --> 00:00:29,903
+And: images, video, voice, music via MiniMax, after you approve
+
+8
+00:00:30,090 --> 00:00:32,610
+Comment FRONTENDDEV and I'll DM you the page
+

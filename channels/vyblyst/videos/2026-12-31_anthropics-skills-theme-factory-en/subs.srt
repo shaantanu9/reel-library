@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,822
+Your AI's slides look bland?
+
+2
+00:00:02,240 --> 00:00:06,083
+Good content, but the design feels forgettable
+
+3
+00:00:07,320 --> 00:00:11,597
+theme-factory gives your AI 10 ready-made looks
+
+4
+00:00:12,080 --> 00:00:15,861
+Its repo has 200K+ GitHub stars
+
+5
+00:00:16,500 --> 00:00:19,587
+First, preview all 10 themes in one file
+
+6
+00:00:20,250 --> 00:00:23,196
+Then get matching colors and fonts on every slide
+
+7
+00:00:24,340 --> 00:00:27,459
+None fit? It creates a custom theme to review
+
+8
+00:00:29,090 --> 00:00:34,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:34,840 --> 00:00:37,561
+Comment THEMEFACTORY for the page · vyblyst.com
+

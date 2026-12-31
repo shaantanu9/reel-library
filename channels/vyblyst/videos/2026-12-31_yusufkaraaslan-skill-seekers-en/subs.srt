@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,335
+Still pasting docs into Claude by hand?
+
+2
+00:00:02,900 --> 00:00:05,099
+Same docs, every new chat.
+
+3
+00:00:06,320 --> 00:00:10,513
+Skill Seekers: docs site → reusable AI skill
+
+4
+00:00:11,080 --> 00:00:14,794
+Open source · MIT · 15,000+ stars
+
+5
+00:00:15,160 --> 00:00:18,563
+Docs + code + PDFs → one skill
+
+6
+00:00:19,250 --> 00:00:22,813
+One build → Claude, LangChain, LlamaIndex
+
+7
+00:00:23,000 --> 00:00:25,212
+Even a video link can become a skill
+
+8
+00:00:26,760 --> 00:00:28,900
+Prefer clicking? Local web app (beta)
+
+9
+00:00:29,510 --> 00:00:32,705
+One pip command. Save this for later.
+
+10
+00:00:33,600 --> 00:00:36,211
+Comment SKILLSEEKERS for the page · vyblyst.com
+

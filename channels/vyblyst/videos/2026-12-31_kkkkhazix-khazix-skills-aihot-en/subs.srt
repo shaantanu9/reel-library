@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,689
+Your coding agent can check today's AI news
+
+2
+00:00:03,240 --> 00:00:06,813
+You ask what's new, it may answer from memory
+
+3
+00:00:08,320 --> 00:00:12,752
+aihot pulls live Chinese AI news, not memory
+
+4
+00:00:13,080 --> 00:00:17,351
+Its source repo: 24,000+ stars, MIT licensed
+
+5
+00:00:17,500 --> 00:00:22,041
+No API key: anonymous, read-only requests
+
+6
+00:00:22,250 --> 00:00:25,452
+Nothing found? It's told to say so
+
+7
+00:00:26,670 --> 00:00:30,287
+Today, this week, or one company, with source links
+
+8
+00:00:31,760 --> 00:00:36,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,510 --> 00:00:39,775
+Comment AIHOT for the page · vyblyst.com
+

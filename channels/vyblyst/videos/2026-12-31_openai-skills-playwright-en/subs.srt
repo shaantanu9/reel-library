@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,069
+Still clicking through forms by hand?
+
+2
+00:00:02,570 --> 00:00:05,813
+You fix one bug, then retype the same form to test it.
+
+3
+00:00:07,320 --> 00:00:11,618
+Meet Playwright: it teaches your coding agent to drive a real browser
+
+4
+00:00:12,410 --> 00:00:16,094
+Its repo has 30,000+ stars on GitHub
+
+5
+00:00:16,830 --> 00:00:20,122
+First: screenshots, so you see what the browser saw
+
+6
+00:00:21,250 --> 00:00:24,780
+Then: traces to debug a broken user flow
+
+7
+00:00:25,670 --> 00:00:28,789
+And it fills and submits forms from your terminal
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,210
+Comment PLAYWRIGHT and I'll DM you the vyblyst.com page
+

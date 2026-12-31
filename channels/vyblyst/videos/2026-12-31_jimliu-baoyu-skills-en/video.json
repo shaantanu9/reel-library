@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-jimliu-baoyu-skills-en",
+  "channel": "vyblyst",
+  "title": "baoyu-skills for Claude Code: Your coding agent can draw your diagrams",
+  "language": "en",
+  "created": "2026-12-31T11:39:29+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-jimliu-baoyu-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8f477f10e551cd6e390615469548bac01b31f1d008b1f0983c8389edef3c98a9",
+    "bytes": 12787602,
+    "duration_s": 38.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Diagrams or infographics: which would you make first?\n\nbaoyu-skills is a collection of 20+ agent skills for content generation, AI backends and everyday utilities. It's for people who use AI agents such as Claude Code or Codex.\n\nWhat it does\n• 1. Markdown becomes WeChat-ready posts\n• 2. Infographics: 21 layouts, 22 styles\n• 3. Type a topic, approve, get SVG diagrams\n\nSetup in short\n1. Install Node.js and make sure you can run npx bun commands.\n2. Run: npx skills add jimliu/baoyu-skills\n3. Install only the skills you need, since extra skills add context overhead.\n4. In your agent, try: /baoyu-diagram \"how JWT authentication works\"\n\nComment BAOYUSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/JimLiu/baoyu-skills\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AgentSkills #OpenSource #AItools"
+    },
+    "youtube": {
+      "title": "baoyu-skills for Claude Code: Your coding agent can draw your diagrams",
+      "description": "baoyu-skills is a collection of 20+ agent skills for content generation, AI backends and everyday utilities. It's for people who use AI agents such as Claude Code or Codex.\n\nGet it: https://github.com/JimLiu/baoyu-skills\nOn VybLyst: https://vyblyst.com/saas/baoyu-skills\n\nWhat it does\n• 1. Markdown becomes WeChat-ready posts\n• 2. Infographics: 21 layouts, 22 styles\n• 3. Type a topic, approve, get SVG diagrams\n\nHow to set it up\n1. Install Node.js and make sure you can run npx bun commands.\n2. Run: npx skills add jimliu/baoyu-skills\n3. Install only the skills you need, since extra skills add context overhead.\n4. In your agent, try: /baoyu-diagram \"how JWT authentication works\"\n5. Review the proposed plan and confirm it to generate the diagrams.\n6. For WeChat publishing, put your API credentials in ~/.baoyu-skills/.env and never commit that file.\n\nYou know it worked when: It worked if your agent proposes a diagram plan and, after you confirm, saves an .svg file.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up baoyu-skills from https://github.com/JimLiu/baoyu-skills. First, check my operating system and whether Node.js is installed and npx bun works. Fix anything missing, asking me before you install it. Then read the README and ask which skills I actually need, because installing all of them adds context overhead. Install them using: npx skills add jimliu/baoyu-skills. Verify it works by running the baoyu-diagram skill on the topic \"how JWT authentication works\" (install that skill for the test) and confirming an SVG file is created. If I want WeChat publishing, explain where the credentials file goes and remind me not to commit it. Explain each step briefly.\n\nGood to know\n• 28,857 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.5.2 (2026-06-18)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AgentSkills",
+      "tags": "baoyu skills, baoyu-skills github, claude code diagrams, claude code architecture diagram, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AgentSkills",
+    "#OpenSource",
+    "#AItools"
+  ],
+  "alt_text": "Vertical video with captions about baoyu-skills. It turns your coding agent into a content studio.",
+  "links": {
+    "source": "https://github.com/JimLiu/baoyu-skills",
+    "listing": "https://vyblyst.com/saas/baoyu-skills"
+  },
+  "engagement": {
+    "keyword": "BAOYUSKILLS",
+    "pinned_comment": "Comment BAOYUSKILLS for the link, or answer in one word: diagrams or infographics?",
+    "dm_reply": "Thanks for commenting! Here's baoyu-skills: https://github.com/JimLiu/baoyu-skills\nIt gives your coding agent skills for diagrams, infographics and publishing.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

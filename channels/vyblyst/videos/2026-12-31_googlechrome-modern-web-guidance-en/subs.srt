@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,635
+Your AI often writes outdated web code
+
+2
+00:00:02,900 --> 00:00:06,806
+You ask for a popup. You get a pile of JavaScript.
+
+3
+00:00:07,990 --> 00:00:12,368
+Modern Web Guidance: browser teams help teach your agent
+
+4
+00:00:13,080 --> 00:00:16,652
+Free, open source, 32,000+ GitHub stars
+
+5
+00:00:16,830 --> 00:00:20,653
+First: popups using built-in browser tools
+
+6
+00:00:21,250 --> 00:00:24,202
+Then: lightweight fallbacks, not heavy polyfills
+
+7
+00:00:24,340 --> 00:00:26,717
+And it can scan your code for outdated patterns
+
+8
+00:00:27,760 --> 00:00:30,945
+One command installs it. Save this for later.
+
+9
+00:00:32,510 --> 00:00:37,438
+Free setup steps + AI prompt on vyblyst.com
+
+10
+00:00:38,260 --> 00:00:41,052
+Comment MODERNWEBGUI and I'll DM you the page
+

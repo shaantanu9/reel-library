@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,127
+Your coding agent can do voiceovers
+
+2
+00:00:02,570 --> 00:00:06,189
+Demo built. Now you're stuck recording the voiceover.
+
+3
+00:00:06,990 --> 00:00:10,235
+You type the script, your agent makes the voice
+
+4
+00:00:11,740 --> 00:00:15,241
+Its repo has 30,000+ GitHub stars
+
+5
+00:00:15,830 --> 00:00:19,672
+You direct the tone, pacing and emphasis
+
+6
+00:00:20,580 --> 00:00:24,224
+Built-in voices: Cedar, or brighter Marin
+
+7
+00:00:25,340 --> 00:00:28,768
+Many lines in, many audio files out
+
+8
+00:00:30,090 --> 00:00:35,595
+Needs an OpenAI key. Free setup + AI prompt on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:38,921
+Comment SPEECH for the page · vyblyst.com
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,268
+Your AI agent can red-team itself
+
+2
+00:00:02,570 --> 00:00:05,822
+You gave it files and a terminal. Tried tricking it?
+
+3
+00:00:07,320 --> 00:00:11,952
+aig-agent-redteam: a skill that teaches AI to security-test AI
+
+4
+00:00:12,080 --> 00:00:15,955
+Source repo: 8,100+ stars, Apache-2.0 license
+
+5
+00:00:16,500 --> 00:00:19,672
+You get a report with evidence behind every finding
+
+6
+00:00:20,250 --> 00:00:23,560
+It's told to use fake secrets as bait, not real ones
+
+7
+00:00:24,670 --> 00:00:28,169
+Attack blocked? It changes one thing and tries again
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,935
+Comment AIGAGENTREDT and I'll DM you the page
+

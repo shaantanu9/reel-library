@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,105
+Still formatting PDFs by hand?
+
+2
+00:00:02,240 --> 00:00:05,382
+Content done. Then you fight the layout all evening.
+
+3
+00:00:06,320 --> 00:00:11,797
+minimax-pdf teaches your AI agent to design PDFs, not just export them
+
+4
+00:00:12,080 --> 00:00:16,782
+MIT licensed. Its repo has 14,000+ stars.
+
+5
+00:00:17,160 --> 00:00:21,311
+First: fills PDF forms, layout stays untouched
+
+6
+00:00:21,580 --> 00:00:25,366
+Then: Markdown, text or old PDF, restyled
+
+7
+00:00:26,340 --> 00:00:30,708
+And: new PDFs with designed covers and topic-fit colors
+
+8
+00:00:31,760 --> 00:00:34,340
+Comment MINIMAXPDF for the vyblyst.com page
+

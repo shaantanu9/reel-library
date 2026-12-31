@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-expo-skills-expo-upgrade-en",
+  "channel": "vyblyst",
+  "title": "expo-upgrade skill for AI agents: Let your AI agent handle the Expo SDK upgrade",
+  "language": "en",
+  "created": "2026-12-31T11:38:19+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-expo-skills-expo-upgrade",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "51e202628950a41ad8ff3854cfd458e9e0058b28258ad87b7e053af7fdc90574",
+    "bytes": 11164952,
+    "duration_s": 31.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which Expo SDK are you on?\n\nexpo-upgrade is an agent skill, a set of instructions your AI coding agent loads, from the expo/skills repo. It is for developers upgrading Expo SDK versions and fixing dependency issues.\n\nWhat it does\n• 1. A clear path off expo-av\n• 2. Run diagnostics and clear old caches\n• 3. On SDK 55 or older? Skip 56\n\nSetup in short\n1. Open your Expo project and commit your current work.\n2. Add the skill: npx skills add expo/skills --skill expo-upgrade\n3. Ask your AI agent to upgrade the project using expo-upgrade. If you are on SDK 55 or earlier, skip SDK 56 and go to the latest stable SDK.\n4. The upgrade starts with: npx --yes @expo/agent-cli@latest install expo@latest\n\nComment EXPOUPGRADE and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade\nMore: vyblyst.com\n\n#expo #reactnative #mobiledev #aicoding #agentskills"
+    },
+    "youtube": {
+      "title": "expo-upgrade skill for AI agents: Let your AI agent handle the Expo SDK upgrade",
+      "description": "expo-upgrade is an agent skill, a set of instructions your AI coding agent loads, from the expo/skills repo. It is for developers upgrading Expo SDK versions and fixing dependency issues.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• 1. A clear path off expo-av\n• 2. Run diagnostics and clear old caches\n• 3. On SDK 55 or older? Skip 56\n\nHow to set it up\n1. Open your Expo project and commit your current work.\n2. Add the skill: npx skills add expo/skills --skill expo-upgrade\n3. Ask your AI agent to upgrade the project using expo-upgrade. If you are on SDK 55 or earlier, skip SDK 56 and go to the latest stable SDK.\n4. The upgrade starts with: npx --yes @expo/agent-cli@latest install expo@latest\n5. Fix dependencies: npx --yes @expo/agent-cli@latest install --fix\n6. Run diagnostics: npx --yes @expo/agent-cli@latest doctor\n7. Check the release notes at https://expo.dev/changelog and test camera, audio, video and navigation.\n\nYou know it worked when: The doctor command reports no problems, and your app runs with camera, audio, video and navigation working.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me upgrade my Expo project using the expo-upgrade agent skill: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade. First check my OS, my current Expo SDK version, and whether ios/ or android/ directories exist. Then install the skill with: npx skills add expo/skills --skill expo-upgrade. Read the skill and its relevant reference files before changing anything. If I am on SDK 55 or earlier, skip SDK 56 and target the latest stable SDK. Ask me before deleting files or regenerating native folders. Verify it works by running npx --yes @expo/agent-cli@latest doctor and helping me test the app. Explain each step briefly.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #mobiledev",
+      "tags": "expo upgrade skill, expo skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#expo",
+    "#reactnative",
+    "#mobiledev",
+    "#aicoding",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about expo-upgrade. It's an Expo upgrade guide your AI agent reads.",
+  "links": {
+    "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade",
+    "listing": "https://vyblyst.com/saas/expo-skills"
+  },
+  "engagement": {
+    "keyword": "EXPOUPGRADE",
+    "pinned_comment": "Comment EXPOUPGRADE for the link, and tell me: which Expo SDK are you on?",
+    "dm_reply": "Thanks! Here's expo-upgrade: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade\nIt gives your AI agent Expo upgrade steps and migration notes.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

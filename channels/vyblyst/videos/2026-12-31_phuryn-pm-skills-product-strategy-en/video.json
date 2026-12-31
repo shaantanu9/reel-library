@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-phuryn-pm-skills-product-strategy-en",
+  "channel": "vyblyst",
+  "title": "product-strategy skill for AI agents: Your feature list isn't a strategy",
+  "language": "en",
+  "created": "2026-12-31T11:38:45+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-phuryn-pm-skills-product-strategy",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "cae0ef71a2afcf52591b1564dac5bc3a711747f4f8f96dd8191834ee68587178",
+    "bytes": 14266233,
+    "duration_s": 41.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Who is your product for? Answer in one word 👇\n\nproduct-strategy is an agent skill, a text file of instructions that guides an AI coding agent through a 9-section Product Strategy Canvas. It's for founders, makers and product managers who need to define product direction.\n\nWhat it does\n• Maps 2-3 customer groups and their jobs\n• One North Star metric, plus one for this quarter\n• Flags what must be true, then suggests cheap tests\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add phuryn/pm-skills --skill product-strategy\n3. Open your AI coding agent in that project.\n4. Ask it to create a product strategy for your product.\n\nComment PRODUCTSTRAT and I'll DM you the link and the full steps.\n\nhttps://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy\nMore: vyblyst.com\n\n#productstrategy #productmanagement #agentskills #claudecode #opensource"
+    },
+    "youtube": {
+      "title": "product-strategy skill for AI agents: Your feature list isn't a strategy",
+      "description": "product-strategy is an agent skill, a text file of instructions that guides an AI coding agent through a 9-section Product Strategy Canvas. It's for founders, makers and product managers who need to define product direction.\n\nGet it: https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy\nOn VybLyst: https://vyblyst.com/saas/pm-skills\n\nWhat it does\n• Maps 2-3 customer groups and their jobs\n• One North Star metric, plus one for this quarter\n• Flags what must be true, then suggests cheap tests\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add phuryn/pm-skills --skill product-strategy\n3. Open your AI coding agent in that project.\n4. Ask it to create a product strategy for your product.\n5. Share your product description, positioning, competitors and customer insights.\n6. Add your resources, constraints and priorities.\n7. Review the hypotheses and run the suggested low-effort experiments.\n\nYou know it worked when: Asking for a product strategy gives you a canvas with all 9 sections, from Vision to Can't/Won't.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up and use the product-strategy agent skill from this folder: https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy\n\nFirst, check my OS and whether I can run npx. Then install the skill with: npx skills add phuryn/pm-skills --skill product-strategy\n\nExplain each step briefly and ask before changing anything else. Verify it works by confirming the skill is installed and that you can load its instructions. If you need me to restart the agent, tell me.\n\nThen ask me for my product description, current positioning, competitors, customer insights, resources, constraints and priorities. Use my answers to create the 9-section Product Strategy Canvas, list the critical hypotheses, and suggest low-effort experiments to test them.\n\nGood to know\n• 29,138 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#productstrategy #productmanagement #agentskills",
+      "tags": "product strategy skill, pm-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#productstrategy",
+    "#productmanagement",
+    "#agentskills",
+    "#claudecode",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about product-strategy. It's a text file that makes your AI spell out what you won't build.",
+  "links": {
+    "source": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy",
+    "listing": "https://vyblyst.com/saas/pm-skills"
+  },
+  "engagement": {
+    "keyword": "PRODUCTSTRAT",
+    "pinned_comment": "Comment PRODUCTSTRAT for the link, and tell me in one word: who is your product for?",
+    "dm_reply": "Thanks! Here's product-strategy: https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy\nIt helps you decide who you're building for and what to skip.\nMore: vyblyst.com\nGot your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

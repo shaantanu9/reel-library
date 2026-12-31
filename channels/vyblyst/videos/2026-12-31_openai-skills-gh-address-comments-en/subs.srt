@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,434
+Review comments piling up on your PR?
+
+2
+00:00:03,240 --> 00:00:06,449
+You fix one, scroll back, and lose track.
+
+3
+00:00:07,660 --> 00:00:12,602
+gh-address-comments: you pick numbers, your AI agent fixes them
+
+4
+00:00:12,740 --> 00:00:16,241
+Its repo has 30,000+ GitHub stars
+
+5
+00:00:16,830 --> 00:00:21,407
+First: grabs every comment and thread on your branch's PR
+
+6
+00:00:21,920 --> 00:00:24,720
+Then: numbers them and sums up each fix
+
+7
+00:00:26,000 --> 00:00:29,152
+And you choose which comments get fixed
+
+8
+00:00:30,090 --> 00:00:35,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,840 --> 00:00:38,453
+Comment GHADDRESSCOM and I'll DM you the page
+

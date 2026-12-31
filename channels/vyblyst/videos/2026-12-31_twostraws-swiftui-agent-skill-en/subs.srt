@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,140
+Still fixing your AI's deprecated SwiftUI?
+
+2
+00:00:02,570 --> 00:00:05,591
+It builds. Then you spot the old code.
+
+3
+00:00:07,320 --> 00:00:11,209
+AI sometimes makes buttons invisible to VoiceOver
+
+4
+00:00:11,740 --> 00:00:15,269
+6,800+ stars, MIT licensed, and you're early
+
+5
+00:00:15,500 --> 00:00:18,726
+First, choose the focus, like only accessibility
+
+6
+00:00:18,920 --> 00:00:22,822
+Then catch surprise performance problems
+
+7
+00:00:23,000 --> 00:00:26,090
+And it targets deprecated API
+
+8
+00:00:26,760 --> 00:00:30,091
+One command to install. Save this for later.
+
+9
+00:00:31,840 --> 00:00:36,746
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:37,600 --> 00:00:40,440
+Comment SWIFTUIAGENT for the vyblyst.com page
+

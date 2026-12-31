@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,989
+Your AI's app looks like a website?
+
+2
+00:00:02,900 --> 00:00:05,757
+You ask for a settings screen. It feels off.
+
+3
+00:00:07,320 --> 00:00:11,902
+expo-native-ui: your AI agent learns native-feeling screens
+
+4
+00:00:12,080 --> 00:00:15,908
+You're early: the repo has 4,500+ stars · MIT
+
+5
+00:00:16,500 --> 00:00:20,784
+Never dress one platform in the other's uniform
+
+6
+00:00:21,250 --> 00:00:25,089
+Native colors that adapt to light and dark
+
+7
+00:00:26,340 --> 00:00:30,257
+Expo Go first. Skip Xcode setup until needed.
+
+8
+00:00:31,760 --> 00:00:36,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,510 --> 00:00:40,355
+Comment EXPONATIVEUI for the page · vyblyst.com
+

@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,514
+Your coding assistant can now make videos
+
+2
+00:00:02,900 --> 00:00:05,690
+You have an idea, then lose the weekend editing
+
+3
+00:00:06,990 --> 00:00:10,880
+OpenMontage turns your coding assistant into a video studio
+
+4
+00:00:11,080 --> 00:00:14,548
+Open source, 90,000+ stars on GitHub
+
+5
+00:00:14,830 --> 00:00:18,412
+First, approve every scene before the final render
+
+6
+00:00:19,250 --> 00:00:23,226
+Then, narration and captions with no paid API keys
+
+7
+00:00:23,670 --> 00:00:26,994
+And paste a Short you love, get concepts and costs
+
+8
+00:00:28,420 --> 00:00:29,569
+Here's what it looks like
+
+9
+00:00:30,510 --> 00:00:33,714
+Free on GitHub. Save this for your next idea
+
+10
+00:00:34,930 --> 00:00:39,858
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,680 --> 00:00:43,443
+Comment OPENMONTAGE for the page · vyblyst.com
+

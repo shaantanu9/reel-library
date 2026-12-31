@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,211
+Claude Code can now edit your videos
+
+2
+00:00:02,900 --> 00:00:05,926
+Fix one title, redo the whole edit
+
+3
+00:00:06,990 --> 00:00:10,888
+HyperFrames: you write HTML, it renders video
+
+4
+00:00:11,080 --> 00:00:15,037
+Open source, 117,000+ GitHub stars
+
+5
+00:00:15,160 --> 00:00:18,601
+Drop in clips, get captions, music, hooks
+
+6
+00:00:19,580 --> 00:00:22,378
+Ask for a bigger title, it changes just that
+
+7
+00:00:23,670 --> 00:00:26,915
+Remake a video you love, then make it yours
+
+8
+00:00:28,420 --> 00:00:29,569
+Here's what it looks like
+
+9
+00:00:30,510 --> 00:00:33,936
+One command to add it. Save this.
+
+10
+00:00:35,600 --> 00:00:40,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:41,350 --> 00:00:43,936
+Comment HYPERFRAMES for the page · vyblyst.com
+

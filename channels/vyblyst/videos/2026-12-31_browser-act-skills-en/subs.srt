@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,814
+Your AI agent hit a CAPTCHA?
+
+2
+00:00:02,570 --> 00:00:06,008
+One page to grab, then a bot wall
+
+3
+00:00:07,320 --> 00:00:11,796
+A browser for AI agents that can ask you for help
+
+4
+00:00:12,410 --> 00:00:16,232
+Few know it yet: 6,500+ stars, MIT open source
+
+5
+00:00:16,830 --> 00:00:20,860
+First: avoid many blocks before they happen
+
+6
+00:00:21,250 --> 00:00:24,651
+Then: your agent can solve CAPTCHAs automatically
+
+7
+00:00:25,340 --> 00:00:28,081
+Stuck? Take over from your phone with one link
+
+8
+00:00:30,090 --> 00:00:31,355
+Here's what that looks like
+
+9
+00:00:32,180 --> 00:00:34,407
+Comment SKILLS and I'll DM you the page
+

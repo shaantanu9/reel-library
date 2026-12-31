@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-mcp-builder-en",
+  "channel": "vyblyst",
+  "title": "Anthropic mcp-builder skill for AI agents: Teach your AI agent to build MCP servers",
+  "language": "en",
+  "created": "2026-12-31T11:37:21+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-mcp-builder",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4c158bbf684edd244051164d0461ab70098eeccdc572d411fbe053d3c47338eb",
+    "bytes": 14919983,
+    "duration_s": 41.2,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which app should your AI connect to? One word 👇\n\nmcp-builder is an agent skill, a set of instructions your AI coding agent loads to build MCP servers. It is for developers who want an AI to work with an external API or service, using TypeScript or Python.\n\nWhat it does\n• 1. Plans endpoints and names tools clearly\n• 2. Errors that say what to try next\n• 3. 10 tough questions test if AI can use it\n\nSetup in short\n1. In your project terminal, run: npx skills add anthropics/skills --skill mcp-builder\n2. Open your AI coding agent and ask it to use mcp-builder for the service you want to connect.\n3. Share the service's API docs and authentication requirements.\n4. Pick TypeScript (recommended by the skill) or Python, then review the tool plan.\n\nComment MCPBUILDER and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/mcp-builder\nMore: vyblyst.com\n\n#MCP #AIAgents #AgentSkills #ClaudeCode #DevTools"
+    },
+    "youtube": {
+      "title": "Anthropic mcp-builder skill for AI agents: Teach your AI agent to build MCP servers",
+      "description": "mcp-builder is an agent skill, a set of instructions your AI coding agent loads to build MCP servers. It is for developers who want an AI to work with an external API or service, using TypeScript or Python.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/mcp-builder\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• 1. Plans endpoints and names tools clearly\n• 2. Errors that say what to try next\n• 3. 10 tough questions test if AI can use it\n\nHow to set it up\n1. In your project terminal, run: npx skills add anthropics/skills --skill mcp-builder\n2. Open your AI coding agent and ask it to use mcp-builder for the service you want to connect.\n3. Share the service's API docs and authentication requirements.\n4. Pick TypeScript (recommended by the skill) or Python, then review the tool plan.\n5. Let the agent build the API client, error handling and tools.\n6. For TypeScript, run npm run build. For Python, run python -m py_compile your_server.py.\n7. Test the server with MCP Inspector (TypeScript: npx @modelcontextprotocol/inspector).\n8. Ask the agent to create 10 evaluation questions and verify the answers.\n\nYou know it worked when: Your server builds or compiles cleanly, and its tools show up and respond in MCP Inspector.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the mcp-builder agent skill and use it to build an MCP server for [SERVICE NAME]. The skill is here: https://github.com/anthropics/skills/tree/main/skills/mcp-builder\nFirst, check my OS and whether npx is available. Then install the skill with: npx skills add anthropics/skills --skill mcp-builder\nRead the skill and follow its four phases: research and planning, implementation, review and testing, and evaluations. Ask me for the API docs and how authentication works. Recommend TypeScript or Python, and show me the tool list before writing code. Verify it works by building or compiling the server and testing it with MCP Inspector. Explain each step briefly.\n\nGood to know\n• 213,768 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#MCP #AIAgents #AgentSkills",
+      "tags": "mcp builder skill, anthropics skills, claude code mcp server, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#MCP",
+    "#AIAgents",
+    "#AgentSkills",
+    "#ClaudeCode",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about mcp-builder. It teaches your AI to build its own connectors.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "MCPBUILDER",
+    "pinned_comment": "Comment MCPBUILDER for the link, and tell me in one word: which app should your AI use?",
+    "dm_reply": "Thanks! Here's mcp-builder: https://github.com/anthropics/skills/tree/main/skills/mcp-builder\nIt guides your coding agent through building MCP servers, from planning to testing.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

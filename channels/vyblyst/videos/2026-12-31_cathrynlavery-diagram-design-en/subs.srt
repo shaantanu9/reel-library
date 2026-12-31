@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,371
+Still dragging diagram boxes by hand?
+
+2
+00:00:02,570 --> 00:00:05,296
+You needed one diagram. You're still nudging arrows.
+
+3
+00:00:05,660 --> 00:00:09,388
+Diagram Design: you describe it, your coding agent draws it
+
+4
+00:00:09,740 --> 00:00:13,023
+Open source (MIT) with 84,000+ GitHub stars
+
+5
+00:00:13,160 --> 00:00:17,388
+First, it picks from 54 diagram types and states its plan
+
+6
+00:00:17,580 --> 00:00:20,934
+Then you get one HTML file you double-click to open
+
+7
+00:00:21,340 --> 00:00:24,661
+And give it your website: diagrams match your colours and fonts
+
+8
+00:00:25,760 --> 00:00:26,542
+Here's a look
+
+9
+00:00:27,180 --> 00:00:30,356
+One command installs it. Save this for your next diagram.
+
+10
+00:00:30,930 --> 00:00:35,858
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:36,680 --> 00:00:39,481
+Comment DIAGRAMDESIG and I'll DM you the page
+

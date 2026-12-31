@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,063
+Your AI agent can learn GSAP
+
+2
+00:00:02,570 --> 00:00:06,215
+You ask AI for animation, then keep fixing it
+
+3
+00:00:07,320 --> 00:00:11,040
+gsap-core: a text file that teaches your agent GSAP
+
+4
+00:00:11,740 --> 00:00:15,507
+Official. Its repo has 20,000+ stars. MIT licence.
+
+5
+00:00:16,500 --> 00:00:20,220
+List items slide in one after another
+
+6
+00:00:20,920 --> 00:00:24,184
+Pause, reverse, or jump halfway through any tween
+
+7
+00:00:25,000 --> 00:00:28,706
+Covers reduced motion for people who prefer less movement
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:38,203
+Comment GSAPCORE and I'll DM you the page
+

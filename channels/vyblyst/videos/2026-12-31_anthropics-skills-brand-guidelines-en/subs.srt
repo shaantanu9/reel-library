@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,127
+Your slides can look like Anthropic's
+
+2
+00:00:02,570 --> 00:00:06,070
+AI makes slides. You fix fonts and colors by hand.
+
+3
+00:00:06,990 --> 00:00:10,177
+brand-guidelines: Anthropic's style guide for AI agents
+
+4
+00:00:10,740 --> 00:00:14,521
+Its repo has 200K+ GitHub stars
+
+5
+00:00:15,160 --> 00:00:19,482
+Shapes get orange, blue and green accents
+
+6
+00:00:19,920 --> 00:00:23,818
+Poppins headings, Lora body, with backup fonts
+
+7
+00:00:24,340 --> 00:00:28,590
+Text colors match the background. Hierarchy stays.
+
+8
+00:00:29,090 --> 00:00:34,018
+Free setup steps + AI prompt on vyblyst.com
+
+9
+00:00:34,840 --> 00:00:37,536
+Comment BRANDGUIDELI for the page · vyblyst.com
+

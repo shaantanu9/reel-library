@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,997
+No source code? Your AI can still investigate
+
+2
+00:00:03,240 --> 00:00:06,067
+You spot a clever feature, but can't see the code
+
+3
+00:00:07,990 --> 00:00:12,265
+reverse-engineer-anything: AI investigates apps from their shipped files
+
+4
+00:00:12,410 --> 00:00:16,648
+MIT licensed. Repo has 500,000+ stars
+
+5
+00:00:16,830 --> 00:00:20,145
+See what's packed inside APK, IPA and DMG files
+
+6
+00:00:20,580 --> 00:00:23,427
+Compare two versions and see what changed
+
+7
+00:00:24,340 --> 00:00:27,604
+Map Electron apps with no separate decompiler
+
+8
+00:00:27,760 --> 00:00:32,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:33,510 --> 00:00:36,280
+Comment REVERSEENGIN for the page. vyblyst.com
+

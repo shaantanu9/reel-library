@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,306
+Claude Code can edit your video timeline
+
+2
+00:00:02,900 --> 00:00:05,722
+AI made your video, but you can't fix one detail
+
+3
+00:00:06,660 --> 00:00:10,577
+Meet OpenChatCut: AI edits a real timeline you can undo
+
+4
+00:00:10,740 --> 00:00:14,217
+Open source, 3,900+ stars, still early
+
+5
+00:00:14,500 --> 00:00:17,922
+First, fine-tune by hand: multiple tracks, effects, keyframes
+
+6
+00:00:18,250 --> 00:00:20,916
+Then, cut video by editing its transcript like text
+
+7
+00:00:21,670 --> 00:00:24,697
+And Claude Code or Codex can edit that same project
+
+8
+00:00:25,420 --> 00:00:27,663
+Here's a real project inside the editor
+
+9
+00:00:28,180 --> 00:00:32,410
+Mac, Windows, Linux builds on GitHub. Save for your next edit
+
+10
+00:00:33,260 --> 00:00:36,096
+Comment OPENCHATCUT and I'll DM you the page
+

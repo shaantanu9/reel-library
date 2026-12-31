@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,004
+Claude Code can now watch videos
+
+2
+00:00:02,570 --> 00:00:05,656
+You watch a tutorial, then explain it yourself
+
+3
+00:00:06,320 --> 00:00:10,395
+claude-video turns videos into frames and text Claude reads
+
+4
+00:00:10,740 --> 00:00:13,658
+Open source, MIT, 24,000+ stars
+
+5
+00:00:13,830 --> 00:00:17,222
+A link or file becomes timestamped frames and a transcript
+
+6
+00:00:17,920 --> 00:00:21,005
+Local mode pulls frames on your machine, no key
+
+7
+00:00:22,000 --> 00:00:25,304
+Free Google key: Gemini watches picture and sound
+
+8
+00:00:26,090 --> 00:00:27,239
+Here's what it looks like
+
+9
+00:00:28,180 --> 00:00:31,119
+Works in Claude Code or Codex. Save this
+
+10
+00:00:32,260 --> 00:00:37,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:38,020 --> 00:00:40,685
+Comment CLAUDEVIDEO and I'll DM you the page
+

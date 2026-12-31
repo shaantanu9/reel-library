@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,439
+Your coding agent can train AI models
+
+2
+00:00:02,900 --> 00:00:06,377
+You ask for a script, then fix its guesses
+
+3
+00:00:07,320 --> 00:00:11,479
+Hugging Face Skills: how-to folders for your agent
+
+4
+00:00:11,740 --> 00:00:15,628
+Open source, Apache-2.0, 11,000+ stars
+
+5
+00:00:15,830 --> 00:00:19,657
+Works with Claude Code, Codex, Gemini CLI, Cursor
+
+6
+00:00:19,920 --> 00:00:23,786
+Search models, launch Spaces, run jobs
+
+7
+00:00:24,340 --> 00:00:28,899
+Will it fit your GPU? Check without downloading
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:39,437
+Comment SKILLS and I'll DM you the page
+

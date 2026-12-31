@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,139
+Your coding agent can learn Cloudflare
+
+2
+00:00:02,570 --> 00:00:05,574
+You ask for an app. Your agent starts guessing.
+
+3
+00:00:06,660 --> 00:00:10,550
+Cloudflare Skills: Cloudflare's own playbook for your coding agent
+
+4
+00:00:10,740 --> 00:00:14,611
+Open source, 3,800+ stars, and you're still early
+
+5
+00:00:15,160 --> 00:00:18,552
+First: find what slows your page
+
+6
+00:00:19,580 --> 00:00:23,482
+Then: build agents that remember, schedule and chat
+
+7
+00:00:24,340 --> 00:00:28,073
+And: your agent gets current docs and API access
+
+8
+00:00:28,760 --> 00:00:32,199
+One command adds the skills. Save this.
+
+9
+00:00:33,510 --> 00:00:35,737
+Comment SKILLS and I'll DM you the page
+

@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,001
+Laggy scrolling in your React Native app?
+
+2
+00:00:02,900 --> 00:00:05,592
+You scroll your new list, and it stutters
+
+3
+00:00:07,320 --> 00:00:11,957
+react-native-skills: a React Native rulebook your AI agent reads
+
+4
+00:00:12,080 --> 00:00:15,408
+Its repo has 36,000+ stars on GitHub
+
+5
+00:00:15,830 --> 00:00:19,565
+First: native navigators over JavaScript ones
+
+6
+00:00:19,920 --> 00:00:23,670
+Then: animate only transform and opacity
+
+7
+00:00:24,000 --> 00:00:27,608
+For long lists: FlashList and memoized items
+
+8
+00:00:28,760 --> 00:00:31,500
+Comment REACTNATIVES for the page · vyblyst.com
+

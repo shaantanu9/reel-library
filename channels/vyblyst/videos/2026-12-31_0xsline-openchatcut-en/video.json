@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-0xsline-openchatcut-en",
+  "channel": "vyblyst",
+  "title": "OpenChatCut skill for Claude Code: Claude Code can edit your video timeline",
+  "language": "en",
+  "created": "2026-12-31T11:39:37+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-0xsline-openchatcut",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "02d95eca4e71165bcfd5fc4633d3c966eddf8b0565fa8fe7f26891a70a7be86d",
+    "bytes": 12758629,
+    "duration_s": 36.7,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Would you let AI edit your videos? Yes or no?\n\nOpenChatCut is an open-source, local-first video editor with a multitrack timeline and AI agents. It's for creators and developers who want AI help while keeping manual control.\n\nWhat it does\n• Fine-tune by hand: multiple tracks, effects, keyframes\n• Cut video by editing its transcript like text\n• Claude Code or Codex can edit that same project\n\nSetup in short\n1. Easiest route: download the macOS, Windows or Linux build from GitHub Releases. These are early builds, and macOS may ask you to approve the first launch manually.\n2. To run from source instead, install Node.js 24.x and npm.\n3. Run: git clone https://github.com/0xsline/OpenChatCut.git && cd OpenChatCut\n4. Run: npm install, then cp .env.example .env.local\n\nComment OPENCHATCUT and I'll DM you the link and the full steps.\n\nhttps://github.com/0xsline/OpenChatCut\nMore: vyblyst.com\n\n#opensource #videoediting #aitools #claudecode #mcp"
+    },
+    "youtube": {
+      "title": "OpenChatCut skill for Claude Code: Claude Code can edit your video timeline",
+      "description": "OpenChatCut is an open-source, local-first video editor with a multitrack timeline and AI agents. It's for creators and developers who want AI help while keeping manual control.\n\nGet it: https://github.com/0xsline/OpenChatCut\nWebsite: https://openchatcut.com\nOn VybLyst: https://vyblyst.com/saas/openchatcut\n\nWhat it does\n• Fine-tune by hand: multiple tracks, effects, keyframes\n• Cut video by editing its transcript like text\n• Claude Code or Codex can edit that same project\n\nHow to set it up\n1. Easiest route: download the macOS, Windows or Linux build from GitHub Releases. These are early builds, and macOS may ask you to approve the first launch manually.\n2. To run from source instead, install Node.js 24.x and npm.\n3. Run: git clone https://github.com/0xsline/OpenChatCut.git && cd OpenChatCut\n4. Run: npm install, then cp .env.example .env.local\n5. Add to .env.local only the model or media keys you actually use.\n6. Run: npm run dev, then open http://localhost:5199\n7. Create a project, import local media, then edit on the timeline or describe the result you want.\n8. Review the agent's proposal, preview it, apply or undo, then export.\n\nYou know it worked when: The editor opens at http://localhost:5199 and you can create a project and import a clip onto the timeline.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up OpenChatCut, an open-source local-first AI video editor, from https://github.com/0xsline/OpenChatCut. First check my operating system and whether Node.js 24.x, npm and git are installed. Read the README before running anything. Then run: git clone https://github.com/0xsline/OpenChatCut.git, cd OpenChatCut, npm install, cp .env.example .env.local, npm run dev. If I am on Linux x64 and want a CPU-only install, use ONNXRUNTIME_NODE_INSTALL=skip npm install. Ask me which API keys I actually want to add, and never print them. Verify it works by opening http://localhost:5199 and creating a test project. Explain each step briefly.\n\nGood to know\n• 3,930 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n• Latest release: v0.2.18 (2026-12-13)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#opensource #videoediting #aitools",
+      "tags": "openchatcut skill, openchatcut github, claude code video editing, claude code video editing skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#opensource",
+    "#videoediting",
+    "#aitools",
+    "#claudecode",
+    "#mcp"
+  ],
+  "alt_text": "Vertical video with captions about OpenChatCut. Its AI edits a real timeline you can undo.",
+  "links": {
+    "source": "https://github.com/0xsline/OpenChatCut",
+    "homepage": "https://openchatcut.com",
+    "listing": "https://vyblyst.com/saas/openchatcut"
+  },
+  "engagement": {
+    "keyword": "OPENCHATCUT",
+    "pinned_comment": "Comment OPENCHATCUT for the link. And tell me: would you let AI edit your videos, yes or no?",
+    "dm_reply": "Thanks! Here's OpenChatCut: https://github.com/0xsline/OpenChatCut\nAI edits land on a real timeline you can change or undo.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

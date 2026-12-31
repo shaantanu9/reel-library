@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,938
+Does your AI skill actually work?
+
+2
+00:00:02,570 --> 00:00:06,257
+You write instructions for your AI agent, then just hope.
+
+3
+00:00:06,990 --> 00:00:11,183
+Meet skill-creator: it tests skills against no skill at all
+
+4
+00:00:12,080 --> 00:00:15,861
+The repo it comes from: 213K+ GitHub stars
+
+5
+00:00:16,500 --> 00:00:19,449
+First, it asks what you want, then helps you draft it
+
+6
+00:00:20,920 --> 00:00:24,434
+Then it tunes the description for more accurate triggering
+
+7
+00:00:25,340 --> 00:00:28,201
+And you compare results with and without your skill
+
+8
+00:00:29,420 --> 00:00:34,348
+Setup steps + ready-to-paste AI prompt, free on vyblyst.com
+
+9
+00:00:35,180 --> 00:00:37,875
+Comment SKILLCREATOR and I'll DM you the page
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,848
+Building whatever sales asks for?
+
+2
+00:00:02,240 --> 00:00:05,362
+"Competitors have an app." Now you're planning one.
+
+3
+00:00:06,320 --> 00:00:10,700
+opportunity-solution-tree: finds the problem before the feature
+
+4
+00:00:11,080 --> 00:00:14,707
+Its repo has 8,500+ stars on GitHub
+
+5
+00:00:15,500 --> 00:00:18,697
+You get 3 customer problems tied to your goal
+
+6
+00:00:19,580 --> 00:00:23,056
+Pick one, get 3 solutions with experiments
+
+7
+00:00:24,000 --> 00:00:27,463
+It scores them and picks what to test first
+
+8
+00:00:28,090 --> 00:00:33,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:33,840 --> 00:00:36,557
+Comment OPPORTUNITYS for the page · vyblyst.com
+

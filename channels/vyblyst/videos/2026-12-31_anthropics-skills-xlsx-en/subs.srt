@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,375
+Still fixing broken spreadsheets by hand?
+
+2
+00:00:02,570 --> 00:00:06,277
+You ask AI, and totals are just typed numbers
+
+3
+00:00:07,320 --> 00:00:11,616
+xlsx: real formulas, not typed-in answers
+
+4
+00:00:11,740 --> 00:00:15,521
+Its repo has 213K+ GitHub stars
+
+5
+00:00:16,160 --> 00:00:20,334
+First: keep your macros when editing .xlsm files
+
+6
+00:00:20,920 --> 00:00:25,224
+Then: matches your style, old formulas untouched
+
+7
+00:00:25,670 --> 00:00:29,713
+And: recalculates, then fixes errors before delivery
+
+8
+00:00:30,420 --> 00:00:32,970
+Comment XLSX and I'll DM you the page
+

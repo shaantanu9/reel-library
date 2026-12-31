@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:03,067
+Your AI agent can make editable PowerPoint
+
+2
+00:00:03,240 --> 00:00:06,188
+One slide looks off, and you're prompting again
+
+3
+00:00:06,990 --> 00:00:11,073
+dashi-ppt-skill: every slide has its own control panel
+
+4
+00:00:11,410 --> 00:00:14,779
+Open source, 12,000+ stars on GitHub
+
+5
+00:00:15,160 --> 00:00:17,683
+First, preview 12 visual themes and pick one
+
+6
+00:00:18,250 --> 00:00:20,804
+Then, use sliders to change layouts and colors
+
+7
+00:00:21,340 --> 00:00:24,158
+And export real PowerPoint with editable text
+
+8
+00:00:24,760 --> 00:00:25,909
+Here's what it looks like
+
+9
+00:00:26,840 --> 00:00:29,674
+One command installs it. Save this for later
+
+10
+00:00:30,600 --> 00:00:33,261
+Comment DASHIPPTSKIL for the page · vyblyst.com
+

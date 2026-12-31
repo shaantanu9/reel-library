@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-google-labs-code-stitch-skills-shadcn-ui-en",
+  "channel": "vyblyst",
+  "title": "shadcn-ui skill for AI agents: Build passed, button invisible: a shadcn/ui agent skill",
+  "language": "en",
+  "created": "2026-12-31T11:38:24+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-google-labs-code-stitch-skills-shadcn-ui",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "ce3cb06cb2d9b358ee43775cf4b1d7b3eb8afe01aac46f232635a6de01e132dd",
+    "bytes": 14855492,
+    "duration_s": 39.63,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Tailwind v3 or v4?\n\nshadcn-ui is an agent skill: a text file of instructions that teaches an AI coding agent to find, install and customize shadcn/ui components. It's for developers building React interfaces with an AI agent.\n\nWhat it does\n• 1. Browse components and demos with shadcn MCP tools\n• 2. Components land as code you own\n• 3. Bare HSL turns transparent in Tailwind v4\n\nSetup in short\n1. In your project folder, run: npx skills add google-labs-code/stitch-skills --skill shadcn-ui\n2. New project: run npx shadcn@latest create and follow the prompts.\n3. Existing project: run npx shadcn@latest init to create components.json.\n4. Add a component, for example: npx shadcn@latest add button\n\nComment SHADCNUI and I'll DM you the link and the full steps.\n\nhttps://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/shadcn-ui\nMore: vyblyst.com\n\n#shadcnui #tailwindcss #reactjs #webdev #aicoding"
+    },
+    "youtube": {
+      "title": "shadcn-ui skill for AI agents: Build passed, button invisible: a shadcn/ui agent skill",
+      "description": "shadcn-ui is an agent skill: a text file of instructions that teaches an AI coding agent to find, install and customize shadcn/ui components. It's for developers building React interfaces with an AI agent.\n\nGet it: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/shadcn-ui\nOn VybLyst: https://vyblyst.com/saas/stitch-skills\n\nWhat it does\n• 1. Browse components and demos with shadcn MCP tools\n• 2. Components land as code you own\n• 3. Bare HSL turns transparent in Tailwind v4\n\nHow to set it up\n1. In your project folder, run: npx skills add google-labs-code/stitch-skills --skill shadcn-ui\n2. New project: run npx shadcn@latest create and follow the prompts.\n3. Existing project: run npx shadcn@latest init to create components.json.\n4. Add a component, for example: npx shadcn@latest add button\n5. On Tailwind v4, use full CSS color values such as oklch(...), hsl(...) or hex for theme variables.\n6. Run tsc --noEmit, then check the component in light and dark mode.\n\nYou know it worked when: components/ui/button.tsx exists and the button shows its colors in both light and dark mode.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the shadcn-ui agent skill from https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/shadcn-ui in my project. First check my OS, Node setup, framework and Tailwind version. Install the skill with: npx skills add google-labs-code/stitch-skills --skill shadcn-ui. Then follow the skill. If my project has no components.json, run npx shadcn@latest init (for a brand new project, use npx shadcn@latest create). Add a button with npx shadcn@latest add button. On Tailwind v4, make sure theme variables are full CSS colors, not bare HSL triplets. Verify it works by running tsc --noEmit, building the project and checking that the button is visible in light and dark mode. Explain each step briefly.\n\nGood to know\n• 19,202 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#shadcnui #tailwindcss #reactjs",
+      "tags": "shadcn ui skill, stitch-skills github, claude code design, claude code skills for web design, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#shadcnui",
+    "#tailwindcss",
+    "#reactjs",
+    "#webdev",
+    "#aicoding"
+  ],
+  "alt_text": "Vertical video with captions about shadcn-ui. In Tailwind v4, bare HSL colors turn transparent, and the build still passes.",
+  "links": {
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/shadcn-ui",
+    "listing": "https://vyblyst.com/saas/stitch-skills"
+  },
+  "engagement": {
+    "keyword": "SHADCNUI",
+    "pinned_comment": "Comment SHADCNUI for the link. And tell me: Tailwind v3 or v4?",
+    "dm_reply": "Thanks! Here's the shadcn-ui skill: https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/shadcn-ui\nIt guides your AI agent through shadcn/ui setup and theming.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

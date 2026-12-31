@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,109
+Your coding agent forgot your correction?
+
+2
+00:00:02,570 --> 00:00:06,298
+You correct it. Chat compresses. Your fix vanishes.
+
+3
+00:00:06,990 --> 00:00:11,926
+context-compression: because "tests green" isn't a handoff
+
+4
+00:00:12,080 --> 00:00:16,275
+Its repo: 18,000+ stars, MIT licensed
+
+5
+00:00:16,500 --> 00:00:20,374
+First: summarize after finished work, not mid-task
+
+6
+00:00:20,580 --> 00:00:24,769
+Then: keep decisions and corrections across compactions
+
+7
+00:00:25,000 --> 00:00:28,981
+And: mark unknowns, so agents check before retrying
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:38,365
+Comment CONTEXTCOMPR for the page · vyblyst.com
+

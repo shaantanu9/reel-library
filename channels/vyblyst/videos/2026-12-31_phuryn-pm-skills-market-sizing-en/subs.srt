@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,736
+Still guessing your market size?
+
+2
+00:00:02,240 --> 00:00:05,760
+Then someone asks: how big is this market?
+
+3
+00:00:06,990 --> 00:00:12,530
+market-sizing: your market sized twice, as a cross-check
+
+4
+00:00:12,740 --> 00:00:16,658
+Its repo: 29,000+ stars, open source (MIT)
+
+5
+00:00:17,160 --> 00:00:21,327
+TAM, SAM, SOM, projected 2-3 years ahead
+
+6
+00:00:21,920 --> 00:00:25,390
+Web research with cited sources
+
+7
+00:00:26,670 --> 00:00:31,127
+Each key assumption gets a confidence level
+
+8
+00:00:32,090 --> 00:00:37,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,675
+Comment MARKETSIZING for the page · vyblyst.com
+

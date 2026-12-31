@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-expo-skills-expo-native-ui-en",
+  "channel": "vyblyst",
+  "title": "expo-native-ui skill for AI agents: Make your AI agent build native-feeling Expo screens",
+  "language": "en",
+  "created": "2026-12-31T11:38:18+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-expo-skills-expo-native-ui",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e43dd4a204609660f8b3714c26cdccb402e63869d68a80c99e0a714bf512e334",
+    "bytes": 13232650,
+    "duration_s": 40.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "iOS or Android: which do you ship first?\n\nexpo-native-ui is an agent skill: a text file of instructions your AI coding agent loads to build native-feeling Expo screens. It is for developers and makers building iOS and Android apps with Expo.\n\nWhat it does\n• Never dress one platform in the other's uniform\n• Native colors that adapt to light and dark\n• Expo Go first. Skip Xcode setup until needed.\n\nSetup in short\n1. Open your Expo project folder in a terminal.\n2. Install the skill: npx skills add expo/skills --skill expo-native-ui\n3. Ask your AI coding agent to use expo-native-ui when building or reviewing a screen.\n4. Check Expo Go support: npx --yes @expo/agent-cli@latest status\n\nComment EXPONATIVEUI and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui\nMore: vyblyst.com\n\n#expo #reactnative #mobiledev #aiagents #appdevelopment"
+    },
+    "youtube": {
+      "title": "expo-native-ui skill for AI agents: Make your AI agent build native-feeling Expo screens",
+      "description": "expo-native-ui is an agent skill: a text file of instructions your AI coding agent loads to build native-feeling Expo screens. It is for developers and makers building iOS and Android apps with Expo.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• Never dress one platform in the other's uniform\n• Native colors that adapt to light and dark\n• Expo Go first. Skip Xcode setup until needed.\n\nHow to set it up\n1. Open your Expo project folder in a terminal.\n2. Install the skill: npx skills add expo/skills --skill expo-native-ui\n3. Ask your AI coding agent to use expo-native-ui when building or reviewing a screen.\n4. Check Expo Go support: npx --yes @expo/agent-cli@latest status\n5. Start the app: npx --yes @expo/agent-cli@latest start\n6. Scan the QR code with Expo Go and test the screen.\n7. Make a custom build only if your project needs native code that Expo Go doesn't include.\n\nYou know it worked when: Your agent can name the skill's rules, such as trying Expo Go first, and your screen runs correctly in Expo Go or the required build.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the expo-native-ui agent skill in my Expo project. Source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui\n\nFirst, check my operating system, my Expo SDK version and that I am inside the project folder. Then install it with: npx skills add expo/skills --skill expo-native-ui\n\nVerify it works by confirming the skill files are installed and loaded. Then use the skill to review one screen of my app and suggest changes for native colors, safe areas and native controls. Ask before editing files. Run the app in Expo Go first, and only suggest a custom build if it is required. Explain each step briefly.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #mobiledev",
+      "tags": "expo native ui skill, expo skills, claude code animation, claude code animation skills, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#expo",
+    "#reactnative",
+    "#mobiledev",
+    "#aiagents",
+    "#appdevelopment"
+  ],
+  "alt_text": "Vertical video with captions about expo-native-ui. Never dress one platform in the other's uniform.",
+  "links": {
+    "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui",
+    "listing": "https://vyblyst.com/saas/expo-skills"
+  },
+  "engagement": {
+    "keyword": "EXPONATIVEUI",
+    "pinned_comment": "Comment EXPONATIVEUI for the link, and tell me: iOS or Android?",
+    "dm_reply": "Thanks! Here's expo-native-ui: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui\nIt guides your AI agent toward native-feeling Expo screens.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

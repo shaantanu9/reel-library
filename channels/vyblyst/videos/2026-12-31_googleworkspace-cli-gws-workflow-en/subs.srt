@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,829
+Your terminal can write your standup
+
+2
+00:00:02,570 --> 00:00:06,089
+Still digging through your calendar and tasks?
+
+3
+00:00:06,990 --> 00:00:11,505
+gws-workflow: meetings + open tasks → your standup
+
+4
+00:00:11,740 --> 00:00:15,711
+Its repo: 32,000+ stars, open source
+
+5
+00:00:16,160 --> 00:00:20,587
+Gmail message → Google Tasks entry
+
+6
+00:00:20,920 --> 00:00:24,828
+This week's meetings + unread count, one summary
+
+7
+00:00:25,670 --> 00:00:29,878
+Next meeting: agenda, attendees, linked docs
+
+8
+00:00:30,420 --> 00:00:35,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,180 --> 00:00:39,131
+Comment GWSWORKFLOW for the vyblyst.com page
+

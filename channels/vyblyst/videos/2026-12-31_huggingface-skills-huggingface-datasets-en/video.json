@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-huggingface-skills-huggingface-datasets-en",
+  "channel": "vyblyst",
+  "title": "Hugging Face huggingface-datasets skill for AI agents: Peek inside datasets with your AI agent",
+  "language": "en",
+  "created": "2026-12-31T11:38:08+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-huggingface-skills-huggingface-datasets",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "d661e347fb4fae92b3f7029699340342ece8d6558b8aadb6f6223d252c824871",
+    "bytes": 14332148,
+    "duration_s": 41.97,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What data are you hunting for?\n\nhuggingface-datasets is an agent skill, a text file of instructions your AI coding agent loads, for exploring Hugging Face datasets through the Dataset Viewer API. It is for developers and makers who want to preview, search, filter and extract dataset rows.\n\nWhat it does\n• Check size and column stats early\n• Search and filter rows for the examples you need\n• Upload Claude Code sessions privately, browse every tool call\n\nSetup in short\n1. Run: npx skills add huggingface/skills --skill huggingface-datasets\n2. Open your AI coding agent and name a dataset, for example stanfordnlp/imdb.\n3. Ask it to list the subsets and splits, then preview the first rows.\n4. Ask it to search text, filter rows or show column statistics.\n\nComment HUGGINGFACED and I'll DM you the link and the full steps.\n\nhttps://github.com/huggingface/skills/tree/main/skills/huggingface-datasets\nMore: vyblyst.com\n\n#huggingface #datasets #aiagents #claudecode #opensource"
+    },
+    "youtube": {
+      "title": "Hugging Face huggingface-datasets skill for AI agents: Peek inside datasets with your AI agent",
+      "description": "huggingface-datasets is an agent skill, a text file of instructions your AI coding agent loads, for exploring Hugging Face datasets through the Dataset Viewer API. It is for developers and makers who want to preview, search, filter and extract dataset rows.\n\nGet it: https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets\nOn VybLyst: https://vyblyst.com/saas/huggingface-skills\n\nWhat it does\n• Check size and column stats early\n• Search and filter rows for the examples you need\n• Upload Claude Code sessions privately, browse every tool call\n\nHow to set it up\n1. Run: npx skills add huggingface/skills --skill huggingface-datasets\n2. Open your AI coding agent and name a dataset, for example stanfordnlp/imdb.\n3. Ask it to list the subsets and splits, then preview the first rows.\n4. Ask it to search text, filter rows or show column statistics.\n5. For gated or private datasets, provide your Hugging Face token as a Bearer authorization.\n6. To upload agent traces, keep the dataset repo private because traces can contain secrets or personal data.\n\nYou know it worked when: It worked if your agent shows the splits and first rows of stanfordnlp/imdb.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the huggingface-datasets agent skill from https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets. First, check my OS and whether npx is available. Then install it with: npx skills add huggingface/skills --skill huggingface-datasets. Read the installed skill instructions before using it. Verify it works by using read-only Dataset Viewer API calls on stanfordnlp/imdb: list its splits, preview the first rows from the plain_text train split, and show the dataset size. Explain each step briefly. Do not upload anything or create any repository unless I ask. If a dataset needs a token, ask me to set it as an environment variable rather than pasting it into the chat.\n\nGood to know\n• 11,596 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#huggingface #datasets #aiagents",
+      "tags": "huggingface datasets skill, huggingface skills, hugging face tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#huggingface",
+    "#datasets",
+    "#aiagents",
+    "#claudecode",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about huggingface-datasets. Your AI agent can flip through datasets like spreadsheets.",
+  "links": {
+    "source": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets",
+    "listing": "https://vyblyst.com/saas/huggingface-skills"
+  },
+  "engagement": {
+    "keyword": "HUGGINGFACED",
+    "pinned_comment": "Comment HUGGINGFACED for the link, and tell us in one word: what data do you need?",
+    "dm_reply": "Thanks! Here's the skill: https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets\nIt lets your agent preview, search and filter datasets.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

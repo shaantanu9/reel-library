@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-phuryn-pm-skills-en",
+  "channel": "vyblyst",
+  "title": "pm-skills for Claude Code: Give your AI product structure, not just text",
+  "language": "en",
+  "created": "2026-12-31T11:38:48+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-phuryn-pm-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "e5df8850b5ccb7752cfdb143466829c03751fcb7ce2e8b3616882e7319df5429",
+    "bytes": 16492550,
+    "duration_s": 42.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which do you do first: PRD or discovery?\n\nPM Skills is an open-source marketplace of product management skills and commands, designed for Claude Code and Cowork. It is for developers, makers and product managers who want structured help from discovery to launch.\n\nWhat it does\n• 1. /write-prd drafts a lean 8-section PRD.\n• 2. See which risky assumptions to test first.\n• 3. /discover: from brainstorm to experiment plan.\n\nSetup in short\n1. In Claude Code, add the marketplace: claude plugin marketplace add phuryn/pm-skills\n2. Install the discovery plugin: claude plugin install pm-product-discovery@pm-skills\n3. Install the execution plugin: claude plugin install pm-execution@pm-skills\n4. Add any other plugins you need, using the list in the README.\n\nComment PMSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/phuryn/pm-skills\nMore: vyblyst.com\n\n#ProductManagement #ClaudeCode #AItools #OpenSource #GitHub"
+    },
+    "youtube": {
+      "title": "pm-skills for Claude Code: Give your AI product structure, not just text",
+      "description": "PM Skills is an open-source marketplace of product management skills and commands, designed for Claude Code and Cowork. It is for developers, makers and product managers who want structured help from discovery to launch.\n\nGet it: https://github.com/phuryn/pm-skills\nWebsite: https://www.productcompass.pm/p/pm-skills-2-red-team-ship\nOn VybLyst: https://vyblyst.com/saas/pm-skills\n\nWhat it does\n• 1. /write-prd drafts a lean 8-section PRD.\n• 2. See which risky assumptions to test first.\n• 3. /discover: from brainstorm to experiment plan.\n\nHow to set it up\n1. In Claude Code, add the marketplace: claude plugin marketplace add phuryn/pm-skills\n2. Install the discovery plugin: claude plugin install pm-product-discovery@pm-skills\n3. Install the execution plugin: claude plugin install pm-execution@pm-skills\n4. Add any other plugins you need, using the list in the README.\n5. Using Cowork instead? Open Customize, then Browse plugins, Personal, +, Add marketplace from GitHub, and enter phuryn/pm-skills.\n6. Run your first command: /discover followed by your product idea.\n7. Follow the prompts, including the suggested next commands.\n\nYou know it worked when: Typing /discover with your idea starts a guided flow from brainstorming toward experiment design.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up PM Skills from https://github.com/phuryn/pm-skills. First, check my operating system and whether Claude Code is installed. Then add the marketplace with: claude plugin marketplace add phuryn/pm-skills. Install these two plugins: claude plugin install pm-product-discovery@pm-skills and claude plugin install pm-execution@pm-skills. If I am using a different assistant, read the README and tell me what works there, since slash commands are specific to Claude. Explain each step briefly before you run it. Verify it works by confirming both plugins are installed, then tell me to try /discover with a short product idea of mine.\n\nGood to know\n• 29,138 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.3.0 (2026-11-08)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ProductManagement #ClaudeCode #AItools",
+      "tags": "pm skills, pm-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ProductManagement",
+    "#ClaudeCode",
+    "#AItools",
+    "#OpenSource",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about pm-skills. It turns product frameworks into slash commands.",
+  "links": {
+    "source": "https://github.com/phuryn/pm-skills",
+    "homepage": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
+    "listing": "https://vyblyst.com/saas/pm-skills"
+  },
+  "engagement": {
+    "keyword": "PMSKILLS",
+    "pinned_comment": "Comment PMSKILLS for the link. One word: which comes first, PRD or discovery?",
+    "dm_reply": "Thanks for commenting! Here's PM Skills: https://github.com/phuryn/pm-skills\nIt gives your AI step-by-step product frameworks.\nMore: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

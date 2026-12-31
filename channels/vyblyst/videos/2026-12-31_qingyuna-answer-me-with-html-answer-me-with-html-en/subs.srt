@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,352
+Still scrolling through giant AI answers?
+
+2
+00:00:02,570 --> 00:00:06,164
+You ask how it works. You read it twice.
+
+3
+00:00:07,320 --> 00:00:12,861
+answer-me-with-html: a visual page, not a text wall
+
+4
+00:00:13,410 --> 00:00:17,853
+Still early: the repo it comes from has 7,200+ stars
+
+5
+00:00:18,160 --> 00:00:22,065
+First: options and trade-offs on one page
+
+6
+00:00:22,580 --> 00:00:26,470
+Then: request flows become diagrams you can follow
+
+7
+00:00:26,670 --> 00:00:31,203
+AI writes a short draft. The tool builds the page.
+
+8
+00:00:31,760 --> 00:00:36,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:37,510 --> 00:00:40,148
+Comment ANSWERMEWITH for the page · vyblyst.com
+

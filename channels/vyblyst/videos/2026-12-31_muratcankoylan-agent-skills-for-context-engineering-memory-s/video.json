@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-muratcankoylan-agent-skills-for-context-engineering-memory-s",
+  "channel": "vyblyst",
+  "title": "memory-systems skill for AI agents: Your agent still remembers the old answer",
+  "language": "en",
+  "created": "2026-12-31T11:39:05+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-muratcankoylan-agent-skills-for-context-engineering-memory-systems",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "88e1297c700719138f6e2310c5da4e1df9b0f598edd23331976076ba94fbdc4a",
+    "bytes": 15125673,
+    "duration_s": 41.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Has your AI quoted outdated info? YES or NO 👇\n\nmemory-systems is an agent skill, a text file of instructions that an AI coding agent loads. It's for developers who need to design and test memory that lasts across sessions and handles changes and deletions.\n\nWhat it does\n• 1. Rules for what to save and what stays temporary\n• 2. Trace the failure before changing your whole setup\n• 3. Test that deleted data doesn't sneak back\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill memory-systems\n3. Ask your agent to use the memory-systems skill on your memory design.\n4. List a few questions your memory must answer, with the records that justify each answer.\n\nComment MEMORYSYSTEM and I'll DM you the link and the full steps.\n\nhttps://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems\nMore: vyblyst.com\n\n#AIagents #ContextEngineering #AgentSkills #OpenSource #DevTools"
+    },
+    "youtube": {
+      "title": "memory-systems skill for AI agents: Your agent still remembers the old answer",
+      "description": "memory-systems is an agent skill, a text file of instructions that an AI coding agent loads. It's for developers who need to design and test memory that lasts across sessions and handles changes and deletions.\n\nGet it: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems\nOn VybLyst: https://vyblyst.com/saas/agent-skills-for-context-engineering\n\nWhat it does\n• 1. Rules for what to save and what stays temporary\n• 2. Trace the failure before changing your whole setup\n• 3. Test that deleted data doesn't sneak back\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill memory-systems\n3. Ask your agent to use the memory-systems skill on your memory design.\n4. List a few questions your memory must answer, with the records that justify each answer.\n5. Include a changed fact, an ambiguous name and a question with no evidence.\n6. From the skill's folder, run python3 scripts/memory_store.py to see the single-writer, in-memory example.\n7. After a correction or erasure, restart the reader and check both the changed record and an unrelated one.\n\nYou know it worked when: The skill appears in your agent's project files and the memory_store.py example runs without errors.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the memory-systems agent skill from https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems. First, check my OS and whether npx and python3 are available. Then install it with: npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill memory-systems. Verify it works by locating the installed skill, reading its instructions, and running its example with python3 scripts/memory_store.py from the skill folder. Then help me write a few test questions for my project's memory, including a changed fact, an ambiguous name and a question with no evidence. Explain each step briefly, and ask before changing my existing code.\n\nGood to know\n• 18,597 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AIagents #ContextEngineering #AgentSkills",
+      "tags": "memory systems skill, agent-skills-for-context-engineering github, claude code memory, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AIagents",
+    "#ContextEngineering",
+    "#AgentSkills",
+    "#OpenSource",
+    "#DevTools"
+  ],
+  "alt_text": "Vertical video with captions about memory-systems. Good memory knows what changed, and when it learned it.",
+  "links": {
+    "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems",
+    "listing": "https://vyblyst.com/saas/agent-skills-for-context-engineering"
+  },
+  "engagement": {
+    "keyword": "MEMORYSYSTEM",
+    "pinned_comment": "Comment MEMORYSYSTEM for the link. And tell me: has your AI quoted outdated info, YES or NO?",
+    "dm_reply": "Thanks! Here's memory-systems: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems\nIt helps you design agent memory that handles changes and deletions.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

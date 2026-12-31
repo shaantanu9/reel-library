@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-twostraws-swiftui-agent-skill-en",
+  "channel": "vyblyst",
+  "title": "SwiftUI-Agent-Skill for Claude Code: Fix the SwiftUI mistakes your AI makes",
+  "language": "en",
+  "created": "2026-12-31T11:39:17+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-twostraws-swiftui-agent-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3aaeba48cd606e88e920aa7e17f24c6a51e324515c67592922362facdec36543",
+    "bytes": 12186845,
+    "duration_s": 41.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AI tool writes your SwiftUI?\n\nSwiftUI Agent Skill helps AI coding assistants write smarter, simpler and more modern SwiftUI. It is for developers who build SwiftUI apps with Claude Code, Codex, Gemini, Cursor and similar tools.\n\nWhat it does\n• Choose the focus, like only accessibility\n• Catch surprise performance problems\n• It targets deprecated API\n\nSetup in short\n1. Run: npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro\n2. If you see 'npx: command not found', install Node with: brew install node (install Homebrew first if that fails).\n3. In the installer, select your agents, and choose one project or all projects.\n4. Claude Code alternative: run /plugin marketplace add twostraws/SwiftUI-Agent-Skill, then /plugin install swiftui-pro@swiftui-agent-skill\n\nComment SWIFTUIAGENT and I'll DM you the link and the full steps.\n\nhttps://github.com/twostraws/SwiftUI-Agent-Skill\nMore: vyblyst.com\n\n#SwiftUI #iOSDev #Swift #ClaudeCode #Codex"
+    },
+    "youtube": {
+      "title": "SwiftUI-Agent-Skill for Claude Code: Fix the SwiftUI mistakes your AI makes",
+      "description": "SwiftUI Agent Skill helps AI coding assistants write smarter, simpler and more modern SwiftUI. It is for developers who build SwiftUI apps with Claude Code, Codex, Gemini, Cursor and similar tools.\n\nGet it: https://github.com/twostraws/SwiftUI-Agent-Skill\nOn VybLyst: https://vyblyst.com/saas/swiftui-agent-skill\n\nWhat it does\n• Choose the focus, like only accessibility\n• Catch surprise performance problems\n• It targets deprecated API\n\nHow to set it up\n1. Run: npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro\n2. If you see 'npx: command not found', install Node with: brew install node (install Homebrew first if that fails).\n3. In the installer, select your agents, and choose one project or all projects.\n4. Claude Code alternative: run /plugin marketplace add twostraws/SwiftUI-Agent-Skill, then /plugin install swiftui-pro@swiftui-agent-skill\n5. Open your SwiftUI project and run /swiftui-pro in Claude Code, or $swiftui-pro in Codex.\n6. For a partial review, add instructions, such as: /swiftui-pro Check for deprecated API\n\nYou know it worked when: Running /swiftui-pro (Claude Code) or $swiftui-pro (Codex) in your project starts a SwiftUI review.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the SwiftUI Pro agent skill from https://github.com/twostraws/SwiftUI-Agent-Skill in my coding agent. First, check my operating system and whether npx is available. If npx is missing, explain that I need Node, and ask me before installing it (the README uses: brew install node). Then install the skill with: npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro. Ask me which agents to select and whether to install it for this project or all projects. Verify it works by confirming the swiftui-pro skill is available, then tell me how to run a review of my SwiftUI code. Explain each step briefly.\n\nGood to know\n• 6,869 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: 2.0.0 (2026-10-09)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#SwiftUI #iOSDev #Swift",
+      "tags": "swiftui agent skill, swiftui-agent-skill github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#SwiftUI",
+    "#iOSDev",
+    "#Swift",
+    "#ClaudeCode",
+    "#Codex"
+  ],
+  "alt_text": "Vertical video with captions about SwiftUI-Agent-Skill. AI sometimes makes buttons invisible to VoiceOver.",
+  "links": {
+    "source": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+    "listing": "https://vyblyst.com/saas/swiftui-agent-skill"
+  },
+  "engagement": {
+    "keyword": "SWIFTUIAGENT",
+    "pinned_comment": "Comment SWIFTUIAGENT for the link, and tell me: which AI tool writes your SwiftUI?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/twostraws/SwiftUI-Agent-Skill\nIt targets the SwiftUI mistakes LLMs actually make.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

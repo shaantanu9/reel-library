@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-vercel-labs-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "Vercel Agent Skills for AI agents: Vercel's React rules, inside your AI agent",
+  "language": "en",
+  "created": "2026-12-31T11:38:16+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-vercel-labs-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3cfdf954ef4f5b205bd5f0bce61b0d68a41183ed2649e461a3cff1a2a86a2449",
+    "bytes": 13584817,
+    "duration_s": 39.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "React or React Native: which do you build with?\n\nAgent Skills is Vercel's official collection of packaged instructions and scripts for AI coding agents. It is for developers who want their agent to help with React, UI review, Vercel audits and deployment.\n\nWhat it does\n• It reviews your UI against 100+ rules\n• It audits your project and ranks ways to save\n• No Vercel login? It still deploys a claimable site\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add vercel-labs/agent-skills\n3. Open your AI coding agent. Installed skills are available automatically.\n4. Ask for a relevant task, such as: Review this React component for performance issues\n\nComment AGENTSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/vercel-labs/agent-skills\nMore: vyblyst.com\n\n#reactjs #nextjs #vercel #aiagents #webdev"
+    },
+    "youtube": {
+      "title": "Vercel Agent Skills for AI agents: Vercel's React rules, inside your AI agent",
+      "description": "Agent Skills is Vercel's official collection of packaged instructions and scripts for AI coding agents. It is for developers who want their agent to help with React, UI review, Vercel audits and deployment.\n\nGet it: https://github.com/vercel-labs/agent-skills\nWebsite: https://skills.sh/vercel-labs/agent-skills\nOn VybLyst: https://vyblyst.com/saas/vercel-labs-agent-skills\n\nWhat it does\n• It reviews your UI against 100+ rules\n• It audits your project and ranks ways to save\n• No Vercel login? It still deploys a claimable site\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add vercel-labs/agent-skills\n3. Open your AI coding agent. Installed skills are available automatically.\n4. Ask for a relevant task, such as: Review this React component for performance issues\n5. Try another: Help me optimize this Next.js page\n6. When you want to publish, ask: Deploy my app\n\nYou know it worked when: Ask your agent to review a React component and see that it uses the installed React best practices skill.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Agent Skills, Vercel's collection of skills for AI coding agents, from https://github.com/vercel-labs/agent-skills. First, check my operating system and whether npx works in my terminal. Then read the repo README and install the skills with this command: npx skills add vercel-labs/agent-skills. Explain each step briefly before you run it, and ask me before changing anything else. Verify it works by confirming the installed skills are visible to my coding agent, then use the React best practices skill to review one React component in my project. Tell me which issues you found, ordered by impact. Do not deploy anything unless I ask you to.\n\nGood to know\n• 36,563 stars on GitHub on 2026-12-31\n• License: check the repo before you use it at work\n• Latest release: agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97 (2026-12-11)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#reactjs #nextjs #vercel",
+      "tags": "agent skills, vercel-labs agent-skills, claude code design, claude code skills for web design, claude code react, claude code deploy, claude code skills, claude skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#reactjs",
+    "#nextjs",
+    "#vercel",
+    "#aiagents",
+    "#webdev"
+  ],
+  "alt_text": "Vertical video with captions about Agent Skills. It gives your AI agent Vercel Engineering's React rules.",
+  "links": {
+    "source": "https://github.com/vercel-labs/agent-skills",
+    "homepage": "https://skills.sh/vercel-labs/agent-skills",
+    "listing": "https://vyblyst.com/saas/vercel-labs-agent-skills"
+  },
+  "engagement": {
+    "keyword": "AGENTSKILLS",
+    "pinned_comment": "Comment AGENTSKILLS for the link. Also, one word: React or Native?",
+    "dm_reply": "Thanks! Here's Agent Skills: https://github.com/vercel-labs/agent-skills\nIt gives your coding agent Vercel's React, UI and deploy know-how.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

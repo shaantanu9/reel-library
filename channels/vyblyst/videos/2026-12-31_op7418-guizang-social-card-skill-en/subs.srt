@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,216
+Claude Code can design your carousels
+
+2
+00:00:02,570 --> 00:00:05,186
+Great post. Then you fight the slide layout.
+
+3
+00:00:06,320 --> 00:00:10,929
+One article → a magazine-style carousel
+
+4
+00:00:11,080 --> 00:00:14,275
+Still early: open source, 8,700+ stars
+
+5
+00:00:14,500 --> 00:00:17,281
+First: 28 layouts, so you never start blank
+
+6
+00:00:17,580 --> 00:00:20,137
+Then: a checker catches overflow and tiny text
+
+7
+00:00:21,000 --> 00:00:23,363
+And: your video becomes a Live Photo card
+
+8
+00:00:24,420 --> 00:00:25,718
+Here's how the cards look
+
+9
+00:00:26,510 --> 00:00:29,460
+One command to install. Save this.
+
+10
+00:00:30,260 --> 00:00:33,001
+Comment GUIZANGSOCIA for the page · vyblyst.com
+

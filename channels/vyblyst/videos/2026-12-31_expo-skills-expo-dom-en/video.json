@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-expo-skills-expo-dom-en",
+  "channel": "vyblyst",
+  "title": "expo-dom skill for AI agents: Run web-only React libraries inside your Expo app",
+  "language": "en",
+  "created": "2026-12-31T11:38:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-expo-skills-expo-dom",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "f5f02cc699a9e75c76d96278673983d5b2aee58b6a1d411a798a70925f5bbae9",
+    "bytes": 10312673,
+    "duration_s": 33.5,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which web library do you miss on native?\n\nexpo-dom is an agent skill, a text file of instructions your AI coding agent loads, about Expo DOM components. It is for developers who want to use web code or web-only libraries in an Expo app.\n\nWhat it does\n• 1. Hot reload while you develop\n• 2. Web code can trigger native actions\n• 3. Use Recharts in your app, unmodified\n\nSetup in short\n1. In your Expo project, run: npx skills add expo/skills --skill expo-dom\n2. Ask your AI coding agent to create a component file with 'use dom'; at the top.\n3. Keep one default export per file, and do not define it inside a native component.\n4. Pass only serializable data as props, plus async functions for native actions. Type the dom prop.\n\nComment EXPODOM and I'll DM you the link and the full steps.\n\nhttps://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom\nMore: vyblyst.com\n\n#expo #reactnative #reactjs #mobiledev #aiagents"
+    },
+    "youtube": {
+      "title": "expo-dom skill for AI agents: Run web-only React libraries inside your Expo app",
+      "description": "expo-dom is an agent skill, a text file of instructions your AI coding agent loads, about Expo DOM components. It is for developers who want to use web code or web-only libraries in an Expo app.\n\nGet it: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom\nOn VybLyst: https://vyblyst.com/saas/expo-skills\n\nWhat it does\n• 1. Hot reload while you develop\n• 2. Web code can trigger native actions\n• 3. Use Recharts in your app, unmodified\n\nHow to set it up\n1. In your Expo project, run: npx skills add expo/skills --skill expo-dom\n2. Ask your AI coding agent to create a component file with 'use dom'; at the top.\n3. Keep one default export per file, and do not define it inside a native component.\n4. Pass only serializable data as props, plus async functions for native actions. Type the dom prop.\n5. Import any CSS inside the DOM component file.\n6. Import the component into a native screen and use it like a regular component.\n7. Test on iOS, Android and web, since rendering may differ slightly.\n\nYou know it worked when: Your component appears on a native screen and reports that it is running in a DOM component.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Expo DOM components in my project using the expo-dom agent skill from https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom. First, check my OS and confirm this is an Expo project. Then install the skill with: npx skills add expo/skills --skill expo-dom. Read the skill and create one small DOM component with the 'use dom' directive, a single default export, serializable props and a typed dom prop. Import it into a native screen. Verify it works by using IS_DOM from expo/dom to show whether it is running in a DOM component. Explain each step briefly, and ask me before sending any feedback report.\n\nGood to know\n• 4,501 stars on GitHub on 2026-12-31 (the whole repo)\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#expo #reactnative #reactjs",
+      "tags": "expo dom skill, expo skills, claude code react, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#expo",
+    "#reactnative",
+    "#reactjs",
+    "#mobiledev",
+    "#aiagents"
+  ],
+  "alt_text": "Vertical video with captions about expo-dom. Add 'use dom', and web code runs in a webview inside your native app.",
+  "links": {
+    "source": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom",
+    "listing": "https://vyblyst.com/saas/expo-skills"
+  },
+  "engagement": {
+    "keyword": "EXPODOM",
+    "pinned_comment": "Comment EXPODOM for the link. Which web library do you miss on native?",
+    "dm_reply": "Thanks! Here's expo-dom: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom\nIt shows your AI agent how to run web code inside native Expo apps.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

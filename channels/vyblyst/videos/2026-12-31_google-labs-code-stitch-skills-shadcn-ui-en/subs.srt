@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,350
+Build passes. Your button is invisible.
+
+2
+00:00:02,570 --> 00:00:06,468
+Colors pasted. It compiles. Styling just vanishes.
+
+3
+00:00:06,660 --> 00:00:11,280
+Meet shadcn-ui: an agent skill for your AI coder
+
+4
+00:00:11,410 --> 00:00:15,793
+Its repo: 19K+ stars, open source (Apache-2.0)
+
+5
+00:00:16,500 --> 00:00:20,784
+1. Browse components and demos with shadcn MCP tools
+
+6
+00:00:20,920 --> 00:00:24,711
+2. Components land as code you own
+
+7
+00:00:25,670 --> 00:00:30,491
+3. Bare HSL turns transparent in Tailwind v4
+
+8
+00:00:30,760 --> 00:00:35,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,510 --> 00:00:39,030
+Comment SHADCNUI and I'll DM you the page
+

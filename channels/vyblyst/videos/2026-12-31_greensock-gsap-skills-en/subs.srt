@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,282
+Teach your AI real web animation
+
+2
+00:00:02,570 --> 00:00:05,834
+You ask AI for animation, then you're stuck fixing it
+
+3
+00:00:06,990 --> 00:00:10,477
+gsap-skills: GSAP's official playbook for your AI agent
+
+4
+00:00:11,080 --> 00:00:15,608
+20,000+ stars · MIT license · GSAP is free
+
+5
+00:00:15,830 --> 00:00:19,444
+First: performance habits for smoother animation
+
+6
+00:00:19,580 --> 00:00:23,266
+Then: proper animation cleanup in React
+
+7
+00:00:23,670 --> 00:00:28,026
+Best part: scroll animations and pinned sections
+
+8
+00:00:28,420 --> 00:00:31,605
+One command to install. Save this for later.
+
+9
+00:00:33,180 --> 00:00:37,896
+Free setup steps + AI prompt on vyblyst.com
+
+10
+00:00:38,930 --> 00:00:41,691
+Comment GSAPSKILLS for the page · vyblyst.com
+

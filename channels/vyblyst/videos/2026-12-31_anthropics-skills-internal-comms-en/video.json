@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-internal-comms-en",
+  "channel": "vyblyst",
+  "title": "Anthropic internal-comms skill for AI agents: Give your AI agent a company-update playbook",
+  "language": "en",
+  "created": "2026-12-31T11:37:31+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-internal-comms",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "edf1859faee9a59d3ef160d7b728a5160e89a103d6eda6ec80f815cf6ea3b0a1",
+    "bytes": 12735762,
+    "duration_s": 36.83,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which update do you dread writing most?\n\ninternal-comms is an agent skill, a set of instructions your AI coding agent loads to write internal communications. It's for people who write status reports, 3P updates, newsletters, FAQs or incident reports.\n\nWhat it does\n• Newsletters, FAQs, incident reports, leadership updates\n• It loads the matching guide for format and tone\n• Team updates: Progress, Plans, Problems\n\nSetup in short\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill internal-comms\n3. Open your agent and ask for an internal update, such as a 3P update.\n4. Give it your real progress, plans and problems.\n\nComment INTERNALCOMM and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/internal-comms\nMore: vyblyst.com\n\n#AgentSkills #AIAgents #ClaudeCode #DevTools #InternalComms"
+    },
+    "youtube": {
+      "title": "Anthropic internal-comms skill for AI agents: Give your AI agent a company-update playbook",
+      "description": "internal-comms is an agent skill, a set of instructions your AI coding agent loads to write internal communications. It's for people who write status reports, 3P updates, newsletters, FAQs or incident reports.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/internal-comms\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• Newsletters, FAQs, incident reports, leadership updates\n• It loads the matching guide for format and tone\n• Team updates: Progress, Plans, Problems\n\nHow to set it up\n1. Open a terminal in the project where you use your AI coding agent.\n2. Run: npx skills add anthropics/skills --skill internal-comms\n3. Open your agent and ask for an internal update, such as a 3P update.\n4. Give it your real progress, plans and problems.\n5. Check that it follows the matching guideline file from the examples folder.\n6. If your format doesn't match a guideline, describe the format you want.\n\nYou know it worked when: Your agent uses the 3P updates guideline when you ask for a Progress, Plans, Problems update.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the internal-comms agent skill from https://github.com/anthropics/skills/tree/main/skills/internal-comms. First, check my OS and whether I can run npx. Then install it with: npx skills add anthropics/skills --skill internal-comms. Explain each step briefly and ask before changing anything else on my machine. Verify it works by confirming the skill files are installed, including the examples folder. Then help me write a 3P update (Progress, Plans, Problems) using examples/3p-updates.md. Ask me for the real details first and don't make any up.\n\nGood to know\n• 213,768 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AgentSkills #AIAgents #ClaudeCode",
+      "tags": "internal comms skill, anthropics skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AgentSkills",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#DevTools",
+    "#InternalComms"
+  ],
+  "alt_text": "Vertical video with captions about internal-comms. It gives your AI agent a playbook for company updates.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "INTERNALCOMM",
+    "pinned_comment": "Comment INTERNALCOMM for the link, or tell us: which update do you dread?",
+    "dm_reply": "Thanks! Here's internal-comms: https://github.com/anthropics/skills/tree/main/skills/internal-comms\nIt guides your AI agent through status reports, newsletters and FAQs.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

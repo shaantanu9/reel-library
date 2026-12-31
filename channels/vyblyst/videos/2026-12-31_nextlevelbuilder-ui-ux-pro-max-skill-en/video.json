@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-nextlevelbuilder-ui-ux-pro-max-skill-en",
+  "channel": "vyblyst",
+  "title": "ui-ux-pro-max-skill for Claude Code: Stop guessing your app's colors",
+  "language": "en",
+  "created": "2026-12-31T11:39:17+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-nextlevelbuilder-ui-ux-pro-max-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "4debb4dcd6c4154761859c83e7f34b8431a14131292ed09431416177c3979476",
+    "bytes": 15876049,
+    "duration_s": 41.1,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What are you building: web or mobile?\n\nUI UX Pro Max is an open-source AI skill that provides design intelligence for building UI/UX. It is for developers and makers who use AI coding assistants such as Claude Code or Cursor.\n\nWhat it does\n• 74 font pairings with Google Fonts imports\n• 80 searchable styles, from glassmorphism to brutalism\n• One request: colors, fonts, layout and mistakes to avoid\n\nSetup in short\n1. Open a terminal and install the CLI: npm install -g ui-ux-pro-max-cli\n2. Go to your project folder: cd /path/to/your/project\n3. For Claude Code, run: uipro init --ai claude\n4. For Cursor, run: uipro init --ai cursor\n\nComment UIUXPROMAXSK and I'll DM you the link and the full steps.\n\nhttps://github.com/nextlevelbuilder/ui-ux-pro-max-skill\nMore: vyblyst.com\n\n#uidesign #uxdesign #claudecode #cursorai #opensource"
+    },
+    "youtube": {
+      "title": "ui-ux-pro-max-skill for Claude Code: Stop guessing your app's colors",
+      "description": "UI UX Pro Max is an open-source AI skill that provides design intelligence for building UI/UX. It is for developers and makers who use AI coding assistants such as Claude Code or Cursor.\n\nGet it: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\nWebsite: https://www.uupm.cc/\nOn VybLyst: https://vyblyst.com/saas/ui-ux-pro-max-skill\n\nWhat it does\n• 74 font pairings with Google Fonts imports\n• 80 searchable styles, from glassmorphism to brutalism\n• One request: colors, fonts, layout and mistakes to avoid\n\nHow to set it up\n1. Open a terminal and install the CLI: npm install -g ui-ux-pro-max-cli\n2. Go to your project folder: cd /path/to/your/project\n3. For Claude Code, run: uipro init --ai claude\n4. For Cursor, run: uipro init --ai cursor\n5. Claude Code users can instead run /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill, then /plugin install ui-ux-pro-max@ui-ux-pro-max-skill\n6. Ask your assistant for a design, for example: Build a landing page for my beauty spa\n\nYou know it worked when: It worked if your assistant returns a design system with a pattern, style, colors, typography and things to avoid.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the UI UX Pro Max design skill from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill in my project. First, check my OS and whether Node.js and npm are installed. Read the repo README for any other requirements. Then run: npm install -g ui-ux-pro-max-cli, go to my project folder, and run uipro init --ai claude (use --ai cursor if I'm on Cursor). Ask me before installing anything extra. Explain each step briefly. Finally, verify it works by generating a design system for a beauty spa landing page and showing me the pattern, style, colors and typography.\n\nGood to know\n• 176,606 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v2.15.0 (2026-08-13)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#uidesign #uxdesign #claudecode",
+      "tags": "ui ux pro max skill, ui-ux-pro-max-skill github, claude code design, claude code skills for web design, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#uidesign",
+    "#uxdesign",
+    "#claudecode",
+    "#cursorai",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about ui-ux-pro-max-skill. It's a design rulebook for your AI coding assistant.",
+  "links": {
+    "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "homepage": "https://www.uupm.cc/",
+    "listing": "https://vyblyst.com/saas/ui-ux-pro-max-skill"
+  },
+  "engagement": {
+    "keyword": "UIUXPROMAXSK",
+    "pinned_comment": "Comment UIUXPROMAXSK for the link. And tell me: web or mobile?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\nIt helps your AI assistant pick styles, colors and fonts. More: vyblyst.com\nBuilt your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

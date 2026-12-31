@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-greensock-gsap-skills-en",
+  "channel": "vyblyst",
+  "title": "gsap-skills for Claude Code: Teach your AI real web animation",
+  "language": "en",
+  "created": "2026-12-31T11:39:18+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-greensock-gsap-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "8d5276adadaa1c9dd9f80b5a606ba230b5d17f9ef5d076541aa6dc065e525e63",
+    "bytes": 15028517,
+    "duration_s": 42.3,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "React, Vue, Svelte, or vanilla: which one?\n\ngsap-skills is a set of official AI skills that teach coding agents how to use GSAP correctly. It is for developers who build web animations with agents such as Claude Code, Cursor or Codex.\n\nWhat it does\n• Performance habits for smoother animation\n• Proper animation cleanup in React\n• Best part: scroll animations and pinned sections\n\nSetup in short\n1. Open a terminal in your project.\n2. Run: npx skills add https://github.com/greensock/gsap-skills\n3. The CLI auto-detects your agent. To target one, add --agent, for example --agent antigravity.\n4. Claude Code alternative: run /plugin marketplace add greensock/gsap-skills\n\nComment GSAPSKILLS and I'll DM you the link and the full steps.\n\nhttps://github.com/greensock/gsap-skills\nMore: vyblyst.com\n\n#gsap #webanimation #webdev #javascript #reactjs"
+    },
+    "youtube": {
+      "title": "gsap-skills for Claude Code: Teach your AI real web animation",
+      "description": "gsap-skills is a set of official AI skills that teach coding agents how to use GSAP correctly. It is for developers who build web animations with agents such as Claude Code, Cursor or Codex.\n\nGet it: https://github.com/greensock/gsap-skills\nOn VybLyst: https://vyblyst.com/saas/gsap-skills\n\nWhat it does\n• Performance habits for smoother animation\n• Proper animation cleanup in React\n• Best part: scroll animations and pinned sections\n\nHow to set it up\n1. Open a terminal in your project.\n2. Run: npx skills add https://github.com/greensock/gsap-skills\n3. The CLI auto-detects your agent. To target one, add --agent, for example --agent antigravity.\n4. Claude Code alternative: run /plugin marketplace add greensock/gsap-skills\n5. Cursor alternative: Settings → Rules → Add Rule → Remote Rule (Github), then enter greensock/gsap-skills.\n6. Ask your agent for a GSAP animation, such as a scroll-linked section.\n\nYou know it worked when: Your agent can see the gsap skills, and its ScrollTrigger demo animates as you scroll.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the official GSAP AI skills from https://github.com/greensock/gsap-skills for my coding agent. First, check my OS, which agent I use and whether npx works. Then install with: npx skills add https://github.com/greensock/gsap-skills (read the repo README if my agent needs a different method). Explain each step briefly and ask before changing existing files. Verify it works by confirming the gsap skill folders, such as gsap-core and gsap-scrolltrigger, are available to my agent. Finally, build a small demo using the gsap npm package with a ScrollTrigger animation, and explain which skill guidance you followed.\n\nGood to know\n• 20,751 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#gsap #webanimation #webdev",
+      "tags": "gsap skills, gsap-skills github, claude code animation, claude code animation skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#gsap",
+    "#webanimation",
+    "#webdev",
+    "#javascript",
+    "#reactjs"
+  ],
+  "alt_text": "Vertical video with captions about gsap-skills. It's GSAP's official playbook, written for your AI.",
+  "links": {
+    "source": "https://github.com/greensock/gsap-skills",
+    "listing": "https://vyblyst.com/saas/gsap-skills"
+  },
+  "engagement": {
+    "keyword": "GSAPSKILLS",
+    "pinned_comment": "Comment GSAPSKILLS for the link, and tell me: React, Vue, Svelte, or vanilla?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/greensock/gsap-skills\nIt teaches your AI agent to use GSAP correctly.\nMore: vyblyst.com\nBuilding your own open-source project? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openai-skills-figma-en",
+  "channel": "vyblyst",
+  "title": "OpenAI figma skill for AI agents: Turn a Figma link into real code with your AI agent",
+  "language": "en",
+  "created": "2026-12-31T11:37:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openai-skills-figma",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "45eb9996a2040c244bb376190a27336e36b92dc6016f5a0ca19238bee139f526",
+    "bytes": 14439898,
+    "duration_s": 38.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What framework do you build with?\n\nfigma is an agent skill that tells your AI coding agent how to use the Figma MCP server to turn Figma designs into code. It's for developers and makers who build interfaces from Figma files.\n\nWhat it does\n• 1. Figma MCP gives your agent the design + screenshot\n• 2. It reuses your buttons, colors and fonts\n• 3. Before \"done\", it checks against Figma\n\nSetup in short\n1. Open your project where you use your AI coding agent.\n2. Install the skill: npx skills add openai/skills --skill figma\n3. Set up the Figma MCP server using the skill's references/figma-mcp-config.md file, including its verification steps.\n4. In Figma, copy the link to the exact frame or layer you want.\n\nComment FIGMA and I'll DM you the link and the full steps.\n\nhttps://github.com/openai/skills/tree/main/skills/.curated/figma\nMore: vyblyst.com\n\n#figma #aiagents #webdev #frontend #designtocode"
+    },
+    "youtube": {
+      "title": "OpenAI figma skill for AI agents: Turn a Figma link into real code with your AI agent",
+      "description": "figma is an agent skill that tells your AI coding agent how to use the Figma MCP server to turn Figma designs into code. It's for developers and makers who build interfaces from Figma files.\n\nGet it: https://github.com/openai/skills/tree/main/skills/.curated/figma\nOn VybLyst: https://vyblyst.com/saas/openai-skills\n\nWhat it does\n• 1. Figma MCP gives your agent the design + screenshot\n• 2. It reuses your buttons, colors and fonts\n• 3. Before \"done\", it checks against Figma\n\nHow to set it up\n1. Open your project where you use your AI coding agent.\n2. Install the skill: npx skills add openai/skills --skill figma\n3. Set up the Figma MCP server using the skill's references/figma-mcp-config.md file, including its verification steps.\n4. In Figma, copy the link to the exact frame or layer you want.\n5. Give that link to your agent and ask it to implement the design.\n6. Check that it fetches the design context and a screenshot before writing code.\n7. Compare the finished UI with Figma for look and behavior.\n\nYou know it worked when: It worked if your agent can fetch the design context and a screenshot from your Figma frame link.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the figma agent skill from https://github.com/openai/skills/tree/main/skills/.curated/figma. First, check my OS, my project and which AI coding agent I use. Then install it with: npx skills add openai/skills --skill figma. Next, read references/figma-mcp-config.md in the skill and help me configure the Figma MCP server. Do not guess settings that are not in that file or in official docs. Verify it works by asking me for a Figma frame link, then fetching its design context and a screenshot. Explain each step briefly, and ask before changing any config files.\n\nGood to know\n• 30,925 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#figma #aiagents #webdev",
+      "tags": "figma skill, openai skills, claude code figma, claude code figma design, claude code design, claude code skills for web design, claude code mcp server, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#figma",
+    "#aiagents",
+    "#webdev",
+    "#frontend",
+    "#designtocode"
+  ],
+  "alt_text": "Vertical video with captions about figma. It makes your AI read the real Figma design instead of guessing.",
+  "links": {
+    "source": "https://github.com/openai/skills/tree/main/skills/.curated/figma",
+    "listing": "https://vyblyst.com/saas/openai-skills"
+  },
+  "engagement": {
+    "keyword": "FIGMA",
+    "pinned_comment": "Comment FIGMA for the link. And tell me in one word: what framework do you build with?",
+    "dm_reply": "Thanks for commenting! Here's the figma skill: https://github.com/openai/skills/tree/main/skills/.curated/figma\nIt guides your AI agent from a Figma link to code that fits your project.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

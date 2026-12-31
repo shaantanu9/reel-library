@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,140
+Your tests passed. The bug's still there.
+
+2
+00:00:02,900 --> 00:00:05,978
+Agent writes code, tests go green, you just hope
+
+3
+00:00:06,990 --> 00:00:10,466
+Meet gstack: pull requests that say what was checked
+
+4
+00:00:11,080 --> 00:00:14,620
+Free, MIT licensed, 140K+ stars on GitHub
+
+5
+00:00:14,830 --> 00:00:17,770
+First: it questions your idea before you build
+
+6
+00:00:18,250 --> 00:00:21,488
+Then: your pull request explains how to undo it
+
+7
+00:00:22,670 --> 00:00:25,447
+In their demo, it caught a planted bug tests missed
+
+8
+00:00:26,760 --> 00:00:29,090
+The actual review from a small demo shop
+
+9
+00:00:29,840 --> 00:00:33,148
+Ask your agent to install it. Save this for later.
+
+10
+00:00:34,260 --> 00:00:40,050
+Comment GSTACK for setup steps + AI prompt. vyblyst.com
+

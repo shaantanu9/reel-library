@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,162
+Your AI writes old Gemini code?
+
+2
+00:00:02,570 --> 00:00:06,357
+You ask for Gemini code, get an outdated SDK
+
+3
+00:00:06,990 --> 00:00:11,380
+gemini-skills: a cheat sheet that catches your AI up on Gemini
+
+4
+00:00:11,740 --> 00:00:15,100
+Few know it: 8,000+ stars, open source (Apache-2.0)
+
+5
+00:00:15,830 --> 00:00:19,006
+1. Your agent learns Gemini from your terminal
+
+6
+00:00:19,580 --> 00:00:22,265
+2. Guidance for real-time voice and video apps
+
+7
+00:00:23,000 --> 00:00:28,559
+3. In tests: 96% correct code with Gemini 3.1 Pro
+
+8
+00:00:28,760 --> 00:00:32,246
+One command to install. Save this.
+
+9
+00:00:32,840 --> 00:00:35,551
+Comment GEMINISKILLS for the page · vyblyst.com
+

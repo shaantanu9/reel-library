@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,465
+Still writing PRDs from a blank page?
+
+2
+00:00:02,900 --> 00:00:05,767
+You open a new doc to plan a feature, and just stare.
+
+3
+00:00:07,990 --> 00:00:12,130
+Meet create-prd: a skill that helps your AI agent write that spec.
+
+4
+00:00:12,740 --> 00:00:16,828
+Open source (MIT). Its repo has 29,000+ stars.
+
+5
+00:00:17,160 --> 00:00:20,083
+First: the shortest spec your team can decide from.
+
+6
+00:00:21,250 --> 00:00:24,966
+Then: what users would use instead, and why they'd pick you.
+
+7
+00:00:26,340 --> 00:00:30,107
+And if key facts are missing, it asks before inventing.
+
+8
+00:00:31,090 --> 00:00:36,018
+Full setup steps and AI prompt: free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,541
+Comment CREATEPRD and I'll DM you the page.
+

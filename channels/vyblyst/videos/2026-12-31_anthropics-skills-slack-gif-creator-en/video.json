@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-anthropics-skills-slack-gif-creator-en",
+  "channel": "vyblyst",
+  "title": "Anthropic slack-gif-creator skill for AI agents: Teach your AI agent to make Slack GIFs",
+  "language": "en",
+  "created": "2026-12-31T11:37:14+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-anthropics-skills-slack-gif-creator",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "6e41a5bf7262a484a6bf78058a218b478323daa7a4d16669bced11879061d15d",
+    "bytes": 12634850,
+    "duration_s": 38.23,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Emoji or message GIF: which do you make more?\n\nslack-gif-creator is an agent skill with Slack's GIF constraints, validation tools and animation concepts. It is for people who want an AI coding agent to make emoji or message GIFs for Slack.\n\nWhat it does\n• 1. Motion with a bounce or elastic snap\n• 2. Upload your own image and animate it\n• 3. Checks your GIF meets Slack's requirements\n\nSetup in short\n1. Open your project in a terminal.\n2. Install the skill: npx skills add anthropics/skills --skill slack-gif-creator\n3. Install the Python dependencies: pip install pillow imageio numpy\n4. Open your AI coding agent and ask: \"Make me a GIF of a bouncing star for Slack.\"\n\nComment SLACKGIFCREA and I'll DM you the link and the full steps.\n\nhttps://github.com/anthropics/skills/tree/main/skills/slack-gif-creator\nMore: vyblyst.com\n\n#slack #gif #aiagents #agentskills #claudecode"
+    },
+    "youtube": {
+      "title": "Anthropic slack-gif-creator skill for AI agents: Teach your AI agent to make Slack GIFs",
+      "description": "slack-gif-creator is an agent skill with Slack's GIF constraints, validation tools and animation concepts. It is for people who want an AI coding agent to make emoji or message GIFs for Slack.\n\nGet it: https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator\nOn VybLyst: https://vyblyst.com/saas/skills-myaobyht\n\nWhat it does\n• 1. Motion with a bounce or elastic snap\n• 2. Upload your own image and animate it\n• 3. Checks your GIF meets Slack's requirements\n\nHow to set it up\n1. Open your project in a terminal.\n2. Install the skill: npx skills add anthropics/skills --skill slack-gif-creator\n3. Install the Python dependencies: pip install pillow imageio numpy\n4. Open your AI coding agent and ask: \"Make me a GIF of a bouncing star for Slack.\"\n5. Say whether you want an emoji GIF (128x128 recommended) or a message GIF (480x480).\n6. Ask the agent to check the file with the skill's validator, validate_gif.\n\nYou know it worked when: You have a GIF that plays, and the skill's validator reports that it passes.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the slack-gif-creator agent skill from https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator. First, check my OS and whether Python, pip and npx are available. Then install the skill with: npx skills add anthropics/skills --skill slack-gif-creator. Install its dependencies with: pip install pillow imageio numpy. Read the skill's instructions before writing any code. To verify it works, make a 128x128 emoji GIF of a bouncing star, under 3 seconds, and run the skill's validator (validate_gif with is_emoji=True) on it. Explain each step briefly, and ask me before changing anything outside this project.\n\nGood to know\n• 213,764 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#slack #gif #aiagents",
+      "tags": "slack gif creator skill, anthropics skills, claude code animation, claude code animation skills, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#slack",
+    "#gif",
+    "#aiagents",
+    "#agentskills",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about slack-gif-creator. It teaches your AI agent Slack's GIF rules.",
+  "links": {
+    "source": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "listing": "https://vyblyst.com/saas/skills-myaobyht"
+  },
+  "engagement": {
+    "keyword": "SLACKGIFCREA",
+    "pinned_comment": "Comment SLACKGIFCREA for the link, and tell me: emoji or message GIF?",
+    "dm_reply": "Thanks! Here it is: https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator\nIt gives your AI agent Slack's GIF rules and a validator.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

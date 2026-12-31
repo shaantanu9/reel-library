@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,952
+Still clicking through your app by hand?
+
+2
+00:00:02,900 --> 00:00:06,386
+Change one button, then click everything again
+
+3
+00:00:07,320 --> 00:00:11,676
+webapp-testing: teaches your AI agent to test your app
+
+4
+00:00:12,740 --> 00:00:16,609
+Its repo has 200,000+ stars on GitHub
+
+5
+00:00:17,500 --> 00:00:20,954
+Runs your frontend and backend during the test
+
+6
+00:00:21,920 --> 00:00:25,462
+Captures browser logs for clues when things break
+
+7
+00:00:26,340 --> 00:00:29,701
+It looks at the page first, then clicks
+
+8
+00:00:31,090 --> 00:00:36,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:36,840 --> 00:00:39,535
+Comment WEBAPPTESTIN for the page · vyblyst.com
+

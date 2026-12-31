@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-googleworkspace-cli-gws-drive-en",
+  "channel": "vyblyst",
+  "title": "gws-drive skill for AI agents: Your AI agent can manage Google Drive",
+  "language": "en",
+  "created": "2026-12-31T11:38:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-googleworkspace-cli-gws-drive",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "25f9c05e79c4e5cea170ef0a19c1c664ec9c15c5047d50dfe584e11195152d67",
+    "bytes": 12961686,
+    "duration_s": 41.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Drive pain: sharing, searching, or uploading?\n\ngws-drive is an agent skill, a text file of instructions that teaches an AI coding agent to manage Google Drive files, folders and shared drives with the gws command line tool. It is for developers and makers who want their agent to help with Drive work.\n\nWhat it does\n• 1. Upload files with automatic metadata\n• 2. Search your files, skip the trash\n• 3. See who has access, then change it\n\nSetup in short\n1. Set up the gws CLI by following the instructions at https://github.com/googleworkspace/cli\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-drive\n3. Read gws-shared/SKILL.md for authentication and security rules. If it is missing, run: gws generate-skills\n4. Sign in as those instructions describe.\n\nComment GWSDRIVE and I'll DM you the link and the full steps.\n\nhttps://github.com/googleworkspace/cli/tree/main/skills/gws-drive\nMore: vyblyst.com\n\n#GoogleDrive #AIAgents #AgentSkills #OpenSource #CLI"
+    },
+    "youtube": {
+      "title": "gws-drive skill for AI agents: Your AI agent can manage Google Drive",
+      "description": "gws-drive is an agent skill, a text file of instructions that teaches an AI coding agent to manage Google Drive files, folders and shared drives with the gws command line tool. It is for developers and makers who want their agent to help with Drive work.\n\nGet it: https://github.com/googleworkspace/cli/tree/main/skills/gws-drive\nOn VybLyst: https://vyblyst.com/saas/googleworkspace-cli\n\nWhat it does\n• 1. Upload files with automatic metadata\n• 2. Search your files, skip the trash\n• 3. See who has access, then change it\n\nHow to set it up\n1. Set up the gws CLI by following the instructions at https://github.com/googleworkspace/cli\n2. Add the skill: npx skills add googleworkspace/cli --skill gws-drive\n3. Read gws-shared/SKILL.md for authentication and security rules. If it is missing, run: gws generate-skills\n4. Sign in as those instructions describe.\n5. Run gws drive --help to browse the resources and methods.\n6. Before using a method, inspect it with gws schema, for example: gws schema drive.files.list\n7. Ask your agent to start with a read-only task, such as listing files that are not trashed.\n\nYou know it worked when: It works when gws drive --help shows the resources and your agent can list your Drive files.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the gws-drive agent skill from https://github.com/googleworkspace/cli/tree/main/skills/gws-drive. Check my operating system first. Make sure the gws CLI is installed, following the repo's own instructions. Then install the skill with: npx skills add googleworkspace/cli --skill gws-drive. Read the gws-shared SKILL.md for authentication and security rules; if it is missing, run gws generate-skills. Guide me through signing in. Verify it works by running gws drive --help, then inspect gws schema drive.files.list and list a few of my files that are not trashed. Do not upload, change, share or delete anything without asking me. Explain each step briefly.\n\nGood to know\n• 32,985 stars on GitHub on 2026-12-31 (the whole repo)\n• License: Apache-2.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#GoogleDrive #AIAgents #AgentSkills",
+      "tags": "gws drive skill, googleworkspace cli, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#GoogleDrive",
+    "#AIAgents",
+    "#AgentSkills",
+    "#OpenSource",
+    "#CLI"
+  ],
+  "alt_text": "Vertical video with captions about gws-drive. It's a text file that teaches your AI agent Google Drive.",
+  "links": {
+    "source": "https://github.com/googleworkspace/cli/tree/main/skills/gws-drive",
+    "listing": "https://vyblyst.com/saas/googleworkspace-cli"
+  },
+  "engagement": {
+    "keyword": "GWSDRIVE",
+    "pinned_comment": "Comment GWSDRIVE for the link. And tell me: sharing, searching, or uploading?",
+    "dm_reply": "Thanks for commenting! Here's gws-drive: https://github.com/googleworkspace/cli/tree/main/skills/gws-drive\nIt teaches your AI agent to work with Google Drive.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

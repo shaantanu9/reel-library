@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-mnfst-awesome-free-llm-apis-free-llm-apis-en",
+  "channel": "vyblyst",
+  "title": "free-llm-apis skill for AI agents: Free AI APIs, some with no key",
+  "language": "en",
+  "created": "2026-12-31T11:39:09+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-mnfst-awesome-free-llm-apis-free-llm-apis",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "17173a609bc2849956d5bc417f1842b6ebd1de8a1d525299fce4400c81ef0ecc",
+    "bytes": 13032119,
+    "duration_s": 36.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Speed or no signup: which matters more?\n\nfree-llm-apis is an agent skill, a text file of instructions your AI coding agent loads. It helps developers and makers pick a free LLM provider and configure the API key.\n\nWhat it does\n• A quick test confirms your key works\n• Want speed? It points you to Groq\n• Some, like Kilo Code, need no key at all\n\nSetup in short\n1. Run: npx skills add mnfst/awesome-free-llm-apis --skill free-llm-apis\n2. Ask your coding agent to set up a free LLM API.\n3. Tell it what matters most: speed, model choice, privacy or no signup.\n4. Pick one of the 1-2 providers it suggests.\n\nComment FREELLMAPIS and I'll DM you the link and the full steps.\n\nhttps://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis\nMore: vyblyst.com\n\n#AI #LLM #FreeAPI #AIAgents #OpenSource"
+    },
+    "youtube": {
+      "title": "free-llm-apis skill for AI agents: Free AI APIs, some with no key",
+      "description": "free-llm-apis is an agent skill, a text file of instructions your AI coding agent loads. It helps developers and makers pick a free LLM provider and configure the API key.\n\nGet it: https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis\nOn VybLyst: https://vyblyst.com/saas/awesome-free-llm-apis\n\nWhat it does\n• A quick test confirms your key works\n• Want speed? It points you to Groq\n• Some, like Kilo Code, need no key at all\n\nHow to set it up\n1. Run: npx skills add mnfst/awesome-free-llm-apis --skill free-llm-apis\n2. Ask your coding agent to set up a free LLM API.\n3. Tell it what matters most: speed, model choice, privacy or no signup.\n4. Pick one of the 1-2 providers it suggests.\n5. Follow its setup steps and get a key if the provider needs one.\n6. Store the key in an environment variable, never in code or chat.\n7. Run the quick test script or curl command it offers.\n8. Check the provider's own docs for current limits.\n\nYou know it worked when: Your test script or curl command returns a reply from the model.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up a free LLM API using the free-llm-apis agent skill from https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis. First check my OS and whether npx is available. Then install the skill with: npx skills add mnfst/awesome-free-llm-apis --skill free-llm-apis. Ask me what matters most (speed, model choice, privacy, region or no signup) and suggest one or two providers. Walk me through the setup using the skill's reference files. Keep any API key in an environment variable, and never ask me to paste it into this chat or write it in code. Verify it works by running a short test request that returns a reply. Explain each step briefly, and remind me to check the provider's current limits.\n\nGood to know\n• 16,092 stars on GitHub on 2026-12-31 (the whole repo)\n• License: CC0-1.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AI #LLM #FreeAPI",
+      "tags": "free llm apis skill, awesome-free-llm-apis github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AI",
+    "#LLM",
+    "#FreeAPI",
+    "#AIAgents",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about free-llm-apis. It's a text file that teaches your coding agent free AI setup.",
+  "links": {
+    "source": "https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis",
+    "listing": "https://vyblyst.com/saas/awesome-free-llm-apis"
+  },
+  "engagement": {
+    "keyword": "FREELLMAPIS",
+    "pinned_comment": "Comment FREELLMAPIS for the link. Also, one word: speed or no-signup?",
+    "dm_reply": "Thanks for commenting! Here's the skill: https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis\nIt helps your agent pick a free LLM provider and set up the key.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

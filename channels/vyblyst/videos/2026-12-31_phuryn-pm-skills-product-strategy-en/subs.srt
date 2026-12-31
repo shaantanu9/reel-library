@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,997
+Your feature list isn't a strategy
+
+2
+00:00:02,570 --> 00:00:05,927
+Weeks of building. Then: "Who is it for?"
+
+3
+00:00:07,320 --> 00:00:12,025
+product-strategy: your AI spells out what you won't build
+
+4
+00:00:13,080 --> 00:00:17,356
+Free, MIT. Its repo has 29,000+ stars
+
+5
+00:00:17,500 --> 00:00:21,242
+Maps 2-3 customer groups and their jobs
+
+6
+00:00:22,580 --> 00:00:26,018
+One North Star metric, plus one for this quarter
+
+7
+00:00:27,340 --> 00:00:31,174
+Flags what must be true, then suggests cheap tests
+
+8
+00:00:32,420 --> 00:00:37,044
+Setup steps + AI prompt: free on vyblyst.com
+
+9
+00:00:37,840 --> 00:00:40,535
+Comment PRODUCTSTRAT for the page on vyblyst.com
+

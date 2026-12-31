@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-op7418-humanizer-zh-en",
+  "channel": "vyblyst",
+  "title": "Humanizer-zh skill for Claude Code: Chinese drafts sounding like a bot?",
+  "language": "en",
+  "created": "2026-12-31T11:39:27+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-op7418-humanizer-zh",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "76e765c2245b7dd488ca5ebbdac21320647360ac9b2742b0ef0be5d4c51071a1",
+    "bytes": 12928179,
+    "duration_s": 41.27,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write in Chinese? Yes or no?\n\nHumanizer-zh is an editing skill that an agent such as Claude Code reads to trim filler, repetition and template phrasing from Chinese text. It's for people who want cleaner writing with facts and voice kept; it is not an AI detector and doesn't guarantee passing one.\n\nWhat it does\n• Paste text or give it a file\n• Add a sample: it borrows your style, not your stories\n• It won't invent numbers or sources\n\nSetup in short\n1. Run: npx skills add https://github.com/op7418/Humanizer-zh.git\n2. Or clone it: git clone https://github.com/op7418/Humanizer-zh.git ~/.claude/skills/humanizer-zh\n3. Restart Claude Code or reload your skills.\n4. Type /humanizer-zh to check that the skill activates.\n\nComment HUMANIZERZH and I'll DM you the link and the full steps.\n\nhttps://github.com/op7418/Humanizer-zh\nMore: vyblyst.com\n\n#ClaudeCode #AgentSkills #OpenSource #GitHub #ChineseWriting"
+    },
+    "youtube": {
+      "title": "Humanizer-zh skill for Claude Code: Chinese drafts sounding like a bot?",
+      "description": "Humanizer-zh is an editing skill that an agent such as Claude Code reads to trim filler, repetition and template phrasing from Chinese text. It's for people who want cleaner writing with facts and voice kept; it is not an AI detector and doesn't guarantee passing one.\n\nGet it: https://github.com/op7418/Humanizer-zh\nOn VybLyst: https://vyblyst.com/saas/humanizer-zh\n\nWhat it does\n• Paste text or give it a file\n• Add a sample: it borrows your style, not your stories\n• It won't invent numbers or sources\n\nHow to set it up\n1. Run: npx skills add https://github.com/op7418/Humanizer-zh.git\n2. Or clone it: git clone https://github.com/op7418/Humanizer-zh.git ~/.claude/skills/humanizer-zh\n3. Restart Claude Code or reload your skills.\n4. Type /humanizer-zh to check that the skill activates.\n5. Paste your Chinese text, or name a file such as article.md, and ask it to polish it.\n6. For review only, ask for suggestions without changing the file.\n7. Optionally add a writing sample so it can follow your style.\n\nYou know it worked when: Typing /humanizer-zh in Claude Code activates the skill.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Humanizer-zh skill for Claude Code from https://github.com/op7418/Humanizer-zh. First check my operating system and whether I already have a skills folder or an existing copy of this skill. Then install it with: npx skills add https://github.com/op7418/Humanizer-zh.git. If that doesn't work, clone the repo into ~/.claude/skills/humanizer-zh (on Windows, use %USERPROFILE%\\.claude\\skills\\). Verify it works by having me restart or reload skills and type /humanizer-zh. Then test it on a short Chinese paragraph, asking for suggestions only. Explain each step briefly, and ask before overwriting any files.\n\nGood to know\n• 25,982 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #AgentSkills #OpenSource",
+      "tags": "humanizer zh skill, humanizer-zh github, ai humanizer, ai humanizer free, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#AgentSkills",
+    "#OpenSource",
+    "#GitHub",
+    "#ChineseWriting"
+  ],
+  "alt_text": "Vertical video with captions about Humanizer-zh. It trims the filler, but its rule is that 'maybe' never becomes 'definitely'.",
+  "links": {
+    "source": "https://github.com/op7418/Humanizer-zh",
+    "listing": "https://vyblyst.com/saas/humanizer-zh"
+  },
+  "engagement": {
+    "keyword": "HUMANIZERZH",
+    "pinned_comment": "Comment HUMANIZERZH for the link. And tell me: do you write in Chinese, yes or no?",
+    "dm_reply": "Thanks! Here's Humanizer-zh: https://github.com/op7418/Humanizer-zh\nIt edits filler in Chinese writing while keeping your facts and voice.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

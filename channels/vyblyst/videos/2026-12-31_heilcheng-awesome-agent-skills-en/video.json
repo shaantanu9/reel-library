@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-heilcheng-awesome-agent-skills-en",
+  "channel": "vyblyst",
+  "title": "awesome-agent-skills for Claude Code: Recipe cards for your AI: awesome-agent-skills",
+  "language": "en",
+  "created": "2026-12-31T11:37:07+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-heilcheng-awesome-agent-skills",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "1de36938f8ca00e120b7a2d241f9ba92fa4a5916c917c376bed3b65e89042f35",
+    "bytes": 12573593,
+    "duration_s": 42.67,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Which AI agent do you use?\n\nawesome-agent-skills is a community-curated directory of agent skills, which are simple text files that teach AI assistants how to do specific tasks. It's for people using tools like Claude Code, Codex, Cursor, Gemini CLI or GitHub Copilot.\n\nWhat it does\n• Full instructions load only when needed\n• Make a skill once, reuse it across compatible tools\n• Official skills from Anthropic, OpenAI and Cloudflare\n\nSetup in short\n1. Open https://github.com/heilcheng/awesome-agent-skills or browse the live directory at agent-skill.co.\n2. Pick one skill that matches a task you do often.\n3. In Claude Code, use /skills add followed by the skill you picked.\n4. In Claude.ai, paste the raw SKILL.md URL in a new conversation.\n\nComment AWESOMEAGENT and I'll DM you the link and the full steps.\n\nhttps://github.com/heilcheng/awesome-agent-skills\nMore: vyblyst.com\n\n#AgentSkills #AIAgents #ClaudeCode #GitHubCopilot #Codex"
+    },
+    "youtube": {
+      "title": "awesome-agent-skills for Claude Code: Recipe cards for your AI: awesome-agent-skills",
+      "description": "awesome-agent-skills is a community-curated directory of agent skills, which are simple text files that teach AI assistants how to do specific tasks. It's for people using tools like Claude Code, Codex, Cursor, Gemini CLI or GitHub Copilot.\n\nGet it: https://github.com/heilcheng/awesome-agent-skills\nWebsite: http://agent-skill.co\nOn VybLyst: https://vyblyst.com/saas/awesome-agent-skills\n\nWhat it does\n• Full instructions load only when needed\n• Make a skill once, reuse it across compatible tools\n• Official skills from Anthropic, OpenAI and Cloudflare\n\nHow to set it up\n1. Open https://github.com/heilcheng/awesome-agent-skills or browse the live directory at agent-skill.co.\n2. Pick one skill that matches a task you do often.\n3. In Claude Code, use /skills add followed by the skill you picked.\n4. In Claude.ai, paste the raw SKILL.md URL in a new conversation.\n5. For Codex or Copilot, follow the platform docs linked in the README.\n6. You can also run npx skills find with a search word, then npx skills add with the skill's GitHub shorthand or URL.\n7. Ask your AI to use the skill by describing what you want in plain English.\n\nYou know it worked when: The skill shows up in your installed skills, and your AI follows it when you describe the task.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up one agent skill from https://github.com/heilcheng/awesome-agent-skills. First, check my OS and which AI agent I use, and ask what task I want help with. Suggest one matching skill from the README and let me read its SKILL.md before adding it. Then add it using the method for my agent. If the skills CLI fits, use `npx skills find` to search and `npx skills add` to install, after checking that npx works on my machine. Don't invent commands or flags. Verify it works by running `npx skills list` or my agent's equivalent, then try one small task with the skill. Explain each step briefly.\n\nGood to know\n• 6,546 stars on GitHub on 2026-12-31\n• License: MIT\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#AgentSkills #AIAgents #ClaudeCode",
+      "tags": "awesome agent skills, awesome-agent-skills github, gemini api tutorial, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#AgentSkills",
+    "#AIAgents",
+    "#ClaudeCode",
+    "#GitHubCopilot",
+    "#Codex"
+  ],
+  "alt_text": "Vertical video with captions about awesome-agent-skills. A skill is a recipe card for your AI.",
+  "links": {
+    "source": "https://github.com/heilcheng/awesome-agent-skills",
+    "homepage": "http://agent-skill.co",
+    "listing": "https://vyblyst.com/saas/awesome-agent-skills"
+  },
+  "engagement": {
+    "keyword": "AWESOMEAGENT",
+    "pinned_comment": "Comment AWESOMEAGENT for the link, and tell me: which AI agent do you use?",
+    "dm_reply": "Thanks for commenting! Here it is: https://github.com/heilcheng/awesome-agent-skills\nIt collects agent skills from official teams and the community in one place.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

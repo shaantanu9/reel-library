@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,302
+Your coding agent can run Hugging Face
+
+2
+00:00:02,900 --> 00:00:05,794
+You ask for an upload. It guesses the command.
+
+3
+00:00:07,320 --> 00:00:11,558
+hf-cli: a cheat sheet your AI agent reads
+
+4
+00:00:11,740 --> 00:00:15,818
+Source repo: 11,000+ stars, Apache-2.0
+
+5
+00:00:16,160 --> 00:00:20,383
+Search models, datasets and papers from your terminal
+
+6
+00:00:20,580 --> 00:00:22,811
+Put your static site live on a Space
+
+7
+00:00:24,670 --> 00:00:27,607
+Run your training script on a Hugging Face GPU
+
+8
+00:00:29,090 --> 00:00:31,801
+Comment HFCLI and I'll DM you the page
+

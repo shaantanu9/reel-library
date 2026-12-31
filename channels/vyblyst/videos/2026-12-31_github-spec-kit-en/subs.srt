@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:01,807
+Still vibe coding without a spec?
+
+2
+00:00:02,570 --> 00:00:05,734
+You ask for one feature. It builds something else.
+
+3
+00:00:06,990 --> 00:00:10,816
+Spec Kit: a process, not just a prompt
+
+4
+00:00:11,740 --> 00:00:15,668
+Open source, MIT, 150,000+ stars
+
+5
+00:00:16,160 --> 00:00:19,561
+Spec → plan → tasks → working code
+
+6
+00:00:20,250 --> 00:00:23,157
+Add bug fixing: is your fix verified?
+
+7
+00:00:24,340 --> 00:00:27,209
+It can say kill the idea before you build
+
+8
+00:00:28,760 --> 00:00:29,909
+Here's what it looks like
+
+9
+00:00:30,840 --> 00:00:33,955
+One command to install. Save this.
+
+10
+00:00:35,260 --> 00:00:40,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:41,020 --> 00:00:43,256
+Comment SPECKIT for the page · vyblyst.com
+

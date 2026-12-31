@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,198
+30,000+ stars. Now it's deprecated.
+
+2
+00:00:02,570 --> 00:00:06,416
+You keep typing the same instructions to your agent.
+
+3
+00:00:07,320 --> 00:00:11,225
+Meet Skills. For current examples, use OpenAI Plugins.
+
+4
+00:00:12,080 --> 00:00:15,605
+Public, mostly Python, 2,000+ forks.
+
+5
+00:00:15,830 --> 00:00:20,097
+An agent skill is just a folder.
+
+6
+00:00:20,580 --> 00:00:24,398
+Latest Codex auto-installs the system skills.
+
+7
+00:00:24,670 --> 00:00:28,014
+Add a curated skill by name, inside Codex.
+
+8
+00:00:29,090 --> 00:00:34,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:34,840 --> 00:00:37,067
+Comment SKILLS and I'll DM you the page.
+

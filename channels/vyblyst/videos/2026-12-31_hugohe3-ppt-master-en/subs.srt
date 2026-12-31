@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,378
+Your PDF can become real PowerPoint
+
+2
+00:00:02,570 --> 00:00:06,179
+AI slides look fine until you try editing
+
+3
+00:00:06,990 --> 00:00:11,391
+PPT Master builds actual shapes, not flat pictures
+
+4
+00:00:12,080 --> 00:00:16,269
+Open source · 87,000+ stars · December release
+
+5
+00:00:16,500 --> 00:00:19,474
+Speaker notes become audio narration
+
+6
+00:00:20,250 --> 00:00:23,327
+Use your own PowerPoint template
+
+7
+00:00:24,670 --> 00:00:28,541
+Data-backed charts you can edit in PowerPoint
+
+8
+00:00:29,420 --> 00:00:33,218
+Needs Python + an AI agent. Save this
+
+9
+00:00:34,510 --> 00:00:39,438
+Setup steps + AI prompt, free on vyblyst.com
+
+10
+00:00:40,260 --> 00:00:43,153
+Comment PPTMASTER for the page · vyblyst.com
+

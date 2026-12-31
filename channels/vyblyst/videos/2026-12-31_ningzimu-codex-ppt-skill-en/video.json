@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-ningzimu-codex-ppt-skill-en",
+  "channel": "vyblyst",
+  "title": "Codex PPT Skill for Claude Code: Turn your report into picture-style PowerPoint slides",
+  "language": "en",
+  "created": "2026-12-31T11:39:40+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-ningzimu-codex-ppt-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "53d560a72b181fff1ae2d128379645351c245483ab82b6d8cd1402a13b80f470",
+    "bytes": 12635610,
+    "duration_s": 36.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What do you make slides for most?\n\nCodex PPT Skill turns articles, reports, papers and course notes into PowerPoint decks where each slide is a full image. It's for people using Codex, Claude Code or other SKILL.md agents, and the slide elements aren't directly editable.\n\nWhat it does\n• Your speaker script, inside the slide notes\n• Approve the outline and one sample first\n• Show a deck you love, get that style\n\nSetup in short\n1. For Codex, run: npx -y skills@latest add ningzimu/codex-ppt-skill --skill codex-ppt --agent codex --global\n2. For Claude Code, run the same command with --agent claude-code instead of --agent codex.\n3. Restart your agent so it loads the new skill.\n4. Ask: \"Use the codex-ppt skill to turn /path/to/article.md into a deck of about 10 slides.\"\n\nComment CODEXPPTSKIL and I'll DM you the link and the full steps.\n\nhttps://github.com/ningzimu/codex-ppt-skill\nMore: vyblyst.com\n\n#codex #claudecode #aitools #powerpoint #opensource"
+    },
+    "youtube": {
+      "title": "Codex PPT Skill for Claude Code: Turn your report into picture-style PowerPoint slides",
+      "description": "Codex PPT Skill turns articles, reports, papers and course notes into PowerPoint decks where each slide is a full image. It's for people using Codex, Claude Code or other SKILL.md agents, and the slide elements aren't directly editable.\n\nGet it: https://github.com/ningzimu/codex-ppt-skill\nWebsite: https://ppt-skill.ningzimu.vip\nOn VybLyst: https://vyblyst.com/saas/codex-ppt-skill\n\nWhat it does\n• Your speaker script, inside the slide notes\n• Approve the outline and one sample first\n• Show a deck you love, get that style\n\nHow to set it up\n1. For Codex, run: npx -y skills@latest add ningzimu/codex-ppt-skill --skill codex-ppt --agent codex --global\n2. For Claude Code, run the same command with --agent claude-code instead of --agent codex.\n3. Restart your agent so it loads the new skill.\n4. Ask: \"Use the codex-ppt skill to turn /path/to/article.md into a deck of about 10 slides.\"\n5. Confirm the outline, visual style and image backend. Outside Codex, you usually need to configure an image model or API.\n6. Check the one-page sample before approving the full deck.\n7. Open the finished .pptx and review the speaker notes.\n\nYou know it worked when: Your project folder contains a .pptx, the slide images in origin_image/, outline.md and speech.md.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the Codex PPT Skill from https://github.com/ningzimu/codex-ppt-skill. First check my operating system and which agent I use (Codex, Claude Code, OpenClaw or Hermes Agent). Read the README before running anything. For Codex, the install command is: npx -y skills@latest add ningzimu/codex-ppt-skill --skill codex-ppt --agent codex --global. For another agent, follow the README's instructions for it. Tell me whether I need to configure an image generation API, and never print my API key. Explain each step briefly and ask before changing anything. Verify it works by confirming the codex-ppt skill loads after a restart, then help me make a short test deck with a sample slide first.\n\nGood to know\n• 8,760 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v0.6.0 (2026-09-12)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#codex #claudecode #aitools",
+      "tags": "codex ppt skill, codex-ppt-skill github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#codex",
+    "#claudecode",
+    "#aitools",
+    "#powerpoint",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about Codex PPT Skill. It paints each PowerPoint slide as one complete picture.",
+  "links": {
+    "source": "https://github.com/ningzimu/codex-ppt-skill",
+    "homepage": "https://ppt-skill.ningzimu.vip",
+    "listing": "https://vyblyst.com/saas/codex-ppt-skill"
+  },
+  "engagement": {
+    "keyword": "CODEXPPTSKIL",
+    "pinned_comment": "Comment CODEXPPTSKIL for the link. And tell me in one word: what are your slides for?",
+    "dm_reply": "Thanks for commenting! Here's the repo: https://github.com/ningzimu/codex-ppt-skill\nIt turns articles, reports and notes into image-based PowerPoint decks.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

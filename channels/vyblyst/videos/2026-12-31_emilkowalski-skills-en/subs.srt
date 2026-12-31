@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:02,367
+Your AI agent doesn't have great taste
+
+2
+00:00:02,900 --> 00:00:05,975
+You ask for smooth animation. Something still feels off.
+
+3
+00:00:06,990 --> 00:00:10,950
+Meet Emil Kowalski's skills: design taste for your coding agent
+
+4
+00:00:11,080 --> 00:00:14,641
+Open source, with 69K+ stars on GitHub
+
+5
+00:00:14,830 --> 00:00:18,421
+First: it stress-tests your UI with long names and empty lists
+
+6
+00:00:19,250 --> 00:00:22,642
+Then: fixes layout shifts, with before-and-after videos
+
+7
+00:00:23,000 --> 00:00:27,159
+And: your design corrections become rules the next agent reads
+
+8
+00:00:27,420 --> 00:00:28,813
+Here's a look at the project
+
+9
+00:00:29,840 --> 00:00:33,015
+One command installs it. Save this for later.
+
+10
+00:00:34,600 --> 00:00:40,705
+Comment SKILLS for setup steps + AI prompt. vyblyst.com
+

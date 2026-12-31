@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,553
+Your AI copy sounds like everyone else's
+
+2
+00:00:02,900 --> 00:00:06,980
+You ask for a headline and get generic company-speak
+
+3
+00:00:07,660 --> 00:00:11,930
+copywriting: if a competitor could say it, rewrite it
+
+4
+00:00:12,740 --> 00:00:16,900
+Open source (MIT). Home repo: 69,000+ stars
+
+5
+00:00:17,160 --> 00:00:20,200
+First, it reads your product context file, if you have one
+
+6
+00:00:21,250 --> 00:00:24,493
+Ask for one headline fix. The rest stays untouched
+
+7
+00:00:25,340 --> 00:00:28,379
+Claim lacks proof? It names the evidence you need
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:38,178
+Comment COPYWRITING for the page. vyblyst.com
+

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-trailofbits-skills-modern-python-en",
+  "channel": "vyblyst",
+  "title": "Trail of Bits modern-python skill for AI agents: Teach your AI agent modern Python",
+  "language": "en",
+  "created": "2026-12-31T11:38:53+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-trailofbits-skills-modern-python",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3d3c679155a3d50e7ae94ce54b83e2c76e8626649dacbea9b2d4be3fce7ac8df",
+    "bytes": 10640304,
+    "duration_s": 35.13,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "pip or uv: which one do you use?\n\nmodern-python is an agent skill, a set of instructions your AI coding agent loads, for setting up Python projects with uv, ruff, ty and pytest. It's for developers creating projects, writing standalone scripts, or moving off older tools.\n\nWhat it does\n• New projects: pytest with an 80% coverage minimum\n• One-file scripts list their own dependencies inside\n• Ask, and your AI moves pip or Poetry projects to uv\n\nSetup in short\n1. Open a terminal and run: npx skills add trailofbits/skills --skill modern-python\n2. Open your AI coding agent and make sure uv is available on your machine.\n3. For a new project, ask the agent to set it up using the modern-python skill.\n4. For a simple project, expect uv init, then uv add for dependencies.\n\nComment MODERNPYTHON and I'll DM you the link and the full steps.\n\nhttps://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python\nMore: vyblyst.com\n\n#python #uv #ruff #aicoding #agentskills"
+    },
+    "youtube": {
+      "title": "Trail of Bits modern-python skill for AI agents: Teach your AI agent modern Python",
+      "description": "modern-python is an agent skill, a set of instructions your AI coding agent loads, for setting up Python projects with uv, ruff, ty and pytest. It's for developers creating projects, writing standalone scripts, or moving off older tools.\n\nGet it: https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python\nOn VybLyst: https://vyblyst.com/saas/trailofbits-skills\n\nWhat it does\n• New projects: pytest with an 80% coverage minimum\n• One-file scripts list their own dependencies inside\n• Ask, and your AI moves pip or Poetry projects to uv\n\nHow to set it up\n1. Open a terminal and run: npx skills add trailofbits/skills --skill modern-python\n2. Open your AI coding agent and make sure uv is available on your machine.\n3. For a new project, ask the agent to set it up using the modern-python skill.\n4. For a simple project, expect uv init, then uv add for dependencies.\n5. For a single-file script, ask for PEP 723 inline dependency metadata.\n6. To migrate from pip, Poetry, mypy or black, ask for the migration explicitly and review each change.\n7. Run your tests and lint checks with uv run pytest and uv run ruff check .\n\nYou know it worked when: Your agent uses uv add and uv run instead of pip, and your test and ruff commands run in the new project.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the modern-python agent skill from https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python. First, check my operating system and whether npx and uv are available. Then install the skill with: npx skills add trailofbits/skills --skill modern-python. After that, use the skill to create a small test project with uv, add pytest, ruff and ty as dev dependencies, and configure them as the skill describes. Do not change or migrate any of my existing projects unless I ask. Verify it works by running uv run pytest and uv run ruff check, adding one tiny test so there is something to run. Explain each step briefly, and ask me before doing anything that deletes files.\n\nGood to know\n• 9,237 stars on GitHub on 2026-12-31 (the whole repo)\n• License: CC-BY-SA-4.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#python #uv #ruff",
+      "tags": "modern python skill, trailofbits skills, claude code python, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#python",
+    "#uv",
+    "#ruff",
+    "#aicoding",
+    "#agentskills"
+  ],
+  "alt_text": "Vertical video with captions about modern-python. It's a text file that teaches your AI uv, ruff and ty.",
+  "links": {
+    "source": "https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python",
+    "listing": "https://vyblyst.com/saas/trailofbits-skills"
+  },
+  "engagement": {
+    "keyword": "MODERNPYTHON",
+    "pinned_comment": "Comment MODERNPYTHON for the link. And tell me: pip or uv?",
+    "dm_reply": "Thanks for commenting! Here's modern-python: https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python\nIt guides your AI agent to use uv, ruff and ty.\nMore: vyblyst.com\nBuilding something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:01,943
+Your demo books one haircut twice
+
+2
+00:00:02,570 --> 00:00:04,844
+You and a friend both get Friday's last slot
+
+3
+00:00:05,990 --> 00:00:09,653
+Meet 100x ENGINEER SKILL: it helps agents finish apps
+
+4
+00:00:10,080 --> 00:00:13,597
+12,000+ stars · MIT open source · December release
+
+5
+00:00:13,830 --> 00:00:17,284
+Agent says it's fixed? This runs the check
+
+6
+00:00:18,580 --> 00:00:21,589
+Half-built app? It builds the missing pieces
+
+7
+00:00:23,000 --> 00:00:25,929
+Your rules become checks: one booking per slot
+
+8
+00:00:27,090 --> 00:00:28,688
+Here's the project on GitHub
+
+9
+00:00:29,180 --> 00:00:32,179
+Grab the pinned release. Save this for later
+
+10
+00:00:33,260 --> 00:00:36,846
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:38,020 --> 00:00:41,530
+Comment 100XENGINEER for the page · vyblyst.com
+

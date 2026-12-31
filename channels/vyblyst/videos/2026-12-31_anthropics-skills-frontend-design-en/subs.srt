@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,044
+AI websites keep looking the same
+
+2
+00:00:02,570 --> 00:00:05,778
+You ask AI for a page and get that cream background again
+
+3
+00:00:06,990 --> 00:00:11,719
+Meet frontend-design: it teaches your AI its own design clichés
+
+4
+00:00:12,080 --> 00:00:15,389
+Its parent repo has 200,000+ stars on GitHub
+
+5
+00:00:16,160 --> 00:00:20,598
+First: it steers AI away from template habits
+
+6
+00:00:20,920 --> 00:00:24,733
+Then: colors, fonts and layout get planned before any code
+
+7
+00:00:25,340 --> 00:00:29,038
+And before building, AI redoes anything generic
+
+8
+00:00:29,760 --> 00:00:34,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:35,510 --> 00:00:38,116
+Comment FRONTENDDESI for the page. vyblyst.com
+

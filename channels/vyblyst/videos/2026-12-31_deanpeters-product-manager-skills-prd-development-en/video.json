@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-deanpeters-product-manager-skills-prd-development-en",
+  "channel": "vyblyst",
+  "title": "prd-development skill for AI agents: A PRD skill that flags its own guesses",
+  "language": "en",
+  "created": "2026-12-31T11:38:41+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-deanpeters-product-manager-skills-prd-development",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "3e4801e48bbfec2431177eb96620f3769d4e1c3c08092151403160f800f38e00",
+    "bytes": 14782788,
+    "duration_s": 37.73,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Where do your PRDs start: notes or blank?\n\nprd-development is an agent skill, a text file of instructions your AI coding agent loads, that guides you through writing a structured PRD. It is for product managers and makers planning a major feature or initiative.\n\nWhat it does\n• 10 sections, including what you're NOT building\n• Paste your notes. It skips what's answered.\n• One sentence in, a draft with labeled assumptions\n\nSetup in short\n1. Open a terminal in your project folder.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill prd-development\n3. Open your AI coding agent and invoke the skill with your feature or initiative.\n4. Paste any discovery notes, research, metrics and constraints you have.\n\nComment PRDDEVELOPME and I'll DM you the link and the full steps.\n\nhttps://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development\nMore: vyblyst.com\n\n#ProductManagement #PRD #ProductManager #AIAgents #ClaudeSkills"
+    },
+    "youtube": {
+      "title": "prd-development skill for AI agents: A PRD skill that flags its own guesses",
+      "description": "prd-development is an agent skill, a text file of instructions your AI coding agent loads, that guides you through writing a structured PRD. It is for product managers and makers planning a major feature or initiative.\n\nGet it: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development\nOn VybLyst: https://vyblyst.com/saas/product-manager-skills\n\nWhat it does\n• 10 sections, including what you're NOT building\n• Paste your notes. It skips what's answered.\n• One sentence in, a draft with labeled assumptions\n\nHow to set it up\n1. Open a terminal in your project folder.\n2. Run: npx skills add deanpeters/Product-Manager-Skills --skill prd-development\n3. Open your AI coding agent and invoke the skill with your feature or initiative.\n4. Paste any discovery notes, research, metrics and constraints you have.\n5. Pick a mode if offered: Guided, Context dump or Best guess.\n6. Review every item tagged Assumption or Open Question.\n7. Check the self-assessment before you share the PRD.\n\nYou know it worked when: Your agent loads prd-development and starts building a PRD, offering a mode or asking about the problem.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the prd-development agent skill from https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development. First, check my operating system and whether npx is available. Then install it with: npx skills add deanpeters/Product-Manager-Skills --skill prd-development. Verify it works by confirming the skill files are installed and that you can load the skill. Check whether other skills it refers to, such as workshop-facilitation, are available, and tell me if any are missing. Then start a PRD with me for my feature, asking for my discovery notes. Tag gaps as Assumption or Open Question. Explain each step briefly.\n\nGood to know\n• 8,510 stars on GitHub on 2026-12-31 (the whole repo)\n• License: check the repo before you use it at work\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ProductManagement #PRD #ProductManager",
+      "tags": "prd development skill, product-manager-skills github, claude code product manager, ai for product managers, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ProductManagement",
+    "#PRD",
+    "#ProductManager",
+    "#AIAgents",
+    "#ClaudeSkills"
+  ],
+  "alt_text": "Vertical video with captions about prd-development. It builds your PRD and flags the guesses.",
+  "links": {
+    "source": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
+    "listing": "https://vyblyst.com/saas/product-manager-skills"
+  },
+  "engagement": {
+    "keyword": "PRDDEVELOPME",
+    "pinned_comment": "Comment PRDDEVELOPME for the link, and tell me: notes or blank page?",
+    "dm_reply": "Thanks for commenting! Here's prd-development: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development\nIt helps turn scattered notes into a structured PRD.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

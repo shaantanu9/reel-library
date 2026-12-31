@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,026
+Still sending CVs into silence?
+
+2
+00:00:02,240 --> 00:00:05,014
+All night on one application. Then nothing.
+
+3
+00:00:05,990 --> 00:00:09,779
+career-ops: an AI agent that tells you which jobs to skip
+
+4
+00:00:10,740 --> 00:00:14,003
+Open source. 91,000+ stars on GitHub.
+
+5
+00:00:14,160 --> 00:00:17,142
+It tailors your CV and cover letter to the job
+
+6
+00:00:18,250 --> 00:00:21,334
+It checks the job is still open first
+
+7
+00:00:22,670 --> 00:00:25,733
+Every job scored against your CV: 1 to 5
+
+8
+00:00:26,760 --> 00:00:28,301
+Here's what it looks like
+
+9
+00:00:29,510 --> 00:00:32,320
+One command to install. Save this for tonight.
+
+10
+00:00:33,260 --> 00:00:38,188
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,020 --> 00:00:41,426
+Comment CAREEROPS for the page. vyblyst.com
+

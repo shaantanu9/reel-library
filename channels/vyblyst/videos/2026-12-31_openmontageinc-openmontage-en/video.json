@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-openmontageinc-openmontage-en",
+  "channel": "vyblyst",
+  "title": "OpenMontage (open source): Your coding assistant can now make videos",
+  "language": "en",
+  "created": "2026-12-31T11:39:36+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-openmontageinc-openmontage",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "10db7a43d3bbdc4676028de2bdff6b1a85bbab7636b241b8fcb33450a6d43cdb",
+    "bytes": 17086727,
+    "duration_s": 44.03,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "What would you make first: ads or explainers?\n\nOpenMontage is an open-source system that turns your AI coding assistant into a video production studio. It is for developers and makers who want to create or edit videos by describing them in plain language.\n\nWhat it does\n• Approve every scene before the final render\n• Narration and captions with no paid API keys\n• Paste a Short you love, get concepts and costs\n\nSetup in short\n1. Install Python 3.10+, FFmpeg and a patched Node.js (22.23.4+, 24.22.1+ or 26.12.1+ on those release lines).\n2. Have an AI coding assistant ready: Claude Code, Cursor, Copilot, Windsurf or Codex.\n3. Run: git clone https://github.com/OpenMontageInc/OpenMontage.git\n4. Run: cd OpenMontage\n\nComment OPENMONTAGE and I'll DM you the link and the full steps.\n\nhttps://github.com/OpenMontageInc/OpenMontage\nMore: vyblyst.com\n\n#OpenMontage #OpenSource #AIVideo #AIAgents #VideoEditing"
+    },
+    "youtube": {
+      "title": "OpenMontage (open source): Your coding assistant can now make videos",
+      "description": "OpenMontage is an open-source system that turns your AI coding assistant into a video production studio. It is for developers and makers who want to create or edit videos by describing them in plain language.\n\nGet it: https://github.com/OpenMontageInc/OpenMontage\nWebsite: https://openmontage.video/\nOn VybLyst: https://vyblyst.com/saas/openmontage\n\nWhat it does\n• Approve every scene before the final render\n• Narration and captions with no paid API keys\n• Paste a Short you love, get concepts and costs\n\nHow to set it up\n1. Install Python 3.10+, FFmpeg and a patched Node.js (22.23.4+, 24.22.1+ or 26.12.1+ on those release lines).\n2. Have an AI coding assistant ready: Claude Code, Cursor, Copilot, Windsurf or Codex.\n3. Run: git clone https://github.com/OpenMontageInc/OpenMontage.git\n4. Run: cd OpenMontage\n5. Run: make setup (no make? Use the manual commands in the README).\n6. Open the project folder in your AI coding assistant.\n7. Ask: \"Make a 45-second animated explainer about why the sky is blue\".\n8. Review and approve the creative steps when asked. API keys in .env are optional.\n\nYou know it worked when: It worked if your assistant renders a finished explainer video that you can play.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up OpenMontage from https://github.com/OpenMontageInc/OpenMontage on my computer. Check my OS first. Then check that I have Python 3.10+, FFmpeg and a Node.js version the README supports, and help me install anything missing. Run git clone https://github.com/OpenMontageInc/OpenMontage.git, then cd OpenMontage, then make setup. If make is unavailable, use the README's manual commands for my OS. Read AGENT_GUIDE.md and PROJECT_CONTEXT.md before making anything. Do not ask for paid API keys. Verify it works by producing a short animated explainer about why the sky is blue. Explain each step briefly and ask before installing system software.\n\nGood to know\n• 92,084 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#OpenMontage #OpenSource #AIVideo",
+      "tags": "openmontage, openmontage github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#OpenMontage",
+    "#OpenSource",
+    "#AIVideo",
+    "#AIAgents",
+    "#VideoEditing"
+  ],
+  "alt_text": "Vertical video with captions about OpenMontage. It turns your coding assistant into a video studio.",
+  "links": {
+    "source": "https://github.com/OpenMontageInc/OpenMontage",
+    "homepage": "https://openmontage.video/",
+    "listing": "https://vyblyst.com/saas/openmontage"
+  },
+  "engagement": {
+    "keyword": "OPENMONTAGE",
+    "pinned_comment": "Comment OPENMONTAGE for the link, and tell me: ads or explainers?",
+    "dm_reply": "Thanks for commenting! Here's OpenMontage: https://github.com/OpenMontageInc/OpenMontage\nIt turns your AI coding assistant into a video studio.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

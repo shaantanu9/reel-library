@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,919
+Your coding agent can hunt bugs
+
+2
+00:00:02,570 --> 00:00:06,650
+AI wrote it. You skimmed it. What slipped through?
+
+3
+00:00:07,990 --> 00:00:12,672
+Meet skills: a security audit playbook for your AI agent
+
+4
+00:00:13,410 --> 00:00:17,505
+Still early: 9.2K stars, free and open source
+
+5
+00:00:18,160 --> 00:00:22,402
+Flags risky packages in npm, PyPI and Go
+
+6
+00:00:22,580 --> 00:00:26,578
+Double-checks bugs to weed out false alarms
+
+7
+00:00:27,340 --> 00:00:31,224
+Find one bug, then hunt its twins
+
+8
+00:00:32,760 --> 00:00:37,688
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,510 --> 00:00:40,737
+Comment SKILLS and I'll DM you the page
+

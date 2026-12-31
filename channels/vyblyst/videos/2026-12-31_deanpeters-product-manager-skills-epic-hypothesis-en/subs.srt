@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,280
+Still building features nobody asked for?
+
+2
+00:00:02,570 --> 00:00:06,442
+You spent weeks building it. Then nobody used it.
+
+3
+00:00:07,660 --> 00:00:13,280
+epic-hypothesis: your big idea is a bet, not a promise
+
+4
+00:00:14,080 --> 00:00:17,654
+Still early: its repo has 8,500+ stars
+
+5
+00:00:18,500 --> 00:00:22,090
+First: one if-then line: action, user, outcome
+
+6
+00:00:23,250 --> 00:00:26,634
+Then: define success with numbers and a deadline
+
+7
+00:00:27,670 --> 00:00:31,766
+And: test it cheaply before you build
+
+8
+00:00:32,420 --> 00:00:37,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,180 --> 00:00:40,842
+Comment EPICHYPOTHES for the page · vyblyst.com
+

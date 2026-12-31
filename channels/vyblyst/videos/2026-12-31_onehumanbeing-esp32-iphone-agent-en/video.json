@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-onehumanbeing-esp32-iphone-agent-en",
+  "channel": "vyblyst",
+  "title": "esp32-iphone-agent (open source): A $7 board that lets AI control your iPhone",
+  "language": "en",
+  "created": "2026-12-31T11:39:01+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-onehumanbeing-esp32-iphone-agent",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "370bbd13e1ff31231601d64309dbace1bec0495ebd634f2887d99793fd7f37fd",
+    "bytes": 15465187,
+    "duration_s": 42.8,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "iPhone or Android: which would you automate?\n\nESP32 iPhone Agent lets an AI agent control a real iPhone or Android phone, using a small ESP32-S3 board as its eyes and hands. It's for developers and makers who want phone automation without a jailbreak.\n\nWhat it does\n• It works on Android too\n• Lightning iPhones can use Bluetooth (board powered separately)\n• Type a goal. No computer needed.\n\nSetup in short\n1. Get a Seeed Studio XIAO ESP32S3 with external antenna (not Sense) and a USB-C data cable.\n2. Open manina.ai/install in Chrome or Edge and flash the board over USB.\n3. Install Manina AI from the App Store (iOS 16.4+) or Google Play (Android).\n4. Follow the in-app steps to pair the board over Bluetooth. On iPhone, set Screen Mirroring to ESP32 Agent and enable AssistiveTouch.\n\nComment ESP32IPHONEA and I'll DM you the link and the full steps.\n\nhttps://github.com/onehumanbeing/esp32-iphone-agent\nMore: vyblyst.com\n\n#esp32 #iphone #android #aiagents #claudecode"
+    },
+    "youtube": {
+      "title": "esp32-iphone-agent (open source): A $7 board that lets AI control your iPhone",
+      "description": "ESP32 iPhone Agent lets an AI agent control a real iPhone or Android phone, using a small ESP32-S3 board as its eyes and hands. It's for developers and makers who want phone automation without a jailbreak.\n\nGet it: https://github.com/onehumanbeing/esp32-iphone-agent\nWebsite: https://manina.ai/llm?ref=github\nOn VybLyst: https://vyblyst.com/saas/esp32-iphone-agent\n\nWhat it does\n• It works on Android too\n• Lightning iPhones can use Bluetooth (board powered separately)\n• Type a goal. No computer needed.\n\nHow to set it up\n1. Get a Seeed Studio XIAO ESP32S3 with external antenna (not Sense) and a USB-C data cable.\n2. Open manina.ai/install in Chrome or Edge and flash the board over USB.\n3. Install Manina AI from the App Store (iOS 16.4+) or Google Play (Android).\n4. Follow the in-app steps to pair the board over Bluetooth. On iPhone, set Screen Mirroring to ESP32 Agent and enable AssistiveTouch.\n5. Pick the built-in free AI line or add your own API key.\n6. Type a goal, such as \"Open Settings and go to Wi-Fi\", and tap Start.\n7. Optional, for Claude Code: claude mcp add esp32agent -- npx -y esp32agent mcp\n\nYou know it worked when: Your phone opens Settings and goes to Wi-Fi by itself after you tap Start.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up ESP32 iPhone Agent from https://github.com/onehumanbeing/esp32-iphone-agent. My goal is to let an AI agent control my real phone. First, check my computer's OS and ask which phone and ESP32-S3 board I have. Then guide me through flashing the board at manina.ai/install in Chrome or Edge, installing the Manina AI app, and completing its pairing steps. If I use Claude Code, register the MCP server with: claude mcp add esp32agent -- npx -y esp32agent mcp. Only use instructions from the repository or manina.ai. Explain each step briefly and wait for me before continuing. Verify it works by having me run the task \"Open Settings and go to Wi-Fi\".\n\nGood to know\n• 6,611 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: android-app-0.2.44 (2026-12-30)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#esp32 #iphone #android",
+      "tags": "esp32 iphone agent, esp32-iphone-agent github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#esp32",
+    "#iphone",
+    "#android",
+    "#aiagents",
+    "#claudecode"
+  ],
+  "alt_text": "Vertical video with captions about esp32-iphone-agent. A seven dollar board is your AI's eyes and hands.",
+  "links": {
+    "source": "https://github.com/onehumanbeing/esp32-iphone-agent",
+    "homepage": "https://manina.ai/llm?ref=github",
+    "listing": "https://vyblyst.com/saas/esp32-iphone-agent"
+  },
+  "engagement": {
+    "keyword": "ESP32IPHONEA",
+    "pinned_comment": "Comment ESP32IPHONEA for the link, and tell me: iPhone or Android?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/onehumanbeing/esp32-iphone-agent\nIt lets AI agents control a real phone, no jailbreak.\nMore: vyblyst.com\nCompare alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

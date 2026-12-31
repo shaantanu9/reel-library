@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,531
+Still dragging text boxes around your slides?
+
+2
+00:00:02,900 --> 00:00:05,634
+Your talk is tomorrow, and you're still fixing the layout.
+
+3
+00:00:06,660 --> 00:00:11,211
+Guizang PPT Skill: your AI agent makes your talk one HTML file.
+
+4
+00:00:11,410 --> 00:00:15,005
+Open source, with 31,000+ stars on GitHub.
+
+5
+00:00:15,160 --> 00:00:18,530
+First, pick your look: magazine or Swiss grid.
+
+6
+00:00:18,920 --> 00:00:22,001
+Then rehearse and see your real time per slide.
+
+7
+00:00:23,340 --> 00:00:26,849
+You see notes and the next slide. Your audience doesn't.
+
+8
+00:00:28,090 --> 00:00:29,239
+Here's what it looks like.
+
+9
+00:00:30,180 --> 00:00:33,105
+One command installs it. Save this for your next talk.
+
+10
+00:00:33,930 --> 00:00:37,994
+Setup steps and a ready-to-paste prompt, free on vyblyst.com.
+
+11
+00:00:38,680 --> 00:00:40,991
+Comment GUIZANGPPTSK and I'll DM you the vyblyst.com page.
+

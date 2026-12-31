@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:02,429
+Your agent still remembers the old answer
+
+2
+00:00:02,900 --> 00:00:06,685
+You said it changed. It still quotes the old one.
+
+3
+00:00:07,660 --> 00:00:12,461
+Good memory knows what changed, and when it learned it
+
+4
+00:00:13,410 --> 00:00:18,666
+Open source, MIT. Its repo has 18,000+ stars.
+
+5
+00:00:18,830 --> 00:00:22,685
+1. Rules for what to save and what stays temporary
+
+6
+00:00:23,580 --> 00:00:26,981
+2. Trace the failure before changing your whole setup
+
+7
+00:00:28,000 --> 00:00:31,204
+3. Test that deleted data doesn't sneak back
+
+8
+00:00:32,420 --> 00:00:37,348
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:38,180 --> 00:00:41,065
+Comment MEMORYSYSTEM and I'll DM you the page
+

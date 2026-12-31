@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,458
+Text files can teach your AI new skills
+
+2
+00:00:03,240 --> 00:00:05,574
+You keep explaining the same task to your AI
+
+3
+00:00:06,660 --> 00:00:11,473
+awesome-agent-skills: a skill is a recipe card for your AI
+
+4
+00:00:12,080 --> 00:00:15,303
+6,500+ stars, MIT, and you're still early
+
+5
+00:00:15,830 --> 00:00:19,495
+Full instructions load only when needed
+
+6
+00:00:19,920 --> 00:00:23,242
+Make a skill once, reuse it across compatible tools
+
+7
+00:00:24,000 --> 00:00:27,637
+Official skills from Anthropic, OpenAI and Cloudflare
+
+8
+00:00:27,760 --> 00:00:28,820
+Here's the skill list
+
+9
+00:00:29,510 --> 00:00:33,100
+Pick one, load it. Save this for your next project
+
+10
+00:00:34,260 --> 00:00:38,691
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:39,350 --> 00:00:42,060
+Comment AWESOMEAGENT for the page · vyblyst.com
+

@@ -1,0 +1,36 @@
+1
+00:00:00,150 --> 00:00:01,983
+Merged code can still break your site
+
+2
+00:00:02,900 --> 00:00:06,462
+You hit merge and hope the site survived
+
+3
+00:00:07,320 --> 00:00:10,595
+Meet ship: merged doesn't mean done
+
+4
+00:00:11,410 --> 00:00:15,456
+Its repo: 146K+ stars, MIT licensed
+
+5
+00:00:15,830 --> 00:00:19,199
+Runs your tests and never loosens one to pass
+
+6
+00:00:20,250 --> 00:00:23,034
+Scans every commit for keys before pushing
+
+7
+00:00:23,670 --> 00:00:28,163
+After release, it rechecks your live site and logs
+
+8
+00:00:29,090 --> 00:00:34,018
+Setup steps + AI prompt, free on vyblyst.com
+
+9
+00:00:34,840 --> 00:00:36,901
+Comment SHIP and I'll DM you the page
+

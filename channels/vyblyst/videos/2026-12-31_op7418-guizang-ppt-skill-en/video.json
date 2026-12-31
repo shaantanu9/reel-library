@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-op7418-guizang-ppt-skill-en",
+  "channel": "vyblyst",
+  "title": "guizang-ppt-skill for Claude Code: Your AI agent can build your slide deck",
+  "language": "en",
+  "created": "2026-12-31T11:39:41+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-op7418-guizang-ppt-skill",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "544b567bf3e012cedb243e0ff2b9aaea85fe37ceff27a6e674e0e60ede3e5bc7",
+    "bytes": 14025900,
+    "duration_s": 41.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Magazine or Swiss: which would you pick?\n\nGuizang PPT Skill lets AI agents such as Claude Code or Codex generate single-file HTML slide decks, slide images and social covers. It suits people who give talks, demo days or product launches.\n\nWhat it does\n• Pick your look: magazine or Swiss grid.\n• Rehearse and see your real time per slide.\n• You see notes and the next slide. Your audience doesn't.\n\nSetup in short\n1. Open an agent that can read and write files and run shell commands, such as Claude Code or Codex.\n2. Run: npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill\n3. Check that the installed skill folder has SKILL.md, assets/ and references/.\n4. Ask your agent: make a Swiss-style deck of about 7 slides from this article, and attach the article.\n\nComment GUIZANGPPTSK and I'll DM you the link and the full steps.\n\nhttps://github.com/op7418/guizang-ppt-skill\nMore: vyblyst.com\n\n#ClaudeCode #Codex #AIAgents #OpenSource #GitHub"
+    },
+    "youtube": {
+      "title": "guizang-ppt-skill for Claude Code: Your AI agent can build your slide deck",
+      "description": "Guizang PPT Skill lets AI agents such as Claude Code or Codex generate single-file HTML slide decks, slide images and social covers. It suits people who give talks, demo days or product launches.\n\nGet it: https://github.com/op7418/guizang-ppt-skill\nOn VybLyst: https://vyblyst.com/saas/guizang-ppt-skill\n\nWhat it does\n• Pick your look: magazine or Swiss grid.\n• Rehearse and see your real time per slide.\n• You see notes and the next slide. Your audience doesn't.\n\nHow to set it up\n1. Open an agent that can read and write files and run shell commands, such as Claude Code or Codex.\n2. Run: npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill\n3. Check that the installed skill folder has SKILL.md, assets/ and references/.\n4. Ask your agent: make a Swiss-style deck of about 7 slides from this article, and attach the article.\n5. Answer its questions about style, audience, length and materials.\n6. Open the generated HTML file in your browser and use the left and right arrow keys.\n7. Click P at the bottom right to open presenter mode and rehearse.\n\nYou know it worked when: It worked if your agent produces an HTML deck that opens in your browser and turns slides with the arrow keys.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up the guizang-ppt-skill from https://github.com/op7418/guizang-ppt-skill so I can create HTML slide decks. First, check my operating system and whether I can run npx and git. Then install it with: npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill. Verify it works by confirming that SKILL.md, assets/ and references/ exist in the installed skill folder. Explain each step briefly. After that, ask me for my topic, audience, talk length and preferred style (editorial magazine or Swiss), then build a short sample deck and tell me how to open it and use presenter mode.\n\nGood to know\n• 31,905 stars on GitHub on 2026-12-31\n• License: AGPL-3.0\n• Latest release: v1.1.0 (2026-05-15)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#ClaudeCode #Codex #AIAgents",
+      "tags": "guizang ppt skill, guizang-ppt-skill github, claude code ppt skills, claude code powerpoint, ai powerpoint, claude code image generation, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#ClaudeCode",
+    "#Codex",
+    "#AIAgents",
+    "#OpenSource",
+    "#GitHub"
+  ],
+  "alt_text": "Vertical video with captions about guizang-ppt-skill. Your whole talk is one HTML file.",
+  "links": {
+    "source": "https://github.com/op7418/guizang-ppt-skill",
+    "listing": "https://vyblyst.com/saas/guizang-ppt-skill"
+  },
+  "engagement": {
+    "keyword": "GUIZANGPPTSK",
+    "pinned_comment": "Comment GUIZANGPPTSK for the link. And tell me: Magazine or Swiss?",
+    "dm_reply": "Thanks! Here's the repo: https://github.com/op7418/guizang-ppt-skill\nIt lets your AI agent build a slide deck as one HTML file.\nMore: vyblyst.com\nBuilt something open source? Claim it free: https://vyblyst.com/build-in-public"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

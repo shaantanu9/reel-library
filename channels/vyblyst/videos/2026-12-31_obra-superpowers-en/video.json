@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-obra-superpowers-en",
+  "channel": "vyblyst",
+  "title": "Superpowers skill for Claude Code: Make your AI agent ask before it codes",
+  "language": "en",
+  "created": "2026-12-31T11:39:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-obra-superpowers",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "48d6e2d1f03ceff5d874311943b764a4796745b0e0c793cfb193e7b3881d0aa0",
+    "bytes": 12741601,
+    "duration_s": 40.6,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Does your AI agent start coding too soon?\n\nSuperpowers is a set of skills and a development methodology for coding agents. It's for developers and makers who want their agent to clarify, plan and test instead of rushing into code.\n\nWhat it does\n• Small tasks with exact file paths\n• A failing test before the code\n• A couple of hours of reviewed work, on plan\n\nSetup in short\n1. Open Claude Code.\n2. Run: /plugin install superpowers@claude-plugins-official\n3. Start a fresh session and describe something you want to build, such as: Let's make a react todo list\n4. Answer the agent's questions and check the design it shows you.\n\nComment SUPERPOWERS and I'll DM you the link and the full steps.\n\nhttps://github.com/obra/superpowers\nMore: vyblyst.com\n\n#Superpowers #AICoding #ClaudeCode #DevTools #OpenSource"
+    },
+    "youtube": {
+      "title": "Superpowers skill for Claude Code: Make your AI agent ask before it codes",
+      "description": "Superpowers is a set of skills and a development methodology for coding agents. It's for developers and makers who want their agent to clarify, plan and test instead of rushing into code.\n\nGet it: https://github.com/obra/superpowers\nOn VybLyst: https://vyblyst.com/saas/superpowers\n\nWhat it does\n• Small tasks with exact file paths\n• A failing test before the code\n• A couple of hours of reviewed work, on plan\n\nHow to set it up\n1. Open Claude Code.\n2. Run: /plugin install superpowers@claude-plugins-official\n3. Start a fresh session and describe something you want to build, such as: Let's make a react todo list\n4. Answer the agent's questions and check the design it shows you.\n5. Approve the design, then review the implementation plan.\n6. Say \"go\" to start the work.\n7. Using another agent? Install Superpowers separately there, following the README.\n\nYou know it worked when: In a fresh session, your agent starts brainstorming and asks questions before writing any code.\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Superpowers from https://github.com/obra/superpowers. First, check my OS and ask which coding agent I use. Read the README and follow only the install steps for that agent. For Claude Code, the command is /plugin install superpowers@claude-plugins-official. If it is a slash command you cannot run yourself, tell me exactly where to type it. Explain each step briefly and ask before changing anything on my machine. Then verify it works: have me start a fresh session and send \"Let's make a react todo list\". A working setup should start brainstorming with questions before any code is written. If it does not, help me troubleshoot using the README.\n\nGood to know\n• 346,212 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v7.1.0 (2026-12-12)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#Superpowers #AICoding #ClaudeCode",
+      "tags": "superpowers skill, superpowers github, claude code skills, claude skills, agent skills, ai agent skills, codex skills, best claude code skills, claude code tutorial, install claude skills from github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#Superpowers",
+    "#AICoding",
+    "#ClaudeCode",
+    "#DevTools",
+    "#OpenSource"
+  ],
+  "alt_text": "Vertical video with captions about Superpowers. It makes your AI agent ask before it codes.",
+  "links": {
+    "source": "https://github.com/obra/superpowers",
+    "listing": "https://vyblyst.com/saas/superpowers"
+  },
+  "engagement": {
+    "keyword": "SUPERPOWERS",
+    "pinned_comment": "Comment SUPERPOWERS for the link. Does your AI code too soon: yes or no?",
+    "dm_reply": "Thanks for commenting! Here's Superpowers: https://github.com/obra/superpowers\nIt makes your coding agent ask, plan and test instead of jumping into code.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

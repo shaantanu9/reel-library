@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vyblyst-2026-12-31-github-spec-kit-en",
+  "channel": "vyblyst",
+  "title": "spec-kit (open source): Give your AI agent a process, not just a prompt",
+  "language": "en",
+  "created": "2026-12-31T11:39:20+05:30",
+  "source": {
+    "tool": "skills-batch",
+    "run": "sk-github-spec-kit",
+    "template": null
+  },
+  "media": {
+    "file": "video.mp4",
+    "url": null,
+    "sha256": "31117688797bb731e3b006dd48bc177f41c5e99d2116944abc90c36f9c8fbd23",
+    "bytes": 14088321,
+    "duration_s": 43.87,
+    "width": 1080,
+    "height": 1920
+  },
+  "script": "script.md",
+  "poster": "poster.jpg",
+  "subtitles": "subs.srt",
+  "captions": {
+    "instagram": {
+      "text": "Do you write specs first, yes or no?\n\nSpec Kit is an open source toolkit that gives AI coding agents structured processes, reusable templates and documented outcomes. It is for developers who build features, fix bugs or assess ideas with a coding agent.\n\nWhat it does\n• Spec → plan → tasks → working code\n• Add bug fixing: is your fix verified?\n• It can say kill the idea before you build\n\nSetup in short\n1. Check you have Python 3.11+, uv and a supported AI coding agent on Linux, macOS or Windows. Windows PowerShell scripts need PowerShell 7+.\n2. In your terminal, run: uv tool install specify-cli\n3. Create a project (GitHub Copilot example): specify init my-project --integration copilot\n4. Run: cd my-project, then launch your coding agent in that folder.\n\nComment SPECKIT and I'll DM you the link and the full steps.\n\nhttps://github.com/github/spec-kit\nMore: vyblyst.com\n\n#speckit #github #aicoding #vibecoding #opensource"
+    },
+    "youtube": {
+      "title": "spec-kit (open source): Give your AI agent a process, not just a prompt",
+      "description": "Spec Kit is an open source toolkit that gives AI coding agents structured processes, reusable templates and documented outcomes. It is for developers who build features, fix bugs or assess ideas with a coding agent.\n\nGet it: https://github.com/github/spec-kit\nWebsite: https://github.github.com/spec-kit/\nOn VybLyst: https://vyblyst.com/saas/spec-kit\n\nWhat it does\n• Spec → plan → tasks → working code\n• Add bug fixing: is your fix verified?\n• It can say kill the idea before you build\n\nHow to set it up\n1. Check you have Python 3.11+, uv and a supported AI coding agent on Linux, macOS or Windows. Windows PowerShell scripts need PowerShell 7+.\n2. In your terminal, run: uv tool install specify-cli\n3. Create a project (GitHub Copilot example): specify init my-project --integration copilot\n4. Run: cd my-project, then launch your coding agent in that folder.\n5. In the agent chat, run /speckit-constitution once with your project principles.\n6. Run /speckit-specify with what to build, then /speckit-plan with your tech choices.\n7. Run /speckit-tasks, /speckit-implement and /speckit-converge one at a time, reviewing each result.\n8. Repeat implement and converge until it reports Converged.\n\nYou know it worked when: Your coding agent, opened in the project folder, recognizes the Spec Kit commands such as /speckit-specify (syntax varies by agent).\n\nPaste this prompt into your AI agent and it helps you set it up\nHelp me set up Spec Kit from https://github.com/github/spec-kit in a new project. First, check my operating system and whether I have Python 3.11 or newer, uv, and a supported AI coding agent. On Windows, also check for PowerShell 7 or newer. Then install the CLI with: uv tool install specify-cli. Ask me which coding agent I use, and check the repo docs for its integration key. For GitHub Copilot, the command is: specify init my-project --integration copilot. Verify it works by confirming the project was created and the speckit commands are available in my agent. Explain each step briefly and ask before changing anything on my system.\n\nGood to know\n• 157,671 stars on GitHub on 2026-12-31\n• License: MIT\n• Latest release: v1.5.1 (2026-12-15)\n\nThe voice in this video is computer-generated. The project belongs to its own authors; VybLyst only shows it. Read what a skill does before you install it.\n\nMore free tools and agent skills: https://vyblyst.com\n\n#speckit #github #aicoding",
+      "tags": "spec kit, spec-kit github, ai agent github, open source ai tools, github ai tools, ai coding agent"
+    }
+  },
+  "hashtags": [
+    "#speckit",
+    "#github",
+    "#aicoding",
+    "#vibecoding",
+    "#opensource"
+  ],
+  "alt_text": "Vertical video with captions about spec-kit. It gives your AI agent a process, not just a prompt.",
+  "links": {
+    "source": "https://github.com/github/spec-kit",
+    "homepage": "https://github.github.com/spec-kit/",
+    "listing": "https://vyblyst.com/saas/spec-kit"
+  },
+  "engagement": {
+    "keyword": "SPECKIT",
+    "pinned_comment": "Comment SPECKIT for the link. And tell me: do you write specs first, yes or no?",
+    "dm_reply": "Thanks for commenting! Here's Spec Kit: https://github.com/github/spec-kit\nIt gives your coding agent a structured process instead of one-off prompts.\nMore: vyblyst.com\nCompare it with alternatives: https://vyblyst.com/alternatives"
+  },
+  "platforms": {
+    "instagram": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    },
+    "youtube": {
+      "status": "ready",
+      "planned_for": null,
+      "claimed_by": null,
+      "claimed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "error": null
+    }
+  }
+}

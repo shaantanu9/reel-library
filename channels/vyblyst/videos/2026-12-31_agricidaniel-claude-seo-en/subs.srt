@@ -1,0 +1,44 @@
+1
+00:00:00,150 --> 00:00:02,206
+Still doing SEO audits by hand?
+
+2
+00:00:02,570 --> 00:00:06,397
+You publish a page. Google and ChatGPT ignore it.
+
+3
+00:00:06,990 --> 00:00:10,233
+claude-seo: an SEO team inside Claude Code
+
+4
+00:00:10,410 --> 00:00:13,660
+Free plugin · open source · 37K+ GitHub stars
+
+5
+00:00:13,830 --> 00:00:17,522
+1. Finds, checks and writes schema markup
+
+6
+00:00:18,250 --> 00:00:21,550
+2. A fix list, most important first
+
+7
+00:00:22,670 --> 00:00:27,045
+3. Will ChatGPT and Perplexity cite your pages?
+
+8
+00:00:27,420 --> 00:00:29,872
+Give it any website. Agents get to work.
+
+9
+00:00:31,180 --> 00:00:33,809
+3 commands to install. Save this for later.
+
+10
+00:00:34,600 --> 00:00:39,528
+Setup steps + AI prompt, free on vyblyst.com
+
+11
+00:00:40,350 --> 00:00:42,890
+Comment CLAUDESEO and I'll DM you the page
+
