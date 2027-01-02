@@ -108,3 +108,24 @@ def test_the_highest_priority_goes_first(lib, tmp_path):  # noqa: F811
     v["priority"] = 50
     f.write_text(json.dumps(v))
     assert "Clip 3" in post(lib, tmp_path).stdout
+
+
+def test_a_planned_video_waits_for_its_day_and_youtube_makes_it_public(lib, tmp_path):  # noqa: F811
+    from datetime import datetime, timedelta, timezone
+    ready(lib, tmp_path, cap=5)
+    when = {"Clip 1": timedelta(days=3), "Clip 2": timedelta(hours=20), "Clip 3": timedelta(hours=-2)}
+    for f in lib.glob("channels/kaabil/videos/*/video.json"):
+        v = json.loads(f.read_text())
+        if v["title"] in when:
+            v["platforms"]["youtube"]["planned_for"] = (datetime.now(timezone.utc) + when[v["title"]]).isoformat(timespec="seconds")
+            v["captions"]["youtube"]["category"] = "10"
+            f.write_text(json.dumps(v))
+    p = post(lib, tmp_path, "--go", "--synthetic", "true", "--privacy", "public")
+    assert p.returncode == 0 and "goes public" in p.stdout, p.stdout + p.stderr
+    r = {k: v["platforms"]["youtube"] for k, v in records(lib).items()}
+    assert [r[f"Clip {n}"]["status"] for n in (1, 2, 3)] == ["ready", "posted", "posted"]
+    sent = {a[a.index("--title") + 1]: a for a in map(json.loads, (tmp_path / "log").read_text().splitlines())}
+    soon, late = sent["Clip 2"], sent["Clip 3"]
+    assert soon[soon.index("--privacy") + 1] == "private" and soon[soon.index("--publish-at") + 1] == r["Clip 2"]["planned_for"]
+    assert late[late.index("--privacy") + 1] == "public" and "--publish-at" not in late     # its time passed: public at once
+    assert soon[soon.index("--category") + 1] == "10"

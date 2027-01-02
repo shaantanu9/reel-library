@@ -34,6 +34,14 @@ lib/post_daily.sh --remove                     # stop it
 
 Vertical videos go first. A title that is already on the channel, or is the wide twin of a vertical one, is left out.
 
+### Give a video its own day and time
+
+Put the time, with its zone, in the record: `platforms.youtube.planned_for` in `video.json`, for example
+`2027-01-04T18:00:00+05:30`. The daily run leaves the video alone until the day before, uploads it as private, and
+YouTube makes it public at that time, so this Mac can be off then. The record says "posted" from the upload on.
+A video without `planned_for` goes public in the next run, as before. `captions.youtube.category` sets the YouTube
+category (10 is Music).
+
 ## Add a channel (owner, about 5 minutes each)
 
 One Google account can hold all of them.

@@ -6,6 +6,7 @@
   post_youtube.py --channel myind --video <id> --go …   one chosen video
 
 For each video: claim -> download (checked) -> upload -> subtitles -> posted, with the link in the record.
+A video with `planned_for` waits for its day, goes up a day early and is made public by YouTube at that time.
 It keeps to the channel's daily_cap, never touches a video on hold, and stops at YouTube's own daily limit.
 The upload itself is the youtube-upload-api skill's upload.py (one sign-in per channel:
 `upload.py auth --channel <channel id>`). YouTube has no API for collaborators, so the names to
@@ -26,6 +27,7 @@ import reel_lib as rl  # noqa: E402
 UPLOAD = Path(os.environ.get("REEL_YT_UPLOAD", "~/.claude/skills/youtube-upload-api/upload.py")).expanduser()
 PYTHON = Path(os.environ.get("REEL_YT_PYTHON", "~/.local/share/yt-upload/venv/bin/python")).expanduser()
 AGENT = "post-youtube"
+AHEAD = rl.dt.timedelta(hours=26)   # a day, and a little for a run that starts late
 
 
 def lib(*args: str) -> str:
@@ -62,6 +64,21 @@ def off_air(d: Path, v: dict, ch: dict) -> str:
     return next((w for w in ch.get("not_running") or [] if w.casefold() in text.casefold()), "")
 
 
+def go_live(v: dict) -> rl.dt.datetime | None:
+    """The record's `planned_for` (a time with its zone), or None to go up at once."""
+    when = (v["platforms"].get("youtube") or {}).get("planned_for")
+    if not when:
+        return None
+    t = rl.dt.datetime.fromisoformat(when)
+    return t if t.tzinfo else rl.die(f"{v['id']}: planned_for needs its time zone, like 2027-01-04T18:00:00+05:30")
+
+
+def too_early(v: dict) -> bool:
+    """Uploaded at most a day ahead: YouTube then makes it public by itself, with this computer off."""
+    t = go_live(v)
+    return bool(t) and t - rl.dt.datetime.now(rl.dt.timezone.utc) > AHEAD
+
+
 def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[tuple[Path, dict]]:
     vids = rl.videos(channel)
     today = rl.dt.date.today().isoformat()
@@ -70,7 +87,7 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     # videos another job has claimed for later use the same YouTube daily limit, so they go first
     waiting = sum((v["platforms"].get("youtube") or {}).get("status") == "scheduled" for _, v in vids)
     free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - max(used, waiting))
-    ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready"]
+    ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready" and not too_early(v)]
     # vertical first (Shorts), then the highest `priority` in video.json (none = 0), then oldest first; the wide twin of a vertical video has the same title and is left out
     ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0),
                               -(dv[1].get("priority") or 0), dv[1]["created"]))
@@ -81,7 +98,7 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     if wanted:
         ready = [dv for dv in ready if dv[1]["id"] == wanted]
         if not ready:
-            rl.die(f"{wanted} is not ready on YouTube (posted, on hold, about something not running, or not in {channel})")
+            rl.die(f"{wanted} is not ready on YouTube (posted, on hold, about something not running, or not in {channel}, or planned for a later day)")
     else:
         seen, fresh = {title_key(v) for _, v in vids if v["platforms"].get("youtube", {}).get("status") in ("posted", "scheduled")}, []
         for d, v in ready:   # the same title twice on one channel looks like spam to YouTube
@@ -96,12 +113,18 @@ def post(d: Path, v: dict, a, save: list[str]) -> bool:
     """True to go on with the next video; False to stop the run."""
     cap = v["captions"]["youtube"]
     lib("claim", v["id"], "youtube", "--agent", AGENT, *save)
-    out = ""
+    out, later = "", None
     try:
         path = lib("fetch", v["id"]).splitlines()[-1]
+        t = go_live(v)
+        later = t if a.privacy == "public" and t and t > rl.dt.datetime.now(rl.dt.timezone.utc) + rl.dt.timedelta(minutes=15) else None
         args = ["upload", "--channel", a.channel, "--file", path, "--title", cap["title"],
-                "--description", cap["description"], "--privacy", a.privacy, "--made-for-kids", "false",
+                "--description", cap["description"], "--privacy", "private" if later else a.privacy, "--made-for-kids", "false",
                 "--synthetic", a.synthetic, "--tags", cap.get("tags") or ",".join(t.lstrip("#") for t in v.get("hashtags") or [])]
+        if later:
+            args += ["--publish-at", later.isoformat()]
+        if cap.get("category"):
+            args += ["--category", str(cap["category"])]
         if v.get("language"):
             args += ["--language", v["language"]]
         code, out = yt(*args)
@@ -118,7 +141,7 @@ def post(d: Path, v: dict, a, save: list[str]) -> bool:
         print(f"FAILED {v['id']}: {out[:300]}")
         return True
     lib("posted", v["id"], "youtube", "--url", m[0], *save)
-    print(f"{a.privacy}: {m[0]}  {cap['title']}")
+    print(f"{f'goes public {later:%d %b %H:%M}' if later else a.privacy}: {m[0]}  {cap['title']}")
     if code:
         print(f"  uploaded, but the uploader also said: {out[-200:]}")
     if v.get("subtitles"):
