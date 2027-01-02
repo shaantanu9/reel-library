@@ -73,13 +73,13 @@ def go_live(v: dict) -> rl.dt.datetime | None:
     return t if t.tzinfo else rl.die(f"{v['id']}: planned_for needs its time zone, like 2027-01-04T18:00:00+05:30")
 
 
-def too_early(v: dict) -> bool:
+def too_early(v: dict, ahead: rl.dt.timedelta) -> bool:
     """Uploaded at most a day ahead: YouTube then makes it public by itself, with this computer off."""
     t = go_live(v)
-    return bool(t) and t - rl.dt.datetime.now(rl.dt.timezone.utc) > AHEAD
+    return bool(t) and t - rl.dt.datetime.now(rl.dt.timezone.utc) > ahead
 
 
-def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[tuple[Path, dict]]:
+def pick(channel: str, ch: dict, wanted: str | None, limit: int | None, ahead: rl.dt.timedelta = AHEAD) -> list[tuple[Path, dict]]:
     vids = rl.videos(channel)
     today = rl.dt.date.today().isoformat()
     used = sum((v["platforms"].get("youtube") or {}).get("claimed_at", "")[:10] == today
@@ -87,7 +87,7 @@ def pick(channel: str, ch: dict, wanted: str | None, limit: int | None) -> list[
     # videos another job has claimed for later use the same YouTube daily limit, so they go first
     waiting = sum((v["platforms"].get("youtube") or {}).get("status") == "scheduled" for _, v in vids)
     free = max(0, int(ch["platforms"]["youtube"].get("daily_cap", 1)) - max(used, waiting))
-    ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready" and not too_early(v)]
+    ready = [(d, v) for d, v in vids if (v["platforms"].get("youtube") or {}).get("status") == "ready" and not too_early(v, ahead)]
     # vertical first (Shorts), then the highest `priority` in video.json (none = 0), then oldest first; the wide twin of a vertical video has the same title and is left out
     ready.sort(key=lambda dv: (dv[1]["media"].get("width", 0) > dv[1]["media"].get("height", 0),
                               -(dv[1].get("priority") or 0), dv[1]["created"]))
@@ -159,6 +159,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--channel", required=True)
     ap.add_argument("--video")
     ap.add_argument("--max", type=int)
+    ap.add_argument("--ahead", type=int, metavar="HOURS", help="take planned videos this far ahead (normally 26)")
     ap.add_argument("--privacy", choices=("private", "unlisted", "public"), default="private")
     ap.add_argument("--synthetic", choices=("true", "false"), help="YouTube's realistic AI-content label; needed with --go")
     ap.add_argument("--go", action="store_true")
@@ -167,7 +168,7 @@ def main(argv: list[str] | None = None) -> None:
     ch = rl.channels().get(a.channel) or rl.die(f"unknown channel {a.channel}")
     if "youtube" not in ch["platforms"]:
         rl.die(f"{a.channel} has no youtube account in its channel.json")
-    todo = pick(a.channel, ch, a.video, a.max)
+    todo = pick(a.channel, ch, a.video, a.max, rl.dt.timedelta(hours=a.ahead) if a.ahead else AHEAD)
     if not a.go:
         for _, v in todo:
             print(f"would post {v['id']}: {v['captions']['youtube']['title']}")

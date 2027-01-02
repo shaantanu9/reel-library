@@ -43,7 +43,7 @@
   "platforms": {
     "youtube": {
       "status": "ready",
-      "planned_for": "2027-01-06T18:00:00+05:30",
+      "planned_for": null,
       "claimed_by": null,
       "claimed_at": null,
       "post_url": null,
